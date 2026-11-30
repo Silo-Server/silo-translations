@@ -148583,6 +148583,18 @@
       }
     }
   },
+  "web.home.addRow.preview.rejected": "The preview can't show this row: {reason}",
+  "@web.home.addRow.preview.rejected": {
+    "description": "Web: Add/Edit row dialog, preview strip, shown instead of the preview when the server refuses the row's settings as invalid. {reason}: the server's reason, such as which setting is not supported.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.addRow.preview.untitled": "Untitled row",
   "@web.home.addRow.preview.untitled": {
     "description": "Web: Add/Edit row dialog, heading of the preview strip while the row has no name.",
