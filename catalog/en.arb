@@ -106119,6 +106119,20 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.announcedEndpoints.description": "Extra addresses devices can try to reach this server directly: up to eight host:port entries, separated by commas, as IP addresses or DNS names. Use the outside port your router or firewall forwards; it can differ from the server's own UDP port.",
+  "@web.admin.settings.network.direct.announcedEndpoints.description": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the Announced endpoints field. host:port is the entry format and stays as written.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.announcedEndpoints.label": "Announced endpoints",
+  "@web.admin.settings.network.direct.announcedEndpoints.label": {
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: label of the field that lists extra addresses devices can try to reach this server directly.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.congestionControl": "Congestion control: {state}",
   "@web.admin.settings.network.direct.congestionControl": {
     "description": "Web admin, Network Access settings page, Direct connections section: state of congestion control on one listener. {state}: Off, or the state the host reports, such as On or Fallback.",
@@ -106148,13 +106162,6 @@
   "web.admin.settings.network.direct.connected.device": "Device",
   "@web.admin.settings.network.direct.connected.device": {
     "description": "Web admin, Network Access settings page, Direct connections section: column heading of the connected devices table, the name of the device.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.network.direct.connected.empty": "No device is connected directly.",
-  "@web.admin.settings.network.direct.connected.empty": {
-    "description": "Web admin, Network Access settings page, Direct connections section: shown in place of the table when no device is connected over a direct path.",
     "x-platforms": [
       "web"
     ]
@@ -106387,6 +106394,18 @@
       "web"
     ]
   },
+  "web.admin.settings.network.direct.outsideObservedAt": "Last direct connection from outside: {time}",
+  "@web.admin.settings.network.direct.outsideObservedAt": {
+    "description": "Web admin, Network Access settings page, Direct connections section: when a device outside the server's network last connected directly, shown under the reachability row of a host. {time}: date and time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.network.direct.portMapping.description": "Ask your router to forward the port automatically using UPnP, NAT-PMP, or PCP.",
   "@web.admin.settings.network.direct.portMapping.description": {
     "description": "Web admin, Network Access settings page, Direct connections section, Advanced: description of the Port mapping toggle. UPnP, NAT-PMP and PCP are protocol names.",
@@ -106396,7 +106415,7 @@
   },
   "web.admin.settings.network.direct.portMapping.label": "Port mapping",
   "@web.admin.settings.network.direct.portMapping.label": {
-    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: label of the toggle that lets the server check the router for port mapping.",
+    "description": "Web admin, Network Access settings page, Direct connections section, Advanced: label of the toggle that lets the server discover the router's port-mapping services and lets the running engine map its UDP port.",
     "x-platforms": [
       "web"
     ]
@@ -106573,6 +106592,13 @@
   "web.admin.settings.network.direct.reason.no_net_admin": "NET_ADMIN capability missing",
   "@web.admin.settings.network.direct.reason.no_net_admin": {
     "description": "Web admin, Network Access settings page, Direct connections section: reason shown when the host cannot raise a network buffer because the process lacks the NET_ADMIN capability. NET_ADMIN is the capability's name and stays as written.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.network.direct.reason.no_outside_peer": "No outside device in the last 7 days",
+  "@web.admin.settings.network.direct.reason.no_outside_peer": {
+    "description": "Web admin, Network Access settings page, Direct connections section: reason shown on the reachability row when no device outside the server's network connected directly in the last 7 days.",
     "x-platforms": [
       "web"
     ]
