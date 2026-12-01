@@ -108065,6 +108065,13 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.serverChannels.configureEmail": "Email settings",
+  "@web.admin.settings.notifications.serverChannels.configureEmail": {
+    "description": "Web admin, Notifications page, Server Channels: link next to the SMTP-not-configured warning that opens the server Email settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.serverChannels.create": "Create",
   "@web.admin.settings.notifications.serverChannels.create": {
     "description": "Web admin, Notifications page, Server Channels: dialog button that creates the channel.",
@@ -108143,6 +108150,13 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.serverChannels.dialogDescriptionEmail": "Sends media issue alerts to one email address using the server’s SMTP settings.",
+  "@web.admin.settings.notifications.serverChannels.dialogDescriptionEmail": {
+    "description": "Web admin, Notifications page, Server Channels: description of the add and edit dialog when the channel type is Email.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.serverChannels.disabled": "Disabled",
   "@web.admin.settings.notifications.serverChannels.disabled": {
     "description": "Web admin, Notifications page, Server Channels: state next to a channel's switch when off.",
@@ -108181,7 +108195,28 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.serverChannels.empty": "No server channels yet. Create one to broadcast new content and request activity.",
+  "web.admin.settings.notifications.serverChannels.emailAddress": "Email address",
+  "@web.admin.settings.notifications.serverChannels.emailAddress": {
+    "description": "Web admin, Notifications page, Server Channels: label of the recipient email address field for an email channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.emailIssuesOnlyHint": "Email channels deliver media issue alerts only.",
+  "@web.admin.settings.notifications.serverChannels.emailIssuesOnlyHint": {
+    "description": "Web admin, Notifications page, Server Channels: hint in the dialog explaining why only media issue events are available for email channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.emailRequired": "An email address is required",
+  "@web.admin.settings.notifications.serverChannels.emailRequired": {
+    "description": "Web admin, Notifications page, Server Channels: error toast when creating or saving an email channel without an email address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.empty": "No server channels yet. Create one to broadcast new content, request activity, or media issues.",
   "@web.admin.settings.notifications.serverChannels.empty": {
     "description": "Web admin, Notifications page, Server Channels: shown when there are no channels.",
     "x-platforms": [
@@ -108191,6 +108226,41 @@
   "web.admin.settings.notifications.serverChannels.enabled": "Enabled",
   "@web.admin.settings.notifications.serverChannels.enabled": {
     "description": "Web admin, Notifications page, Server Channels: state next to a channel's switch when on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.events.issueCreated": "Issue reported",
+  "@web.admin.settings.notifications.serverChannels.events.issueCreated": {
+    "description": "Web admin, Notifications page, Server Channels: event name (dialog switch label and the channel's event list).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.events.issueDismissed": "Issue dismissed",
+  "@web.admin.settings.notifications.serverChannels.events.issueDismissed": {
+    "description": "Web admin, Notifications page, Server Channels: event name (dialog switch label and the channel's event list).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.events.issueReopened": "Issue reopened",
+  "@web.admin.settings.notifications.serverChannels.events.issueReopened": {
+    "description": "Web admin, Notifications page, Server Channels: event name (dialog switch label and the channel's event list).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.events.issueResolved": "Issue resolved",
+  "@web.admin.settings.notifications.serverChannels.events.issueResolved": {
+    "description": "Web admin, Notifications page, Server Channels: event name (dialog switch label and the channel's event list).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.events.mediaIssues": "Media issues",
+  "@web.admin.settings.notifications.serverChannels.events.mediaIssues": {
+    "description": "Web admin, Notifications page, Server Channels dialog: heading of the media issue event switches.",
     "x-platforms": [
       "web"
     ]
@@ -108284,10 +108354,58 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.serverChannels.includeIssueDetails": "Include reporter name and note",
+  "@web.admin.settings.notifications.serverChannels.includeIssueDetails": {
+    "description": "Web admin, Notifications page, Server Channels dialog: switch label for including the reporter's profile name and written note in media issue alerts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.includeIssueDetailsBadge": "Includes reporter details",
+  "@web.admin.settings.notifications.serverChannels.includeIssueDetailsBadge": {
+    "description": "Web admin, Notifications page, Server Channels: badge on a channel card when the channel includes the reporter's name and note in media issue alerts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.includeIssueDetailsHint": "Off by default. Sends only the title, category, and status unless turned on. While on, reporters are told their report may be shared with notification channels.",
+  "@web.admin.settings.notifications.serverChannels.includeIssueDetailsHint": {
+    "description": "Web admin, Notifications page, Server Channels dialog: help text under the Include reporter name and note switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.serverChannels.lastFailure": "Last failure: {detail}. Check the webhook URL.",
   "@web.admin.settings.notifications.serverChannels.lastFailure": {
     "description": "Web admin, Notifications page, Server Channels: warning when the last post failed, time unknown. {detail}: the server's error text or \"HTTP <status>\".",
     "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.lastFailureEmail": "Last failure: {detail}. Check email settings and the recipient address.",
+  "@web.admin.settings.notifications.serverChannels.lastFailureEmail": {
+    "description": "Web admin, Notifications page, Server Channels: warning on an email channel when the last delivery failed, time unknown. {detail}: the server's error text.",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.lastFailureEmailWhen": "Last failure {when}: {detail}. Check email settings and the recipient address.",
+  "@web.admin.settings.notifications.serverChannels.lastFailureEmailWhen": {
+    "description": "Web admin, Notifications page, Server Channels: warning on an email channel when the last delivery failed. {when}: relative time, already formatted. {detail}: the server's error text.",
+    "placeholders": {
+      "when": {
+        "type": "String"
+      },
       "detail": {
         "type": "String"
       }
@@ -108365,6 +108483,13 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.serverChannels.smtpNotConfigured": "SMTP is not configured. Email alerts will wait until email delivery is set up.",
+  "@web.admin.settings.notifications.serverChannels.smtpNotConfigured": {
+    "description": "Web admin, Notifications page, Server Channels: warning shown when SMTP is not configured on the server and an email channel is being created or viewed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.serverChannels.test": "Test",
   "@web.admin.settings.notifications.serverChannels.test": {
     "description": "Web admin, Notifications page, Server Channels: button that sends a test post.",
@@ -108414,6 +108539,27 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.type": "Destination type",
+  "@web.admin.settings.notifications.serverChannels.type": {
+    "description": "Web admin, Notifications page, Server Channels: label of the picker that chooses whether a channel sends to a webhook or an email address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.typeEmail": "Email",
+  "@web.admin.settings.notifications.serverChannels.typeEmail": {
+    "description": "Web admin, Notifications page, Server Channels: option for an email destination, and badge on email channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.serverChannels.typeWebhook": "Webhook (Discord or generic)",
+  "@web.admin.settings.notifications.serverChannels.typeWebhook": {
+    "description": "Web admin, Notifications page, Server Channels: option for a webhook destination (a Discord webhook URL or a generic HTTPS webhook).",
     "x-platforms": [
       "web"
     ]
@@ -154203,9 +154349,23 @@
       "web"
     ]
   },
+  "web.issues.report.descriptionChannels": "Let the admins know what's wrong. Other people on this server don't see it. It's also sent, with your name, to the notification channels the admins use.",
+  "@web.issues.report.descriptionChannels": {
+    "description": "Report an issue dialog: line under the title explaining who reads the issue, shown instead of web.issues.report.description when the server sends new issues to notification channels (such as webhooks or email) along with the reporter's profile name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.issues.report.descriptionTracker": "Let the admins know what's wrong. Other people on this server don't see it. It's also sent, with your name, to the issue tracker the admins use.",
   "@web.issues.report.descriptionTracker": {
     "description": "Report an issue dialog: line under the title explaining who reads the issue, shown instead of web.issues.report.description when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.descriptionTrackerAndChannels": "Let the admins know what's wrong. Other people on this server don't see it. It's also sent, with your name, to the issue tracker and notification channels the admins use.",
+  "@web.issues.report.descriptionTrackerAndChannels": {
+    "description": "Report an issue dialog: line under the title explaining who reads the issue, shown instead of web.issues.report.description when the server sends new issues to both an outside issue tracker and notification channels along with the reporter's profile name.",
     "x-platforms": [
       "web"
     ]
@@ -173272,16 +173432,16 @@
       "web"
     ]
   },
-  "web.settings.notifications.episodes.enableHint": "Master switch for this profile",
+  "web.settings.notifications.episodes.enableHint": "Master switch for this profile, including reported issue updates",
   "@web.settings.notifications.episodes.enableHint": {
     "description": "Web Settings → Notifications: New Episode Notifications: hint under Enable notifications.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.settings.notifications.episodes.nextUpDescription": "Get notified when a new episode arrives for a series you’re caught up on, or when a title you watchlisted or requested arrives.",
+  "web.settings.notifications.episodes.nextUpDescription": "Get notified when a new episode arrives for a series you’re caught up on, when a title you watchlisted or requested arrives, or when an admin updates a media issue you reported.",
   "@web.settings.notifications.episodes.nextUpDescription": {
-    "description": "Web Settings → Notifications: description of New Episode Notifications, whose master switch covers every notification. A profile is told about a new episode only when it becomes its Next Up: it is caught up on the series and the next episode arrives. It is also told when a title it put on its watchlist, or requested, arrives in the library.",
+    "description": "Web Settings → Notifications: description of New Episode Notifications, whose master switch covers every notification. A profile is told about a new episode only when it becomes its Next Up: it is caught up on the series and the next episode arrives. It is also told when a title it put on its watchlist, or requested, arrives in the library, or when an admin updates a media issue it reported.",
     "x-platforms": [
       "web"
     ]
@@ -173589,6 +173749,13 @@
   "web.settings.notifications.reason.favorites": "Favorites",
   "@web.settings.notifications.reason.favorites": {
     "description": "Web Settings → Notifications: toggle for notifying about series in the profile's favorites (new episode settings and webhook dialog), also listed on webhook cards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.reason.issues": "Reported issues",
+  "@web.settings.notifications.reason.issues": {
+    "description": "Web Settings → Notifications: webhook dialog toggle for notifying when an admin updates a media issue the profile reported; also listed on webhook cards.",
     "x-platforms": [
       "web"
     ]
