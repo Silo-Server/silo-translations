@@ -89091,6 +89091,126 @@
       "web"
     ]
   },
+  "web.admin.issues.sheet.allCurrentVersions": "Showing all current versions on disk.",
+  "@web.admin.issues.sheet.allCurrentVersions": {
+    "description": "Web admin, issue detail panel (opened from the queue), files section: hint shown when an issue applies to all versions so the panel lists every current file of the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copiedIssueLink": "Copied issue link",
+  "@web.admin.issues.sheet.copiedIssueLink": {
+    "description": "Web admin, issue detail panel (opened from the queue): toast shown after copying the direct URL to this admin issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copiedItemLink": "Copied item link",
+  "@web.admin.issues.sheet.copiedItemLink": {
+    "description": "Web admin, issue detail panel (opened from the queue): toast shown after copying the URL to the reported media item.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copiedPath": "Copied path",
+  "@web.admin.issues.sheet.copiedPath": {
+    "description": "Web admin, issue detail panel (opened from the queue): toast shown after copying a single file or folder path.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copiedPaths": "Copied paths",
+  "@web.admin.issues.sheet.copiedPaths": {
+    "description": "Web admin, issue detail panel (opened from the queue): toast shown after copying multiple file or folder paths.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copiedSummary": "Copied summary",
+  "@web.admin.issues.sheet.copiedSummary": {
+    "description": "Web admin, issue detail panel (opened from the queue): toast shown after copying the plain-text issue summary.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyFailed": "Couldn't copy to clipboard.",
+  "@web.admin.issues.sheet.copyFailed": {
+    "description": "Web admin, issue detail panel (opened from the queue): error toast shown when copying a summary, link, or path fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyFilePaths": "{count, plural, one {Copy file path} other {Copy file paths}}",
+  "@web.admin.issues.sheet.copyFilePaths": {
+    "description": "Web admin, issue detail panel (opened from the queue): copy menu item that copies the issue's file path or paths. {count}: number of files.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.issues.sheet.copyFolderPaths": "{count, plural, one {Copy folder path} other {Copy folder paths}}",
+  "@web.admin.issues.sheet.copyFolderPaths": {
+    "description": "Web admin, issue detail panel (opened from the queue): copy menu item that copies the issue's folder path or paths. {count}: number of folders.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.issues.sheet.copyIssueLink": "Copy issue link",
+  "@web.admin.issues.sheet.copyIssueLink": {
+    "description": "Web admin, issue detail panel (opened from the queue): copy menu item that copies the direct URL to this admin issue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyItemLink": "Copy item link",
+  "@web.admin.issues.sheet.copyItemLink": {
+    "description": "Web admin, issue detail panel (opened from the queue): copy menu item that copies the URL to the reported media item.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyMore": "More copy options",
+  "@web.admin.issues.sheet.copyMore": {
+    "description": "Web admin, issue detail panel (opened from the queue): accessible label of the menu button next to Copy summary.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyPath": "Copy path",
+  "@web.admin.issues.sheet.copyPath": {
+    "description": "Web admin, issue detail panel (opened from the queue): tooltip and label on the button that copies a file or folder path.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.copyPathFor": "Copy path for {name}",
+  "@web.admin.issues.sheet.copyPathFor": {
+    "description": "Web admin, issue detail panel (opened from the queue): accessible label on the copy button for one file or folder path. {name}: file or folder name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.sheet.copySummary": "Copy summary",
+  "@web.admin.issues.sheet.copySummary": {
+    "description": "Web admin, issue detail panel (opened from the queue): button that copies a plain-text summary of the issue, its files, and its reports.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.sheet.created": "First reported",
   "@web.admin.issues.sheet.created": {
     "description": "Web admin, issue detail panel (opened from the queue): label of when the issue was first reported.",
@@ -89125,6 +89245,37 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.issues.sheet.fileMissing": "Missing",
+  "@web.admin.issues.sheet.fileMissing": {
+    "description": "Web admin, issue detail panel (opened from the queue): badge on a reported file that is no longer present in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.sheet.filesHeading": "{count, plural, one {File} other {Files}}",
+  "@web.admin.issues.sheet.filesHeading": {
+    "description": "Web admin, issue detail panel (opened from the queue): section heading above the media files behind the issue. {count}: number of files.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.issues.sheet.foldersHeading": "{count, plural, one {Folder} other {Folders}}",
+  "@web.admin.issues.sheet.foldersHeading": {
+    "description": "Web admin, issue detail panel (opened from the queue): section heading above the folder paths behind a series or season issue. {count}: number of folders.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "web.admin.issues.sheet.forward": "Send to tracker again",
   "@web.admin.issues.sheet.forward": {
@@ -89181,6 +89332,21 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.issues.sheet.openExternal": "Open {provider} ({id})",
+  "@web.admin.issues.sheet.openExternal": {
+    "description": "Web admin, issue detail panel (opened from the queue): accessible label of an external metadata link pill. {provider}: provider name such as TMDB or IMDb. {id}: external identifier.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      },
+      "id": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.issues.sheet.playback": "Playback details",
   "@web.admin.issues.sheet.playback": {
@@ -89252,6 +89418,21 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.issues.sheet.titleWithYear": "{title} ({year})",
+  "@web.admin.issues.sheet.titleWithYear": {
+    "description": "Web admin, issues queue and detail panel: a title followed by its release year. {title}: movie or series title. {year}: release year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.issues.sheet.tracker": "Issue tracker",
   "@web.admin.issues.sheet.tracker": {
@@ -89334,6 +89515,210 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.issues.summary.commentEntry": "{author} ({date}): {body}",
+  "@web.admin.issues.summary.commentEntry": {
+    "description": "Web admin, copied issue summary: one comment line from the issue timeline. {author}: author role such as Reporter or Admin. {date}: formatted date and time. {body}: comment text.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "author": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "body": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.commentsHeading": "Comments:",
+  "@web.admin.issues.summary.commentsHeading": {
+    "description": "Web admin, copied issue summary: heading before the issue's timeline comments.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.summary.file": "File: {path}",
+  "@web.admin.issues.summary.file": {
+    "description": "Web admin, copied issue summary: single-file line without extra metadata. {path}: file path on disk.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.fileListEntry": "{meta}: {path}",
+  "@web.admin.issues.summary.fileListEntry": {
+    "description": "Web admin, copied issue summary: one file bullet in a multi-file issue. {meta}: version label, library, and size. {path}: file path on disk.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "meta": {
+        "type": "String"
+      },
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.fileWithMeta": "File: {path} ({meta})",
+  "@web.admin.issues.summary.fileWithMeta": {
+    "description": "Web admin, copied issue summary: single-file line with extra metadata such as library name or size. {path}: file path on disk. {meta}: file details.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "meta": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.filesHeading": "Files:",
+  "@web.admin.issues.summary.filesHeading": {
+    "description": "Web admin, copied issue summary: heading before a bullet list of files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.summary.folder": "Folder: {path}",
+  "@web.admin.issues.summary.folder": {
+    "description": "Web admin, copied issue summary: single folder path line for a series or season issue. {path}: folder path on disk.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.foldersHeading": "Folders:",
+  "@web.admin.issues.summary.foldersHeading": {
+    "description": "Web admin, copied issue summary: heading before a bullet list of folder paths.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.summary.heading": "{subject} — {category}",
+  "@web.admin.issues.summary.heading": {
+    "description": "Web admin, copied issue summary: top line naming the reported title and issue category. {subject}: title and season/episode if any. {category}: issue category label.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "subject": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.ids": "IDs: {ids}",
+  "@web.admin.issues.summary.ids": {
+    "description": "Web admin, copied issue summary: external metadata IDs line. {ids}: formatted provider IDs such as TMDB 123, IMDb tt456.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "ids": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.note": "Resolution note: {note}",
+  "@web.admin.issues.summary.note": {
+    "description": "Web admin, copied issue summary: administrator note left when resolving or dismissing the issue. {note}: resolution note text.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.observations": "Client: {details}",
+  "@web.admin.issues.summary.observations": {
+    "description": "Web admin, copied issue summary: client-reported observations under a report. {details}: formatted client observations.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.playback": "Playback: {details}",
+  "@web.admin.issues.summary.playback": {
+    "description": "Web admin, copied issue summary: compact playback session summary under a report. {details}: formatted playback summary.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.reportsHeading": "{count, plural, one {Report (#):} other {Reports (#):}}",
+  "@web.admin.issues.summary.reportsHeading": {
+    "description": "Web admin, copied issue summary: heading before the user reports list. {count}: number of reports.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.issues.summary.status": "Status: {status}",
+  "@web.admin.issues.summary.status": {
+    "description": "Web admin, copied issue summary: issue status line. {status}: status label such as Open or Resolved.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.tracker": "Tracker: {value}",
+  "@web.admin.issues.summary.tracker": {
+    "description": "Web admin, copied issue summary: external issue tracker link or ID line. {value}: tracker URL or external ID.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.issues.summary.version": "Version: {version}",
+  "@web.admin.issues.summary.version": {
+    "description": "Web admin, copied issue summary: reported version line. {version}: version label or All versions.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.issues.toast.deleteFailed": "Couldn't delete the issue.",
   "@web.admin.issues.toast.deleteFailed": {
