@@ -92827,6 +92827,13 @@
       "web"
     ]
   },
+  "web.admin.markers.history.actionReset": "Reset",
+  "@web.admin.markers.history.actionReset": {
+    "description": "Web admin, Marker History page: badge on an edit that handed a marker back to automatic detection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.markers.history.actionSet": "Set",
   "@web.admin.markers.history.actionSet": {
     "description": "Web admin, Marker History page: badge on an edit that set a marker.",
@@ -145440,6 +145447,20 @@
       "web"
     ]
   },
+  "web.common.toast.markers.reset": "Manual markers removed. Detection and marker providers can place them again.",
+  "@web.common.toast.markers.reset": {
+    "description": "Web, Edit markers dialog: toast after the markers a person set or removed are handed back to automatic detection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.common.toast.markers.resetFailed": "Failed to reset markers",
+  "@web.common.toast.markers.resetFailed": {
+    "description": "Web, Edit markers dialog: toast when handing manual markers back to automatic detection fails and the server gave no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.common.toast.markers.saveFailed": "Failed to save markers",
   "@web.common.toast.markers.saveFailed": {
     "description": "Web, Edit markers editor: toast when saving skip markers fails and the server gave no reason.",
@@ -160447,7 +160468,7 @@
       "web"
     ]
   },
-  "web.markers.dialog.description": "Set intro, recap, credits, and preview times. Use m:ss or h:mm:ss; leave both fields empty to remove a marker. Removed markers stay absent through detection and rescans until you set them again.",
+  "web.markers.dialog.description": "Set intro, recap, credits, and preview times. Use m:ss or h:mm:ss; leave both fields empty to remove a marker. Removed markers stay absent through detection and rescans until you set them again or use automatic markers.",
   "@web.markers.dialog.description": {
     "description": "Web: description in the Edit markers dialog on a title's page.",
     "x-platforms": [
@@ -160523,6 +160544,27 @@
       "web"
     ]
   },
+  "web.markers.dialog.useAutomatic": "Use automatic markers",
+  "@web.markers.dialog.useAutomatic": {
+    "description": "Web, Edit markers dialog: button that removes the markers a person set or removed on this file, so marker detection and marker providers place them again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.dialog.useAutomaticDescription": "This removes the markers you set or removed on this version, so detection and marker providers can place them again.",
+  "@web.markers.dialog.useAutomaticDescription": {
+    "description": "Web, Edit markers dialog: confirmation text before removing manual markers. Detection is the server's own marker analysis; marker providers are online sources such as IntroDB.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.dialog.useAutomaticTitle": "Use automatic markers?",
+  "@web.markers.dialog.useAutomaticTitle": {
+    "description": "Web, Edit markers dialog: title of the confirmation shown before removing the markers a person set or removed on this file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.markers.editTitle": "Edit markers",
   "@web.markers.editTitle": {
     "description": "Web: title of the marker editor, in the player's floating panel and in the dialog on a title's page.",
@@ -160567,6 +160609,18 @@
   "web.markers.history.none": "none",
   "@web.markers.history.none": {
     "description": "Web: shown for an empty marker range in the Edit markers dialog's history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.history.reset": "Reset {kind} to automatic",
+  "@web.markers.history.reset": {
+    "description": "Web: marker edit history entry in the Edit markers dialog for a marker handed back to automatic detection. {kind}: marker name, such as Intro.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
