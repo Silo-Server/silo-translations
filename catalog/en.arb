@@ -146578,6 +146578,13 @@
       "web"
     ]
   },
+  "web.detail.actions.reportIssue": "Report an Issue",
+  "@web.detail.actions.reportIssue": {
+    "description": "Web: item in the More menu of a movie, series, season or episode page (whose items are in Title Case, like Add to Collection) that opens the Report an issue dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.actions.requestSeasons": "Request Seasons",
   "@web.detail.actions.requestSeasons": {
     "description": "Web: item in the More menu of the action bar on a detail page; opens a picker to request the seasons of this series the library is missing.",
@@ -155525,12 +155532,12 @@
   },
   "web.issues.actions.reportProblem": "Report an issue",
   "@web.issues.actions.reportProblem": {
-    "description": "Menu item on a movie, series, season or episode page's More menu, and in the player's More menu, that opens the Report an issue dialog.",
+    "description": "Item in the player's More menu (whose items are in sentence case) that opens the Report an issue dialog. The More menu on a title's page uses web.detail.actions.reportIssue instead.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.issues.actions.viewProblemReports": "View issues",
+  "web.issues.actions.viewProblemReports": "View Issues",
   "@web.issues.actions.viewProblemReports": {
     "description": "Admin-only item in the Manage menu of a title's page: opens the admin Issues queue filtered to this title.",
     "x-platforms": [
@@ -156083,9 +156090,9 @@
       "web"
     ]
   },
-  "web.issues.report.description": "Let the admins know what's wrong. Other people on this server don't see it.",
+  "web.issues.report.description": "Only you and the admins can see your report.",
   "@web.issues.report.description": {
-    "description": "Report an issue dialog: line under the title explaining who reads the issue.",
+    "description": "Report an issue dialog: second sentence of the note at the bottom, after the one saying what's included (web.issues.report.playbackIncluded or web.issues.report.titleIncluded); says who can read the issue.",
     "x-platforms": [
       "web"
     ]
@@ -156097,9 +156104,9 @@
       "web"
     ]
   },
-  "web.issues.report.descriptionTracker": "Let the admins know what's wrong. Other people on this server don't see it. It's also sent, with your name, to the issue tracker the admins use.",
+  "web.issues.report.descriptionTracker": "Only you and the admins can see your report in Silo. It's also sent, with your name, to the issue tracker the admins use.",
   "@web.issues.report.descriptionTracker": {
-    "description": "Report an issue dialog: line under the title explaining who reads the issue, shown instead of web.issues.report.description when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name.",
+    "description": "Report an issue dialog: shown instead of web.issues.report.description, in the same place, when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name.",
     "x-platforms": [
       "web"
     ]
@@ -156186,9 +156193,9 @@
       "web"
     ]
   },
-  "web.issues.report.playbackIncluded": "Playback details (version and timestamp) are included for the admins.",
+  "web.issues.report.playbackIncluded": "Playback details (version and timestamp) are included.",
   "@web.issues.report.playbackIncluded": {
-    "description": "Report an issue dialog opened from the player: note that playback details (the playing version and the timestamp) are sent with the issue.",
+    "description": "Report an issue dialog opened from the player: first sentence of the note at the bottom, saying that playback details (the playing version and the timestamp) are sent with the issue.",
     "x-platforms": [
       "web"
     ]
@@ -156246,6 +156253,13 @@
   "web.issues.report.title": "Report an issue",
   "@web.issues.report.title": {
     "description": "Report an issue dialog, opened from a title's page or the player: title of the dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.issues.report.titleIncluded": "Details about this title are included.",
+  "@web.issues.report.titleIncluded": {
+    "description": "Report an issue dialog opened from a movie, series, season or episode page: first sentence of the note at the bottom, saying that the title being reported (and the version, when one is picked) is sent with the issue.",
     "x-platforms": [
       "web"
     ]
