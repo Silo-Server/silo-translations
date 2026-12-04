@@ -86576,6 +86576,341 @@
       "web"
     ]
   },
+  "web.admin.insights.ai.chart.byFeature": "By feature",
+  "@web.admin.insights.ai.chart.byFeature": {
+    "description": "Web admin, Insights page, AI usage tab: chart toggle that splits daily tokens by the Silo feature that made the requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.byModel": "By model",
+  "@web.admin.insights.ai.chart.byModel": {
+    "description": "Web admin, Insights page, AI usage tab: chart toggle that splits daily tokens by AI model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.empty": "No tokens in this period",
+  "@web.admin.insights.ai.chart.empty": {
+    "description": "Web admin, Insights page, AI usage tab: shown in the daily chart when no request in the period reported tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.input": "Input",
+  "@web.admin.insights.ai.chart.input": {
+    "description": "Web admin, Insights page, AI usage tab: chart toggle and series name for input (prompt) tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.label": "AI tokens per day",
+  "@web.admin.insights.ai.chart.label": {
+    "description": "Web admin, Insights page, AI usage tab: accessible name of the daily token chart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.output": "Output",
+  "@web.admin.insights.ai.chart.output": {
+    "description": "Web admin, Insights page, AI usage tab: chart toggle and series name for output (generated) tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.subtitle": "Input and output tokens across every AI provider",
+  "@web.admin.insights.ai.chart.subtitle": {
+    "description": "Web admin, Insights page, AI usage tab: subtitle under the daily token chart title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.title": "Tokens per day",
+  "@web.admin.insights.ai.chart.title": {
+    "description": "Web admin, Insights page, AI usage tab: title of the daily token chart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.chart.total": "Total",
+  "@web.admin.insights.ai.chart.total": {
+    "description": "Web admin, Insights page, AI usage tab: chart toggle and series name for input plus output tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.cached": "Cached",
+  "@web.admin.insights.ai.column.cached": {
+    "description": "Web admin, Insights page, AI usage tab: model table column header for input tokens the provider served from its prompt cache.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.feature": "Feature",
+  "@web.admin.insights.ai.column.feature": {
+    "description": "Web admin, Insights page, AI usage tab: feature table column header naming the Silo feature, such as subtitle translation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.input": "Input",
+  "@web.admin.insights.ai.column.input": {
+    "description": "Web admin, Insights page, AI usage tab: model table column header for input (prompt) tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.model": "Model",
+  "@web.admin.insights.ai.column.model": {
+    "description": "Web admin, Insights page, AI usage tab: model table column header for the AI model name and its provider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.models": "Models",
+  "@web.admin.insights.ai.column.models": {
+    "description": "Web admin, Insights page, AI usage tab: feature table column header listing the AI models a feature used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.output": "Output",
+  "@web.admin.insights.ai.column.output": {
+    "description": "Web admin, Insights page, AI usage tab: model table column header for output (generated) tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.requests": "Requests",
+  "@web.admin.insights.ai.column.requests": {
+    "description": "Web admin, Insights page, AI usage tab: table column header for the number of answered AI requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.share": "Share",
+  "@web.admin.insights.ai.column.share": {
+    "description": "Web admin, Insights page, AI usage tab: table column header for the row's percentage of all tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.total": "Total",
+  "@web.admin.insights.ai.column.total": {
+    "description": "Web admin, Insights page, AI usage tab: model table column header for input plus output tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.column.usage": "Usage",
+  "@web.admin.insights.ai.column.usage": {
+    "description": "Web admin, Insights page, AI usage tab: feature table column header for tokens, or audio length for transcription.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.empty": "No AI usage in this period.",
+  "@web.admin.insights.ai.empty": {
+    "description": "Web admin, Insights page, AI usage tab: shown instead of the tab's content when no AI request was counted in the selected period.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.embeddings": "Recommendations & search",
+  "@web.admin.insights.ai.feature.embeddings": {
+    "description": "Web admin, Insights page, AI usage tab: feature name for embedding requests that power recommendations and search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.metadataTranslation": "Metadata translation",
+  "@web.admin.insights.ai.feature.metadataTranslation": {
+    "description": "Web admin, Insights page, AI usage tab: feature name for AI translation of titles and descriptions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.subtitleTranslation": "Subtitle translation",
+  "@web.admin.insights.ai.feature.subtitleTranslation": {
+    "description": "Web admin, Insights page, AI usage tab: feature name for AI translation of subtitles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.transcription": "Subtitle transcription",
+  "@web.admin.insights.ai.feature.transcription": {
+    "description": "Web admin, Insights page, AI usage tab: feature name for speech-to-text requests that create subtitles from audio.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.unattributed": "Other",
+  "@web.admin.insights.ai.feature.unattributed": {
+    "description": "Web admin, Insights page, AI usage tab: feature name for AI requests not made by a listed feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.features.audio": "{duration} of audio",
+  "@web.admin.insights.ai.features.audio": {
+    "description": "Web admin, Insights page, AI usage tab: feature table usage cell for transcription, which is measured in audio length. {duration}: formatted length, such as \"12m\" or \"1.5h\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.features.title": "By feature",
+  "@web.admin.insights.ai.features.title": {
+    "description": "Web admin, Insights page, AI usage tab: title of the table that breaks usage down by Silo feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.kpi.audio": "Audio transcribed",
+  "@web.admin.insights.ai.kpi.audio": {
+    "description": "Web admin, Insights page, AI usage tab: summary card label for the total length of audio sent to speech models.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.kpi.audioDetail": "Speech models count audio, not tokens",
+  "@web.admin.insights.ai.kpi.audioDetail": {
+    "description": "Web admin, Insights page, AI usage tab: note under the audio transcribed summary card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.kpi.requests": "Requests",
+  "@web.admin.insights.ai.kpi.requests": {
+    "description": "Web admin, Insights page, AI usage tab: summary card label for the number of answered AI requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.kpi.requestsPerDay": "{count} per day on average",
+  "@web.admin.insights.ai.kpi.requestsPerDay": {
+    "description": "Web admin, Insights page, AI usage tab: note under the requests summary card. {count}: formatted average number of requests per day.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.kpi.tokenSplit": "{input} in · {output} out",
+  "@web.admin.insights.ai.kpi.tokenSplit": {
+    "description": "Web admin, Insights page, AI usage tab: note under the total tokens summary card. {input}: formatted input token count; {output}: formatted output token count.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "input": {
+        "type": "String"
+      },
+      "output": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.kpi.topModel": "Most used model",
+  "@web.admin.insights.ai.kpi.topModel": {
+    "description": "Web admin, Insights page, AI usage tab: summary card label for the model with the most tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.kpi.topModelDetail": "{share} of tokens · {provider}",
+  "@web.admin.insights.ai.kpi.topModelDetail": {
+    "description": "Web admin, Insights page, AI usage tab: note under the most used model summary card. {share}: formatted percentage of all tokens; {provider}: AI provider name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "share": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.kpi.totalTokens": "Total tokens",
+  "@web.admin.insights.ai.kpi.totalTokens": {
+    "description": "Web admin, Insights page, AI usage tab: summary card label for input plus output tokens.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.models.audio": "{duration} of audio",
+  "@web.admin.insights.ai.models.audio": {
+    "description": "Web admin, Insights page, AI usage tab: model table cell for a speech model, which reports audio length instead of tokens. {duration}: formatted length, such as \"12m\" or \"1.5h\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.models.local": "Local",
+  "@web.admin.insights.ai.models.local": {
+    "description": "Web admin, Insights page, AI usage tab: badge on a model that runs on the administrator's own hardware, such as Ollama.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.models.note": "Cached input is part of input. Reasoning tokens are part of output.",
+  "@web.admin.insights.ai.models.note": {
+    "description": "Web admin, Insights page, AI usage tab: note under the model table explaining how token columns relate.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.models.removedProvider": "Removed provider",
+  "@web.admin.insights.ai.models.removedProvider": {
+    "description": "Web admin, Insights page, AI usage tab: badge shown instead of a provider name when the provider was deleted from AI settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.models.title": "By model",
+  "@web.admin.insights.ai.models.title": {
+    "description": "Web admin, Insights page, AI usage tab: title of the table that breaks usage down by AI model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.tokens": "{value} tokens",
+  "@web.admin.insights.ai.tokens": {
+    "description": "Web admin, Insights page, AI usage tab: a token amount in tables and chart tooltips. {value}: formatted compact number, such as \"1.2M\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.ai.trackingSince": "AI usage is counted from {since}. Earlier requests were not recorded.",
+  "@web.admin.insights.ai.trackingSince": {
+    "description": "Web admin, Insights page, AI usage tab: notice when the selected period starts before Silo began counting AI usage. {since}: formatted date counting began.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "since": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.insights.bandwidth.chart.apiServer": "API server",
   "@web.admin.insights.bandwidth.chart.apiServer": {
     "description": "Web admin, Insights Bandwidth tab: legend and table label for egress served directly by API server processes.",
@@ -88232,6 +88567,13 @@
   "web.admin.insights.tabs.activity": "Playback",
   "@web.admin.insights.tabs.activity": {
     "description": "Web admin, Insights page: tab label for playback volume, viewing hours, and concurrent stream peaks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.tabs.ai": "AI usage",
+  "@web.admin.insights.tabs.ai": {
+    "description": "Web admin, Insights page: tab label for tokens and audio used by AI providers, per model and feature.",
     "x-platforms": [
       "web"
     ]
