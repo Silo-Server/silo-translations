@@ -2381,6 +2381,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "catalog.episodeRangeTag": {
+    "source": "05b49f781888f2b8",
+    "value": "356f48634339c060",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "catalog.episodeTag": {
     "source": "5774aba0398259ec",
     "value": "cc4a637c3904f0d7",
@@ -4962,6 +4968,42 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "detail.episodePartCode": {
+    "source": "061db79487013e0e",
+    "value": "935b1cd7c9ef95c4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.episodePartOf": {
+    "source": "fd58bda512d5feb0",
+    "value": "c01488d40404bfb4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.episodePartSpoken": {
+    "source": "911568e23cc9f8af",
+    "value": "a9c675e925964960",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.episodeRangeCode": {
+    "source": "ded7659e48dcd222",
+    "value": "a60ce4f613c0a6c0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.episodeRangeCount": {
+    "source": "599701bb80fcd73e",
+    "value": "3c24de2dcc132b9e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.episodeRangeSpoken": {
+    "source": "2b502249ccdab9d0",
+    "value": "3771baa9595d899b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "detail.episodes.empty": {
     "source": "d08504a3c97511a4",
     "value": "d490eb75986a098d",
@@ -5598,6 +5640,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "detail.playEpisodeRange": {
+    "source": "94e790e640385bee",
+    "value": "0938229c220a197c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "detail.playSeasonEpisode": {
     "source": "7976688d714af627",
     "value": "b4a6cf550222a3fb",
@@ -5869,7 +5917,7 @@
     "model": "claude-opus-5-5"
   },
   "detail.resumeEpisodeCode": {
-    "source": "11923833102561fd",
+    "source": "dffe9362fa0db2f7",
     "value": "563083c4b6eb5dd7",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -5877,6 +5925,12 @@
   "detail.resumeEpisodeNumber": {
     "source": "bfbb3351e867ea4b",
     "value": "86d52790f2ae79fe",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "detail.resumeEpisodeRange": {
+    "source": "9c90f1e02a98f5d6",
+    "value": "afb35f94ecba5537",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -105429,6 +105483,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.detail.episodeRangeCode": {
+    "source": "8427d3bbb58842dd",
+    "value": "356f48634339c060",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.detail.episodes.heading": {
     "source": "7dfcb0305be0b256",
     "value": "4ae4d35cba6c1870",
@@ -105453,9 +105513,45 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.detail.episodes.numberRange": {
+    "source": "69d4ac09aac0a477",
+    "value": "83b39cc8e4486d71",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.detail.episodes.numbered": {
     "source": "33bb85ae886c8535",
     "value": "941a6636c7ac4ac1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.numberedRange": {
+    "source": "ee70b91bb3cbec12",
+    "value": "0278066f3f8058d3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.partCode": {
+    "source": "affdb9822be66fb1",
+    "value": "935b1cd7c9ef95c4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.partOf": {
+    "source": "1af431465b6c0946",
+    "value": "c01488d40404bfb4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.partsHeading": {
+    "source": "eef9d8ff3f852547",
+    "value": "1475a34272dc2bcf",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.rangeBadge": {
+    "source": "7d279ee7999a2754",
+    "value": "7ca6c9d72a757876",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -105468,6 +105564,18 @@
   "web.detail.episodes.spoken": {
     "source": "e1301df2ea1838ac",
     "value": "220f4f30ffd1904e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.spokenRange": {
+    "source": "c53a53e77b4f7e49",
+    "value": "3771baa9595d899b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.detail.episodes.spokenRangeTitled": {
+    "source": "9af3e9158173623f",
+    "value": "a0c94fe274f0d493",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
