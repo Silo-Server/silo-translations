@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Requiert votre attention",
   "web.admin.settings.autoscan.loadError": "Impossible de charger les paramètres Autoscan. Rechargez la page avant de modifier.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignore les signalements répétés d’un fichier inchangé dans cet intervalle. Les fichiers modifiés ou supprimés sont toujours analysés.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignore les signalements répétés dans cet intervalle pour un fichier dont la taille et la date de modification n’ont pas changé. Les fichiers supprimés, ainsi que ceux dont la taille ou la date de modification a changé, sont toujours analysés.",
   "web.admin.settings.autoscan.polling.debounce.label": "Délai anti-rebond",
   "web.admin.settings.autoscan.polling.description": "Utilisées par les sources qui ne définissent pas les leurs.",
   "web.admin.settings.autoscan.polling.group": "Valeurs d’interrogation par défaut",

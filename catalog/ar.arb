@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "يحتاج إلى انتباه",
   "web.admin.settings.autoscan.loadError": "تعذّر تحميل إعدادات Autoscan. أعد تحميل الصفحة قبل التعديل.",
-  "web.admin.settings.autoscan.polling.debounce.description": "يتجاهل البلاغات المتكررة عن ملف لم يتغير خلال هذه المهلة. أما الملفات المتغيرة أو المحذوفة فتُفحص كالمعتاد.",
+  "web.admin.settings.autoscan.polling.debounce.description": "يتجاهل البلاغات المتكررة خلال هذه المهلة عن ملف لم يتغير حجمه ولا وقت تعديله. أما الملفات المحذوفة، والملفات التي تغيّر حجمها أو وقت تعديلها، فتُفحص كالمعتاد.",
   "web.admin.settings.autoscan.polling.debounce.label": "مهلة منع التكرار",
   "web.admin.settings.autoscan.polling.description": "تستخدمها المصادر التي لا تضبط قيمها الخاصة.",
   "web.admin.settings.autoscan.polling.group": "إعدادات الفحص الدوري الافتراضية",

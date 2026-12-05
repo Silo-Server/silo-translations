@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Требует внимания",
   "web.admin.settings.autoscan.loadError": "Не удалось загрузить настройки Autoscan. Перезагрузите страницу, прежде чем вносить изменения.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Игнорирует повторные сообщения о неизменённом файле в течение этого интервала. Изменённые и удалённые файлы всё равно сканируются.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Игнорирует повторные сообщения в течение этого интервала, если размер файла и время его изменения не поменялись. Удалённые файлы и файлы с новым размером или временем изменения всё равно сканируются.",
   "web.admin.settings.autoscan.polling.debounce.label": "Интервал подавления повторов",
   "web.admin.settings.autoscan.polling.description": "Используются источниками, у которых нет собственных значений.",
   "web.admin.settings.autoscan.polling.group": "Параметры опроса по умолчанию",

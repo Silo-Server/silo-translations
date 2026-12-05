@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Изисква внимание",
   "web.admin.settings.autoscan.loadError": "Настройките на Autoscan не можаха да се заредят. Презаредете, преди да редактирате.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Игнорира повторните съобщения за непроменен файл в този интервал. Променените или изтритите файлове все пак се сканират.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Игнорира повторните съобщения в този интервал за файл, чиито размер и време на промяна не са се променили. Изтритите файлове и файловете с нов размер или ново време на промяна все пак се сканират.",
   "web.admin.settings.autoscan.polling.debounce.label": "Интервал за потискане на повторения",
   "web.admin.settings.autoscan.polling.description": "Използват се от източници, които не задават собствени стойности.",
   "web.admin.settings.autoscan.polling.group": "Стандартни стойности за проверка",

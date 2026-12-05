@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Richiede attenzione",
   "web.admin.settings.autoscan.loadError": "Impossibile caricare le impostazioni di Autoscan. Ricarica prima di modificarle.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignora le segnalazioni ripetute di un file invariato entro questo intervallo. I file modificati o eliminati vengono comunque analizzati.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignora le segnalazioni ripetute entro questo intervallo per un file di cui dimensioni e data di modifica non sono cambiate. I file eliminati e quelli con nuove dimensioni o una nuova data di modifica vengono comunque analizzati.",
   "web.admin.settings.autoscan.polling.debounce.label": "Intervallo di debounce",
   "web.admin.settings.autoscan.polling.description": "Usati dalle sorgenti che non impostano valori propri.",
   "web.admin.settings.autoscan.polling.group": "Valori predefiniti del polling",

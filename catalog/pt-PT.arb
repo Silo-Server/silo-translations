@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Requer atenção",
   "web.admin.settings.autoscan.loadError": "Não foi possível carregar as definições do Autoscan. Recarregue antes de editar.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignora relatórios repetidos de um ficheiro inalterado dentro deste intervalo. Os ficheiros alterados ou eliminados continuam a ser analisados.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignora relatórios repetidos dentro deste intervalo para um ficheiro cujo tamanho e data de modificação não se alteraram. Os ficheiros eliminados e os ficheiros com um novo tamanho ou data de modificação continuam a ser analisados.",
   "web.admin.settings.autoscan.polling.debounce.label": "Intervalo de supressão",
   "web.admin.settings.autoscan.polling.description": "Usadas pelas origens que não definem os seus próprios valores.",
   "web.admin.settings.autoscan.polling.group": "Predefinições de verificação periódica",

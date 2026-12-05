@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Precisa de atenção",
   "web.admin.settings.autoscan.loadError": "Não foi possível carregar as configurações do Autoscan. Recarregue antes de editar.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignora relatos repetidos de um arquivo inalterado dentro desta janela. Arquivos alterados ou excluídos ainda são verificados.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignora relatos repetidos dentro desta janela para um arquivo cujo tamanho e data de modificação não mudaram. Arquivos excluídos e arquivos com novo tamanho ou nova data de modificação ainda são verificados.",
   "web.admin.settings.autoscan.polling.debounce.label": "Janela de debounce",
   "web.admin.settings.autoscan.polling.description": "Usados pelas origens que não definem os próprios valores.",
   "web.admin.settings.autoscan.polling.group": "Padrões de verificação periódica",

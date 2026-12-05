@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "需要处理",
   "web.admin.settings.autoscan.loadError": "无法加载Autoscan设置。请重新加载后再编辑。",
-  "web.admin.settings.autoscan.polling.debounce.description": "在此时间窗口内忽略对未更改文件的重复报告。已更改或已删除的文件仍会被扫描。",
+  "web.admin.settings.autoscan.polling.debounce.description": "对于大小和修改时间均未更改的文件，在此时间窗口内忽略其重复报告。已删除的文件，以及大小或修改时间已更改的文件，仍会被扫描。",
   "web.admin.settings.autoscan.polling.debounce.label": "防抖窗口",
   "web.admin.settings.autoscan.polling.description": "用于未自行设置的来源。",
   "web.admin.settings.autoscan.polling.group": "轮询默认设置",

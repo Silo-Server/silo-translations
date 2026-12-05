@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Figyelmet igényel",
   "web.admin.settings.autoscan.loadError": "Nem sikerült betölteni az Autoscan beállításait. Szerkesztés előtt töltse újra az oldalt.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ezen az időablakon belül figyelmen kívül hagyja a változatlan fájlról érkező ismételt jelentéseket. A módosított vagy törölt fájlok átvizsgálása továbbra is megtörténik.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ezen az időablakon belül figyelmen kívül hagyja az ismételt jelentéseket olyan fájl esetén, amelynek mérete és módosítási ideje nem változott. A törölt fájlokat, valamint az új méretű vagy új módosítási idejű fájlokat továbbra is átvizsgálja.",
   "web.admin.settings.autoscan.polling.debounce.label": "Ismétlésszűrési időablak",
   "web.admin.settings.autoscan.polling.description": "Azok a források használják, amelyek nem adnak meg sajátot.",
   "web.admin.settings.autoscan.polling.group": "Lekérdezési alapértékek",

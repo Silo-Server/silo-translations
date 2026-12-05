@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Kräver åtgärd",
   "web.admin.settings.autoscan.loadError": "Det gick inte att läsa in Autoscan-inställningarna. Ladda om innan du redigerar.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignorerar upprepade rapporter om en oförändrad fil inom det här tidsfönstret. Ändrade eller raderade filer skannas ändå.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignorerar upprepade rapporter inom det här tidsfönstret för en fil vars storlek och ändringstid inte har ändrats. Raderade filer och filer med ny storlek eller ändringstid skannas ändå.",
   "web.admin.settings.autoscan.polling.debounce.label": "Spärrtid",
   "web.admin.settings.autoscan.polling.description": "Används av källor som inte anger egna värden.",
   "web.admin.settings.autoscan.polling.group": "Standardvärden för avsökning",

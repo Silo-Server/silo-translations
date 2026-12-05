@@ -12309,7 +12309,7 @@
   "web.admin.settings.attention.itemHeading": "{label} · {state}",
   "web.admin.settings.attention.title": "Handlungsbedarf",
   "web.admin.settings.autoscan.loadError": "Die Autoscan-Einstellungen konnten nicht geladen werden. Lade die Seite neu, bevor du etwas bearbeitest.",
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignoriert wiederholte Meldungen einer unveränderten Datei innerhalb dieses Zeitfensters. Geänderte oder gelöschte Dateien werden weiterhin gescannt.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignoriert wiederholte Meldungen innerhalb dieses Zeitfensters für eine Datei, deren Größe und Änderungszeit sich nicht geändert haben. Gelöschte Dateien und Dateien mit neuer Größe oder Änderungszeit werden weiterhin gescannt.",
   "web.admin.settings.autoscan.polling.debounce.label": "Entprell-Zeitfenster",
   "web.admin.settings.autoscan.polling.description": "Wird von Quellen verwendet, die keine eigenen Werte festlegen.",
   "web.admin.settings.autoscan.polling.group": "Abfrage-Standards",
