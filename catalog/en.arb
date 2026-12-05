@@ -103945,7 +103945,7 @@
       "web"
     ]
   },
-  "web.admin.settings.autoscan.polling.debounce.description": "Ignores repeat reports of an unchanged file within this window. Changed or deleted files are still scanned.",
+  "web.admin.settings.autoscan.polling.debounce.description": "Ignores repeat reports within this window for a file whose size and modification time have not changed. Deleted files, and files with a new size or modification time, are still scanned.",
   "@web.admin.settings.autoscan.polling.debounce.description": {
     "description": "Web admin, Autoscan settings page: what the debounce window does.",
     "x-platforms": [
