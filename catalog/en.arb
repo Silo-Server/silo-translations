@@ -159181,6 +159181,18 @@
       "web"
     ]
   },
+  "web.item.match.providerErrors": "Could not search {providers}. Try again later.",
+  "@web.item.match.providerErrors": {
+    "description": "Web: warning in the Match Item and Split Versions dialogs when some metadata providers failed to answer the match search, so their results are missing.\n{providers}: comma-separated provider names, for example TMDB, TVDB.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "providers": {
+        "type": "String"
+      }
+    }
+  },
   "web.item.match.providerId": "Provider ID",
   "@web.item.match.providerId": {
     "description": "Web: accessible label of the ID value field in a Match Item provider ID row.",
