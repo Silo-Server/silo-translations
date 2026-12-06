@@ -79533,6 +79533,9 @@
     "description": "Web admin, Downloads page, Edit location dialog: placeholder of the directory field when no cluster directory is set. \"download-artifacts\" is a directory name and stays as it is.",
     "x-platforms": [
       "web"
+    ],
+    "x-literals": [
+      "download-artifacts"
     ]
   },
   "web.admin.downloads.location.directory": "Prepared file directory",
@@ -81907,6 +81910,9 @@
     "description": "Web admin, Downloads page: shown in place of a node's prepared-file directory when none is configured or known. \"download-artifacts\" is a directory name and stays as it is.",
     "x-platforms": [
       "web"
+    ],
+    "x-literals": [
+      "download-artifacts"
     ]
   },
   "web.admin.downloads.presentation.event.downloads": "{count, plural, one {{count_text} download · {device}} other {{count_text} downloads · {device}}}",
@@ -93009,6 +93015,9 @@
     "description": "Web admin, Logs page: placeholder of the audit action filter; user.updated is an example action identifier and stays as is.",
     "x-platforms": [
       "web"
+    ],
+    "x-literals": [
+      "user.updated"
     ]
   },
   "web.admin.logs.filters.auditActor": "Audit actor account",
@@ -93051,6 +93060,12 @@
     "description": "Web admin, Logs page: placeholder of the audit target type filter; user is an example type identifier and stays as is.",
     "x-platforms": [
       "web"
+    ],
+    "x-literals": [
+      {
+        "text": "user",
+        "after": "e.g. "
+      }
     ]
   },
   "web.admin.logs.filters.clientIp": "Client IP",
@@ -104697,6 +104712,10 @@
     "description": "Web admin, Downloads settings page: where prepared downloads go when the directory is blank. silo-download-artifacts and download-artifacts are folder names; keep them as they are.",
     "x-platforms": [
       "web"
+    ],
+    "x-literals": [
+      "silo-download-artifacts",
+      "download-artifacts"
     ]
   },
   "web.admin.settings.downloads.artifactDir.label": "Prepared file directory",
