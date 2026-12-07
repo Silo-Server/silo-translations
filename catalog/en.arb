@@ -85017,6 +85017,13 @@
       "web"
     ]
   },
+  "web.admin.historyImport.plexLimits.ratings": "Ratings",
+  "@web.admin.historyImport.plexLimits.ratings": {
+    "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.historyImport.plexLimits.resumePoints": "Resume points for titles still in progress",
   "@web.admin.historyImport.plexLimits.resumePoints": {
     "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
@@ -85260,6 +85267,13 @@
   "web.admin.historyImport.runs.stat.matched": "Matched",
   "@web.admin.historyImport.runs.stat.matched": {
     "description": "Web admin, History Import page: label over the number of plays matched to Silo items, in an expanded import run.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.runs.stat.ratings": "Ratings",
+  "@web.admin.historyImport.runs.stat.ratings": {
+    "description": "Web admin, History Import page: label over the number of ratings imported, in an expanded import run.",
     "x-platforms": [
       "web"
     ]
@@ -173737,6 +173751,13 @@
       "web"
     ]
   },
+  "web.settings.historyImport.metric.ratings": "Ratings",
+  "@web.settings.historyImport.metric.ratings": {
+    "description": "Web Settings → History Import: label of a run summary count (shown in capitals): ratings imported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.historyImport.metric.skipped": "Skipped",
   "@web.settings.historyImport.metric.skipped": {
     "description": "Web Settings → History Import: label of a run summary count (shown in capitals): items skipped.",
@@ -175302,7 +175323,7 @@
       "web"
     ]
   },
-  "web.settings.nav.historyImport.description": "Copy watch history, watchlist, and favorites from Emby, Plex, or Jellyfin once.",
+  "web.settings.nav.historyImport.description": "Copy watch history, watchlist, favorites, and ratings from Emby, Plex, or Jellyfin once.",
   "@web.settings.nav.historyImport.description": {
     "description": "Web settings index (the phone settings list): one-line summary under the \"History Import\" page's name.",
     "x-platforms": [
