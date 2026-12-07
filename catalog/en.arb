@@ -166068,6 +166068,13 @@
       "web"
     ]
   },
+  "web.profiles.allow.serverCollectionLive": "Ticked profiles can watch every title in this collection even if it is above their limit. Titles added as the collection updates are allowed too.",
+  "@web.profiles.allow.serverCollectionLive": {
+    "description": "Web “Allow for…” dialog on a server collection: description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.allow.title": "Allow “{name}” for…",
   "@web.profiles.allow.title": {
     "description": "Web “Allow for…” dialog on a title or a personal collection: title. {name}: the title or collection name.",
@@ -166254,6 +166261,36 @@
   "web.profiles.allowedTitles.searching": "Searching…",
   "@web.profiles.allowedTitles.searching": {
     "description": "Web profile editor dialog: shown while the allowed-title search runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.allowedTitles.serverTitleCount": "{count, plural, one {Server collection · {count_text} title} other {Server collection · {count_text} titles}}",
+  "@web.profiles.allowedTitles.serverTitleCount": {
+    "description": "Web profile editor dialog: under an allowed server collection, how many titles it holds. {count}: the number of titles. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.allowedTitles.serverTitleCountPaused": "{count, plural, one {Server collection · {count_text} title · Paused: this server collection is hidden} other {Server collection · {count_text} titles · Paused: this server collection is hidden}}",
+  "@web.profiles.allowedTitles.serverTitleCountPaused": {
+    "description": "Web profile editor dialog: under an allowed server collection that is hidden and no longer allows titles. {count}: the number of titles. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
