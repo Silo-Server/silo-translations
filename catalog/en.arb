@@ -172355,6 +172355,13 @@
       "web"
     ]
   },
+  "web.settings.cardOverlay.unstartedCountsLoadFailed": "Couldn't load this setting. Refresh the page to try again.",
+  "@web.settings.cardOverlay.unstartedCountsLoadFailed": {
+    "description": "Web Settings → Navigation & Cards: shown under the switch for episode counts on posters of shows the profile hasn't started, in place of its description, when its saved value can't be read. The switch is hidden until it loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.connectApps.appType.jellyfin": "Jellyfin-compatible app",
   "@web.settings.connectApps.appType.jellyfin": {
     "description": "Web Settings → Connect Apps: switch button showing sign-in details for third-party Jellyfin-protocol apps.",
