@@ -112151,6 +112151,41 @@
       "web"
     ]
   },
+  "web.admin.settings.playback.transcoding.preset": "Transcode preset",
+  "@web.admin.settings.playback.transcoding.preset": {
+    "description": "Web admin, Playback settings page: select label for the speed-versus-quality transcode preset.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetBalanced": "Balanced",
+  "@web.admin.settings.playback.transcoding.presetBalanced": {
+    "description": "Web admin, Playback settings page: default option for \"Transcode preset\" balancing picture quality and encoding speed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetDescription": "Trades encoding speed and stream capacity against picture quality for transcoded playback.",
+  "@web.admin.settings.playback.transcoding.presetDescription": {
+    "description": "Web admin, Playback settings page: help under \"Transcode preset\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetQuality": "Quality",
+  "@web.admin.settings.playback.transcoding.presetQuality": {
+    "description": "Web admin, Playback settings page: option for \"Transcode preset\" prioritizing picture quality over speed and stream capacity.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.transcoding.presetSpeed": "Speed",
+  "@web.admin.settings.playback.transcoding.presetSpeed": {
+    "description": "Web admin, Playback settings page: option for \"Transcode preset\" prioritizing faster starts and higher concurrent stream capacity.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.playback.transcoding.softwareToneMap": "Software HDR tone mapping",
   "@web.admin.settings.playback.transcoding.softwareToneMap": {
     "description": "Web admin, Playback settings page: switch that lets the CPU convert HDR video to SDR while transcoding.",
