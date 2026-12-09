@@ -15090,6 +15090,10 @@
   "@error.node_deployment_managed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_deployment_managed` (server title: \"Node managed by deployment configuration\"): an administrator tried to issue a key for, or delete, a transcode node that the API servers' deployment configuration lists. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Start Add a Mac again in Admin.",
+  "@error.node_pairing_closed": {
+    "description": "Error message shown when the server answers with the v2 problem type `node_pairing_closed` (server title: \"Node pairing closed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.not_acceptable": "The server can’t answer in a format this app understands.",
   "@error.not_acceptable": {
     "description": "Error message shown when the server answers with the v2 problem type `not_acceptable` (server title: \"Not acceptable\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -94244,6 +94248,264 @@
       "web"
     ]
   },
+  "web.admin.nodes.addMac.appHelp": "Open the Silo Node app on the Mac and paste this text into it. It works once, within an hour.",
+  "@web.admin.nodes.addMac.appHelp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: instructions for the pairing text. Silo Node is the app's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.appTab": "Silo Node app",
+  "@web.admin.nodes.addMac.appTab": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: tab with the text to paste into the Silo Node app. Silo Node is the app's name; do not translate it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.button": "Add a Mac",
+  "@web.admin.nodes.addMac.button": {
+    "description": "Web admin, Stream Nodes page: button that opens the dialog for adding a Mac as a transcode node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.cancelPairing": "Cancel pairing",
+  "@web.admin.nodes.addMac.cancelPairing": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that cancels the pairing so the command stops working.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.custom": "Custom addresses",
+  "@web.admin.nodes.addMac.connection.custom": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the administrator types both addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.customHint": "Type both addresses yourself, for example behind a reverse proxy.",
+  "@web.admin.nodes.addMac.connection.customHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Custom addresses choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.local": "Local network",
+  "@web.admin.nodes.addMac.connection.local": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the server and the Mac are on the same home network.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.localHint": "The server and the Mac are on the same network.",
+  "@web.admin.nodes.addMac.connection.localHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Local network choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.tailscale": "Tailscale",
+  "@web.admin.nodes.addMac.connection.tailscale": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: connection choice: the server and the Mac are on the same Tailscale network (tailnet). Tailscale is a product name; do not translate it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connection.tailscaleHint": "Both are on the same tailnet. Tailscale has to run on the server's machine itself, not only in the Silo Tailscale plugin.",
+  "@web.admin.nodes.addMac.connection.tailscaleHint": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: explanation under the Tailscale choice. Tailscale and tailnet are product terms; do not translate them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.connectionLabel": "How the server and the Mac reach each other",
+  "@web.admin.nodes.addMac.connectionLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the choice between local network, Tailscale and custom addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.copied": "Copied",
+  "@web.admin.nodes.addMac.copied": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: confirmation after copying.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.copy": "Copy",
+  "@web.admin.nodes.addMac.copy": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that copies the command or the pairing text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.create": "Create pairing",
+  "@web.admin.nodes.addMac.create": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that creates the one-time pairing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.description": "Use a Mac with Apple silicon as a transcode node. It converts video with its own hardware.",
+  "@web.admin.nodes.addMac.description": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.addressNotAllowed": "The Mac reported an address outside your network or Tailscale. Use custom addresses.",
+  "@web.admin.nodes.addMac.failure.addressNotAllowed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the Mac's address is not a local-network or Tailscale address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.addressTaken": "Another node already uses the Mac's address.",
+  "@web.admin.nodes.addMac.failure.addressTaken": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the address belongs to another node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.capabilitiesUnreadable": "The server reached the Mac but couldn't read what it can do.",
+  "@web.admin.nodes.addMac.failure.capabilitiesUnreadable": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: reading the Mac's capabilities failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.noVideoToolbox": "The Mac's FFmpeg didn't pass the VideoToolbox check. See the node's log on the Mac.",
+  "@web.admin.nodes.addMac.failure.noVideoToolbox": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: its hardware video check failed. FFmpeg and VideoToolbox are product names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.notThisNode": "Something else answers at the Mac's address. Check the port, or use custom addresses.",
+  "@web.admin.nodes.addMac.failure.notThisNode": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: another service answered at the Mac's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.failure.unreachable": "The server can't reach the Mac. If the Mac's firewall is on, allow incoming connections for the Silo node, or use custom addresses.",
+  "@web.admin.nodes.addMac.failure.unreachable": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the server's connection to the Mac failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.macAddressLabel": "Address the server uses for the Mac",
+  "@web.admin.nodes.addMac.macAddressLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the Mac's URL, typed for custom addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.nameLabel": "Name",
+  "@web.admin.nodes.addMac.nameLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the field that names the new node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.publicWarning": "This looks like a public address, so the node's video would leave your network. Use a local or Tailscale address if you can.",
+  "@web.admin.nodes.addMac.publicWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the server address is public or a reverse proxy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.requirements": "The Mac needs Apple silicon and a user who stays signed in. On a Mac mini without a display, turn on automatic login, and keep it from sleeping.",
+  "@web.admin.nodes.addMac.requirements": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: what the Mac needs before it can be added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.serverAddressLabel": "Address the Mac uses for this server",
+  "@web.admin.nodes.addMac.serverAddressLabel": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: label of the server URL the Mac will connect to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.checking": "The Mac is installing. The server is checking it can reach it…",
+  "@web.admin.nodes.addMac.status.checking": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status after the Mac used the pairing, while the server checks the Mac's address and hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.confirmed": "{name} is ready and converts video with VideoToolbox.",
+  "@web.admin.nodes.addMac.status.confirmed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status when the Mac was added and enabled. VideoToolbox is Apple's video hardware framework; do not translate it.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Mac mini"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.expired": "This pairing expired. Start again.",
+  "@web.admin.nodes.addMac.status.expired": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status when the pairing expired before the Mac was added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.retrying": "The Mac keeps trying for the next hour.",
+  "@web.admin.nodes.addMac.status.retrying": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line after a failure reason: the Mac retries on its own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.revoked": "This pairing was cancelled.",
+  "@web.admin.nodes.addMac.status.revoked": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status after the pairing was cancelled.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.status.waiting": "Waiting for the Mac…",
+  "@web.admin.nodes.addMac.status.waiting": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: status until the Mac uses the pairing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.terminalHelp": "Open Terminal on the Mac, paste this command, and press Return. It works once, within an hour.",
+  "@web.admin.nodes.addMac.terminalHelp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: instructions for the command.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.terminalTab": "Terminal",
+  "@web.admin.nodes.addMac.terminalTab": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: tab with the command to paste into the Mac's Terminal app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.title": "Add a Mac",
+  "@web.admin.nodes.addMac.title": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: dialog title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
+  "@web.admin.nodes.addMac.unencryptedWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.nodes.backend.devicesInaccessible": "Encoding in software — the configured GPU devices are not accessible on this node.",
   "@web.admin.nodes.backend.devicesInaccessible": {
     "description": "Web admin, Stream Nodes page: tooltip on the software badge when the configured GPUs cannot be opened.",
@@ -94530,6 +94792,25 @@
   "web.admin.nodes.deleteDialog.title": "Delete node",
   "@web.admin.nodes.deleteDialog.title": {
     "description": "Web admin, Stream Nodes page: title of the dialog confirming a node deletion.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.deniedFolders.line": "{count, plural, one {Library folder this node may not read:} other {# library folders this node may not read:}}",
+  "@web.admin.nodes.deniedFolders.line": {
+    "description": "Web admin, Stream Nodes page: warning line on a transcode node that can see mapped library folders but is not allowed to read them (file permissions, or on a Mac a privacy setting), followed by the folder paths. {count}: how many folders.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.deniedFolders.meaning": "The node sees these folders but may not read them. Fix the folder permissions, or on a Mac allow the node in System Settings › Privacy & Security › Files & Folders. Until then, jobs for files in them run on another node or the server.",
+  "@web.admin.nodes.deniedFolders.meaning": {
+    "description": "Web admin, Stream Nodes page: hover text on the warning line for library folders a node may not read, saying how to fix it and what happens meanwhile. 'System Settings › Privacy & Security › Files & Folders' is the macOS settings path; translate it as macOS names it in the language.",
     "x-platforms": [
       "web"
     ]
@@ -94982,6 +95263,74 @@
   "web.admin.nodes.form.namePlaceholderTranscode": "Transcode Node 1",
   "@web.admin.nodes.form.namePlaceholderTranscode": {
     "description": "Web admin, Stream Nodes page: node dialog: example name in the empty name field of a transcode node.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.add": "Add folder",
+  "@web.admin.nodes.form.pathMappings.add": {
+    "description": "Web admin, Stream Nodes page: node dialog: button that adds an empty row to the Library folders on this node list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.denied": "The node may not read this folder. Fix its permissions, or on a Mac allow the node in System Settings › Privacy & Security › Files & Folders.",
+  "@web.admin.nodes.form.pathMappings.denied": {
+    "description": "Web admin, Stream Nodes page: node dialog: warning under a library folder row when the node reported at its last health check that it sees the folder but is not allowed to read it. 'System Settings › Privacy & Security › Files & Folders' is the macOS settings path; translate it as macOS names it in the language.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.heading": "Library folders on this node",
+  "@web.admin.nodes.form.pathMappings.heading": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the section where an administrator lists library folders that a transcode node mounts at other paths than the server. Shown when the node reads media through its own library mount.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.help": "Only needed when this node mounts the library at other paths than the server, such as a Mac that mounts an SMB share under /Volumes. Folders you don't list are read at the server's path.",
+  "@web.admin.nodes.form.pathMappings.help": {
+    "description": "Web admin, Stream Nodes page: node dialog: help under the Library folders on this node heading. /Volumes is the macOS folder where shares are mounted; keep it as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.incomplete": "Fill in both folders as full paths that start with /.",
+  "@web.admin.nodes.form.pathMappings.incomplete": {
+    "description": "Web admin, Stream Nodes page: node dialog: error under the Library folders on this node list when a row has an empty or relative path. Saving is blocked until it is fixed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.missing": "The node can't see this folder. Check that the share is mounted on it.",
+  "@web.admin.nodes.form.pathMappings.missing": {
+    "description": "Web admin, Stream Nodes page: node dialog: warning under a library folder row when the node reported at its last health check that the folder is missing, usually because a network share is not mounted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.nodeLabel": "Same folder on this node",
+  "@web.admin.nodes.form.pathMappings.nodeLabel": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the field holding where the node finds the same library folder, such as /Volumes/media on a Mac.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.removeAria": "Remove folder {index}",
+  "@web.admin.nodes.form.pathMappings.removeAria": {
+    "description": "Web admin, Stream Nodes page: node dialog: accessible name of the button that removes a row from the Library folders on this node list. {index}: the row's position, starting at 1.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.form.pathMappings.serverLabel": "Folder on the server",
+  "@web.admin.nodes.form.pathMappings.serverLabel": {
+    "description": "Web admin, Stream Nodes page: node dialog: label of the field holding a library folder as the server's paths name it, such as /mnt/media.",
     "x-platforms": [
       "web"
     ]
@@ -95883,6 +96232,25 @@
   "web.admin.nodes.metric.network": "Net",
   "@web.admin.nodes.metric.network": {
     "description": "Web admin, Stream Nodes page and Server Resources dashboard widget: short label of the network throughput reading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.missingFolders.line": "{count, plural, one {Library folder missing on this node:} other {# library folders missing on this node:}}",
+  "@web.admin.nodes.missingFolders.line": {
+    "description": "Web admin, Stream Nodes page: warning line on a transcode node whose mapped library folders it cannot see, followed by the folder paths. {count}: how many folders are missing.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.missingFolders.meaning": "Jobs for files in a missing folder run on another node or the server until the folder is back on this node.",
+  "@web.admin.nodes.missingFolders.meaning": {
+    "description": "Web admin, Stream Nodes page: hover text on the missing library folders warning line, explaining what happens meanwhile.",
     "x-platforms": [
       "web"
     ]
