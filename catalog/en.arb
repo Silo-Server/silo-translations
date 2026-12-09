@@ -94325,6 +94325,13 @@
       "web"
     ]
   },
+  "web.admin.nodes.addMac.connectionsFailed": "Couldn’t load this server’s addresses, so a pairing can’t be created yet.",
+  "@web.admin.nodes.addMac.connectionsFailed": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: shown above the dialog's buttons when the server's connection details (its local address and TLS pin) failed to load. Create pairing stays disabled; a Retry button sits beside this line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.nodes.addMac.copied": "Copied",
   "@web.admin.nodes.addMac.copied": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: confirmation after copying.",
