@@ -35909,9 +35909,9 @@
       "android"
     ]
   },
-  "settings.homeSections.saveFailed": "Silo couldn’t save the Home rows. The previous layout is back.",
+  "settings.homeSections.saveFailed": "Silo couldn’t save the Home rows.",
   "@settings.homeSections.saveFailed": {
-    "description": "Android TV Home Sections editor: footer shown when a change could not be saved to the profile on the server and the editor went back to the saved layout.",
+    "description": "Android TV Home Sections editor: footer shown when the latest change could not be saved to the profile on the server. It makes no claim about which layout the server kept, since a lost reply can hide a save that landed.",
     "x-platforms": [
       "android"
     ]
