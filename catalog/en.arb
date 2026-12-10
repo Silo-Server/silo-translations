@@ -94376,6 +94376,13 @@
       "web"
     ]
   },
+  "web.admin.nodes.addMac.downloadApp": "Download Silo Node",
+  "@web.admin.nodes.addMac.downloadApp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog, Silo Node app tab: button link that opens the Silo Node for macOS releases page so the administrator can download the app. Silo Node is the app's name; do not translate it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.nodes.addMac.failure.addressNotAllowed": "The Mac reported an address outside your network or Tailscale. Use custom addresses.",
   "@web.admin.nodes.addMac.failure.addressNotAllowed": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: why the Mac isn't added yet: the Mac's address is not a local-network or Tailscale address.",
