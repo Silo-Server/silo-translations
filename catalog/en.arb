@@ -18179,6 +18179,22 @@
   "@home.recipe.recentlyReleasedDefault.name": {
     "description": "Name of the New Releases preset in the Add row gallery (shared key `home.recipe.recentlyReleasedDefault.name`, sent as display_name_key). Shown wherever clients list home row presets, and as the default title of a row made from it."
   },
+  "home.recipe.recentlyRequestedDefault.description": "Titles anyone requested that are now in the library.",
+  "@home.recipe.recentlyRequestedDefault.description": {
+    "description": "One-line description of the Recently Requested preset in the Add row gallery (shared key `home.recipe.recentlyRequestedDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
+  "home.recipe.recentlyRequestedDefault.name": "Recently Requested",
+  "@home.recipe.recentlyRequestedDefault.name": {
+    "description": "Name of the Recently Requested preset in the Add row gallery (shared key `home.recipe.recentlyRequestedDefault.name`, sent as display_name_key). The row shows titles anyone on the server requested that are now in the library. Shown wherever clients list home row presets, and as the default title of a row made from it."
+  },
+  "home.recipe.requestedByYouDefault.description": "Titles you requested that are now in the library.",
+  "@home.recipe.requestedByYouDefault.description": {
+    "description": "One-line description of the Your Requests preset in the Add row gallery (shared key `home.recipe.requestedByYouDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
+  "home.recipe.requestedByYouDefault.name": "Your Requests",
+  "@home.recipe.requestedByYouDefault.name": {
+    "description": "Name of the Your Requests preset in the Add row gallery (shared key `home.recipe.requestedByYouDefault.name`, sent as display_name_key). The row shows each viewer the titles they requested that are now in the library. Shown wherever clients list home row presets, and as the default title of a row made from it."
+  },
   "home.recipe.returningShowsDefault.description": "Shows you've watched with a brand-new season in your library.",
   "@home.recipe.returningShowsDefault.description": {
     "description": "One-line description of the Returning Shows preset in the Add row gallery (shared key `home.recipe.returningShowsDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
@@ -137661,6 +137677,13 @@
       "web"
     ]
   },
+  "web.collections.builder.fieldKeyword": "Keyword",
+  "@web.collections.builder.fieldKeyword": {
+    "description": "Web smart collection and row rule editors: rule field, a keyword or tag the title carries (from its metadata, or a <tag> in its NFO file, such as a Sonarr or Radarr tag). Matching ignores case.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.builder.fieldLastAirDate": "Latest episode aired",
   "@web.collections.builder.fieldLastAirDate": {
     "description": "Web smart collection and row rule editors: rule field for shows, when the newest episode aired.",
@@ -154096,6 +154119,13 @@
       "web"
     ]
   },
+  "web.home.rows.describe.ownRequestedByYou": "What you requested that is now in the library",
+  "@web.home.rows.describe.ownRequestedByYou": {
+    "description": "Web: Settings > Home Screen, row list: description of a Your requests row, speaking to the viewer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.describe.ownReturningShows": "Shows you watched that have a new season",
   "@web.home.rows.describe.ownReturningShows": {
     "description": "Web: Settings > Home Screen, row list: description of a Returning shows row, speaking to the viewer.",
@@ -154174,6 +154204,13 @@
       "web"
     ]
   },
+  "web.home.rows.describe.recentlyRequested": "Requests from everyone, now in the library",
+  "@web.home.rows.describe.recentlyRequested": {
+    "description": "Web: Home rows editor, row list: description of a Recently requested row, which shows titles anyone on the server requested that are now in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.describe.recommended": "Picked for each viewer from their own watch history",
   "@web.home.rows.describe.recommended": {
     "description": "Web: Admin Home rows page, row list: description of a Recommended for you row. Each viewer sees their own titles in it.",
@@ -154192,6 +154229,13 @@
         "type": "String"
       }
     }
+  },
+  "web.home.rows.describe.requestedByYou": "What each viewer requested that is now in the library",
+  "@web.home.rows.describe.requestedByYou": {
+    "description": "Web: Admin Home rows page, row list: description of a Your requests row. Each viewer sees their own requested titles in it.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.home.rows.describe.returningShows": "Shows each viewer watched that have a new season",
   "@web.home.rows.describe.returningShows": {
@@ -154902,9 +154946,23 @@
       "web"
     ]
   },
+  "web.home.rows.kindSentences.recentlyRequested": "What anyone on the server requested that is now in the library.",
+  "@web.home.rows.kindSentences.recentlyRequested": {
+    "description": "Web: Add row dialog: one sentence on the picker card for the “Recently requested” kind of row, saying what the row shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.kindSentences.recommendedForYou": "Picked from each viewer's own watch history.",
   "@web.home.rows.kindSentences.recommendedForYou": {
     "description": "Web: Add row dialog: one sentence on the picker card for the “Recommended for you” kind of row, saying what the row shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.kindSentences.requestedByYou": "What each viewer requested that is now in the library.",
+  "@web.home.rows.kindSentences.requestedByYou": {
+    "description": "Web: Add row dialog: one sentence on the picker card for the “Your requests” kind of row, saying what the row shows.",
     "x-platforms": [
       "web"
     ]
@@ -155147,9 +155205,23 @@
       "web"
     ]
   },
+  "web.home.rows.kinds.recentlyRequested": "Recently requested",
+  "@web.home.rows.kinds.recentlyRequested": {
+    "description": "Web: Home rows editor: plain name of the “recently_requested” kind of Home row, which shows titles anyone on the server requested that are now in the library. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.kinds.recommendedForYou": "Recommended for you",
   "@web.home.rows.kinds.recommendedForYou": {
     "description": "Web: Home rows editor: plain name of the “recommended_for_you” kind of Home row. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.kinds.requestedByYou": "Your requests",
+  "@web.home.rows.kinds.requestedByYou": {
+    "description": "Web: Home rows editor: plain name of the “requested_by_you” kind of Home row, which shows each viewer the titles they requested that are now in the library. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
     "x-platforms": [
       "web"
     ]
