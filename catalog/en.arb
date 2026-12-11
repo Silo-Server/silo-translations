@@ -15090,7 +15090,7 @@
   "@error.node_deployment_managed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_deployment_managed` (server title: \"Node managed by deployment configuration\"): an administrator tried to issue a key for, or delete, a transcode node that the API servers' deployment configuration lists. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Start a new pairing from Add Transcode in Admin.",
+  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Pair the Mac again from Admin.",
   "@error.node_pairing_closed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_pairing_closed` (server title: \"Node pairing closed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
