@@ -69354,6 +69354,13 @@
       "web"
     ]
   },
+  "web.admin.common.libraryEditor.matcher.runtimeMismatch": "The movie’s runtime differs too much from the length of the video file.",
+  "@web.admin.common.libraryEditor.matcher.runtimeMismatch": {
+    "description": "Web admin, Libraries page, Metadata Matcher section. Explains why Silo rejected a movie when the provider’s runtime conflicts with the duration of the scanned file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.libraryEditor.matcher.score": "score {score}",
   "@web.admin.common.libraryEditor.matcher.score": {
     "description": "Web admin, Libraries page, Metadata Matcher section: a search result's match score. {score}: the score, with one decimal.",
