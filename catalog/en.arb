@@ -94278,13 +94278,6 @@
       "web"
     ]
   },
-  "web.admin.nodes.addMac.button": "Add a Mac",
-  "@web.admin.nodes.addMac.button": {
-    "description": "Web admin, Stream Nodes page: button that opens the dialog for adding a Mac as a transcode node.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.nodes.addMac.cancelPairing": "Cancel pairing",
   "@web.admin.nodes.addMac.cancelPairing": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that cancels the pairing so the command stops working.",
@@ -94365,13 +94358,6 @@
   "web.admin.nodes.addMac.create": "Create pairing",
   "@web.admin.nodes.addMac.create": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that creates the one-time pairing.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.nodes.addMac.description": "Use a Mac with Apple silicon as a transcode node. It converts video with its own hardware.",
-  "@web.admin.nodes.addMac.description": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line under the title.",
     "x-platforms": [
       "web"
     ]
@@ -94522,16 +94508,44 @@
       "web"
     ]
   },
-  "web.admin.nodes.addMac.title": "Add a Mac",
-  "@web.admin.nodes.addMac.title": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: dialog title.",
+  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
+  "@web.admin.nodes.addMac.unencryptedWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
-  "@web.admin.nodes.addMac.unencryptedWarning": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
+  "web.admin.nodes.addTranscode.container": "Silo container",
+  "@web.admin.nodes.addTranscode.container": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: choice for a transcode node that runs the Silo Docker image on another machine.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.containerHint": "Another machine runs the Silo Docker image as a transcode node. You enter its address.",
+  "@web.admin.nodes.addTranscode.containerHint": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: explanation under the Silo container choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.kindLabel": "How the node runs",
+  "@web.admin.nodes.addTranscode.kindLabel": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: accessible name of the choice between a Silo container and a Mac.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.mac": "Mac with Apple silicon",
+  "@web.admin.nodes.addTranscode.mac": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: choice for adding a Mac through the Silo Node app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.macHint": "The Silo Node app pairs the Mac with this server, and the Mac converts video with its own hardware.",
+  "@web.admin.nodes.addTranscode.macHint": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: explanation under the Mac choice. Silo Node is the app's name.",
     "x-platforms": [
       "web"
     ]
