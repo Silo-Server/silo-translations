@@ -42149,6 +42149,24 @@
       "android"
     ]
   },
+  "settingsManifest.ui.card_unstarted_episode_counts.description": "Show how many episodes a series or season has on its poster before you start watching it.",
+  "@settingsManifest.ui.card_unstarted_episode_counts.description": {
+    "description": "Help text under the ui.card_unstarted_episode_counts setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.ui.card_unstarted_episode_counts.label": "Episode counts on unstarted shows",
+  "@settingsManifest.ui.card_unstarted_episode_counts.label": {
+    "description": "Label of the ui.card_unstarted_episode_counts setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
   "settingsManifest.ui.custom_css.description": "Raw CSS applied on top of the selected theme.",
   "@settingsManifest.ui.custom_css.description": {
     "description": "Help text under the ui.custom_css setting. From the server's settings manifest.",
@@ -173141,6 +173159,13 @@
       "web"
     ]
   },
+  "web.settings.cardOverlay.saveFailed": "Couldn't save this setting",
+  "@web.settings.cardOverlay.saveFailed": {
+    "description": "Web Settings → Navigation & Cards: error toast when saving the switch for episode counts on posters of shows the profile hasn't started fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.cardOverlay.shortcutBoth": "Both",
   "@web.settings.cardOverlay.shortcutBoth": {
     "description": "Web Settings → Navigation & Cards → Shortcuts: choice that shows both the watched and favorite buttons on posters.",
@@ -173234,6 +173259,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.cardOverlay.unstartedCountsLoadFailed": "Couldn't load this setting. Refresh the page to try again.",
+  "@web.settings.cardOverlay.unstartedCountsLoadFailed": {
+    "description": "Web Settings → Navigation & Cards: shown under the switch for episode counts on posters of shows the profile hasn't started, in place of its description, when its saved value can't be read. The switch is hidden until it loads.",
     "x-platforms": [
       "web"
     ]
