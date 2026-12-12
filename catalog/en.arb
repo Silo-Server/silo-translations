@@ -15198,6 +15198,10 @@
   "@error.snapshot_request_conflict": {
     "description": "Error message shown when the server answers with the v2 problem type `snapshot_request_conflict` (server title: \"Snapshot request conflict\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.suggestion_already_listed": "This title is already suggested in this room.",
+  "@error.suggestion_already_listed": {
+    "description": "Error message shown when the server answers with the v2 problem type `suggestion_already_listed` (server title: \"Suggestion already listed\"): someone suggested a title for a Watch Party room that the room's suggestion list already holds, so no second entry was added. Shown in every room mode, including ones where guests cannot vote, so it must not ask the person to vote. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.sync_reset_required": "Watch progress needs to sync again. Reload and try again.",
   "@error.sync_reset_required": {
     "description": "Error message shown when the server answers with the v2 problem type `sync_reset_required` (server title: \"Progress reset required\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
