@@ -22528,6 +22528,42 @@
       "android"
     ]
   },
+  "person.missing.empty": "No titles to show outside the library.",
+  "@person.missing.empty": {
+    "description": "Empty state of the Not in library view on a person page. Also shown when the type filter or the profile's rating limit leaves nothing to list.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "person.missing.error": "Can't load the titles outside the library.",
+  "@person.missing.error": {
+    "description": "Error in the Not in library view on a person page.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "person.missing.requestsOff": "Requests are turned off on this server, so these titles can't be requested.",
+  "@person.missing.requestsOff": {
+    "description": "Note above the Not in library view on a person page when requests are off.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "person.missing.unlinked": "This person isn't linked to TMDB, so titles outside the library can't be listed.",
+  "@person.missing.unlinked": {
+    "description": "Shown in the Not in library view on a person page when the person has no TMDB ID.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "person.noBio": "No biography or personal details are available yet.",
   "@person.noBio": {
     "description": "Android TV: text in the header of a person page when the person has no biography.",
@@ -22541,6 +22577,24 @@
     "x-platforms": [
       "roku",
       "apple"
+    ]
+  },
+  "person.view.inLibrary": "In library",
+  "@person.view.inLibrary": {
+    "description": "Toggle above a person's filmography that shows the titles in the library.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "person.view.missing": "Not in library",
+  "@person.view.missing": {
+    "description": "Toggle above a person's filmography that shows the movies and series the person worked on that the library does not have.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "person.yearsOld": "{count, plural, one {# year old} other {# years old}}",
@@ -165088,6 +165142,41 @@
       "web"
     ]
   },
+  "web.person.missingEmpty": "No titles to show outside the library.",
+  "@web.person.missingEmpty": {
+    "description": "Web: empty state of the Not in library view on a person page. Also shown when the type filter or the profile's rating limit leaves nothing to list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.missingLoadFailed": "Can't load the titles outside the library.",
+  "@web.person.missingLoadFailed": {
+    "description": "Web: error in the Not in library view on a person page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.missingRequestStatusFailed": "Can't check whether requests are on, so these titles can't be requested right now.",
+  "@web.person.missingRequestStatusFailed": {
+    "description": "Web: notice above the Not in library titles on a person page when the server's request status couldn't be read; the titles stay visible but can't be requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.missingRequestsOff": "Requests are turned off on this server, so these titles can't be requested.",
+  "@web.person.missingRequestsOff": {
+    "description": "Web: note above the Not in library view on a person page when requests are off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.missingUnlinked": "This person isn't linked to TMDB, so titles outside the library can't be listed.",
+  "@web.person.missingUnlinked": {
+    "description": "Web: shown in the Not in library view on a person page when the person has no TMDB ID.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.person.notFoundTitle": "Not found",
   "@web.person.notFoundTitle": {
     "description": "Web: browser tab title of a person page whose person does not exist.",
@@ -165154,6 +165243,20 @@
   "web.person.unavailableTitle": "This person isn't available",
   "@web.person.unavailableTitle": {
     "description": "Web: heading on a person page for a person who is not in the catalog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.viewInLibrary": "In library",
+  "@web.person.viewInLibrary": {
+    "description": "Web: toggle above a person's filmography that shows the titles in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.person.viewMissing": "Not in library",
+  "@web.person.viewMissing": {
+    "description": "Web: toggle above a person's filmography that shows the movies and series the person worked on that the library does not have.",
     "x-platforms": [
       "web"
     ]
