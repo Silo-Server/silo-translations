@@ -159933,6 +159933,13 @@
       "web"
     ]
   },
+  "web.item.editMetadata.addCustomTag": "Add tag...",
+  "@web.item.editMetadata.addCustomTag": {
+    "description": "Web: placeholder of the custom tags field in Edit Metadata.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.item.editMetadata.addGenre": "Add genre...",
   "@web.item.editMetadata.addGenre": {
     "description": "Web: placeholder of the genre tags field in Edit Metadata.",
@@ -159985,6 +159992,20 @@
   "web.item.editMetadata.countries": "Countries",
   "@web.item.editMetadata.countries": {
     "description": "Web: label of the production country tags field in Edit Metadata.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.editMetadata.customTags": "Custom tags",
+  "@web.item.editMetadata.customTags": {
+    "description": "Web: label of the custom tags field in Edit Metadata, under Tags & Genres. Custom tags are free-text labels an admin puts on a movie or series; a profile can hide the titles that carry them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.editMetadata.customTagsHint": "Your own labels. A metadata refresh never changes them, and a profile can hide the titles that carry them.",
+  "@web.item.editMetadata.customTagsHint": {
+    "description": "Web: help text under the custom tags field in Edit Metadata.",
     "x-platforms": [
       "web"
     ]
@@ -167970,6 +167991,13 @@
       "web"
     ]
   },
+  "web.profiles.allowances.hiddenByTag": "Hidden by a tag",
+  "@web.profiles.allowances.hiddenByTag": {
+    "description": "Web title page, Allow for… dialog: note on a profile's row when the title carries a custom tag the profile hides (Hide titles with tags), which an allowance can't lift.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.allowances.noLibraryAccess": "Can't see this library",
   "@web.profiles.allowances.noLibraryAccess": {
     "description": "Web title page, Allow for… dialog: note on a profile's row when the profile can't open the library that holds this title.",
@@ -168646,6 +168674,63 @@
       "web"
     ]
   },
+  "web.profiles.excludedTags.hint": "This profile can't see or play titles that carry any of these custom tags.",
+  "@web.profiles.excludedTags.hint": {
+    "description": "Web profile editor dialog: explanation under Hide titles with tags.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.loadFailed": "Couldn't load the custom tags.",
+  "@web.profiles.excludedTags.loadFailed": {
+    "description": "Web profile editor dialog: note shown in place of Hide titles with tags when the list of custom tags failed to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.noTags": "No titles have custom tags yet. Tags are added in a title's Edit Metadata, under Tags & Genres.",
+  "@web.profiles.excludedTags.noTags": {
+    "description": "Web profile editor dialog: note shown in place of Hide titles with tags when no title has a custom tag.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.required": "Choose at least one tag.",
+  "@web.profiles.excludedTags.required": {
+    "description": "Web profile editor dialog: error when Hide titles with tags is on and no tag is picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.search": "Search tags",
+  "@web.profiles.excludedTags.search": {
+    "description": "Web profile editor dialog, Hide titles with tags: placeholder and accessible name of the box that searches the custom tags.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.title": "Hide titles with tags",
+  "@web.profiles.excludedTags.title": {
+    "description": "Web profile editor dialog, Access section: label of the switch that hides every title carrying one of the chosen custom tags from the profile. Also names the list of tags.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.excludedTags.titleCount": "{count, plural, one {{number} title} other {{number} titles}}",
+  "@web.profiles.excludedTags.titleCount": {
+    "description": "Web profile editor dialog, Hide titles with tags: how many titles carry a listed tag. count is the number of titles, choosing the plural; number is the same count formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.helpers.access.advisoryAgeMax": "Advisory age {age} max",
   "@web.profiles.helpers.access.advisoryAgeMax": {
     "description": "Web Settings → Profiles: part of the access summary under a profile's name, joined with \" · \". The profile's advisory-age limit. {age}: the age in years.",
@@ -168680,6 +168765,21 @@
   "web.profiles.helpers.access.anyQuality": "Any quality",
   "@web.profiles.helpers.access.anyQuality": {
     "description": "Web Settings → Profiles: part of the access summary under a profile's name, joined with \" · \". Shown when the profile has no maximum playback quality.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.helpers.access.hiddenTags": "{count, plural, one {Hides {count_text} tag} other {Hides {count_text} tags}}",
+  "@web.profiles.helpers.access.hiddenTags": {
+    "description": "Web Settings → Profiles: part of the access summary under a profile's name, joined with \" · \". How many custom tags the profile's titles are hidden by (Hide titles with tags). {count}: the number of tags. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
