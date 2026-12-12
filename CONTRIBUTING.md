@@ -1,5 +1,8 @@
 # Contributing
 
+Use a Conventional Commit title. For generator changes, describe any effect
+on client output and link the coordinated changes.
+
 ## Fixing or adding a translation
 
 Most translations here were written by a model (Claude Opus) and nobody has reviewed them
