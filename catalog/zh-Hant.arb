@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo 會停止向此伺服器傳送請求，任何共用此伺服器的 Autoscan 連線也會失去連線詳細資料。",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo 會停止向此伺服器傳送請求，共用的 Autoscan 連線也會失去連線詳細資料。這也會清除影集的「其他全部」，因此在你新增其他伺服器前，未符合規則的請求將不會被分派。} other {Silo 會停止向此伺服器傳送請求，共用的 Autoscan 連線也會失去連線詳細資料。這也會清除電影的「其他全部」，因此在你新增其他伺服器前，未符合規則的請求將不會被分派。}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "刪除失敗。",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "此伺服器上仍有進行中的請求。請等待請求完成，或先停用此伺服器：刪除已停用的伺服器會將這些請求標記為失敗，以便重試。",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "仍有路由規則將請求傳送至此伺服器。請先將這些規則改為傳送至其他伺服器，再刪除此伺服器。在標準路由下，這些規則已暫停：請切換至進階路由以變更規則。",
   "web.admin.settings.requests.serverEditor.deleteTitle": "要刪除 {server} 嗎？",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "要刪除伺服器嗎？",
   "web.admin.settings.requests.serverEditor.description": "Silo 會根據你的路由設定，將已核准的請求傳送到這裡。",

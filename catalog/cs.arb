@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo přestane na tento server posílat žádosti a všechna připojení Autoscan, která ho sdílejí, přijdou o své údaje o připojení.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo přestane na tento server posílat žádosti a sdílená připojení Autoscan přijdou o své údaje o připojení. Vymaže se tím také „Vše ostatní“ pro seriály, takže žádosti bez shody nebudou směrovány, dokud nepřidáte další server.} other {Silo přestane na tento server posílat žádosti a sdílená připojení Autoscan přijdou o své údaje o připojení. Vymaže se tím také „Vše ostatní“ pro filmy, takže žádosti bez shody nebudou směrovány, dokud nepřidáte další server.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Smazání selhalo.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Na tomto serveru stále probíhají žádosti. Nechte je dokončit, nebo server nejprve vypněte: smazáním vypnutého serveru se žádosti označí jako neúspěšné, aby je bylo možné zkusit znovu.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Pravidla směrování stále posílají žádosti na tento server. Před jeho smazáním je nasměrujte jinam. V režimu Standardní směrování jsou tato pravidla pozastavena: pokud je chcete změnit, přepněte na Pokročilé směrování.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Smazat server {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Smazat server?",
   "web.admin.settings.requests.serverEditor.description": "Silo sem posílá schválené žádosti podle vašeho nastavení směrování.",

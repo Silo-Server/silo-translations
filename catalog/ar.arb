@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "سيتوقف Silo عن إرسال الطلبات إلى هذا الخادم، وستفقد أي اتصالات Autoscan تشاركه تفاصيل اتصالها.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {سيتوقف Silo عن إرسال الطلبات إلى هذا الخادم، وستفقد اتصالات Autoscan المشتركة تفاصيل اتصالها. يؤدي هذا أيضًا إلى مسح «كل ما عدا ذلك» للمسلسلات، ولن يتم توجيه الطلبات غير المطابقة إلى حين إضافة خادم آخر.} other {سيتوقف Silo عن إرسال الطلبات إلى هذا الخادم، وستفقد اتصالات Autoscan المشتركة تفاصيل اتصالها. يؤدي هذا أيضًا إلى مسح «كل ما عدا ذلك» للأفلام، ولن يتم توجيه الطلبات غير المطابقة إلى حين إضافة خادم آخر.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "فشل الحذف.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "لا تزال هناك طلبات قيد التنفيذ على هذا الخادم. انتظر حتى تكتمل، أو عطّل الخادم أولًا: يؤدي حذف خادم معطّل إلى تغيير حالتها إلى «فشل» حتى تمكن إعادة محاولتها.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "لا تزال قواعد التوجيه ترسل الطلبات إلى هذا الخادم. وجّهها إلى مكان آخر قبل حذفه. في «التوجيه القياسي» تكون هذه القواعد متوقفة مؤقتًا: انتقل إلى «التوجيه المتقدم» لتغييرها.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "حذف {server}؟",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "حذف الخادم؟",
   "web.admin.settings.requests.serverEditor.description": "يرسل Silo الطلبات الموافق عليها إلى هنا استنادًا إلى إعدادات التوجيه لديك.",

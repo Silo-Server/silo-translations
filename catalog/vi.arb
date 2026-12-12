@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và mọi kết nối Autoscan dùng chung máy chủ này sẽ mất thông tin kết nối.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim bộ, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác.} other {Silo sẽ ngừng gửi yêu cầu đến máy chủ này, và các kết nối Autoscan dùng chung sẽ mất thông tin kết nối. Thao tác này cũng xóa “Mọi thứ khác” cho phim, nên các yêu cầu không khớp sẽ không được định tuyến cho đến khi bạn thêm máy chủ khác.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Xóa không thành công.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Vẫn còn yêu cầu đang được xử lý trên máy chủ này. Hãy chờ các yêu cầu hoàn tất, hoặc tắt máy chủ trước: khi xóa một máy chủ đã tắt, các yêu cầu này sẽ được đánh dấu là không thành công để có thể thử lại.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Các quy tắc định tuyến vẫn gửi yêu cầu đến máy chủ này. Hãy chuyển các quy tắc sang nơi khác trước khi xóa máy chủ. Ở chế độ định tuyến Tiêu chuẩn, các quy tắc này đang tạm dừng: chuyển sang định tuyến Nâng cao để thay đổi.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Xóa {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Xóa máy chủ?",
   "web.admin.settings.requests.serverEditor.description": "Silo gửi các yêu cầu đã phê duyệt đến đây dựa trên cài đặt định tuyến của bạn.",

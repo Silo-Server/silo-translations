@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Siloはこのサーバーへのリクエストの送信を停止し、このサーバーを共有しているAutoscanの接続は接続情報を失います。",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Siloはこのサーバーへのリクエストの送信を停止し、共有されているAutoscanの接続は接続情報を失います。シリーズの「その他すべて」もクリアされるため、別のサーバーを追加するまで一致しないリクエストはルーティングされません。} other {Siloはこのサーバーへのリクエストの送信を停止し、共有されているAutoscanの接続は接続情報を失います。映画の「その他すべて」もクリアされるため、別のサーバーを追加するまで一致しないリクエストはルーティングされません。}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "削除に失敗しました。",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "このサーバーでは、まだ処理中のリクエストがあります。完了するまで待つか、先にサーバーを無効にしてください。無効にしたサーバーを削除すると、それらのリクエストは失敗として扱われ、再試行できるようになります。",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "ルーティングルールがまだこのサーバーにリクエストを送信しています。削除する前に、送信先を別のサーバーに変更してください。標準ルーティングではこれらのルールは一時停止されています。変更するには詳細ルーティングに切り替えてください。",
   "web.admin.settings.requests.serverEditor.deleteTitle": "{server}を削除しますか？",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "サーバーを削除しますか？",
   "web.admin.settings.requests.serverEditor.description": "Siloはルーティング設定に基づいて、承認されたリクエストをここに送信します。",

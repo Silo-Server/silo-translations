@@ -13953,6 +13953,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo przestanie wysyłać prośby na ten serwer, a połączenia Autoscan, które z niego korzystają, stracą dane połączenia.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo przestanie wysyłać prośby na ten serwer, a współdzielone połączenia Autoscan stracą dane połączenia. Wyczyści to też trasę „Wszystko inne” dla seriali, więc niepasujące prośby nie będą kierowane, dopóki nie dodasz innego serwera.} other {Silo przestanie wysyłać prośby na ten serwer, a współdzielone połączenia Autoscan stracą dane połączenia. Wyczyści to też trasę „Wszystko inne” dla filmów, więc niepasujące prośby nie będą kierowane, dopóki nie dodasz innego serwera.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Nie udało się usunąć.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Na tym serwerze nadal są przetwarzane prośby. Poczekaj, aż się zakończą, albo najpierw wyłącz serwer: usunięcie wyłączonego serwera oznacza je jako nieudane, dzięki czemu można je ponowić.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Reguły routingu nadal kierują prośby do tego serwera. Przed usunięciem serwera skieruj je gdzie indziej. W trybie routingu Standardowy te reguły są wstrzymane: przełącz na routing Zaawansowany, aby je zmienić.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Usunąć serwer {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Usunąć serwer?",
   "web.admin.settings.requests.serverEditor.description": "Silo wysyła tutaj zatwierdzone prośby zgodnie z twoimi ustawieniami routingu.",
