@@ -8138,6 +8138,251 @@
       "android"
     ]
   },
+  "detail.missing.accessibilityLabel": "{title}, missing, aired {date}",
+  "@detail.missing.accessibilityLabel": {
+    "description": "Screen reader label of a missing episode's card (Apple; Android; Roku). {title}: the episode code and title. {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.aired": "Aired {date}",
+  "@detail.missing.aired": {
+    "description": "Pill on a missing episode's card (aired, no file in the library) (Apple; Android; Roku). {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.fold": "Fold",
+  "@detail.missing.fold": {
+    "description": "Title of the card at each end of an unfolded run of missing episodes; it folds them back into one card (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.holdToNotify": "Hold to get notified",
+  "@detail.missing.holdToNotify": {
+    "description": "TV: chip on a focused card standing for several missing episodes whose season someone else already requested; pressing unfolds the run and a long press asks to be notified (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "detail.missing.holdToRequest": "Hold to request Season {season}",
+  "@detail.missing.holdToRequest": {
+    "description": "TV: chip on a focused card standing for several missing episodes, where pressing unfolds the run and a long press requests the season (Apple tvOS; Android TV). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.holdToStopNotifying": "Hold to stop notifying",
+  "@detail.missing.holdToStopNotifying": {
+    "description": "TV: chip on a focused card standing for several missing episodes after the viewer asked to be notified about someone else's request; a long press turns off the notification for the whole request, which can cover several seasons (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when the request is complete",
+  "@detail.missing.notifyHint": {
+    "description": "Screen reader hint of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.notifyMe": "Notify me",
+  "@detail.missing.notifyMe": {
+    "description": "Button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.notifying": "Notifying",
+  "@detail.missing.notifying": {
+    "description": "Button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; selecting it again stops the notification (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.optionsToNotify": "Options: notify me",
+  "@detail.missing.optionsToNotify": {
+    "description": "Roku: chip on a focused card standing for several missing episodes whose season someone else already requested; the remote's Options (✱) button asks to be notified. Roku's counterpart of detail.missing.holdToNotify.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "detail.missing.optionsToRequest": "Options: request Season {season}",
+  "@detail.missing.optionsToRequest": {
+    "description": "Roku: chip on a focused card standing for several missing episodes, where OK unfolds the run and the remote's Options (✱) button requests the season. Roku's counterpart of detail.missing.holdToRequest, which has no long press. {season}: the season number.",
+    "x-platforms": [
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.optionsToStopNotifying": "Options: stop notifying",
+  "@detail.missing.optionsToStopNotifying": {
+    "description": "Roku: chip on a focused card standing for several missing episodes after the viewer asked to be notified; the remote's Options (✱) button stops it. Roku's counterpart of detail.missing.holdToStopNotifying.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "detail.missing.request": "Request",
+  "@detail.missing.request": {
+    "description": "Button on a missing episode's card (Apple; Android; Roku). It requests the episode's whole season, since requests name seasons.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.requestHint": "Requests Season {season} for its missing episodes",
+  "@detail.missing.requestHint": {
+    "description": "Screen reader hint of the Request button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.requestSeason": "Request Season {season}",
+  "@detail.missing.requestSeason": {
+    "description": "TV detail page: the main button while a missing episode's card has focus, in place of Play; it requests that season (Apple tvOS; Android TV; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.requested": "Requested",
+  "@detail.missing.requested": {
+    "description": "Label on a missing episode's card once its season has been requested (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.requesting": "Requesting…",
+  "@detail.missing.requesting": {
+    "description": "Shown on a missing episode's Request button while the request is being sent (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.showAll": "Show all",
+  "@detail.missing.showAll": {
+    "description": "Hint under a folded run of missing episodes; selecting the card unfolds it into one card per episode (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.stackAired": "Aired {first} – {last}",
+  "@detail.missing.stackAired": {
+    "description": "Line on a folded run of missing episodes (Apple; Android; Roku). {first}, {last}: the formatted air dates of the first and last episode in the run.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.stackCount": "{count, plural, one {# missing episode} other {# missing episodes}}",
+  "@detail.missing.stackCount": {
+    "description": "Pill on a card that stands for several missing episodes in a row, folded together so they don't bury the next available episode; also on the Fold card at each end of the unfolded run (Apple; Android; Roku). {count}: how many, at least 4.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.stopNotifyHint": "Season {season} is already requested. Turns off notifications for the whole request",
+  "@detail.missing.stopNotifyHint": {
+    "description": "Screen reader hint of the Notifying button on a missing episode's card: selecting it turns off the notification the viewer gets when someone else's request is complete; the request can cover several seasons and is not cancelled (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.tag": "Missing",
+  "@detail.missing.tag": {
+    "description": "Small tag under the card of an episode that has aired but the library has no file for (Apple; Android; Roku). Shown in capitals.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "detail.mono": "Mono",
   "@detail.mono": {
     "description": "Audio channel layout meaning a single channel, shown in track pickers and track details (Roku, Android phone and TV). Apple iOS, tvOS and macOS show it in the title page and player track lists and the stats panel.",
@@ -9144,6 +9389,94 @@
       "android"
     ]
   },
+  "detail.seasons.foldRunLabel": "Fold seasons {first} to {last}",
+  "@detail.seasons.foldRunLabel": {
+    "description": "Screen reader label of the Fold entry (detail.missing.fold) at each end of an unfolded run of missing seasons in the season picker; it folds them back into one entry (Apple; Android; Roku). {first}, {last}: season numbers.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.seasons.missingLabel": "{count, plural, one {{season}, missing. # episode aired.} other {{season}, missing. # episodes aired.}}",
+  "@detail.seasons.missingLabel": {
+    "description": "Screen reader label of a season picker entry for a season the library has none of, with at least one episode aired (Apple; Android; Roku). {season}: the season's name, such as “Season 2”; {count}: how many of its episodes have aired.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.seasons.missingRun": "Seasons {first}–{last}",
+  "@detail.seasons.missingRun": {
+    "description": "Label of the season picker entry standing for several consecutive seasons the library has none of; selecting it shows each season's own entry (Apple; Android; Roku). {first}, {last}: season numbers. Keep it short: it sits in a pill.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.seasons.missingRunLabel": "{count, plural, one {Seasons {first} to {last} missing, # season. Show all.} other {Seasons {first} to {last} missing, # seasons. Show all.}}",
+  "@detail.seasons.missingRunLabel": {
+    "description": "Screen reader label of the season picker entry standing for several consecutive missing seasons (Apple; Android; Roku). {first}, {last}: season numbers; {count}: how many seasons, at least 2.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.seasons.upcomingLabel": "{season}, upcoming. Premieres {date}.",
+  "@detail.seasons.upcomingLabel": {
+    "description": "Screen reader label of a season picker entry for a season that hasn't started airing yet (Apple; Android; Roku). {season}: the season's name, such as “Season 3”; {date}: the first episode's air date, already formatted.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "detail.seasonsLoading": "Loading seasons",
   "@detail.seasonsLoading": {
     "description": "Apple iOS: spoken label of the placeholder season chips on a series page while the seasons load.",
@@ -9683,6 +10016,92 @@
     "description": "Apple iOS: button in the Can't Reach Server dialog that tries to stream anyway.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "detail.upcoming.accessibilityLabel": "{title}, airs {date}",
+  "@detail.upcoming.accessibilityLabel": {
+    "description": "Screen reader label of an upcoming episode's card (Apple; Android; Roku). {title}: the episode code and title. {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airs": "Airs – {date}",
+  "@detail.upcoming.airs": {
+    "description": "Pill on a faded card for an episode that hasn't aired yet, shown on a TV season's episode list among the episodes the library has (Apple iOS, macOS and tvOS; Android phone and TV; Roku). {date}: the air date, already formatted.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airsButton": "Airs {date}",
+  "@detail.upcoming.airsButton": {
+    "description": "TV detail page: the disabled main button while an upcoming episode's card has focus, in place of Play (Apple tvOS; Android TV; Roku). {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airsToday": "Airs today",
+  "@detail.upcoming.airsToday": {
+    "description": "Pill on the card of an episode that airs today, on a TV season's episode list (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.upcoming.inDays": "{count, plural, one {In # day} other {In # days}}",
+  "@detail.upcoming.inDays": {
+    "description": "Note under an upcoming episode's card, after the “Upcoming” tag: how many days until it airs (Apple; Android; Roku). {count}: days, at least 2.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.upcoming.tag": "Upcoming",
+  "@detail.upcoming.tag": {
+    "description": "Small tag under the card of an episode that hasn't aired yet (Apple; Android; Roku). Shown in capitals.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.upcoming.tomorrow": "Tomorrow",
+  "@detail.upcoming.tomorrow": {
+    "description": "Note under an upcoming episode's card, after the “Upcoming” tag, when it airs tomorrow (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "detail.version": "Version",
@@ -108688,6 +109107,20 @@
       "web"
     ]
   },
+  "web.admin.settings.libraryMetadata.general.unavailableEpisodes.description": "Title pages show episodes and seasons that have aired but aren’t in the library, and ones that haven’t aired yet.",
+  "@web.admin.settings.libraryMetadata.general.unavailableEpisodes.description": {
+    "description": "Web admin, Library & Metadata settings page: what the switch for missing and upcoming episodes shows when on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.unavailableEpisodes.label": "Show missing and upcoming episodes",
+  "@web.admin.settings.libraryMetadata.general.unavailableEpisodes.label": {
+    "description": "Web admin, Library & Metadata settings page: label of the server-wide switch that shows, on title pages, episodes and seasons the library doesn't have: aired ones that are missing and ones that haven't aired yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.libraryMetadata.maturity.description": "Applies to profiles with a maturity limit, set on each profile.",
   "@web.admin.settings.libraryMetadata.maturity.description": {
     "description": "Web admin, Library & Metadata settings page: which profiles the maturity limits apply to.",
@@ -150894,6 +151327,200 @@
       "web"
     ]
   },
+  "web.detail.missing.aired": "Aired {date}",
+  "@web.detail.missing.aired": {
+    "description": "Web: pill on a missing episode's card (aired, no file in the library), and the line under the count on a folded run of missing episodes whose first and last episodes aired on the same day (by episode number; on a series labelled by air date, its earliest and latest air dates). {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.cardLabel": "{title}, missing, aired {date}",
+  "@web.detail.missing.cardLabel": {
+    "description": "Web: screen reader label of a missing episode's card. {title}: the episode's label: its code, followed by its title when it has one, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.fold": "Fold",
+  "@web.detail.missing.fold": {
+    "description": "Web: title of the card at each end of an unfolded run of missing episodes; it folds them back into one card. web.detail.missing.stackCount (“12 missing episodes”) sits underneath. Verb.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.notifyHint": "{season} is already requested. Get notified when the request is complete",
+  "@web.detail.missing.notifyHint": {
+    "description": "Web: tooltip of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons. {season}: the season's name, such as “Season 4”, naming only the card's season.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.notifyMe": "Notify me",
+  "@web.detail.missing.notifyMe": {
+    "description": "Web: button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.notifying": "Notifying",
+  "@web.detail.missing.notifying": {
+    "description": "Web: button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; pressing it again stops the notification.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.request": "Request",
+  "@web.detail.missing.request": {
+    "description": "Web: button on a missing episode's card. It requests the episode's whole season, since requests name seasons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.requestHint": "Requests {season} for its missing episodes",
+  "@web.detail.missing.requestHint": {
+    "description": "Web: tooltip of the Request button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.requested": "Requested",
+  "@web.detail.missing.requested": {
+    "description": "Web: label on a missing episode's card once its season has been requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.requesting": "Requesting…",
+  "@web.detail.missing.requesting": {
+    "description": "Web: label on a missing episode's request button while the season request is being sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.showAll": "Show all",
+  "@web.detail.missing.showAll": {
+    "description": "Web: link under a folded run of missing episodes that unfolds it into one card per episode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.stackAired": "Aired {first} – {last}",
+  "@web.detail.missing.stackAired": {
+    "description": "Web: line under the count on a folded run of missing episodes whose first and last episodes aired on different days (by episode number; on a series labelled by air date, its earliest and latest air dates). {first}, {last}: the formatted air dates of the first and last episode in the run; on a series labelled by air date, the earliest and latest air dates in the run, which can differ when a game was postponed.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackCount": "{count, plural, one {# missing episode} other {# missing episodes}}",
+  "@web.detail.missing.stackCount": {
+    "description": "Web: pill on a card that stands for several missing episodes in a row, folded together so they don't bury the next available episode. {count}: how many, at least 4.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.missing.stackDateRange": "{first} – {last}",
+  "@web.detail.missing.stackDateRange": {
+    "description": "Web: caption under a folded run of missing episodes on a series labelled by air date, for example “Apr 4, 2005 – Apr 7, 2005”. {first}, {last}: the earliest and latest formatted air dates in the run.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackLabel": "{count, plural, one {# missing episode} other {# missing episodes}}, {first} to {last}. Show all.",
+  "@web.detail.missing.stackLabel": {
+    "description": "Web: screen reader label of a folded run of missing episodes; activating it unfolds them. {count}: how many, at least 4. {first}, {last}: episode codes such as “S60E101”, or air dates such as “Apr 4, 2005” on a series labelled by air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackLabelOneDay": "{count, plural, one {# missing episode} other {# missing episodes}}, {date}. Show all.",
+  "@web.detail.missing.stackLabelOneDay": {
+    "description": "Web: screen reader label of a folded run of missing episodes that all aired on one day, on a series labelled by air date; activating it unfolds them. {count}: how many, at least 4. {date}: the formatted air date, such as “Apr 4, 2005”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stopNotifyHint": "{season} is already requested. Turn off notifications for the whole request",
+  "@web.detail.missing.stopNotifyHint": {
+    "description": "Web: tooltip of the Notifying button on a missing episode's card; clicking turns off the notification for the whole request, which can cover several seasons, and does not cancel it. {season}: the season's name, such as “Season 4”, naming only the card's season.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.tag": "Missing",
+  "@web.detail.missing.tag": {
+    "description": "Web: small tag under the card of an episode that has aired but the library has no file for, on a TV season's episode list. Shown in capitals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.overview.byAuthors": "By",
   "@web.detail.overview.byAuthors": {
     "description": "Web: label before an ebook or manga's authors in the credit line under the title (“By Author A, Author B”).",
@@ -151328,6 +151955,107 @@
       }
     }
   },
+  "web.detail.seasons.missingLabel": "{season}, missing. {count, plural, one {# episode aired} other {# episodes aired}}.",
+  "@web.detail.seasons.missingLabel": {
+    "description": "Web: screen reader label of a missing season's card in a series' season row. {season}: the season's name, such as “Season 2”; {count}: how many of its episodes have aired.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingMeta": "{count, plural, one {# episode aired} other {# episodes aired}}",
+  "@web.detail.seasons.missingMeta": {
+    "description": "Web: line under a missing season's name in a series' season row, in place of its episode count. {count}: how many of the season's episodes have aired, none of them in the library.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRun": "Seasons {first}–{last} missing",
+  "@web.detail.seasons.missingRun": {
+    "description": "Web: line under the Fold title (web.detail.seasons.missingRunFold) on the cards at both ends of an unfolded run of consecutive seasons the library has none of. {first}, {last}: season numbers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunCount": "{count, plural, one {# season} other {# seasons}}",
+  "@web.detail.seasons.missingRunCount": {
+    "description": "Web: line under web.detail.seasons.missingRunTitle on a card standing for several consecutive missing seasons in a series' season row. {count}: how many seasons, at least 2. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunFold": "Fold",
+  "@web.detail.seasons.missingRunFold": {
+    "description": "Web: title of the card at each end of an unfolded run of missing seasons in a series' season row; it folds them back into one card. web.detail.seasons.missingRun (“Seasons 2–16 missing”) sits underneath. Verb.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.seasons.missingRunLabel": "Seasons {first} to {last} missing, {count, plural, one {# season} other {# seasons}}. Show all.",
+  "@web.detail.seasons.missingRunLabel": {
+    "description": "Web: screen reader label of the card standing for several consecutive missing seasons; activating it shows each season. {first}, {last}: season numbers; {count}: how many seasons, at least 2.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunTitle": "Seasons {first}–{last}",
+  "@web.detail.seasons.missingRunTitle": {
+    "description": "Web: title under a card standing for several consecutive seasons the library has none of, in a series' season row; the card's poster carries the MISSING tag, and selecting it shows the seasons one by one. {first}, {last}: season numbers. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingTag": "Missing",
+  "@web.detail.seasons.missingTag": {
+    "description": "Web: small amber tag on a season's poster in a series' season row when the library has none of the season's episodes and at least one has aired. Shown in capitals. The season is female or neutral in some languages; this tag describes the season, not an episode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.seasons.navigationRegion": "Seasons and episodes",
   "@web.detail.seasons.navigationRegion": {
     "description": "Web: accessible name (aria-label) of the region under a series' hero that holds its season row or episode list.",
@@ -151393,6 +152121,28 @@
         "type": "String"
       }
     }
+  },
+  "web.detail.seasons.upcomingLabel": "{season}, upcoming. Premieres {date}.",
+  "@web.detail.seasons.upcomingLabel": {
+    "description": "Web: screen reader label of an upcoming season's card in a series' season row. {season}: the season's name, such as “Season 3”; {date}: the first episode's air date, already formatted.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.seasons.upcomingTag": "Upcoming",
+  "@web.detail.seasons.upcomingTag": {
+    "description": "Web: small tag under the poster of a season in a series' season row that hasn't started airing yet and that the library has none of; the poster shows its first air date. Shown in capitals. Describes the season.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.detail.seasons.watchedCount": "{count, plural, one {{count_text} watched} other {{count_text} watched}}",
   "@web.detail.seasons.watchedCount": {
@@ -151739,6 +152489,66 @@
   "web.detail.translation.translating": "Translating…",
   "@web.detail.translation.translating": {
     "description": "Web: status text on an item detail page while the description or episode list is being machine-translated into the interface language.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.airs": "Airs – {date}",
+  "@web.detail.upcoming.airs": {
+    "description": "Web: pill on a faded card for an episode that hasn't aired yet, shown on a TV season's episode list among the episodes the library has. {date}: the air date, already formatted, such as “Jan 17, 2027”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.upcoming.airsToday": "Airs today",
+  "@web.detail.upcoming.airsToday": {
+    "description": "Web: pill on the card of an episode that airs today, shown on a TV season's episode list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.cardLabel": "{title}, airs {date}",
+  "@web.detail.upcoming.cardLabel": {
+    "description": "Web: screen reader label of an upcoming episode's card. {title}: the episode's label: its code, followed by its title when it has one, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.upcoming.inDays": "{count, plural, one {in # day} other {in # days}}",
+  "@web.detail.upcoming.inDays": {
+    "description": "Web: lowercase note under an upcoming episode's card, after the “Upcoming” tag: how many days until it airs. {count}: days, at least 2.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.upcoming.tag": "Upcoming",
+  "@web.detail.upcoming.tag": {
+    "description": "Web: small tag under the card of an episode that hasn't aired yet, on a TV season's episode list. Shown in capitals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.tomorrow": "tomorrow",
+  "@web.detail.upcoming.tomorrow": {
+    "description": "Web: lowercase note under an upcoming episode's card, after the “Upcoming” tag, when it airs tomorrow.",
     "x-platforms": [
       "web"
     ]
