@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import type { GlossaryLiteral } from "./glossary-literals.ts";
 import type { Locales } from "./locales.ts";
 
 export const PLATFORMS = ["web", "apple", "android", "roku"] as const;
@@ -21,6 +22,7 @@ export interface SourceEntry {
   placeholders: Placeholder[];
   platforms: Platform[];
   maxLength?: number;
+  literals?: GlossaryLiteral[];
   /** Info.plist key (`apple.infoPlist.*` keys only), verbatim, e.g. NSLocalNetworkUsageDescription. */
   plistKey?: string;
 }
@@ -48,6 +50,14 @@ export const PLACEHOLDER_NAME_PATTERN = /^[a-z][a-z0-9_]*$/;
 
 function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === "object" && v !== null && !Array.isArray(v);
+}
+
+function isGlossaryLiteral(value: unknown): value is GlossaryLiteral {
+  const identifier = /^[A-Za-z0-9_]+(?:[.-]+[A-Za-z0-9_]+)*$/;
+  if (typeof value === "string") return identifier.test(value);
+  return isObject(value) && typeof value.text === "string" && identifier.test(value.text)
+    && typeof value.after === "string" && value.after.length > 0
+    && Object.keys(value).length === 2;
 }
 
 function readJson(file: string, issues: Issue[]): Record<string, unknown> | undefined {
@@ -98,7 +108,7 @@ export function loadCatalog(root: string, locales: Locales): Catalog {
       at("@metadata must be an object");
     } else {
       for (const field of Object.keys(meta)) {
-        if (!["description", "placeholders", "x-platforms", "x-maxLength", "x-plistKey"].includes(field)) {
+        if (!["description", "placeholders", "x-platforms", "x-maxLength", "x-plistKey", "x-literals"].includes(field)) {
           at(`unknown metadata field ${field}`);
         }
       }
@@ -135,6 +145,14 @@ export function loadCatalog(root: string, locales: Locales): Catalog {
           at(`x-platforms must be a non-empty list of distinct ${PLATFORMS.join(", ")}`);
         } else {
           entry.platforms = PLATFORMS.filter((p) => platforms.includes(p));
+        }
+      }
+      const literals = meta["x-literals"];
+      if (literals !== undefined) {
+        if (!Array.isArray(literals) || !literals.length || !literals.every(isGlossaryLiteral)) {
+          at("x-literals must list identifiers, optionally with a source prefix in {text, after}");
+        } else {
+          entry.literals = literals;
         }
       }
       const plistKey = meta["x-plistKey"];

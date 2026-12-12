@@ -40,7 +40,8 @@ import { fileURLToPath } from "node:url";
 import { checkRepository, checkTranslation, type CheckedCatalog } from "./lib/check.ts";
 import { literalLength } from "./lib/icu.ts";
 import { catalogPath, type SourceEntry } from "./lib/catalog.ts";
-import { termsIn } from "./lib/glossary.ts";
+import { termsIn, type GlossaryTerm } from "./lib/glossary.ts";
+import { swedishShortLibraryStatus } from "./lib/glossary-swedish.ts";
 import { categoriesFor } from "./lib/plural.ts";
 import { canonicalArb, canonicalState, jsonText } from "./lib/format.ts";
 import { STYLE_TODO, type Locale } from "./lib/locales.ts";
@@ -226,11 +227,6 @@ export function namedLabels(checked: CheckedCatalog, batch: Work[], known: Map<s
 
 export function buildPrompt(root: string, checked: CheckedCatalog, locale: Locale, batch: Work[], known: Map<string, string>, feedback?: Map<string, string[]>): string {
   const style = existsSync(join(root, "style", `${locale.tag}.md`)) ? readFileSync(join(root, "style", `${locale.tag}.md`), "utf8") : "";
-  const english = batch.map((w) => w.entry.message).join("\n");
-  const glossary = termsIn(checked.glossary, english).map((g) => {
-    const forms = (g.renderings.get(locale.tag) ?? "").split("|").map((f) => f.trim()).filter(Boolean);
-    return { term: g.term, note: g.note, required: forms[0] ?? null, ...(forms.length > 1 ? { acceptedForms: forms } : {}) };
-  });
   const spaces = new Set(batch.map((w) => namespaceOf(w.entry.key)));
   const inBatch = new Set(batch.map((w) => w.entry.key));
   const existing = [...known]
@@ -238,15 +234,27 @@ export function buildPrompt(root: string, checked: CheckedCatalog, locale: Local
     .slice(0, CONTEXT_LIMIT)
     .map(([key, message]) => ({ key, english: checked.catalog.byKey.get(key)?.message, message }));
   const labels = namedLabels(checked, batch, known);
-  const items = batch.map((w) => ({
-    key: w.entry.key,
-    english: w.entry.message,
-    description: w.entry.description,
-    placeholders: Object.fromEntries(w.entry.placeholders.map((p) => [p.name, p.type])),
-    ...(w.entry.maxLength ? { maxLength: w.entry.maxLength } : {}),
-    ...(w.previous !== undefined ? { previousTranslation: w.previous } : {}),
-    ...(feedback?.get(w.entry.key) ? { problemsWithLastAttempt: feedback.get(w.entry.key) } : {}),
-  }));
+  const batchTerms = new Set<GlossaryTerm>();
+  const items = batch.map(({ entry, previous }) => {
+    const shortStatus = locale.tag === "sv" ? swedishShortLibraryStatus(entry) : undefined;
+    const terms = termsIn(checked.glossary, entry, checked.english.get(entry.key))
+      .filter((g) => !(shortStatus && g.term === "Library"));
+    for (const term of terms) batchTerms.add(term);
+    return {
+      key: entry.key, english: entry.message, description: entry.description,
+      placeholders: Object.fromEntries(entry.placeholders.map((p) => [p.name, p.type])),
+      ...(entry.maxLength ? { maxLength: entry.maxLength } : {}),
+      ...(shortStatus ? { compactTranslation: shortStatus } : {}),
+      ...(terms.length ? { glossaryTerms: terms.map((g) => g.term) } : {}),
+      ...(entry.literals ? { keepVerbatim: entry.literals.map((s) => typeof s === "string" ? s : s.text) } : {}),
+      ...(previous !== undefined ? { previousTranslation: previous } : {}),
+      ...(feedback?.get(entry.key) ? { problemsWithLastAttempt: feedback.get(entry.key) } : {}),
+    };
+  });
+  const glossary = [...batchTerms].map((g) => {
+    const forms = (g.renderings.get(locale.tag) ?? "").split("|").map((f) => f.trim()).filter(Boolean);
+    return { term: g.term, note: g.note, required: forms[0] ?? null, ...(forms.length > 1 ? { acceptedForms: forms } : {}) };
+  });
   return `Translate these user-interface strings of Silo, a self-hosted media server and its apps, from English into ${locale.name} (${locale.tag}).
 
 Rules:
@@ -255,7 +263,8 @@ Rules:
 - Keep every select and every rich-text tag (<b>…</b>, <name></name>, …) from the English, with the same names and options. Do not add select, tags, number or date formatting.
 - Use the typographic apostrophe ’, never ASCII '.
 - Keep within maxLength characters when it is given; a CJK (wide) character counts as two.
-- Follow the glossary's required renderings and the style guide. A required rendering equal to the English term means: keep it untranslated.
+- Follow the style guide. Apply the batch glossary only to the glossaryTerms listed for each item. A required rendering equal to the English term means: keep it untranslated.
+- Copy each item's keepVerbatim identifiers exactly. Use its compactTranslation when provided for a short label.
 - Return one entry per key below, with the key unchanged and the translated ICU message.
 
 Style guide for ${locale.tag}:
