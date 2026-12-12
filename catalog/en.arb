@@ -116556,6 +116556,20 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Requests are still in progress on this server. Let them finish, or disable the server first: deleting a disabled server marks them failed so they can be retried.",
+  "@web.admin.settings.requests.serverEditor.deleteInProgress": {
+    "description": "Web admin, Requests settings page, request server dialog and toast: why the server refused to delete an enabled request server (Sonarr, Radarr or Seerr) that still has requests queued or downloading, and what to do instead.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Routing rules still send requests to this server. Send them elsewhere before deleting it. Under Standard routing these rules are paused: switch to Advanced routing to change them.",
+  "@web.admin.settings.requests.serverEditor.deleteRouted": {
+    "description": "Web admin, Requests settings page, request server dialog and toast: why the server refused to delete a request server that routing rules still send requests to. Standard and Advanced are the two routing modes on the same page; under Standard the rules are paused and only editable after switching to Advanced.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.serverEditor.deleteTitle": "Delete {server}?",
   "@web.admin.settings.requests.serverEditor.deleteTitle": {
     "description": "Web admin, Requests settings page, request server dialog: title of the confirmation before deleting a server. {server}: the server's name.",

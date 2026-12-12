@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo将停止向此服务器发送请求，共享此服务器的Autoscan连接也将丢失连接详情。",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo将停止向此服务器发送请求，共享的Autoscan连接也将丢失连接详情。这还会清除剧集的“其他所有内容”，因此在你添加其他服务器之前，未匹配的请求将不会被路由。} other {Silo将停止向此服务器发送请求，共享的Autoscan连接也将丢失连接详情。这还会清除电影的“其他所有内容”，因此在你添加其他服务器之前，未匹配的请求将不会被路由。}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "删除失败。",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "此服务器上仍有正在处理的请求。请等待它们完成，或先禁用此服务器：删除已禁用的服务器会将这些请求标记为失败，以便重试。",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "仍有路由规则将请求发送到此服务器。请先将它们改为发送到其他服务器，再删除此服务器。在“标准路由”下这些规则已暂停：请切换到“高级路由”以更改它们。",
   "web.admin.settings.requests.serverEditor.deleteTitle": "要删除{server}吗？",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "要删除服务器吗？",
   "web.admin.settings.requests.serverEditor.description": "Silo会根据你的路由设置，将已批准的请求发送到此处。",

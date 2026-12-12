@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo stopper med at sende anmodninger til denne server, og alle Autoscan-forbindelser, der deler den, mister deres forbindelsesoplysninger.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo stopper med at sende anmodninger til denne server, og delte Autoscan-forbindelser mister deres forbindelsesoplysninger. Dette rydder også ”Alt andet” for serier, så anmodninger uden match ikke routes, før du tilføjer en anden server.} other {Silo stopper med at sende anmodninger til denne server, og delte Autoscan-forbindelser mister deres forbindelsesoplysninger. Dette rydder også ”Alt andet” for film, så anmodninger uden match ikke routes, før du tilføjer en anden server.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Sletningen mislykkedes.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Der er stadig anmodninger i gang på denne server. Lad dem blive færdige, eller deaktiver serveren først: Når en deaktiveret server slettes, markeres anmodningerne som mislykkedes, så de kan prøves igen.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Routingregler sender stadig anmodninger til denne server. Send dem et andet sted hen, før du sletter den. Under Standardrouting er disse regler sat på pause: Skift til Avanceret routing for at ændre dem.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Vil du slette {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Vil du slette serveren?",
   "web.admin.settings.requests.serverEditor.description": "Silo sender godkendte anmodninger hertil baseret på dine routingindstillinger.",

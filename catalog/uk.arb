@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo припинить надсилати запити на цей сервер, а всі з’єднання Autoscan, які спільно його використовують, втратять дані під’єднання.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для серіалів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер.} other {Silo припинить надсилати запити на цей сервер, а спільні з’єднання Autoscan втратять дані під’єднання. Це також очистить «Усе інше» для фільмів, тож запити без збігу не спрямовуватимуться, доки ви не додасте інший сервер.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Не вдалося видалити.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Запити на цьому сервері ще виконуються. Дочекайтеся їх завершення або спершу вимкніть сервер: якщо видалити вимкнений сервер, їх буде позначено як невдалі, щоб їх можна було повторити.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Правила маршрутизації досі надсилають запити на цей сервер. Перш ніж видаляти його, спрямуйте їх деінде. У режимі «Стандартна маршрутизація» ці правила призупинено: щоб змінити їх, перейдіть у режим «Розширена маршрутизація».",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Видалити {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Видалити сервер?",
   "web.admin.settings.requests.serverEditor.description": "Silo надсилає сюди схвалені запити відповідно до ваших налаштувань маршрутизації.",

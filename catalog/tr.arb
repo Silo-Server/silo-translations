@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo bu sunucuya istek göndermeyi bırakır ve bunu paylaşan Autoscan bağlantıları bağlantı bilgilerini kaybeder.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem diziler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez.} other {Silo bu sunucuya istek göndermeyi bırakır ve paylaşılan Autoscan bağlantıları bağlantı bilgilerini kaybeder. Bu işlem filmler için “Diğer her şey” yolunu da temizler; başka bir sunucu ekleyene kadar eşleşmeyen istekler yönlendirilmez.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Silinemedi.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Bu sunucuda hâlâ devam eden istekler var. Bitmelerini bekleyin veya önce sunucuyu devre dışı bırakın: devre dışı bırakılmış bir sunucu silindiğinde bu istekler başarısız olarak işaretlenir ve yeniden denenebilir.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Yönlendirme kuralları hâlâ bu sunucuya istek gönderiyor. Sunucuyu silmeden önce bu istekleri başka bir yere yönlendirin. Standart yönlendirmede bu kurallar duraklatılır: değiştirmek için Gelişmiş yönlendirmeye geçin.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "{server} silinsin mi?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Sunucu silinsin mi?",
   "web.admin.settings.requests.serverEditor.description": "Silo, yönlendirme ayarlarınıza göre onaylanan istekleri buraya gönderir.",

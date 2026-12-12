@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "לאחר המחיקה, Silo יפסיק לשלוח בקשות לשרת הזה, וכל חיבורי Autoscan שמשתמשים בו יאבדו את פרטי החיבור שלהם.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {לאחר המחיקה, Silo יפסיק לשלוח בקשות לשרת הזה, וחיבורי Autoscan משותפים יאבדו את פרטי החיבור שלהם. פעולה זו גם מנקה את הנתיב ”כל השאר” לסדרות, כך שבקשות שלא תואמות לאף כלל לא ינותבו עד להוספת שרת אחר.} other {לאחר המחיקה, Silo יפסיק לשלוח בקשות לשרת הזה, וחיבורי Autoscan משותפים יאבדו את פרטי החיבור שלהם. פעולה זו גם מנקה את הנתיב ”כל השאר” לסרטים, כך שבקשות שלא תואמות לאף כלל לא ינותבו עד להוספת שרת אחר.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "המחיקה נכשלה.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "עדיין יש בשרת הזה בקשות בתהליך. יש להמתין לסיומן, או להשבית קודם את השרת: מחיקה של שרת מושבת מסמנת אותן כבקשות שנכשלו, כך שאפשר יהיה לנסות אותן שוב.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "כללי ניתוב עדיין שולחים בקשות לשרת הזה. יש להפנות אותם ליעד אחר לפני מחיקת השרת. במצב ”ניתוב רגיל” הכללים האלה מושהים: יש לעבור למצב ”ניתוב מתקדם” כדי לשנות אותם.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "למחוק את השרת {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "למחוק את השרת?",
   "web.admin.settings.requests.serverEditor.description": "בקשות מאושרות נשלחות לכאן מ-Silo לפי הגדרות הניתוב שלך.",

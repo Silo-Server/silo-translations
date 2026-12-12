@@ -13870,6 +13870,8 @@
   "web.admin.settings.requests.serverEditor.deleteDescription": "Silo slutar skicka förfrågningar till den här servern, och alla Autoscan-anslutningar som delar den förlorar sina anslutningsuppgifter.",
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": "{media_type, select, series {Silo slutar skicka förfrågningar till den här servern, och delade Autoscan-anslutningar förlorar sina anslutningsuppgifter. Det här rensar även ”Allt annat” för serier, så omatchade förfrågningar dirigeras inte förrän du lägger till en annan server.} other {Silo slutar skicka förfrågningar till den här servern, och delade Autoscan-anslutningar förlorar sina anslutningsuppgifter. Det här rensar även ”Allt annat” för filmer, så omatchade förfrågningar dirigeras inte förrän du lägger till en annan server.}}",
   "web.admin.settings.requests.serverEditor.deleteFailed": "Det gick inte att radera.",
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Förfrågningar pågår fortfarande på den här servern. Låt dem slutföras, eller inaktivera servern först: om du raderar en inaktiverad server markeras de som misslyckade så att de kan försökas igen.",
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Routningsregler skickar fortfarande förfrågningar till den här servern. Skicka dem någon annanstans innan du raderar den. Med Standardroutning är reglerna pausade: byt till Avancerad routning för att ändra dem.",
   "web.admin.settings.requests.serverEditor.deleteTitle": "Radera {server}?",
   "web.admin.settings.requests.serverEditor.deleteUnnamedTitle": "Radera servern?",
   "web.admin.settings.requests.serverEditor.description": "Silo skickar godkända förfrågningar hit utifrån dina routningsinställningar.",
