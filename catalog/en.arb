@@ -67080,7 +67080,7 @@
       "web"
     ]
   },
-  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass. Set a password for it.",
+  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass.",
   "@web.admin.common.adminUserSignIn.breakGlass.noPassword": {
     "description": "Web admin, user detail, Sign-in tab: warning when a break-glass account has no password.",
     "x-platforms": [
@@ -67440,6 +67440,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.password.ownerOnly": "Ask the server owner to set a Silo password for your account.",
+  "@web.admin.common.adminUserSignIn.password.ownerOnly": {
+    "description": "Web admin, Users, Sign-in tab, Password sign-in panel. Shown to an admin viewing their own account when password sign-in is off and only the server owner can turn it back on by setting a password.",
     "x-platforms": [
       "web"
     ]
