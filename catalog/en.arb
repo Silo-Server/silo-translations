@@ -166504,6 +166504,13 @@
       "web"
     ]
   },
+  "web.player.session.endedNoProgress": "Playback stopped because it stalled for too long.",
+  "@web.player.session.endedNoProgress": {
+    "description": "Web player notification when the server ends playback after a prolonged stall. The player closes because playback stopped advancing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.player.session.endedPausedTimeout": "Playback stopped because it was paused for too long.",
   "@web.player.session.endedPausedTimeout": {
     "description": "Web player: notification shown when the server ends this playback because it stayed paused longer than the administrator allows, and the player closes.",
