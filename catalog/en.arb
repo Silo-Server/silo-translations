@@ -34875,6 +34875,20 @@
       "apple"
     ]
   },
+  "settings.audio.directHdAudio": "Direct HD Audio Passthrough",
+  "@settings.audio.directHdAudio": {
+    "description": "Android TV Settings > Playback > Streaming: switch that makes Silo send Dolby TrueHD, DTS and DTS-HD to an HDMI receiver itself, bypassing Android's audio conversion. Off by default.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.directHdAudioFooter": "Direct HD Audio Passthrough sends Dolby TrueHD, DTS and DTS-HD to your receiver unchanged, bypassing Android's audio processing. Turn it on if a receiver connected over HDMI decodes these formats but shows Dolby Digital Plus, PCM or plain DTS for them, as on Fire TV with Surround Sound set to Dolby Digital Plus. If you hear no sound, turn it off.",
+  "@settings.audio.directHdAudioFooter": {
+    "description": "Android TV Settings > Playback > Streaming: help text under the Direct HD Audio Passthrough switch. Dolby TrueHD, DTS, DTS-HD, Dolby Digital Plus, PCM, Fire TV and Surround Sound are product or setting names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.blurb.diagnostics": "Review and send diagnostics to this Silo server.",
   "@settings.blurb.diagnostics": {
     "description": "One-line summary under the Diagnostics pane's heading in Settings, describing what the pane holds. Shown on Android TV and Apple TV.",
