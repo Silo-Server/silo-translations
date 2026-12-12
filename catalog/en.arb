@@ -2613,8 +2613,9 @@
   },
   "cardMenu.notInterested": "Not Interested",
   "@cardMenu.notInterested": {
-    "description": "Apple iOS, iPadOS, macOS and tvOS: action in a movie or series card's long-press menu and in a title page's More menu. Marks the title Not interested, so the profile's recommendation rows leave it out and similar titles rank lower.",
+    "description": "Apple iOS, iPadOS, macOS and tvOS, and Android phone and TV: action in a movie or series card's long-press menu and in a title page's More menu. Marks the title Not interested, so the profile's recommendation rows leave it out and similar titles rank lower.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -2655,8 +2656,9 @@
   },
   "cardMenu.showInRecommendations": "Show in Recommendations",
   "@cardMenu.showInRecommendations": {
-    "description": "Apple iOS, iPadOS, macOS and tvOS: action in a movie or series card's long-press menu and in a title page's More menu, shown instead of Not Interested once the title is marked. Clears the mark so the title can be recommended again.",
+    "description": "Apple iOS, iPadOS, macOS and tvOS, and Android phone and TV: action in a movie or series card's long-press menu and in a title page's More menu, shown instead of Not Interested once the title is marked. Clears the mark so the title can be recommended again.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -36878,6 +36880,93 @@
       "roku"
     ]
   },
+  "settings.notInterested.description": "Titles you marked Not interested stay out of your recommendations, and similar titles rank lower. You can still find and play them anywhere else.",
+  "@settings.notInterested.description": {
+    "description": "Apple and Android Settings → Not Interested list: explanation under the heading.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.empty": "Nothing yet. Choose Not Interested from a movie or show's menu.",
+  "@settings.notInterested.empty": {
+    "description": "Apple and Android Settings → Not Interested list: shown when no title is marked Not Interested.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.loadFailed": "Couldn't load your Not interested titles.",
+  "@settings.notInterested.loadFailed": {
+    "description": "Apple and Android Settings → Not Interested list: shown when the list fails to load, beside a Retry button.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.loadMoreFailed": "Couldn't load more titles.",
+  "@settings.notInterested.loadMoreFailed": {
+    "description": "Apple and Android Settings → Not Interested list: shown when loading the next page failed, beside a retry action.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.loading": "Loading…",
+  "@settings.notInterested.loading": {
+    "description": "Apple and Android Settings → Not Interested list: shown while the list, or its next page, loads.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.movie": "Movie",
+  "@settings.notInterested.movie": {
+    "description": "Apple and Android Settings → Not Interested list: type shown under a movie's title.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.restore": "Show in Recommendations",
+  "@settings.notInterested.restore": {
+    "description": "Apple and Android Settings → Not Interested list: button on a title that removes its Not Interested mark so it can be recommended again.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.restoreFailed": "Couldn't put this title back in your recommendations.",
+  "@settings.notInterested.restoreFailed": {
+    "description": "Apple and Android Settings → Not Interested list: shown when removing a title's mark failed.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.series": "Series",
+  "@settings.notInterested.series": {
+    "description": "Apple and Android Settings → Not Interested list: type shown under a series' title.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.summary": "Titles kept out of your recommendations",
+  "@settings.notInterested.summary": {
+    "description": "Apple Settings → Not Interested: short line under the Apple TV Settings category, and the iPhone and iPad Settings row's description that VoiceOver reads as its hint.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.notInterested.title": "Not Interested",
+  "@settings.notInterested.title": {
+    "description": "Apple and Android Settings → Not Interested list: heading of the list of titles the profile marked Not Interested, and the Settings row that opens it.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "settings.notifications.inApp": "In-App Notifications",
   "@settings.notifications.inApp": {
     "description": "Android phone: switch on Settings → Notifications that turns alerts inside the app on.",
@@ -37986,6 +38075,13 @@
   "settings.search.iosTerms.interface": "interface, appearance, cards, posters, title art, theme music, theme song",
   "@settings.search.iosTerms.interface": {
     "description": "Apple Settings overview (iPhone, iPad): comma-separated search keywords that make Settings search show the Interface row. Keep the commas between terms; matching ignores case and finds any term containing the typed text. Translate each term as people would search for it in your language. These add to the English keywords, which always match too; never shown on screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.search.iosTerms.notInterested": "not interested, recommendations, recommended, for you, hidden, hide, thumbs down",
+  "@settings.search.iosTerms.notInterested": {
+    "description": "Apple Settings overview (iPhone, iPad): comma-separated search keywords that make Settings search show the Not Interested row. Keep the commas between terms; matching ignores case and finds any term containing the typed text. Translate each term as people would search for it in your language. These add to the English keywords, which always match too; never shown on screen.",
     "x-platforms": [
       "apple"
     ]
@@ -43793,6 +43889,20 @@
       "android"
     ]
   },
+  "shell.membership.notConfirmed.clearNotInterested": "Silo couldn't confirm putting this title back in your recommendations with the server, so it isn't shown as changed.",
+  "@shell.membership.notConfirmed.clearNotInterested": {
+    "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer chose Show in Recommendations on a title marked Not Interested; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "shell.membership.notConfirmed.markNotInterested": "Silo couldn't confirm marking this title Not Interested with the server, so it isn't shown as marked.",
+  "@shell.membership.notConfirmed.markNotInterested": {
+    "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer chose Not Interested on a movie or series; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "shell.membership.notConfirmed.message": "{change} {next}",
   "@shell.membership.notConfirmed.message": {
     "description": "Phone and TV: body of the \"Change Not Confirmed\" notice after a favorite or watchlist change the server didn't confirm. It joins two sentences so a language can reorder them or drop the space. {change}: the sentence saying which change wasn't confirmed (a shell.membership.notConfirmed.add*/remove* message); {next}: the sentence saying what to do next (shell.membership.notConfirmed.checkLater or retryLater).",
@@ -43846,6 +43956,20 @@
   "shell.membership.notSaved.addWatchlist": "The server doesn't match your change, so adding this title to your Watchlist wasn't saved. Choose again if you still want it.",
   "@shell.membership.notSaved.addWatchlist": {
     "description": "Phone and Android TV: message of the Change Not Saved dialog after the viewer added a title to the Watchlist.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "shell.membership.notSaved.clearNotInterested": "The server doesn't match your change, so putting this title back in your recommendations wasn't saved. Choose again if you still want it.",
+  "@shell.membership.notSaved.clearNotInterested": {
+    "description": "Phone and Android TV: message of the Change Not Saved dialog after the viewer chose Show in Recommendations on a title marked Not Interested.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "shell.membership.notSaved.markNotInterested": "The server doesn't match your change, so marking this title Not Interested wasn't saved. Choose again if you still want it.",
+  "@shell.membership.notSaved.markNotInterested": {
+    "description": "Phone and Android TV: message of the Change Not Saved dialog after the viewer chose Not Interested on a movie or series.",
     "x-platforms": [
       "android"
     ]
