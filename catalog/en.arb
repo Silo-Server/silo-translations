@@ -57497,9 +57497,9 @@
       "web"
     ]
   },
-  "web.admin.autoscan.activity.reason.pathIgnored": "The library's ignore files exclude this file, so it was not scanned.",
+  "web.admin.autoscan.activity.reason.pathIgnored": "Scans skip this path because the file or a folder is hidden, or a library ignore rule excludes it.",
   "@web.admin.autoscan.activity.reason.pathIgnored": {
-    "description": "Web admin, Autoscan Activity page: event details: why a changed path was not scanned. Ignore files are the .ignore, .siloignore and .nomedia files an admin puts in library folders.",
+    "description": "Web admin, Autoscan Activity page: event details: why a changed path was not scanned. A hidden file or folder has a name that starts with a dot. A reported file can be visible even when its parent folder is hidden. Ignore files are the .ignore, .siloignore and .nomedia files an admin puts in library folders.",
     "x-platforms": [
       "web"
     ]
