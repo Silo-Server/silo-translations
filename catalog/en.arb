@@ -7805,7 +7805,8 @@
   "@detail.error.loadEpisodes": {
     "description": "Apple iOS and tvOS: error on a series page when the selected season's episodes failed to load, shown with a Retry button.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "web"
     ]
   },
   "detail.error.loadFailed": "Failed to load details",
@@ -8136,6 +8137,251 @@
     "description": "Android TV: value of the HDR row in the media info panel when the video is HDR.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "detail.missing.accessibilityLabel": "{title}, missing, aired {date}",
+  "@detail.missing.accessibilityLabel": {
+    "description": "Screen reader label of a missing episode's card (Apple; Android; Roku). {title}: the episode code and title. {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.aired": "Aired {date}",
+  "@detail.missing.aired": {
+    "description": "Pill on a missing episode's card (aired, no file in the library) (Apple; Android; Roku). {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.fold": "Fold",
+  "@detail.missing.fold": {
+    "description": "Title of the card at each end of an unfolded run of missing episodes; it folds them back into one card (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.holdToNotify": "Hold to get notified",
+  "@detail.missing.holdToNotify": {
+    "description": "TV: chip on a focused card standing for several missing episodes whose season someone else already requested; pressing unfolds the run and a long press asks to be notified (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "detail.missing.holdToRequest": "Hold to request Season {season}",
+  "@detail.missing.holdToRequest": {
+    "description": "TV: chip on a focused card standing for several missing episodes, where pressing unfolds the run and a long press requests the season (Apple tvOS; Android TV). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.holdToStopNotifying": "Hold to stop notifying",
+  "@detail.missing.holdToStopNotifying": {
+    "description": "TV: chip on a focused card standing for several missing episodes after the viewer asked to be notified about someone else's request; a long press turns off the notification for the whole request, which can cover several seasons (Apple tvOS; Android TV).",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "detail.missing.notifyHint": "Season {season} is already requested. Notifies you when the request is complete",
+  "@detail.missing.notifyHint": {
+    "description": "Screen reader hint of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.notifyMe": "Notify me",
+  "@detail.missing.notifyMe": {
+    "description": "Button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.notifying": "Notifying",
+  "@detail.missing.notifying": {
+    "description": "Button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; selecting it again stops the notification (Apple; Android; Roku). On TV it is also the detail page's main button while that card has focus.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.optionsToNotify": "Options: notify me",
+  "@detail.missing.optionsToNotify": {
+    "description": "Roku: chip on a focused card standing for several missing episodes whose season someone else already requested; the remote's Options (✱) button asks to be notified. Roku's counterpart of detail.missing.holdToNotify.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "detail.missing.optionsToRequest": "Options: request Season {season}",
+  "@detail.missing.optionsToRequest": {
+    "description": "Roku: chip on a focused card standing for several missing episodes, where OK unfolds the run and the remote's Options (✱) button requests the season. Roku's counterpart of detail.missing.holdToRequest, which has no long press. {season}: the season number.",
+    "x-platforms": [
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.optionsToStopNotifying": "Options: stop notifying",
+  "@detail.missing.optionsToStopNotifying": {
+    "description": "Roku: chip on a focused card standing for several missing episodes after the viewer asked to be notified; the remote's Options (✱) button stops it. Roku's counterpart of detail.missing.holdToStopNotifying.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "detail.missing.request": "Request",
+  "@detail.missing.request": {
+    "description": "Button on a missing episode's card (Apple; Android; Roku). It requests the episode's whole season, since requests name seasons.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.requestHint": "Requests Season {season} for its missing episodes",
+  "@detail.missing.requestHint": {
+    "description": "Screen reader hint of the Request button on a missing episode's card (Apple; Android; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.requestSeason": "Request Season {season}",
+  "@detail.missing.requestSeason": {
+    "description": "TV detail page: the main button while a missing episode's card has focus, in place of Play; it requests that season (Apple tvOS; Android TV; Roku). {season}: the season number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.requested": "Requested",
+  "@detail.missing.requested": {
+    "description": "Label on a missing episode's card once its season has been requested (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.requesting": "Requesting…",
+  "@detail.missing.requesting": {
+    "description": "Shown on a missing episode's Request button while the request is being sent (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.showAll": "Show all",
+  "@detail.missing.showAll": {
+    "description": "Hint under a folded run of missing episodes; selecting the card unfolds it into one card per episode (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.missing.stackAired": "Aired {first} – {last}",
+  "@detail.missing.stackAired": {
+    "description": "Line on a folded run of missing episodes (Apple; Android; Roku). {first}, {last}: the formatted air dates of the first and last episode in the run.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.missing.stackCount": "{count, plural, one {# missing episode} other {# missing episodes}}",
+  "@detail.missing.stackCount": {
+    "description": "Pill on a card that stands for several missing episodes in a row, folded together so they don't bury the next available episode; also on the Fold card at each end of the unfolded run (Apple; Android; Roku). {count}: how many, at least 4.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.stopNotifyHint": "Season {season} is already requested. Turns off notifications for the whole request",
+  "@detail.missing.stopNotifyHint": {
+    "description": "Screen reader hint of the Notifying button on a missing episode's card: selecting it turns off the notification the viewer gets when someone else's request is complete; the request can cover several seasons and is not cancelled (Apple; Android; Roku). {season}: the season number, which only names the card's season.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.missing.tag": "Missing",
+  "@detail.missing.tag": {
+    "description": "Small tag under the card of an episode that has aired but the library has no file for (Apple; Android; Roku). Shown in capitals.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "detail.mono": "Mono",
@@ -9144,6 +9390,94 @@
       "android"
     ]
   },
+  "detail.seasons.foldRunLabel": "Fold seasons {first} to {last}",
+  "@detail.seasons.foldRunLabel": {
+    "description": "Screen reader label of the Fold entry (detail.missing.fold) at each end of an unfolded run of missing seasons in the season picker; it folds them back into one entry (Apple; Android; Roku). {first}, {last}: season numbers.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.seasons.missingLabel": "{count, plural, one {{season}, missing. # episode aired.} other {{season}, missing. # episodes aired.}}",
+  "@detail.seasons.missingLabel": {
+    "description": "Screen reader label of a season picker entry for a season the library has none of, with at least one episode aired (Apple; Android; Roku). {season}: the season's name, such as “Season 2”; {count}: how many of its episodes have aired.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.seasons.missingRun": "Seasons {first}–{last}",
+  "@detail.seasons.missingRun": {
+    "description": "Label of the season picker entry standing for several consecutive seasons the library has none of; selecting it shows each season's own entry (Apple; Android; Roku). {first}, {last}: season numbers. Keep it short: it sits in a pill.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.seasons.missingRunLabel": "{count, plural, one {Seasons {first} to {last} missing, # season. Show all.} other {Seasons {first} to {last} missing, # seasons. Show all.}}",
+  "@detail.seasons.missingRunLabel": {
+    "description": "Screen reader label of the season picker entry standing for several consecutive missing seasons (Apple; Android; Roku). {first}, {last}: season numbers; {count}: how many seasons, at least 2.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.seasons.upcomingLabel": "{season}, upcoming. Premieres {date}.",
+  "@detail.seasons.upcomingLabel": {
+    "description": "Screen reader label of a season picker entry for a season that hasn't started airing yet (Apple; Android; Roku). {season}: the season's name, such as “Season 3”; {date}: the first episode's air date, already formatted.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "detail.seasonsLoading": "Loading seasons",
   "@detail.seasonsLoading": {
     "description": "Apple iOS: spoken label of the placeholder season chips on a series page while the seasons load.",
@@ -9683,6 +10017,92 @@
     "description": "Apple iOS: button in the Can't Reach Server dialog that tries to stream anyway.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "detail.upcoming.accessibilityLabel": "{title}, airs {date}",
+  "@detail.upcoming.accessibilityLabel": {
+    "description": "Screen reader label of an upcoming episode's card (Apple; Android; Roku). {title}: the episode code and title. {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airs": "Airs – {date}",
+  "@detail.upcoming.airs": {
+    "description": "Pill on a faded card for an episode that hasn't aired yet, shown on a TV season's episode list among the episodes the library has (Apple iOS, macOS and tvOS; Android phone and TV; Roku). {date}: the air date, already formatted.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airsButton": "Airs {date}",
+  "@detail.upcoming.airsButton": {
+    "description": "TV detail page: the disabled main button while an upcoming episode's card has focus, in place of Play (Apple tvOS; Android TV; Roku). {date}: the formatted air date.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detail.upcoming.airsToday": "Airs today",
+  "@detail.upcoming.airsToday": {
+    "description": "Pill on the card of an episode that airs today, on a TV season's episode list (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.upcoming.inDays": "{count, plural, one {In # day} other {In # days}}",
+  "@detail.upcoming.inDays": {
+    "description": "Note under an upcoming episode's card, after the “Upcoming” tag: how many days until it airs (Apple; Android; Roku). {count}: days, at least 2.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detail.upcoming.tag": "Upcoming",
+  "@detail.upcoming.tag": {
+    "description": "Small tag under the card of an episode that hasn't aired yet (Apple; Android; Roku). Shown in capitals.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "detail.upcoming.tomorrow": "Tomorrow",
+  "@detail.upcoming.tomorrow": {
+    "description": "Note under an upcoming episode's card, after the “Upcoming” tag, when it airs tomorrow (Apple; Android; Roku).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "detail.version": "Version",
@@ -15090,7 +15510,7 @@
   "@error.node_deployment_managed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_deployment_managed` (server title: \"Node managed by deployment configuration\"): an administrator tried to issue a key for, or delete, a transcode node that the API servers' deployment configuration lists. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Start Add a Mac again in Admin.",
+  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Pair the Mac again from Admin.",
   "@error.node_pairing_closed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_pairing_closed` (server title: \"Node pairing closed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
@@ -18178,6 +18598,22 @@
   "home.recipe.recentlyReleasedDefault.name": "New Releases",
   "@home.recipe.recentlyReleasedDefault.name": {
     "description": "Name of the New Releases preset in the Add row gallery (shared key `home.recipe.recentlyReleasedDefault.name`, sent as display_name_key). Shown wherever clients list home row presets, and as the default title of a row made from it."
+  },
+  "home.recipe.recentlyRequestedDefault.description": "Titles anyone requested that are now in the library.",
+  "@home.recipe.recentlyRequestedDefault.description": {
+    "description": "One-line description of the Recently Requested preset in the Add row gallery (shared key `home.recipe.recentlyRequestedDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
+  "home.recipe.recentlyRequestedDefault.name": "Recently Requested",
+  "@home.recipe.recentlyRequestedDefault.name": {
+    "description": "Name of the Recently Requested preset in the Add row gallery (shared key `home.recipe.recentlyRequestedDefault.name`, sent as display_name_key). The row shows titles anyone on the server requested that are now in the library. Shown wherever clients list home row presets, and as the default title of a row made from it."
+  },
+  "home.recipe.requestedByYouDefault.description": "Titles you requested that are now in the library.",
+  "@home.recipe.requestedByYouDefault.description": {
+    "description": "One-line description of the Your Requests preset in the Add row gallery (shared key `home.recipe.requestedByYouDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
+  "home.recipe.requestedByYouDefault.name": "Your Requests",
+  "@home.recipe.requestedByYouDefault.name": {
+    "description": "Name of the Your Requests preset in the Add row gallery (shared key `home.recipe.requestedByYouDefault.name`, sent as display_name_key). The row shows each viewer the titles they requested that are now in the library. Shown wherever clients list home row presets, and as the default title of a row made from it."
   },
   "home.recipe.returningShowsDefault.description": "Shows you've watched with a brand-new season in your library.",
   "@home.recipe.returningShowsDefault.description": {
@@ -30008,6 +30444,456 @@
       "android"
     ]
   },
+  "profiles.farm.alpaca": "Alpaca",
+  "@profiles.farm.alpaca": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.amina": "Amina in an orange hijab",
+  "@profiles.farm.amina": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.animals": "Animals",
+  "@profiles.farm.animals": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.apple": "Apple",
+  "@profiles.farm.apple": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.arun": "Arun in a blue cap",
+  "@profiles.farm.arun": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.barn": "Barn",
+  "@profiles.farm.barn": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.bea": "Bea with a red headband",
+  "@profiles.farm.bea": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.buildings": "Buildings",
+  "@profiles.farm.buildings": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.carrot": "Carrot",
+  "@profiles.farm.carrot": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.cat": "Barn cat",
+  "@profiles.farm.cat": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.corn": "Corn",
+  "@profiles.farm.corn": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.cow": "Cow",
+  "@profiles.farm.cow": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.dev": "Dev in a purple turban",
+  "@profiles.farm.dev": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.donkey": "Donkey",
+  "@profiles.farm.donkey": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.duck": "Duck",
+  "@profiles.farm.duck": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.farmers": "Farmers",
+  "@profiles.farm.farmers": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.farmhouse": "Farmhouse",
+  "@profiles.farm.farmhouse": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.goat": "Goat",
+  "@profiles.farm.goat": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.hana": "Hana in a yellow visor",
+  "@profiles.farm.hana": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.harvest": "Harvest",
+  "@profiles.farm.harvest": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.harvester": "Combine harvester",
+  "@profiles.farm.harvester": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.hen": "Hen",
+  "@profiles.farm.hen": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.horse": "Horse",
+  "@profiles.farm.horse": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.june": "June in a straw hat",
+  "@profiles.farm.june": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.kit": "Kit in a teal beanie",
+  "@profiles.farm.kit": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.loader": "Skid-steer loader",
+  "@profiles.farm.loader": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.lou": "Lou with green glasses",
+  "@profiles.farm.lou": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.luis": "Luis in a cowboy hat",
+  "@profiles.farm.luis": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.machines": "Machines",
+  "@profiles.farm.machines": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.malik": "Malik with locs",
+  "@profiles.farm.malik": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.max": "Max with red curls",
+  "@profiles.farm.max": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.mei": "Mei with silver hair",
+  "@profiles.farm.mei": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.otis": "Otis with a white mustache",
+  "@profiles.farm.otis": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pickup": "Pickup truck",
+  "@profiles.farm.pickup": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pig": "Pig",
+  "@profiles.farm.pig": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pumpkin": "Pumpkin",
+  "@profiles.farm.pumpkin": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.rabbit": "Rabbit",
+  "@profiles.farm.rabbit": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.rosa": "Rosa with red glasses",
+  "@profiles.farm.rosa": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.samir": "Samir with a gray beard",
+  "@profiles.farm.samir": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.sheep": "Sheep",
+  "@profiles.farm.sheep": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.sheepdog": "Sheepdog",
+  "@profiles.farm.sheepdog": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.silo": "Grain silo",
+  "@profiles.farm.silo": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.tala": "Tala with a braid",
+  "@profiles.farm.tala": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.tractor": "Tractor",
+  "@profiles.farm.tractor": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.windmill": "Windmill",
+  "@profiles.farm.windmill": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
   "profiles.footer.changeAccount": "Change Account",
   "@profiles.footer.changeAccount": {
     "description": "Apple (iPhone, iPad, Mac): button under the profiles on Who's watching? that opens the change-account screen. Title case; Apple TV uses profiles.changeAccount.",
@@ -30020,7 +30906,8 @@
     "description": "Phone and TV: section label above the avatar choices on the profile form (create and edit). TV shows it in capitals. Apple (iPhone, iPad, Mac, Apple TV): same section label on the New Profile form (capitals on Apple TV).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "profiles.form.childDetail": "Fills in kid-friendly limits below",
@@ -34406,6 +35293,20 @@
     },
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.audio.directHdAudio": "Direct HD Audio Passthrough",
+  "@settings.audio.directHdAudio": {
+    "description": "Android TV Settings > Playback > Streaming: switch that makes Silo send Dolby TrueHD, DTS and DTS-HD to an HDMI receiver itself, bypassing Android's audio conversion. Off by default.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.directHdAudioFooter": "Direct HD Audio Passthrough sends Dolby TrueHD, DTS and DTS-HD to your receiver unchanged, bypassing Android's audio processing. Turn it on if a receiver connected over HDMI decodes these formats but shows Dolby Digital Plus, PCM or plain DTS for them, as on Fire TV with Surround Sound set to Dolby Digital Plus. If you hear no sound, turn it off.",
+  "@settings.audio.directHdAudioFooter": {
+    "description": "Android TV Settings > Playback > Streaming: help text under the Direct HD Audio Passthrough switch. Dolby TrueHD, DTS, DTS-HD, Dolby Digital Plus, PCM, Fire TV and Surround Sound are product or setting names.",
+    "x-platforms": [
+      "android"
     ]
   },
   "settings.blurb.diagnostics": "Review and send diagnostics to this Silo server.",
@@ -66631,7 +67532,7 @@
       "web"
     ]
   },
-  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass. Set a password for it.",
+  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass.",
   "@web.admin.common.adminUserSignIn.breakGlass.noPassword": {
     "description": "Web admin, user detail, Sign-in tab: warning when a break-glass account has no password.",
     "x-platforms": [
@@ -66991,6 +67892,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.password.ownerOnly": "Ask the server owner to set a Silo password for your account.",
+  "@web.admin.common.adminUserSignIn.password.ownerOnly": {
+    "description": "Web admin, Users, Sign-in tab, Password sign-in panel. Shown to an admin viewing their own account when password sign-in is off and only the server owner can turn it back on by setting a password.",
     "x-platforms": [
       "web"
     ]
@@ -69352,6 +70260,13 @@
   "web.admin.common.libraryEditor.matcher.retryNow": "Retry now",
   "@web.admin.common.libraryEditor.matcher.retryNow": {
     "description": "Web admin, Libraries page, Metadata Matcher section: button that retries matching a library's queued items.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.matcher.runtimeMismatch": "The movie’s runtime differs too much from the length of the video file.",
+  "@web.admin.common.libraryEditor.matcher.runtimeMismatch": {
+    "description": "Web admin, Libraries page, Metadata Matcher section. Explains why Silo rejected a movie when the provider’s runtime conflicts with the duration of the scanned file.",
     "x-platforms": [
       "web"
     ]
@@ -88867,6 +89782,689 @@
       }
     }
   },
+  "web.admin.insights.problems.card.failedStarts": "Failed starts",
+  "@web.admin.insights.problems.card.failedStarts": {
+    "description": "Web admin, Insights Problems tab: title of the card that counts starts that failed, and the group table column header for the same count.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.inSessions": "{amount, select, exactlyOne {{count} in {sessions} session} exactlyTwo {{count} in {sessions} sessions} other {{count} in {sessions} sessions}}",
+  "@web.admin.insights.problems.card.inSessions": {
+    "description": "Web admin, Insights Problems tab: line on the Problems card: how many problem sessions there are among all sessions in the range. {amount}: \"exactlyOne\" when the session total is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {count}: formatted number of problem sessions; {sessions}: formatted number of sessions in the range.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      },
+      "sessions": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.inSessionsOnly": "{count} in sessions",
+  "@web.admin.insights.problems.card.inSessionsOnly": {
+    "description": "Web admin, Insights Problems tab: line on the Failed starts card: how many failed starts were sessions. {count}: formatted count.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.notCounted": "Not counted as problems",
+  "@web.admin.insights.problems.card.notCounted": {
+    "description": "Web admin, Insights Problems tab: line on a card whose count is shown beside the Problems total and not added to it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.problems": "Problems",
+  "@web.admin.insights.problems.card.problems": {
+    "description": "Web admin, Insights Problems tab: title of the headline card that counts failed starts, heavy buffering and refused starts caused by the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.refusedByServer": "{count} refused by server",
+  "@web.admin.insights.problems.card.refusedByServer": {
+    "description": "Web admin, Insights Problems tab: line on the Failed starts card: how many starts the server refused because of a fault. {count}: formatted count.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.refusedStarts": "{amount, select, exactlyOne {{count} refused start} exactlyTwo {{count} refused starts} other {{count} refused starts}}",
+  "@web.admin.insights.problems.card.refusedStarts": {
+    "description": "Web admin, Insights Problems tab: line on the Problems card: how many refused starts are server faults. {amount}: \"exactlyOne\" when the count is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {count}: formatted count.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.card.webUnverified": "{amount, select, exactlyOne {{count} web session unverified} exactlyTwo {{count} web sessions unverified} other {{count} web sessions unverified}}",
+  "@web.admin.insights.problems.card.webUnverified": {
+    "description": "Web admin, Insights Problems tab: line on the Heavy buffering card: how many Silo Web sessions sent buffering numbers the server cannot trust. {amount}: \"exactlyOne\" when the count is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {count}: formatted count.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.chip.device": "Device: {value}",
+  "@web.admin.insights.problems.chip.device": {
+    "description": "Web admin, Insights Problems tab: removable filter chip for a device model. {value}: the device model.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.clientDevice": "Client / device",
+  "@web.admin.insights.problems.column.clientDevice": {
+    "description": "Web admin, Insights Problems tab: table column header: the client app and device model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.evidence": "Evidence",
+  "@web.admin.insights.problems.column.evidence": {
+    "description": "Web admin, Insights Problems tab: Recent problems table column header: what shows the problem.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.kind": "Kind",
+  "@web.admin.insights.problems.column.kind": {
+    "description": "Web admin, Insights Problems tab: Refused starts table column header: policy, not supported or fault.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.last": "Last",
+  "@web.admin.insights.problems.column.last": {
+    "description": "Web admin, Insights Problems tab: Refused starts table column header: when the latest of the grouped refusals happened.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.problem": "Problem",
+  "@web.admin.insights.problems.column.problem": {
+    "description": "Web admin, Insights Problems tab: Recent problems table column header: the kind of problem.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.reason": "Reason",
+  "@web.admin.insights.problems.column.reason": {
+    "description": "Web admin, Insights Problems tab: Refused starts table column header: why the server refused the start.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.times": "Times",
+  "@web.admin.insights.problems.column.times": {
+    "description": "Web admin, Insights Problems tab: Refused starts table column header: how many refusals the row groups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.title": "Title",
+  "@web.admin.insights.problems.column.title": {
+    "description": "Web admin, Insights Problems tab: table column header: the title that was played or refused.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.when": "When",
+  "@web.admin.insights.problems.column.when": {
+    "description": "Web admin, Insights Problems tab: Recent problems table column header: when the session started.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.who": "Who",
+  "@web.admin.insights.problems.column.who": {
+    "description": "Web admin, Insights Problems tab: table column header: the account and profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.column.withPicture": "With picture",
+  "@web.admin.insights.problems.column.withPicture": {
+    "description": "Web admin, Insights Problems tab: group table column header: sessions whose app reported a picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.coverage": "{sessions_amount, select, exactlyOne {Picture reported in {pictured} of {sessions} session.} exactlyTwo {Picture reported in {pictured} of {sessions} sessions.} other {Picture reported in {pictured} of {sessions} sessions.}} {unreported_amount, select, exactlyOne {{unreported} session sent no reports.} exactlyTwo {{unreported} sessions sent no reports.} other {{unreported} sessions sent no reports.}} Reports since {date}.",
+  "@web.admin.insights.problems.coverage": {
+    "description": "Web admin, Insights Problems tab: coverage line under the cards. {sessions_amount}: \"exactlyOne\" when the session total is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {pictured}: formatted number of sessions whose app reported a picture; {sessions}: formatted number of sessions in the range; {unreported_amount}: \"exactlyOne\", \"exactlyTwo\" or \"other\" for the number of sessions that sent no reports; {unreported}: formatted number of sessions that sent no reports; {date}: formatted date the oldest stored report was recorded.",
+    "placeholders": {
+      "sessions_amount": {
+        "type": "String"
+      },
+      "pictured": {
+        "type": "String"
+      },
+      "sessions": {
+        "type": "String"
+      },
+      "unreported_amount": {
+        "type": "String"
+      },
+      "unreported": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.empty.noProblems": "No problems in this range.",
+  "@web.admin.insights.problems.empty.noProblems": {
+    "description": "Web admin, Insights Problems tab: empty state when sessions exist but none has a problem.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.empty.noReports": "No playback reports are available for these sessions. Reports start with this update, and some apps, such as Jellyfin players, never send them.",
+  "@web.admin.insights.problems.empty.noReports": {
+    "description": "Web admin, Insights Problems tab: empty state when no session in the range reported anything.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.empty.noSessions": "No sessions in this range.",
+  "@web.admin.insights.problems.empty.noSessions": {
+    "description": "Web admin, Insights Problems tab: empty state when no closed session is in the range.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.evidence.noPicture": "Stopped {duration} after start with no picture",
+  "@web.admin.insights.problems.evidence.noPicture": {
+    "description": "Web admin, Insights Problems tab: evidence for a session that ended before a picture. {duration}: formatted time from start to end.",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.evidence.playerError": "Player error: {classification}",
+  "@web.admin.insights.problems.evidence.playerError": {
+    "description": "Web admin, Insights Problems tab: evidence for a failed start the app reported. {classification}: the app's failure class.",
+    "placeholders": {
+      "classification": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.evidence.serverEnded": "Server ended the session",
+  "@web.admin.insights.problems.evidence.serverEnded": {
+    "description": "Web admin, Insights Problems tab: evidence for a failed start only the server proves: it ended the session before any picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.evidence.stalled": "{stall} stalled in {played} ({share}%)",
+  "@web.admin.insights.problems.evidence.stalled": {
+    "description": "Web admin, Insights Problems tab: evidence for heavy buffering. {stall}: formatted stall time; {played}: formatted played time; {share}: formatted percentage of stall time without the percent sign.",
+    "placeholders": {
+      "stall": {
+        "type": "String"
+      },
+      "played": {
+        "type": "String"
+      },
+      "share": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.filter.allReasons": "All reasons",
+  "@web.admin.insights.problems.filter.allReasons": {
+    "description": "Web admin, Insights Problems tab: option of the conversion reason filter that removes the filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.group.noConversion": "No conversion",
+  "@web.admin.insights.problems.group.noConversion": {
+    "description": "Web admin, Insights Problems tab: label of the conversion reason group for plans the server did not convert.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.group.unknown": "Unknown",
+  "@web.admin.insights.problems.group.unknown": {
+    "description": "Web admin, Insights Problems tab: label of the group table row for sessions that reported no value for the grouped field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.group.unverified": "({count} unverified)",
+  "@web.admin.insights.problems.group.unverified": {
+    "description": "Web admin, Insights Problems tab: small note beside a group row's heavy buffering count: how many Silo Web sessions in the group are unverified. {count}: formatted count.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.adaptationReason": "Conversion reason",
+  "@web.admin.insights.problems.groupBy.adaptationReason": {
+    "description": "Web admin, Insights Problems tab: group-by option, filter label and group table column header: one group per reason the server converts the file for the client.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.client": "Client",
+  "@web.admin.insights.problems.groupBy.client": {
+    "description": "Web admin, Insights Problems tab: group-by option and group table column header: one group per client app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.device": "Device",
+  "@web.admin.insights.problems.groupBy.device": {
+    "description": "Web admin, Insights Problems tab: group-by option and group table column header: one group per device model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.hint": "Click a row to filter by it",
+  "@web.admin.insights.problems.groupBy.hint": {
+    "description": "Web admin, Insights Problems tab: hint next to the group-by selector: clicking a group row filters the tab by it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.label": "Group by",
+  "@web.admin.insights.problems.groupBy.label": {
+    "description": "Web admin, Insights Problems tab: label of the group-by selector above the group table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.groupBy.playMethod": "Play method",
+  "@web.admin.insights.problems.groupBy.playMethod": {
+    "description": "Web admin, Insights Problems tab: group-by option, filter label and group table column header: one group per play method (direct, remux, transcode).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.endedBeforePicture": "Ended before picture",
+  "@web.admin.insights.problems.kind.endedBeforePicture": {
+    "description": "Web admin, Insights Problems tab: name of the kind for sessions that ended before any picture showed; card title, group table column header and kind label in Recent problems.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.failedStart": "Failed start",
+  "@web.admin.insights.problems.kind.failedStart": {
+    "description": "Web admin, Insights Problems tab: kind label for one session that failed to start, in the Recent problems table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.fault": "Fault",
+  "@web.admin.insights.problems.kind.fault": {
+    "description": "Web admin, Insights Problems tab: kind label for a refused start that points at the server or its media, in the Refused starts table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.heavyBuffering": "Heavy buffering",
+  "@web.admin.insights.problems.kind.heavyBuffering": {
+    "description": "Web admin, Insights Problems tab: name of the heavy buffering problem kind; card title, group table column header and kind label in Recent problems.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.notSupported": "Not supported",
+  "@web.admin.insights.problems.kind.notSupported": {
+    "description": "Web admin, Insights Problems tab: kind label for a refused start the client or the file cannot take, and the title of the card that counts them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.kind.policy": "Policy",
+  "@web.admin.insights.problems.kind.policy": {
+    "description": "Web admin, Insights Problems tab: kind label for a refused start caused by a limit or setting the admin chose, in the Refused starts table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.policyRefusals": "Refused by policy: {policy}. Not counted as problems.",
+  "@web.admin.insights.problems.policyRefusals": {
+    "description": "Web admin, Insights Problems tab: line under the cards that gives the number of starts refused by a limit or setting the admin chose. {policy}: formatted count.",
+    "placeholders": {
+      "policy": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.adaptation_exhausted": "Every route already tried",
+  "@web.admin.insights.problems.reason.adaptation_exhausted": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code adaptation_exhausted, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.adaptation_unavailable": "No route the client can play",
+  "@web.admin.insights.problems.reason.adaptation_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code adaptation_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.audio_conversion_unsupported": "Audio can't be converted",
+  "@web.admin.insights.problems.reason.audio_conversion_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code audio_conversion_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.audio_transcoding_disabled": "Audio transcoding turned off",
+  "@web.admin.insights.problems.reason.audio_transcoding_disabled": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code audio_transcoding_disabled, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.bitrate_policy_unavailable": "No route within the bitrate limit",
+  "@web.admin.insights.problems.reason.bitrate_policy_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code bitrate_policy_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.capacity_unavailable": "No capacity available",
+  "@web.admin.insights.problems.reason.capacity_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code capacity_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.client_hls_unsupported": "HLS not supported by client",
+  "@web.admin.insights.problems.reason.client_hls_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code client_hls_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.conversion_tool_unavailable": "Conversion tool missing",
+  "@web.admin.insights.problems.reason.conversion_tool_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code conversion_tool_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.dv_conversion_unsupported": "Dolby Vision can't be converted",
+  "@web.admin.insights.problems.reason.dv_conversion_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code dv_conversion_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.hdr_transcode_unsupported": "HDR can't be transcoded",
+  "@web.admin.insights.problems.reason.hdr_transcode_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code hdr_transcode_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.internal_error": "Server error",
+  "@web.admin.insights.problems.reason.internal_error": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code internal_error, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.local_transcode_disabled": "Transcoding on this server turned off",
+  "@web.admin.insights.problems.reason.local_transcode_disabled": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code local_transcode_disabled, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.no_alternate_version": "No other version to play",
+  "@web.admin.insights.problems.reason.no_alternate_version": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code no_alternate_version, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.policy_denied": "Denied by server policy",
+  "@web.admin.insights.problems.reason.policy_denied": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code policy_denied, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.route_capacity_unavailable": "No capacity on the route",
+  "@web.admin.insights.problems.reason.route_capacity_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code route_capacity_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.routing_policy_unsatisfied": "No route the routing policy allows",
+  "@web.admin.insights.problems.reason.routing_policy_unsatisfied": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code routing_policy_unsatisfied, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.source_metadata_incomplete": "File not probed yet",
+  "@web.admin.insights.problems.reason.source_metadata_incomplete": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code source_metadata_incomplete, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.source_unavailable": "File unavailable",
+  "@web.admin.insights.problems.reason.source_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code source_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.source_unreadable": "File can't be read",
+  "@web.admin.insights.problems.reason.source_unreadable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code source_unreadable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.stream_limit_reached": "Stream limit reached",
+  "@web.admin.insights.problems.reason.stream_limit_reached": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code stream_limit_reached, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_burn_in_source_unsupported": "Subtitle can't be burned in from its source",
+  "@web.admin.insights.problems.reason.subtitle_burn_in_source_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_burn_in_source_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_codec_unsupported": "Subtitle format not supported",
+  "@web.admin.insights.problems.reason.subtitle_codec_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_codec_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_conversion_unsupported": "Subtitle can't be burned in",
+  "@web.admin.insights.problems.reason.subtitle_conversion_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_conversion_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_track_invalid": "Subtitle track not valid",
+  "@web.admin.insights.problems.reason.subtitle_track_invalid": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_track_invalid, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_track_unavailable": "Subtitle track unavailable",
+  "@web.admin.insights.problems.reason.subtitle_track_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_track_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.subtitle_unavailable_in_version": "Subtitle not in this version",
+  "@web.admin.insights.problems.reason.subtitle_unavailable_in_version": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code subtitle_unavailable_in_version, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.transcode_limit_reached": "Transcode limit reached",
+  "@web.admin.insights.problems.reason.transcode_limit_reached": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code transcode_limit_reached, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.transcode_node_unavailable": "No transcode node available",
+  "@web.admin.insights.problems.reason.transcode_node_unavailable": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code transcode_node_unavailable, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.transcode_start_failed": "Transcode failed to start",
+  "@web.admin.insights.problems.reason.transcode_start_failed": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code transcode_start_failed, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.transcoding_disabled": "Transcoding turned off",
+  "@web.admin.insights.problems.reason.transcoding_disabled": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code transcoding_disabled, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.reason.video_conversion_unsupported": "Video can't be converted",
+  "@web.admin.insights.problems.reason.video_conversion_unsupported": {
+    "description": "Web admin, Insights Problems tab: label for the refused-start reason code video_conversion_unsupported, in the Refused starts table and the Not supported card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.recentProblems": "Recent problems",
+  "@web.admin.insights.problems.recentProblems": {
+    "description": "Web admin, Insights Problems tab: section title of the Recent problems table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.refusalRetention": "Refused starts are kept for 90 days.",
+  "@web.admin.insights.problems.refusalRetention": {
+    "description": "Web admin, Insights Problems tab: note shown when the range reaches back further than the server keeps refused starts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.refusedStarts": "Refused starts",
+  "@web.admin.insights.problems.refusedStarts": {
+    "description": "Web admin, Insights Problems tab: section title of the Refused starts table, and the group table column header for server-fault refusals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.truncated.groups": "{amount, select, exactlyOne {Showing the {limit} group with the most sessions.} exactlyTwo {Showing the {limit} groups with the most sessions.} other {Showing the {limit} groups with the most sessions.}} Narrow the range or filters to see more.",
+  "@web.admin.insights.problems.truncated.groups": {
+    "description": "Web admin, Insights Problems tab: note under the group table when more groups matched than it shows; the table is ordered by session count, most first. {amount}: \"exactlyOne\" when the limit is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {limit}: formatted number of groups shown.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.truncated.newest": "{amount, select, exactlyOne {Showing the newest {limit} row.} exactlyTwo {Showing the newest {limit} rows.} other {Showing the newest {limit} rows.}} Narrow the range or filters to see more.",
+  "@web.admin.insights.problems.truncated.newest": {
+    "description": "Web admin, Insights Problems tab: note under a list that was cut at its limit and is ordered newest first (Recent problems, Refused starts). {amount}: \"exactlyOne\" when the limit is exactly 1, \"exactlyTwo\" when exactly 2, otherwise \"other\"; {limit}: formatted number of rows shown.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.problems.unverifiedTooltip": "Silo Web players loaded before this update can count a blocked autoplay as buffering. Their buffering numbers are left out until the page is reloaded.",
+  "@web.admin.insights.problems.unverifiedTooltip": {
+    "description": "Web admin, Insights Problems tab: tooltip on the info icon next to the unverified web sessions line on the Heavy buffering card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.insights.range.1y": "1y",
   "@web.admin.insights.range.1y": {
     "description": "Web admin, Insights page: time range preset button for the last year.",
@@ -88976,6 +90574,13 @@
   "web.admin.insights.tabs.people": "People",
   "@web.admin.insights.tabs.people": {
     "description": "Web admin, Insights page: tab label for account and household profile viewing rollups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.tabs.problems": "Problems",
+  "@web.admin.insights.tabs.problems": {
+    "description": "Web admin, Insights page: tab trigger for the Problems tab.",
     "x-platforms": [
       "web"
     ]
@@ -94280,13 +95885,6 @@
       "web"
     ]
   },
-  "web.admin.nodes.addMac.button": "Add a Mac",
-  "@web.admin.nodes.addMac.button": {
-    "description": "Web admin, Stream Nodes page: button that opens the dialog for adding a Mac as a transcode node.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.nodes.addMac.cancelPairing": "Cancel pairing",
   "@web.admin.nodes.addMac.cancelPairing": {
     "description": "Web admin, Stream Nodes page, Add a Mac dialog: button that cancels the pairing so the command stops working.",
@@ -94371,9 +95969,9 @@
       "web"
     ]
   },
-  "web.admin.nodes.addMac.description": "Use a Mac with Apple silicon as a transcode node. It converts video with its own hardware.",
-  "@web.admin.nodes.addMac.description": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: line under the title.",
+  "web.admin.nodes.addMac.downloadApp": "Download Silo Node",
+  "@web.admin.nodes.addMac.downloadApp": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog, Silo Node app tab: button link that opens the Silo Node for macOS releases page so the administrator can download the app. Silo Node is the app's name; do not translate it.",
     "x-platforms": [
       "web"
     ]
@@ -94517,16 +96115,44 @@
       "web"
     ]
   },
-  "web.admin.nodes.addMac.title": "Add a Mac",
-  "@web.admin.nodes.addMac.title": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: dialog title.",
+  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
+  "@web.admin.nodes.addMac.unencryptedWarning": {
+    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.nodes.addMac.unencryptedWarning": "This connection isn't encrypted. Use it only on a network you trust.",
-  "@web.admin.nodes.addMac.unencryptedWarning": {
-    "description": "Web admin, Stream Nodes page, Add a Mac dialog: warning when the Mac would talk to the server over plain HTTP without the server's key pinned.",
+  "web.admin.nodes.addTranscode.container": "Silo container",
+  "@web.admin.nodes.addTranscode.container": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: choice for a transcode node that runs the Silo Docker image on another machine.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.containerHint": "Another machine runs the Silo Docker image as a transcode node. You enter its address.",
+  "@web.admin.nodes.addTranscode.containerHint": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: explanation under the Silo container choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.kindLabel": "How the node runs",
+  "@web.admin.nodes.addTranscode.kindLabel": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: accessible name of the choice between a Silo container and a Mac.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.mac": "Mac with Apple silicon",
+  "@web.admin.nodes.addTranscode.mac": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: choice for adding a Mac through the Silo Node app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.nodes.addTranscode.macHint": "The Silo Node app pairs the Mac with this server, and the Mac converts video with its own hardware.",
+  "@web.admin.nodes.addTranscode.macHint": {
+    "description": "Web admin, Stream Nodes page, Add Transcode Node dialog: explanation under the Mac choice. Silo Node is the app's name.",
     "x-platforms": [
       "web"
     ]
@@ -107514,6 +109140,20 @@
       "web"
     ]
   },
+  "web.admin.settings.libraryMetadata.general.unavailableEpisodes.description": "Title pages show episodes and seasons that have aired but aren’t in the library, and ones that haven’t aired yet.",
+  "@web.admin.settings.libraryMetadata.general.unavailableEpisodes.description": {
+    "description": "Web admin, Library & Metadata settings page: what the switch for missing and upcoming episodes shows when on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.unavailableEpisodes.label": "Show missing and upcoming episodes",
+  "@web.admin.settings.libraryMetadata.general.unavailableEpisodes.label": {
+    "description": "Web admin, Library & Metadata settings page: label of the server-wide switch that shows, on title pages, episodes and seasons the library doesn't have: aired ones that are missing and ones that haven't aired yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.libraryMetadata.maturity.description": "Applies to profiles with a maturity limit, set on each profile.",
   "@web.admin.settings.libraryMetadata.maturity.description": {
     "description": "Web admin, Library & Metadata settings page: which profiles the maturity limits apply to.",
@@ -116068,6 +117708,20 @@
   "web.admin.settings.requests.serverEditor.deleteFailed": "Delete failed.",
   "@web.admin.settings.requests.serverEditor.deleteFailed": {
     "description": "Web admin, Requests settings page, request server dialog: error when deleting the server fails and the server gave no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.serverEditor.deleteInProgress": "Requests are still in progress on this server. Let them finish, or disable the server first: deleting a disabled server marks them failed so they can be retried.",
+  "@web.admin.settings.requests.serverEditor.deleteInProgress": {
+    "description": "Web admin, Requests settings page, request server dialog and toast: why the server refused to delete an enabled request server (Sonarr, Radarr or Seerr) that still has requests queued or downloading, and what to do instead.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.serverEditor.deleteRouted": "Routing rules still send requests to this server. Send them elsewhere before deleting it. Under Standard routing these rules are paused: switch to Advanced routing to change them.",
+  "@web.admin.settings.requests.serverEditor.deleteRouted": {
+    "description": "Web admin, Requests settings page, request server dialog and toast: why the server refused to delete a request server that routing rules still send requests to. Standard and Advanced are the two routing modes on the same page; under Standard the rules are paused and only editable after switching to Advanced.",
     "x-platforms": [
       "web"
     ]
@@ -137679,6 +139333,13 @@
       "web"
     ]
   },
+  "web.collections.builder.fieldKeyword": "Keyword",
+  "@web.collections.builder.fieldKeyword": {
+    "description": "Web smart collection and row rule editors: rule field, a keyword or tag the title carries (from its metadata, or a <tag> in its NFO file, such as a Sonarr or Radarr tag). Matching ignores case.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.builder.fieldLastAirDate": "Latest episode aired",
   "@web.collections.builder.fieldLastAirDate": {
     "description": "Web smart collection and row rule editors: rule field for shows, when the newest episode aired.",
@@ -149699,6 +151360,200 @@
       "web"
     ]
   },
+  "web.detail.missing.aired": "Aired {date}",
+  "@web.detail.missing.aired": {
+    "description": "Web: pill on a missing episode's card (aired, no file in the library), and the line under the count on a folded run of missing episodes whose first and last episodes aired on the same day (by episode number; on a series labelled by air date, its earliest and latest air dates). {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.cardLabel": "{title}, missing, aired {date}",
+  "@web.detail.missing.cardLabel": {
+    "description": "Web: screen reader label of a missing episode's card. {title}: the episode's label: its code, followed by its title when it has one, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.fold": "Fold",
+  "@web.detail.missing.fold": {
+    "description": "Web: title of the card at each end of an unfolded run of missing episodes; it folds them back into one card. web.detail.missing.stackCount (“12 missing episodes”) sits underneath. Verb.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.notifyHint": "{season} is already requested. Get notified when the request is complete",
+  "@web.detail.missing.notifyHint": {
+    "description": "Web: tooltip of the Notify me button on a missing episode's card; the viewer is notified when someone else's whole request is complete, which can cover several seasons. {season}: the season's name, such as “Season 4”, naming only the card's season.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.notifyMe": "Notify me",
+  "@web.detail.missing.notifyMe": {
+    "description": "Web: button on a missing episode's card when someone else has already requested its season; it asks to be notified when the series' request becomes available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.notifying": "Notifying",
+  "@web.detail.missing.notifying": {
+    "description": "Web: button on a missing episode's card once the viewer asked to be notified about someone else's request for its season; pressing it again stops the notification.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.request": "Request",
+  "@web.detail.missing.request": {
+    "description": "Web: button on a missing episode's card. It requests the episode's whole season, since requests name seasons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.requestHint": "Requests {season} for its missing episodes",
+  "@web.detail.missing.requestHint": {
+    "description": "Web: tooltip of the Request button on a missing episode's card. {season}: the season's name, such as “Season 4”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.requested": "Requested",
+  "@web.detail.missing.requested": {
+    "description": "Web: label on a missing episode's card once its season has been requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.requesting": "Requesting…",
+  "@web.detail.missing.requesting": {
+    "description": "Web: label on a missing episode's request button while the season request is being sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.showAll": "Show all",
+  "@web.detail.missing.showAll": {
+    "description": "Web: link under a folded run of missing episodes that unfolds it into one card per episode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.missing.stackAired": "Aired {first} – {last}",
+  "@web.detail.missing.stackAired": {
+    "description": "Web: line under the count on a folded run of missing episodes whose first and last episodes aired on different days (by episode number; on a series labelled by air date, its earliest and latest air dates). {first}, {last}: the formatted air dates of the first and last episode in the run; on a series labelled by air date, the earliest and latest air dates in the run, which can differ when a game was postponed.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackCount": "{count, plural, one {# missing episode} other {# missing episodes}}",
+  "@web.detail.missing.stackCount": {
+    "description": "Web: pill on a card that stands for several missing episodes in a row, folded together so they don't bury the next available episode. {count}: how many, at least 4.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.missing.stackDateRange": "{first} – {last}",
+  "@web.detail.missing.stackDateRange": {
+    "description": "Web: caption under a folded run of missing episodes on a series labelled by air date, for example “Apr 4, 2005 – Apr 7, 2005”. {first}, {last}: the earliest and latest formatted air dates in the run.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackLabel": "{count, plural, one {# missing episode} other {# missing episodes}}, {first} to {last}. Show all.",
+  "@web.detail.missing.stackLabel": {
+    "description": "Web: screen reader label of a folded run of missing episodes; activating it unfolds them. {count}: how many, at least 4. {first}, {last}: episode codes such as “S60E101”, or air dates such as “Apr 4, 2005” on a series labelled by air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stackLabelOneDay": "{count, plural, one {# missing episode} other {# missing episodes}}, {date}. Show all.",
+  "@web.detail.missing.stackLabelOneDay": {
+    "description": "Web: screen reader label of a folded run of missing episodes that all aired on one day, on a series labelled by air date; activating it unfolds them. {count}: how many, at least 4. {date}: the formatted air date, such as “Apr 4, 2005”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.stopNotifyHint": "{season} is already requested. Turn off notifications for the whole request",
+  "@web.detail.missing.stopNotifyHint": {
+    "description": "Web: tooltip of the Notifying button on a missing episode's card; clicking turns off the notification for the whole request, which can cover several seasons, and does not cancel it. {season}: the season's name, such as “Season 4”, naming only the card's season.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.missing.tag": "Missing",
+  "@web.detail.missing.tag": {
+    "description": "Web: small tag under the card of an episode that has aired but the library has no file for, on a TV season's episode list. Shown in capitals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.overview.byAuthors": "By",
   "@web.detail.overview.byAuthors": {
     "description": "Web: label before an ebook or manga's authors in the credit line under the title (“By Author A, Author B”).",
@@ -150133,6 +151988,107 @@
       }
     }
   },
+  "web.detail.seasons.missingLabel": "{season}, missing. {count, plural, one {# episode aired} other {# episodes aired}}.",
+  "@web.detail.seasons.missingLabel": {
+    "description": "Web: screen reader label of a missing season's card in a series' season row. {season}: the season's name, such as “Season 2”; {count}: how many of its episodes have aired.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingMeta": "{count, plural, one {# episode aired} other {# episodes aired}}",
+  "@web.detail.seasons.missingMeta": {
+    "description": "Web: line under a missing season's name in a series' season row, in place of its episode count. {count}: how many of the season's episodes have aired, none of them in the library.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRun": "Seasons {first}–{last} missing",
+  "@web.detail.seasons.missingRun": {
+    "description": "Web: line under the Fold title (web.detail.seasons.missingRunFold) on the cards at both ends of an unfolded run of consecutive seasons the library has none of. {first}, {last}: season numbers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunCount": "{count, plural, one {# season} other {# seasons}}",
+  "@web.detail.seasons.missingRunCount": {
+    "description": "Web: line under web.detail.seasons.missingRunTitle on a card standing for several consecutive missing seasons in a series' season row. {count}: how many seasons, at least 2. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunFold": "Fold",
+  "@web.detail.seasons.missingRunFold": {
+    "description": "Web: title of the card at each end of an unfolded run of missing seasons in a series' season row; it folds them back into one card. web.detail.seasons.missingRun (“Seasons 2–16 missing”) sits underneath. Verb.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.seasons.missingRunLabel": "Seasons {first} to {last} missing, {count, plural, one {# season} other {# seasons}}. Show all.",
+  "@web.detail.seasons.missingRunLabel": {
+    "description": "Web: screen reader label of the card standing for several consecutive missing seasons; activating it shows each season. {first}, {last}: season numbers; {count}: how many seasons, at least 2.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingRunTitle": "Seasons {first}–{last}",
+  "@web.detail.seasons.missingRunTitle": {
+    "description": "Web: title under a card standing for several consecutive seasons the library has none of, in a series' season row; the card's poster carries the MISSING tag, and selecting it shows the seasons one by one. {first}, {last}: season numbers. The card is narrow on phones: keep it short.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.seasons.missingTag": "Missing",
+  "@web.detail.seasons.missingTag": {
+    "description": "Web: small amber tag on a season's poster in a series' season row when the library has none of the season's episodes and at least one has aired. Shown in capitals. The season is female or neutral in some languages; this tag describes the season, not an episode.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.seasons.navigationRegion": "Seasons and episodes",
   "@web.detail.seasons.navigationRegion": {
     "description": "Web: accessible name (aria-label) of the region under a series' hero that holds its season row or episode list.",
@@ -150198,6 +152154,28 @@
         "type": "String"
       }
     }
+  },
+  "web.detail.seasons.upcomingLabel": "{season}, upcoming. Premieres {date}.",
+  "@web.detail.seasons.upcomingLabel": {
+    "description": "Web: screen reader label of an upcoming season's card in a series' season row. {season}: the season's name, such as “Season 3”; {date}: the first episode's air date, already formatted.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.seasons.upcomingTag": "Upcoming",
+  "@web.detail.seasons.upcomingTag": {
+    "description": "Web: small tag under the poster of a season in a series' season row that hasn't started airing yet and that the library has none of; the poster shows its first air date. Shown in capitals. Describes the season.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.detail.seasons.watchedCount": "{count, plural, one {{count_text} watched} other {{count_text} watched}}",
   "@web.detail.seasons.watchedCount": {
@@ -150544,6 +152522,66 @@
   "web.detail.translation.translating": "Translating…",
   "@web.detail.translation.translating": {
     "description": "Web: status text on an item detail page while the description or episode list is being machine-translated into the interface language.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.airs": "Airs – {date}",
+  "@web.detail.upcoming.airs": {
+    "description": "Web: pill on a faded card for an episode that hasn't aired yet, shown on a TV season's episode list among the episodes the library has. {date}: the air date, already formatted, such as “Jan 17, 2027”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.upcoming.airsToday": "Airs today",
+  "@web.detail.upcoming.airsToday": {
+    "description": "Web: pill on the card of an episode that airs today, shown on a TV season's episode list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.cardLabel": "{title}, airs {date}",
+  "@web.detail.upcoming.cardLabel": {
+    "description": "Web: screen reader label of an upcoming episode's card. {title}: the episode's label: its code, followed by its title when it has one, such as “S04E10 · Kill Switch”; on a series labelled by air date, the title alone, or the formatted air date when untitled. {date}: the formatted air date.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.upcoming.inDays": "{count, plural, one {in # day} other {in # days}}",
+  "@web.detail.upcoming.inDays": {
+    "description": "Web: lowercase note under an upcoming episode's card, after the “Upcoming” tag: how many days until it airs. {count}: days, at least 2.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.upcoming.tag": "Upcoming",
+  "@web.detail.upcoming.tag": {
+    "description": "Web: small tag under the card of an episode that hasn't aired yet, on a TV season's episode list. Shown in capitals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.upcoming.tomorrow": "tomorrow",
+  "@web.detail.upcoming.tomorrow": {
+    "description": "Web: lowercase note under an upcoming episode's card, after the “Upcoming” tag, when it airs tomorrow.",
     "x-platforms": [
       "web"
     ]
@@ -154114,6 +156152,13 @@
       "web"
     ]
   },
+  "web.home.rows.describe.ownRequestedByYou": "What you requested that is now in the library",
+  "@web.home.rows.describe.ownRequestedByYou": {
+    "description": "Web: Settings > Home Screen, row list: description of a Your requests row, speaking to the viewer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.describe.ownReturningShows": "Shows you watched that have a new season",
   "@web.home.rows.describe.ownReturningShows": {
     "description": "Web: Settings > Home Screen, row list: description of a Returning shows row, speaking to the viewer.",
@@ -154192,6 +156237,13 @@
       "web"
     ]
   },
+  "web.home.rows.describe.recentlyRequested": "Everyone's requests, now in the library",
+  "@web.home.rows.describe.recentlyRequested": {
+    "description": "Web: Home rows editor, row list: description of a Recently requested row, which shows titles anyone on the server requested that are now in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.describe.recommended": "Picked for each viewer from their own watch history",
   "@web.home.rows.describe.recommended": {
     "description": "Web: Admin Home rows page, row list: description of a Recommended for you row. Each viewer sees their own titles in it.",
@@ -154210,6 +156262,13 @@
         "type": "String"
       }
     }
+  },
+  "web.home.rows.describe.requestedByYou": "Each viewer's requests, now in the library",
+  "@web.home.rows.describe.requestedByYou": {
+    "description": "Web: Admin Home rows page, row list: description of a Your requests row. Each viewer sees their own requested titles in it. \"Each viewer\" means every viewer separately: each one sees only the titles they requested themselves, never other viewers’ requests.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.home.rows.describe.returningShows": "Shows each viewer watched that have a new season",
   "@web.home.rows.describe.returningShows": {
@@ -154920,9 +156979,23 @@
       "web"
     ]
   },
+  "web.home.rows.kindSentences.recentlyRequested": "Everyone's requests, now in the library.",
+  "@web.home.rows.kindSentences.recentlyRequested": {
+    "description": "Web: Add row dialog: one sentence on the picker card for the “Recently requested” kind of row, saying what the row shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.kindSentences.recommendedForYou": "Picked from each viewer's own watch history.",
   "@web.home.rows.kindSentences.recommendedForYou": {
     "description": "Web: Add row dialog: one sentence on the picker card for the “Recommended for you” kind of row, saying what the row shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.kindSentences.requestedByYou": "Each viewer's requests, now in the library.",
+  "@web.home.rows.kindSentences.requestedByYou": {
+    "description": "Web: Add row dialog: one sentence on the picker card for the “Your requests” kind of row, saying what the row shows. \"Each viewer\" means every viewer separately: each one sees only the titles they requested themselves, never other viewers’ requests.",
     "x-platforms": [
       "web"
     ]
@@ -155165,9 +157238,23 @@
       "web"
     ]
   },
+  "web.home.rows.kinds.recentlyRequested": "Recently requested",
+  "@web.home.rows.kinds.recentlyRequested": {
+    "description": "Web: Home rows editor: plain name of the “recently_requested” kind of Home row, which shows titles anyone on the server requested that are now in the library. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.kinds.recommendedForYou": "Recommended for you",
   "@web.home.rows.kinds.recommendedForYou": {
     "description": "Web: Home rows editor: plain name of the “recommended_for_you” kind of Home row. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.kinds.requestedByYou": "Your requests",
+  "@web.home.rows.kinds.requestedByYou": {
+    "description": "Web: Home rows editor: plain name of the “requested_by_you” kind of Home row, which shows each viewer the titles they requested that are now in the library. Shown on its picker card, as the Add row dialog title, on a row's “Shows” line and as a row's description when nothing more specific applies.",
     "x-platforms": [
       "web"
     ]
@@ -165964,6 +168051,13 @@
       "web"
     ]
   },
+  "web.player.session.endedNoProgress": "Playback stopped because it stalled for too long.",
+  "@web.player.session.endedNoProgress": {
+    "description": "Web player notification when the server ends playback after a prolonged stall. The player closes because playback stopped advancing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.player.session.endedPausedTimeout": "Playback stopped because it was paused for too long.",
   "@web.player.session.endedPausedTimeout": {
     "description": "Web player: notification shown when the server ends this playback because it stayed paused longer than the administrator allows, and the player closes.",
@@ -167279,7 +169373,7 @@
       "web"
     ]
   },
-  "web.profiles.editor.presetsHint": "Pick a DiceBear style, shuffle fun options, or leave it blank to keep initials. A custom upload overrides presets.",
+  "web.profiles.editor.presetsHint": "Select an avatar or leave it blank to show initials.",
   "@web.profiles.editor.presetsHint": {
     "description": "Web profile editor dialog: explanation under Preset avatars.",
     "x-platforms": [
