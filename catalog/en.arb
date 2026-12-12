@@ -44524,9 +44524,10 @@
   },
   "signIn.error.invalidCredentials": "Invalid username or password",
   "@signIn.error.invalidCredentials": {
-    "description": "Android phone sign-in screen: error under the password form when the username or password is wrong.",
+    "description": "Android phone and web sign-in screens show this error when the username or password is wrong.",
     "x-platforms": [
-      "android"
+      "android",
+      "web"
     ]
   },
   "signIn.error.invalidWithHint": "Incorrect username or password. {hint}",
