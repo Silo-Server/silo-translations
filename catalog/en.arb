@@ -15090,7 +15090,7 @@
   "@error.node_deployment_managed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_deployment_managed` (server title: \"Node managed by deployment configuration\"): an administrator tried to issue a key for, or delete, a transcode node that the API servers' deployment configuration lists. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Start a new pairing from Add Transcode in Admin.",
+  "error.node_pairing_closed": "This pairing expired, was cancelled, or was already used. Pair the Mac again from Admin.",
   "@error.node_pairing_closed": {
     "description": "Error message shown when the server answers with the v2 problem type `node_pairing_closed` (server title: \"Node pairing closed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
@@ -30024,6 +30024,456 @@
       "android"
     ]
   },
+  "profiles.farm.alpaca": "Alpaca",
+  "@profiles.farm.alpaca": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.amina": "Amina in an orange hijab",
+  "@profiles.farm.amina": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.animals": "Animals",
+  "@profiles.farm.animals": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.apple": "Apple",
+  "@profiles.farm.apple": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.arun": "Arun in a blue cap",
+  "@profiles.farm.arun": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.barn": "Barn",
+  "@profiles.farm.barn": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.bea": "Bea with a red headband",
+  "@profiles.farm.bea": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.buildings": "Buildings",
+  "@profiles.farm.buildings": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.carrot": "Carrot",
+  "@profiles.farm.carrot": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.cat": "Barn cat",
+  "@profiles.farm.cat": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.corn": "Corn",
+  "@profiles.farm.corn": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.cow": "Cow",
+  "@profiles.farm.cow": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.dev": "Dev in a purple turban",
+  "@profiles.farm.dev": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.donkey": "Donkey",
+  "@profiles.farm.donkey": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.duck": "Duck",
+  "@profiles.farm.duck": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.farmers": "Farmers",
+  "@profiles.farm.farmers": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.farmhouse": "Farmhouse",
+  "@profiles.farm.farmhouse": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.goat": "Goat",
+  "@profiles.farm.goat": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.hana": "Hana in a yellow visor",
+  "@profiles.farm.hana": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.harvest": "Harvest",
+  "@profiles.farm.harvest": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.harvester": "Combine harvester",
+  "@profiles.farm.harvester": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.hen": "Hen",
+  "@profiles.farm.hen": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.horse": "Horse",
+  "@profiles.farm.horse": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.june": "June in a straw hat",
+  "@profiles.farm.june": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.kit": "Kit in a teal beanie",
+  "@profiles.farm.kit": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.loader": "Skid-steer loader",
+  "@profiles.farm.loader": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.lou": "Lou with green glasses",
+  "@profiles.farm.lou": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.luis": "Luis in a cowboy hat",
+  "@profiles.farm.luis": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.machines": "Machines",
+  "@profiles.farm.machines": {
+    "description": "Category button in the farm avatar picker for a profile.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.malik": "Malik with locs",
+  "@profiles.farm.malik": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.max": "Max with red curls",
+  "@profiles.farm.max": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.mei": "Mei with silver hair",
+  "@profiles.farm.mei": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.otis": "Otis with a white mustache",
+  "@profiles.farm.otis": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pickup": "Pickup truck",
+  "@profiles.farm.pickup": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pig": "Pig",
+  "@profiles.farm.pig": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.pumpkin": "Pumpkin",
+  "@profiles.farm.pumpkin": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Harvest category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.rabbit": "Rabbit",
+  "@profiles.farm.rabbit": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.rosa": "Rosa with red glasses",
+  "@profiles.farm.rosa": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.samir": "Samir with a gray beard",
+  "@profiles.farm.samir": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.sheep": "Sheep",
+  "@profiles.farm.sheep": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.sheepdog": "Sheepdog",
+  "@profiles.farm.sheepdog": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Animals category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.silo": "Grain silo",
+  "@profiles.farm.silo": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.tala": "Tala with a braid",
+  "@profiles.farm.tala": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Farmers category. The first word is the character’s given name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.tractor": "Tractor",
+  "@profiles.farm.tractor": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Machines category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
+  "profiles.farm.windmill": "Windmill",
+  "@profiles.farm.windmill": {
+    "description": "Name read aloud or shown as a tooltip for one illustrated profile avatar in the Buildings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "web",
+      "roku"
+    ]
+  },
   "profiles.footer.changeAccount": "Change Account",
   "@profiles.footer.changeAccount": {
     "description": "Apple (iPhone, iPad, Mac): button under the profiles on Who's watching? that opens the change-account screen. Title case; Apple TV uses profiles.changeAccount.",
@@ -30036,7 +30486,8 @@
     "description": "Phone and TV: section label above the avatar choices on the profile form (create and edit). TV shows it in capitals. Apple (iPhone, iPad, Mac, Apple TV): same section label on the New Profile form (capitals on Apple TV).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "profiles.form.childDetail": "Fills in kid-friendly limits below",
@@ -66629,7 +67080,7 @@
       "web"
     ]
   },
-  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass. Set a password for it.",
+  "web.admin.common.adminUserSignIn.breakGlass.noPassword": "This account can't sign in with a password, so it can't act as break-glass.",
   "@web.admin.common.adminUserSignIn.breakGlass.noPassword": {
     "description": "Web admin, user detail, Sign-in tab: warning when a break-glass account has no password.",
     "x-platforms": [
@@ -66989,6 +67440,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.adminUserSignIn.password.ownerOnly": "Ask the server owner to set a Silo password for your account.",
+  "@web.admin.common.adminUserSignIn.password.ownerOnly": {
+    "description": "Web admin, Users, Sign-in tab, Password sign-in panel. Shown to an admin viewing their own account when password sign-in is off and only the server owner can turn it back on by setting a password.",
     "x-platforms": [
       "web"
     ]
@@ -69350,6 +69808,13 @@
   "web.admin.common.libraryEditor.matcher.retryNow": "Retry now",
   "@web.admin.common.libraryEditor.matcher.retryNow": {
     "description": "Web admin, Libraries page, Metadata Matcher section: button that retries matching a library's queued items.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.matcher.runtimeMismatch": "The movie’s runtime differs too much from the length of the video file.",
+  "@web.admin.common.libraryEditor.matcher.runtimeMismatch": {
+    "description": "Web admin, Libraries page, Metadata Matcher section. Explains why Silo rejected a movie when the provider’s runtime conflicts with the duration of the scanned file.",
     "x-platforms": [
       "web"
     ]
@@ -168044,7 +168509,7 @@
       "web"
     ]
   },
-  "web.profiles.editor.presetsHint": "Pick a DiceBear style, shuffle fun options, or leave it blank to keep initials. A custom upload overrides presets.",
+  "web.profiles.editor.presetsHint": "Select an avatar or leave it blank to show initials.",
   "@web.profiles.editor.presetsHint": {
     "description": "Web profile editor dialog: explanation under Preset avatars.",
     "x-platforms": [
