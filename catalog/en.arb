@@ -109954,6 +109954,13 @@
       "web"
     ]
   },
+  "web.admin.settings.markers.provider.sharingOnly": "Sharing only",
+  "@web.admin.settings.markers.provider.sharingOnly": {
+    "description": "Status on a marker provider in web admin settings. Silo can send skip markers to this provider, but it does not download markers from it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.markers.provider.statsAcceptanceRate": "Acceptance rate",
   "@web.admin.settings.markers.provider.statsAcceptanceRate": {
     "description": "Web admin, Providers settings page: label of a marker provider's submission statistic; the share of submissions accepted, as a percentage.",
