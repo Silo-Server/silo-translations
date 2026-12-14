@@ -49817,6 +49817,114 @@
       "android"
     ]
   },
+  "watchParty.activity.joined": "{name} joined the party",
+  "@watchParty.activity.joined": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.left": "{name} left the party",
+  "@watchParty.activity.left": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.pause": "{name} paused",
+  "@watchParty.activity.pause": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.play": "{name} resumed playback",
+  "@watchParty.activity.play": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.seek": "{name} jumped to {time}",
+  "@watchParty.activity.seek": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted. {time} is the formatted playback position.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.skipIntro": "{name} skipped the intro",
+  "@watchParty.activity.skipIntro": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.activity.skipRecap": "{name} skipped the recap",
+  "@watchParty.activity.skipRecap": {
+    "description": "Watch Party on web, Apple, Android and Roku. Brief player notice after a member action. {name} is the display name of the person who acted.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "watchParty.ballot.addCaption": "Anyone can add one",
   "@watchParty.ballot.addCaption": {
     "description": "Roku and Android TV: small caption under the add-a-title card telling members that any member may suggest titles. Apple TV: same caption under the add-a-title card in the voting lobby.",
@@ -51788,6 +51896,254 @@
     },
     "x-platforms": [
       "android"
+    ]
+  },
+  "watchParty.next.after": "After an episode",
+  "@watchParty.next.after": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.auto": "Play next episode automatically",
+  "@watchParty.next.auto": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.cancel": "Cancel",
+  "@watchParty.next.cancel": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.controls": "Playback controls",
+  "@watchParty.next.controls": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.countdown": "Playing in {seconds}s",
+  "@watchParty.next.countdown": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room. {seconds} is the remaining whole seconds.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.next.everyone": "Everyone",
+  "@watchParty.next.everyone": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.hidden": "Hidden from your Watch Party picks",
+  "@watchParty.next.hidden": {
+    "description": "Watch Party on web, Apple, Android and Roku. Title picker row or private dismissal for the current viewer.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.hide": "Hide for me",
+  "@watchParty.next.hide": {
+    "description": "Watch Party on web, Apple, Android and Roku. Title picker row or private dismissal for the current viewer.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.hostOnly": "Host only",
+  "@watchParty.next.hostOnly": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.legacy": "Guests can play and pause",
+  "@watchParty.next.legacy": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.limited": "Only the host can seek",
+  "@watchParty.next.limited": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.personal": "Continue Watching",
+  "@watchParty.next.personal": {
+    "description": "Watch Party on web, Apple, Android and Roku. Title picker row or private dismissal for the current viewer.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.playNow": "Play now",
+  "@watchParty.next.playNow": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.preparing": "Preparing the next episode…",
+  "@watchParty.next.preparing": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.ready": "{ready} of {total} ready",
+  "@watchParty.next.ready": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room. {ready} is the number of prepared viewers. {total} is the number of participating viewers.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "ready": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.next.restart": "Start from beginning",
+  "@watchParty.next.restart": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.resume": "Resume at {time}",
+  "@watchParty.next.resume": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room. {time} is the formatted playback position.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchParty.next.sharedControls": "Everyone can play, pause, seek and skip intros",
+  "@watchParty.next.sharedControls": {
+    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.starting": "Starting…",
+  "@watchParty.next.starting": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.title": "Up next for everyone",
+  "@watchParty.next.title": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.together": "Continue Together",
+  "@watchParty.next.together": {
+    "description": "Watch Party on web, Apple, Android and Roku. Title picker row or private dismissal for the current viewer.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.undo": "Undo",
+  "@watchParty.next.undo": {
+    "description": "Watch Party on web, Apple, Android and Roku. Title picker row or private dismissal for the current viewer.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchParty.next.wait": "Wait for host",
+  "@watchParty.next.wait": {
+    "description": "Watch Party on web, Apple, Android and Roku. Shared episode countdown, lobby actions and autoplay preference for the host's room.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "watchParty.notice.hostStopped": "The host stopped playback",
