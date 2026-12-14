@@ -128853,6 +128853,175 @@
       "web"
     ]
   },
+  "web.admin.subtitleJobs.auto": "Automatic",
+  "@web.admin.subtitleJobs.auto": {
+    "description": "Web admin, AI subtitle jobs. Language label for transcription without a language hint.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.both": "Transcription and translation",
+  "@web.admin.subtitleJobs.both": {
+    "description": "Web admin, AI subtitle jobs. One job that transcribes audio and translates the transcript.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.cancel": "Cancel subtitle job for {title}",
+  "@web.admin.subtitleJobs.cancel": {
+    "description": "Web admin, AI subtitle jobs. Accessible name for the cancel button. {title} names the media.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.subtitleJobs.cancelError": "Couldn’t cancel the subtitle job.",
+  "@web.admin.subtitleJobs.cancelError": {
+    "description": "Web admin, AI subtitle jobs. An administrator tried to stop a job and the request failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.completed": "Completed",
+  "@web.admin.subtitleJobs.completed": {
+    "description": "Web admin, AI subtitle jobs. Label for the number of successful jobs during the selected period.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.day": "Last 24 hours",
+  "@web.admin.subtitleJobs.day": {
+    "description": "Web admin, AI subtitle jobs. Rolling period for the subtitle job history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.empty": "No completed or failed jobs in this period.",
+  "@web.admin.subtitleJobs.empty": {
+    "description": "Web admin, AI subtitle jobs. Empty state in subtitle job history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.failed": "Failed",
+  "@web.admin.subtitleJobs.failed": {
+    "description": "Web admin, AI subtitle jobs. Label for the number of failed jobs during the selected period.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.file": "File {id}",
+  "@web.admin.subtitleJobs.file": {
+    "description": "Web admin, AI subtitle jobs. Fallback title for unavailable media. {id} is the file identifier.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.subtitleJobs.historyError": "Couldn’t load subtitle job history.",
+  "@web.admin.subtitleJobs.historyError": {
+    "description": "Web admin, AI subtitle jobs. Recent results and counts could not be fetched.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.languages": "Top languages by completed jobs",
+  "@web.admin.subtitleJobs.languages": {
+    "description": "Web admin, AI subtitle jobs. Most common requested languages for successful jobs in the selected period.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.loadError": "Couldn’t load subtitle jobs.",
+  "@web.admin.subtitleJobs.loadError": {
+    "description": "Web admin, AI subtitle jobs. The subtitle queue could not be fetched.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.month": "Last 30 days",
+  "@web.admin.subtitleJobs.month": {
+    "description": "Web admin, AI subtitle jobs. Rolling period for the subtitle job history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.more": "Show more jobs",
+  "@web.admin.subtitleJobs.more": {
+    "description": "Web admin, AI subtitle jobs. Button to reveal more active subtitle jobs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.period": "Time period",
+  "@web.admin.subtitleJobs.period": {
+    "description": "Web admin, AI subtitle jobs. Accessible name for the range selector for subtitle job history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.recent": "Recent jobs",
+  "@web.admin.subtitleJobs.recent": {
+    "description": "Web admin, AI subtitle jobs. Heading above the latest completed and failed jobs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.requester": "Requested by {name}",
+  "@web.admin.subtitleJobs.requester": {
+    "description": "Web admin, AI subtitle jobs. The account that requested the job. {name} is the username.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.subtitleJobs.title": "AI subtitle jobs",
+  "@web.admin.subtitleJobs.title": {
+    "description": "Web admin, AI subtitle jobs. Heading in Server Activity and Tasks for transcription and translation jobs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.transcribe": "Transcription",
+  "@web.admin.subtitleJobs.transcribe": {
+    "description": "Web admin, AI subtitle jobs. Job type that turns audio into subtitle text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.translate": "Translation",
+  "@web.admin.subtitleJobs.translate": {
+    "description": "Web admin, AI subtitle jobs. Job type that translates an existing subtitle track.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.unknownRequester": "Unknown requester",
+  "@web.admin.subtitleJobs.unknownRequester": {
+    "description": "Web admin, AI subtitle jobs. Shown when the requesting account is missing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.subtitleJobs.week": "Last 7 days",
+  "@web.admin.subtitleJobs.week": {
+    "description": "Web admin, AI subtitle jobs. Rolling period for the subtitle job history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.subtitles.page.loadFailed": "Unable to load subtitles. {error}",
   "@web.admin.subtitles.page.loadFailed": {
     "description": "Web admin, Subtitles page: error shown when the subtitle list fails to load. {error}: the error text, as received.",
