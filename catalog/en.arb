@@ -924,6 +924,22 @@
       "android"
     ]
   },
+  "apple.infoPlist.ios.nsCameraUsageDescription": "Silo uses your camera to scan a server invitation or pair a TV.",
+  "@apple.infoPlist.ios.nsCameraUsageDescription": {
+    "description": "iOS camera permission prompt when scanning a Silo invitation or TV code.",
+    "x-platforms": [
+      "apple"
+    ],
+    "x-plistKey": "NSCameraUsageDescription"
+  },
+  "apple.infoPlist.ios.nsFaceIDUsageDescription": "Silo uses Face ID to protect access to Sync settings and your recovery code.",
+  "@apple.infoPlist.ios.nsFaceIDUsageDescription": {
+    "description": "iOS Face ID permission prompt when opening Sync.",
+    "x-platforms": [
+      "apple"
+    ],
+    "x-plistKey": "NSFaceIDUsageDescription"
+  },
   "apple.infoPlist.ios.nsLocalNetworkUsageDescription": "Silo uses your local network to find Silo servers, and to set up, find, and control Silo on your TV.",
   "@apple.infoPlist.ios.nsLocalNetworkUsageDescription": {
     "description": "iOS permission prompt text the system shows when Silo first asks for this access. Keep it in step with iosApp/iosApp/Info.plist.",
@@ -15599,6 +15615,10 @@
   "error.rate_limited": "Too many requests. Wait a moment and try again.",
   "@error.rate_limited": {
     "description": "Error message shown when the server answers with the v2 problem type `rate_limited` (server title: \"Rate limited\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
+  "error.recent_sign_in_required": "Sign in again, then try again right away.",
+  "@error.recent_sign_in_required": {
+    "description": "Error message shown when the server answers with the v2 problem type `recent_sign_in_required` (server title: \"Recent sign-in required\"): the session is too old for this change, or its sign-in wasn't approved in a way that allows it. Today only adding a first password answers it, from a browser session opened by device sign-in more than a few minutes ago (the server's detail gives the limit) or approved by another device sign-in; the person signs in again (approving from the Silo app) and repeats the change. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own on any client."
   },
   "error.request_timeout": "The request took too long. Try again.",
   "@error.request_timeout": {
@@ -46651,6 +46671,895 @@
       "apple"
     ]
   },
+  "siloSync.accept": "Accept Invitation",
+  "@siloSync.accept": {
+    "description": "Silo Sync on Apple devices. Accept in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.accountAccess": "Use this account on a paired TV",
+  "@siloSync.accountAccess": {
+    "description": "Silo Sync label for the list of TVs that can receive invitations.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.accountAdded": "Account added to Silo.",
+  "@siloSync.accountAdded": {
+    "description": "Silo Sync on Apple devices. Account added in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.accountReused": "This server reused an account ID. Replacing the saved account removes it from Sync and adds the new account without its old profile links.",
+  "@siloSync.accountReused": {
+    "description": "Silo Sync. Warning when creation times differ.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.accountUncertain": "The server can’t verify when this account was created. Keep the saved profile links only if this is the same account.",
+  "@siloSync.accountUncertain": {
+    "description": "Silo Sync. Caution when the creation time is missing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.accounts": "Accounts in Sync",
+  "@siloSync.accounts": {
+    "description": "Silo Sync on Apple devices. Accounts in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addDevice": "Add a Device",
+  "@siloSync.addDevice": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. addDevice.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addPasskey": "Add a Passkey",
+  "@siloSync.addPasskey": {
+    "description": "Button to create a passkey for the encrypted list in Silo Sync settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addPassword": "Add a Password",
+  "@siloSync.addPassword": {
+    "description": "Add local password to an eligible server account during Sync exit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.allowApp": "Allow Access",
+  "@siloSync.allowApp": {
+    "description": "Confirm access for an external player to the selected server accounts, in Silo Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.appCheckRequired": "This store needs to verify the app. Try creating the list on a supported phone.",
+  "@siloSync.appCheckRequired": {
+    "description": "Silo Sync on Apple. The store requires device verification to create a record.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.appWarning": "This third-party app can browse, play and download media as the selected accounts, subject to their permissions and profile PINs. It may keep files it downloads.",
+  "@siloSync.appWarning": {
+    "description": "Explains access to selected accounts on the Silo Sync grant confirmation.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.approval": "An administrator needs to approve this device. Try signing in again after approval.",
+  "@siloSync.approval": {
+    "description": "Silo Sync on Apple devices. Approval in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.chooseAccount": "Choose an Account",
+  "@siloSync.chooseAccount": {
+    "description": "Silo Sync on Apple devices. Choose account in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.confirmAccess": "I can sign in without Sync",
+  "@siloSync.confirmAccess": {
+    "description": "Person confirms access by password or provider to this account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.connect": "Sign In on This Device",
+  "@siloSync.connect": {
+    "description": "Silo Sync on Apple devices. Connect in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.connectedApps": "Connected Apps",
+  "@siloSync.connectedApps": {
+    "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. connectedApps.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.decline": "Decline Invitation",
+  "@siloSync.decline": {
+    "description": "Silo Sync on Apple devices. Decline in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.delete": "Delete Sync Data",
+  "@siloSync.delete": {
+    "description": "Silo Sync on Apple devices. Delete in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.deleteConfirm": "Permanently Delete Sync Data",
+  "@siloSync.deleteConfirm": {
+    "description": "Silo Sync on Apple devices. Delete confirm in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.deletePrompt": "Permanently delete your encrypted list and all TV inboxes? You can’t undo this. Your server accounts will stay on their servers.",
+  "@siloSync.deletePrompt": {
+    "description": "Silo Sync on Apple devices. Delete prompt in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.deviceAdded": "Device connected",
+  "@siloSync.deviceAdded": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. deviceAdded.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.deviceLink": "Pairing link from your new device",
+  "@siloSync.deviceLink": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. deviceLink.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.devices": "Your devices",
+  "@siloSync.devices": {
+    "description": "Silo Sync on Apple devices. Devices in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.directSignIn": "Sign In with Password or Provider",
+  "@siloSync.directSignIn": {
+    "description": "Silo Sync on Apple. Action to sign in using server login instead of an app key.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.disconnectApp": "Disconnect App",
+  "@siloSync.disconnectApp": {
+    "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. disconnectApp.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.disconnectPrompt": "This installation will lose access to the accounts shown as each server confirms removal. Files already saved may remain on the device.",
+  "@siloSync.disconnectPrompt": {
+    "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. disconnectPrompt.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.enable": "Turn On Sync",
+  "@siloSync.enable": {
+    "description": "Silo Sync on Apple devices. Enable in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.error": "Sync couldn’t finish. Check your connection and try again.",
+  "@siloSync.error": {
+    "description": "Silo Sync on Apple devices. Error in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.full": "Your encrypted list has reached its size limit.",
+  "@siloSync.full": {
+    "description": "Silo Sync on Apple devices. Full in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.identityError": "The server or account identity changed. Check the server and sign in again.",
+  "@siloSync.identityError": {
+    "description": "Silo Sync on Apple devices. Identity error in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.importLocal": "Include my local servers and profiles",
+  "@siloSync.importLocal": {
+    "description": "Consent before combining an offline list with a Sync record or a QR transfer on Apple personal devices.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.importWarning": "Only continue if both lists are yours. Local account and profile changes, including removals, will be shared with the other devices.",
+  "@siloSync.importWarning": {
+    "description": "Explains how merging personal devices affects other devices before the person explicitly approves import.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.inbox": "Paired accounts",
+  "@siloSync.inbox": {
+    "description": "Silo Sync on Apple devices. Inbox in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.intro": "Keep your servers and accounts together on your devices. Only devices you approve can open your encrypted list.",
+  "@siloSync.intro": {
+    "description": "Silo Sync on Apple devices. Intro in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.invalid": "Check the code and password, then try again.",
+  "@siloSync.invalid": {
+    "description": "Silo Sync on Apple devices. Invalid in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.invitations": "TV invitations",
+  "@siloSync.invitations": {
+    "description": "Silo Sync on Apple devices. Invitations in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.inviteTV": "Invite a TV",
+  "@siloSync.inviteTV": {
+    "description": "Silo Sync menu for inviting a paired TV to an account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.join": "Join a Server",
+  "@siloSync.join": {
+    "description": "Silo Sync on Apple devices. Join in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.joinField": "Join link or scan code",
+  "@siloSync.joinField": {
+    "description": "Silo Sync on Apple devices. Join field in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.joinHelp": "Paste the link or code from the server. Check the server address before joining.",
+  "@siloSync.joinHelp": {
+    "description": "Silo Sync on Apple devices. Join help in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.keepKeys": "Keep using this device’s sign-in keys",
+  "@siloSync.keepKeys": {
+    "description": "Optional choice for this device's account keys when stopping Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.localAccounts": "Add a saved account",
+  "@siloSync.localAccounts": {
+    "description": "Silo Sync on Apple devices. Local accounts in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.makeCode": "Create Recovery Code",
+  "@siloSync.makeCode": {
+    "description": "Silo Sync on Apple devices. Make code in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.newRecovery": "Replace Recovery Code",
+  "@siloSync.newRecovery": {
+    "description": "Replace an existing recovery code with a new one on the Silo Sync settings screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.noPendingSignIns": "No devices are waiting for approval.",
+  "@siloSync.noPendingSignIns": {
+    "description": "Silo Sync. Empty list of devices waiting for approval.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.page": "Sync page address",
+  "@siloSync.page": {
+    "description": "HTTPS origin of the Sync page in advanced Sync services.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairCode": "Pairing link from TV",
+  "@siloSync.pairCode": {
+    "description": "Silo Sync on Apple devices. Pair code in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairDone": "TV connected",
+  "@siloSync.pairDone": {
+    "description": "Silo Sync on Apple devices. Pair done in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairExpired": "This code may have expired, or the devices may use different Sync services.",
+  "@siloSync.pairExpired": {
+    "description": "Apple companion pairing when the receiver is unavailable or the selected services differ.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairHelp": "Use Silo Sync on your phone to scan this code. Choose the account you want on this TV.",
+  "@siloSync.pairHelp": {
+    "description": "Silo Sync on Apple devices. Pair help in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairTV": "Set Up a TV",
+  "@siloSync.pairTV": {
+    "description": "Silo Sync on Apple devices. Pair t v in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pairing": "Waiting for your phone…",
+  "@siloSync.pairing": {
+    "description": "Silo Sync on Apple devices. Pairing in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passwordNeeded": "Add a password or confirm you can sign in through your provider before continuing.",
+  "@siloSync.passwordNeeded": {
+    "description": "Explains an account without a local password when stopping Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pendingSignIns": "Device sign-in requests",
+  "@siloSync.pendingSignIns": {
+    "description": "Silo Sync. Heading for devices waiting for approval.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pendingTV": "TV updates waiting to send",
+  "@siloSync.pendingTV": {
+    "description": "Silo Sync status for pending changes to a shared TV.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileAll": "Include future profiles",
+  "@siloSync.profileAll": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileAll in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileApply": "Accept changes from this server",
+  "@siloSync.profileApply": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileApply in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileBring": "Add local profiles to Sync",
+  "@siloSync.profileBring": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileBring in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileCapacity": "Places available",
+  "@siloSync.profileCapacity": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileCapacity in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileChanges": "Review changes from this server",
+  "@siloSync.profileChanges": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileChanges in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileChoice": "Use synced profiles for this account?",
+  "@siloSync.profileChoice": {
+    "description": "Silo Sync on Apple devices. Profile choice in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileClearPIN": "Clear PIN",
+  "@siloSync.profileClearPIN": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileClearPIN in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileConflict": "The profiles or affected accounts changed. Review them again before continuing.",
+  "@siloSync.profileConflict": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileConflict in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileDetach": "Disconnect profiles? This keeps the profiles and their history on this account.",
+  "@siloSync.profileDetach": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileDetach in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileEarlier": "Move earlier",
+  "@siloSync.profileEarlier": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileEarlier in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLater": "Move later",
+  "@siloSync.profileLater": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileLater in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLibraries": "Choose libraries for child profiles on this server.",
+  "@siloSync.profileLibraries": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileLibraries in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLimit": "Choose fewer profiles or check the matches. Local profiles still take up places.",
+  "@siloSync.profileLimit": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileLimit in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileMainPIN": "Current main profile PIN, if set",
+  "@siloSync.profileMainPIN": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileMainPIN in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileMatch": "Match on this account",
+  "@siloSync.profileMatch": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileMatch in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileNew": "Create on this account",
+  "@siloSync.profileNew": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileNew in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileNewPIN": "New four digit PIN",
+  "@siloSync.profileNewPIN": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileNewPIN in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileOffline": "Offline or unavailable",
+  "@siloSync.profileOffline": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileOffline in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileOwner": "This server has local restrictions or overrides.",
+  "@siloSync.profileOwner": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileOwner in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilePINWarning": "Participating servers receive the PIN. Avoid reusing a sensitive PIN.",
+  "@siloSync.profilePINWarning": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profilePINWarning in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilePending": "Some profile changes still need review or delivery. Check this account and try again.",
+  "@siloSync.profilePending": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profilePending in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileRemove": "Permanently delete profile",
+  "@siloSync.profileRemove": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileRemove in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileRemoved": "Already deleted",
+  "@siloSync.profileRemoved": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileRemoved in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileRestore": "Restore shared values",
+  "@siloSync.profileRestore": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileRestore in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileReview": "Review profiles",
+  "@siloSync.profileReview": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileReview in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSeparate": "Keep Profiles Separate",
+  "@siloSync.profileSeparate": {
+    "description": "Silo Sync on Apple devices. Profile separate in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileServerCount": "Affected servers",
+  "@siloSync.profileServerCount": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileServerCount in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileTypeName": "Type the exact profile name to confirm",
+  "@siloSync.profileTypeName": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileTypeName in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileUse": "Use Synced Profiles",
+  "@siloSync.profileUse": {
+    "description": "Silo Sync on Apple devices. Profile use in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileWarning": "This permanently erases the profile, watch history, progress, favourites, watchlist, personal collections and settings on these accounts. Offline servers apply deletion when they reconnect. This cannot be undone.",
+  "@siloSync.profileWarning": {
+    "description": "Silo Sync on iPhone, iPad and Mac. profileWarning in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.providerRenewal": "Sign in through your provider, then try again on this device.",
+  "@siloSync.providerRenewal": {
+    "description": "Silo Sync on Apple. Prompt when a linked account needs fresh provider authentication.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.ready": "Sync is up to date.",
+  "@siloSync.ready": {
+    "description": "Silo Sync on Apple devices. Ready in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.receiveDevice": "Show QR Code on This Device",
+  "@siloSync.receiveDevice": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. receiveDevice.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.receivePrompt": "On a trusted phone, open Silo Sync and choose Add a Device to scan this code.",
+  "@siloSync.receivePrompt": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. receivePrompt.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.recoverInfo": "Enter your saved recovery code. If you created a password, enter that too.",
+  "@siloSync.recoverInfo": {
+    "description": "Silo Sync on Apple devices. Recover info in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.recoveryCode": "Recovery code",
+  "@siloSync.recoveryCode": {
+    "description": "Silo Sync on Apple devices. Recovery code in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.recoveryPassword": "Recovery password (optional)",
+  "@siloSync.recoveryPassword": {
+    "description": "Silo Sync on Apple devices. Recovery password in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.recoveryWarning": "Save this code somewhere private. If you choose a password, you’ll need both to recover Sync.",
+  "@siloSync.recoveryWarning": {
+    "description": "Silo Sync on Apple devices. Recovery warning in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.refresh": "Sync Now",
+  "@siloSync.refresh": {
+    "description": "Silo Sync on Apple devices. Refresh in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.relay": "Pairing relay address",
+  "@siloSync.relay": {
+    "description": "HTTPS pairing relay URL in advanced Sync services.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removalPending": "Server removal pending",
+  "@siloSync.removalPending": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removalPending.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removeAccount": "Remove from Sync",
+  "@siloSync.removeAccount": {
+    "description": "Silo Sync on Apple devices. Remove account in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removeDevice": "Remove Device",
+  "@siloSync.removeDevice": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removeDevice.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery code may still let this device sign in again.",
+  "@siloSync.removeDevicePrompt": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removeDevicePrompt.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removePrompt": "Remove this account from your synced list? Other accounts on this server will stay.",
+  "@siloSync.removePrompt": {
+    "description": "Silo Sync on Apple devices. Remove prompt in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removeTVPrompt": "Close this TV’s inbox, withdraw its pending invitations and sign out the accounts you paired? Servers that are offline will sign out the TV when they reconnect.",
+  "@siloSync.removeTVPrompt": {
+    "description": "Confirmation before removing a paired TV from the person's devices in Silo Sync on iPhone, iPad and Mac.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.replaceAccount": "Replace the old account? Its profile settings will stay separate.",
+  "@siloSync.replaceAccount": {
+    "description": "Silo Sync. Confirmation for a different account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.replaceWarning": "Your previous recovery code will stop working immediately. Save the new code before closing this screen.",
+  "@siloSync.replaceWarning": {
+    "description": "Warns before changing recovery access in the Apple Sync settings screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.requestPIN": "Switch to this account’s main profile and verify its PIN to continue.",
+  "@siloSync.requestPIN": {
+    "description": "Silo Sync on Apple devices. Request p i n in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restore": "Recover Sync",
+  "@siloSync.restore": {
+    "description": "Silo Sync on Apple devices. Restore in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sameAccount": "Is this the same account?",
+  "@siloSync.sameAccount": {
+    "description": "Silo Sync. Prompt when an account creation time is unknown.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.savedCode": "I saved this recovery code",
+  "@siloSync.savedCode": {
+    "description": "Confirmation before the app registers a persistent recovery key.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.scan": "Scan Code",
+  "@siloSync.scan": {
+    "description": "Silo Sync on Apple devices. Scan in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.serverKeyChanged": "This server’s key changed. Check the server before continuing.",
+  "@siloSync.serverKeyChanged": {
+    "description": "Silo Sync. Server identity warning after a change of TLS key.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.services": "Sync Services",
+  "@siloSync.services": {
+    "description": "Advanced self-hosted store, relay and page settings on all Apple platforms.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.shareAddresses": "Share server addresses only",
+  "@siloSync.shareAddresses": {
+    "description": "Silo Sync choice to hand an app the server name and addresses for a separate sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.showQR": "Set Up with Silo Sync",
+  "@siloSync.showQR": {
+    "description": "Silo Sync on Apple devices. Show q r in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.signIn": "Sign in to Sync",
+  "@siloSync.signIn": {
+    "description": "Silo Sync on Apple devices. Sign in in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.stop": "Stop Using Silo Sync",
+  "@siloSync.stop": {
+    "description": "Open the guided exit from Silo Sync on Apple platforms.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.stopWarning": "Check that you can still sign in to every account. Stopping Sync permanently deletes the encrypted list and all TV inboxes. You can’t undo this.",
+  "@siloSync.stopWarning": {
+    "description": "Explains the permanent removal of the encrypted list while stopping Silo Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.storageError": "Silo couldn’t save your changes on this device.",
+  "@siloSync.storageError": {
+    "description": "Silo Sync on Apple devices. Storage error in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.store": "Sync service address",
+  "@siloSync.store": {
+    "description": "Silo Sync on Apple devices. Store in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.thirdParty": "Third-party",
+  "@siloSync.thirdParty": {
+    "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. thirdParty.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.title": "Silo Sync",
+  "@siloSync.title": {
+    "description": "Silo Sync on Apple devices. Title in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.transferPrompt": "Only approve your own device. It will receive your server list and keys to sign in to your accounts.",
+  "@siloSync.transferPrompt": {
+    "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. transferPrompt.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.turnOff": "Turn Off Sync Here",
+  "@siloSync.turnOff": {
+    "description": "Disconnect just this device in Sync settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.turnOffWarning": "Keep local servers and accounts on this device. Changes will stop syncing here. Your other devices can still use Sync.",
+  "@siloSync.turnOffWarning": {
+    "description": "Explains turning Sync off just on this installation.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.unlock": "Unlock Silo Sync",
+  "@siloSync.unlock": {
+    "description": "Silo Sync on Apple devices. Unlock in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.unsupported": "Update Silo to open this list.",
+  "@siloSync.unsupported": {
+    "description": "Silo Sync on Apple devices. Unsupported in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.update": "Check for Updates",
+  "@siloSync.update": {
+    "description": "Silo Sync on Apple devices. Update in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.usePasskey": "Open with a Passkey",
+  "@siloSync.usePasskey": {
+    "description": "Button to recover a Silo Sync list through the user's passkey.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "skipIntro.skip": "Skip Intro",
   "@skipIntro.skip": {
     "description": "Roku player button, shown during a TV episode's intro. Selecting it jumps past the intro.",
@@ -47125,6 +48034,900 @@
     "description": "Apple tvOS: hint at the foot of the subtitle search panel, beside the Back icon, while a chosen subtitle downloads; Back does nothing until then.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "sync.addAccount": "Add current account",
+  "@sync.addAccount": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Add account in account setup or settings."
+  },
+  "sync.addDevice": "Add a personal device",
+  "@sync.addDevice": {
+    "description": "Android Silo Sync. Start pairing a new personal device.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.addPasskey": "Add a passkey",
+  "@sync.addPasskey": {
+    "description": "Android Silo Sync. Action to save a new method of opening Sync.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.addPassword": "Add a password",
+  "@sync.addPassword": {
+    "description": "Silo Sync. Set the first password on a server account.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.allowCamera": "Allow camera access to scan a code, or paste it instead.",
+  "@sync.allowCamera": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Pairing screen after camera permission was declined."
+  },
+  "sync.approval": "Waiting for an administrator to approve this device.",
+  "@sync.approval": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Approval in account setup or settings."
+  },
+  "sync.chooseTv": "Choose accounts for this TV",
+  "@sync.chooseTv": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Choose tv in account setup or settings."
+  },
+  "sync.code": "App code or link",
+  "@sync.code": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Code in account setup or settings."
+  },
+  "sync.confirmDevice": "This device will be able to open your private server list. Only add a device you control.",
+  "@sync.confirmDevice": {
+    "description": "Android Silo Sync. Confirmation before transferring access.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.confirmIdentity": "The server may have reused this account ID. Only continue if this is the same account. Continuing may share synced profiles with it.",
+  "@sync.confirmIdentity": {
+    "description": "Silo Sync. Confirmation before keeping a link to a restored account.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.confirmProvider": "I can sign in with a password or through my provider",
+  "@sync.confirmProvider": {
+    "description": "Silo Sync. Confirmation of an alternate way to log in.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.confirmRemoveDevice": "Remove this device’s access? You may need to finish signing out on any servers that are offline.",
+  "@sync.confirmRemoveDevice": {
+    "description": "Silo Sync on Android. Confirmation when disconnecting a device from the list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.confirmRevokeRecovery": "This code will no longer restore your list. Keep another device or a passkey available before revoking it.",
+  "@sync.confirmRevokeRecovery": {
+    "description": "Silo Sync on Android. Confirmation before withdrawing a recovery code.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.confirmServer": "Confirm this server before signing in.",
+  "@sync.confirmServer": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Confirm server in account setup or settings."
+  },
+  "sync.deleteConfirm": "Permanently delete saved list",
+  "@sync.deleteConfirm": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Delete confirm in account setup or settings."
+  },
+  "sync.deleteInboxes": "This also deletes your paired TVs’ inboxes.",
+  "@sync.deleteInboxes": {
+    "description": "Silo Sync. Warning that stopping Sync deletes TV inboxes.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.deleteTitle": "Delete your saved server list?",
+  "@sync.deleteTitle": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Delete title in account setup or settings."
+  },
+  "sync.deleteWarning": "This permanently deletes your encrypted list from Sync. No recovery code will restore it. Your accounts on the servers will still exist.",
+  "@sync.deleteWarning": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Delete warning in account setup or settings."
+  },
+  "sync.description": "Keep your server list encrypted and available on your personal devices.",
+  "@sync.description": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Description in account setup or settings."
+  },
+  "sync.finished": "Sync complete",
+  "@sync.finished": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Finished in account setup or settings."
+  },
+  "sync.fromDevice": "Get my list from another device",
+  "@sync.fromDevice": {
+    "description": "Android Silo Sync. Receive the server list from a personal device.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.importAccounts": "Import local accounts",
+  "@sync.importAccounts": {
+    "description": "Silo Sync. Button to import accounts already saved here.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.importWarning": "Opening this list replaces your local Sync list. Choose which local accounts to add. Existing server sessions stay on this device.",
+  "@sync.importWarning": {
+    "description": "Silo Sync. Explain what happens when opening a new list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.join": "Join a server",
+  "@sync.join": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Join in account setup or settings."
+  },
+  "sync.keepKeys": "Keep using sign-in keys on this device",
+  "@sync.keepKeys": {
+    "description": "Silo Sync. Option to retain local access after stopping Sync.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.locked": "Unlock to continue with Silo Sync",
+  "@sync.locked": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Unlock prompt before showing private data."
+  },
+  "sync.manageDevices": "Manage devices",
+  "@sync.manageDevices": {
+    "description": "Android Silo Sync. Button to view the list of paired devices.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.newRecoveryCode": "Create recovery code",
+  "@sync.newRecoveryCode": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. New recovery code in account setup or settings."
+  },
+  "sync.offer": "Add this account to the TV?",
+  "@sync.offer": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Offer in account setup or settings."
+  },
+  "sync.offlineWarning": "Without a recovery code or another device, you could lose access to your saved list.",
+  "@sync.offlineWarning": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Warning before turning off the last device."
+  },
+  "sync.openPasskey": "Open with a passkey",
+  "@sync.openPasskey": {
+    "description": "Android Silo Sync. Action to open a saved Sync list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.openTransferred": "Open with a transferred app key",
+  "@sync.openTransferred": {
+    "description": "Android Silo Sync. Restore Sync using the key transferred to a new Android device.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.openerLost": "A way to open your list is no longer available. Set it up again.",
+  "@sync.openerLost": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Android warning when a provider key is unavailable while rotating the key to a saved list."
+  },
+  "sync.pageAccess": "The app supplied this name. Silo hasn’t verified its publisher. Choose which accounts to share.",
+  "@sync.pageAccess": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Access."
+  },
+  "sync.pageAddress": "Share the server name and addresses only. Sign in separately.",
+  "@sync.pageAddress": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Address."
+  },
+  "sync.pageApply": "Approve change",
+  "@sync.pageApply": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Apply."
+  },
+  "sync.pageApprove": "Allow access",
+  "@sync.pageApprove": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Approve."
+  },
+  "sync.pageDecline": "Decline",
+  "@sync.pageDecline": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Decline."
+  },
+  "sync.pageIntro": "Scan a code from the Sync page or a player, or paste its link.",
+  "@sync.pageIntro": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Intro."
+  },
+  "sync.pageKeyLimit": "The app needs to provide a separate key for each account. Select fewer accounts.",
+  "@sync.pageKeyLimit": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. KeyLimit."
+  },
+  "sync.pageOpen": "Scan with Silo",
+  "@sync.pageOpen": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Open."
+  },
+  "sync.pagePermissions": "Within your profile’s limits, the app can play and download media, update progress and preferences, make requests, manage personal collections and subtitles, and read notifications. Files already downloaded may remain after access ends.",
+  "@sync.pagePermissions": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Permissions."
+  },
+  "sync.pagePicture": "Change this profile’s picture?",
+  "@sync.pagePicture": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Picture."
+  },
+  "sync.pageRemoveApp": "Revoke this app’s access? Downloaded files may remain.",
+  "@sync.pageRemoveApp": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. RemoveApp."
+  },
+  "sync.pageRemoveDevice": "Remove this device and revoke its access to your synced accounts?",
+  "@sync.pageRemoveDevice": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. RemoveDevice."
+  },
+  "sync.pageRemoveServer": "Remove this server and all its accounts from Sync and paired TVs?",
+  "@sync.pageRemoveServer": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. RemoveServer."
+  },
+  "sync.pageRename": "Rename this profile?",
+  "@sync.pageRename": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Rename."
+  },
+  "sync.pageReview": "Review access",
+  "@sync.pageReview": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Review."
+  },
+  "sync.pageShare": "Share server names and addresses, account names and roles, device and app details, and profile names and preset pictures with this browser? You’ll confirm changes here.",
+  "@sync.pageShare": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Share."
+  },
+  "sync.pageThirdParty": "Third-party",
+  "@sync.pageThirdParty": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. ThirdParty."
+  },
+  "sync.pageUnavailable": "No eligible accounts or addresses are available.",
+  "@sync.pageUnavailable": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Unavailable."
+  },
+  "sync.pageWaiting": "Connected. Keep this screen open to review requests from the browser.",
+  "@sync.pageWaiting": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync browser pairing and player access on Android phones and tablets. Waiting."
+  },
+  "sync.pairConfirm": "Send these accounts to this TV?",
+  "@sync.pairConfirm": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Confirm sharing the selected accounts with the paired TV."
+  },
+  "sync.pairExpired": "The code may have expired or the devices may use different Sync services. Check Sync services and scan a fresh code.",
+  "@sync.pairExpired": {
+    "description": "Android companion pairing when the receiver is unavailable or the selected services differ.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.pairTv": "Set up a TV",
+  "@sync.pairTv": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Pair tv in account setup or settings."
+  },
+  "sync.passkeyName": "Silo servers",
+  "@sync.passkeyName": {
+    "description": "Android Silo Sync. Display name of the credential for a Silo Sync list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.passkeyUnavailable": "This passkey can’t open your list. Try another device or a recovery code.",
+  "@sync.passkeyUnavailable": {
+    "description": "Android Silo Sync. Recovery options if passkey access fails.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.passwordOptional": "Recovery password (optional)",
+  "@sync.passwordOptional": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Password optional in account setup or settings."
+  },
+  "sync.pending": "Changes are saved on this device. Sync again to send them.",
+  "@sync.pending": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Local edits are awaiting upload after a failed attempt."
+  },
+  "sync.pendingApproval": "Approve a new device",
+  "@sync.pendingApproval": {
+    "description": "Android Silo Sync. Action to grant access to a pending device.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.profileBring": "Add to synced profiles",
+  "@sync.profileBring": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Bring."
+  },
+  "sync.profileCapacity": "Select fewer profiles or match them with existing profiles.",
+  "@sync.profileCapacity": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Capacity."
+  },
+  "sync.profileChanges": "Share these changes from the server?",
+  "@sync.profileChanges": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Changes."
+  },
+  "sync.profileClearPin": "Clear PIN",
+  "@sync.profileClearPin": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Clear Pin."
+  },
+  "sync.profileCreate": "Create on this server",
+  "@sync.profileCreate": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Create."
+  },
+  "sync.profileDeleteConfirm": "Permanently delete {name} (servers affected: {count})",
+  "@sync.profileDeleteConfirm": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Delete Confirm. {name} is the profile name. {count} is the number of servers affected.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sync.profileDeleteWarning": "This permanently erases the profile, watch history, progress, favourites, watchlist, personal collections and settings on these accounts. Offline servers apply deletion when they reconnect. This cannot be undone.",
+  "@sync.profileDeleteWarning": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Delete Warning."
+  },
+  "sync.profileDeleted": "Already deleted here",
+  "@sync.profileDeleted": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Deleted."
+  },
+  "sync.profileLocal": "Keep on this server",
+  "@sync.profileLocal": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Local."
+  },
+  "sync.profileMainPin": "Main profile PIN",
+  "@sync.profileMainPin": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Main Pin."
+  },
+  "sync.profileMatch": "Match with {name}",
+  "@sync.profileMatch": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Match. {name} is the profile name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sync.profileNewPin": "New PIN for {name}",
+  "@sync.profileNewPin": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. New Pin. {name} is the profile name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sync.profileOrderDown": "Move down",
+  "@sync.profileOrderDown": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Order Down."
+  },
+  "sync.profileOrderUp": "Move up",
+  "@sync.profileOrderUp": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Order Up."
+  },
+  "sync.profileOwner": "Managed on this server",
+  "@sync.profileOwner": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Owner."
+  },
+  "sync.profilePending": "Review pending profile changes",
+  "@sync.profilePending": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Pending."
+  },
+  "sync.profilePinWarning": "Participating servers receive the PIN. Choose four digits you don’t use elsewhere.",
+  "@sync.profilePinWarning": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Pin Warning."
+  },
+  "sync.profilePlaces": "{used} of {maximum} places in use",
+  "@sync.profilePlaces": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Places. {used} is the number of occupied profile slots. {maximum} is the profile limit for this account.",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "sync.profileRetry": "Check the connection, available places, profile matches and PIN, then review again.",
+  "@sync.profileRetry": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Retry."
+  },
+  "sync.profileReview": "Review synced profiles",
+  "@sync.profileReview": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Review."
+  },
+  "sync.profileSeparate": "Keep profiles separate",
+  "@sync.profileSeparate": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Separate."
+  },
+  "sync.profileSeparateWarning": "Stop syncing this account? All its profiles and their history will stay on this server.",
+  "@sync.profileSeparateWarning": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Separate Warning."
+  },
+  "sync.profileTypeName": "Type {name} to confirm",
+  "@sync.profileTypeName": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Type Name. {name} is the profile name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sync.profileUnavailable": "Offline",
+  "@sync.profileUnavailable": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync profile review on Android phones and tablets. Unavailable."
+  },
+  "sync.recoveryCode": "Recovery code",
+  "@sync.recoveryCode": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Recovery code in account setup or settings."
+  },
+  "sync.refresh": "Sync now",
+  "@sync.refresh": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Refresh in account setup or settings."
+  },
+  "sync.removeAccount": "Remove account from Sync",
+  "@sync.removeAccount": {
+    "description": "Android Silo Sync. Remove a membership from the saved server list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.removeExplanation": "Remove this account from your saved list and from TVs you paired. The account will still exist on its server.",
+  "@sync.removeExplanation": {
+    "description": "Android Silo Sync. Confirmation message for removing an account.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.replaceAccount": "Remove the old account from Sync and add the new account? The new account will have separate profiles.",
+  "@sync.replaceAccount": {
+    "description": "Silo Sync. Second confirmation before replacing a membership.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.replaceRecovery": "Replace recovery code",
+  "@sync.replaceRecovery": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Action to rotate the recovery code."
+  },
+  "sync.retry": "Sync could not finish. Check the connection and code, then try again.",
+  "@sync.retry": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Retry in account setup or settings."
+  },
+  "sync.reviewAfterSignIn": "Choose your main profile first. Then open Settings, Silo Sync, Profiles to review what you share.",
+  "@sync.reviewAfterSignIn": {
+    "description": "Silo Sync on Android. Help for a new account that needs to choose its main profile before reviewing Sync.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.revokeRecovery": "Revoke recovery code",
+  "@sync.revokeRecovery": {
+    "description": "Silo Sync on Android. Action to remove the current recovery code.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.saveCode": "Save this code in a password manager. Keep your password separately. Anyone with both can open your server list.",
+  "@sync.saveCode": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Save code in account setup or settings."
+  },
+  "sync.saved": "I saved my recovery code",
+  "@sync.saved": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Required confirmation after storing a recovery code."
+  },
+  "sync.scan": "Scan a QR code",
+  "@sync.scan": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Scan action in the pairing screen."
+  },
+  "sync.scanDevice": "On your other device, choose Add a personal device in Silo Sync and scan this code.",
+  "@sync.scanDevice": {
+    "description": "Android Silo Sync. Instructions beside the receiving device code.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.screenLock": "Set up a screen lock to protect your server list.",
+  "@sync.screenLock": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Screen lock in account setup or settings."
+  },
+  "sync.selectService": "Sync services",
+  "@sync.selectService": {
+    "description": "Android Silo Sync. Settings section for choosing an operator.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.sendOffer": "Invite this TV",
+  "@sync.sendOffer": {
+    "description": "Android Silo Sync. Action to share a server with a paired TV.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.serverKeyChanged": "This server’s key changed. Check with the server owner before connecting again.",
+  "@sync.serverKeyChanged": {
+    "description": "Android Silo Sync. Message when a known server presents an unexpected TLS key.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.serviceRelay": "Pairing relay address",
+  "@sync.serviceRelay": {
+    "description": "Android Silo Sync. Field for the relay URL.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.serviceStore": "Sync store address",
+  "@sync.serviceStore": {
+    "description": "Android Silo Sync. Field for the store URL.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.stopCheck": "Check access to every account before deleting your saved list and TV inboxes. Sign in to any accounts that are offline or unavailable.",
+  "@sync.stopCheck": {
+    "description": "Silo Sync. Remind the person to confirm future account access before deleting their saved list.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.stopUsing": "Stop using Silo Sync",
+  "@sync.stopUsing": {
+    "description": "Silo Sync. Open the exit screen.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "sync.title": "Silo Sync",
+  "@sync.title": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Title in account setup or settings."
+  },
+  "sync.turnOff": "Turn off Sync on this device",
+  "@sync.turnOff": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Disable Sync for this device."
+  },
+  "sync.turnOn": "Turn on Sync",
+  "@sync.turnOn": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Turn on in account setup or settings."
+  },
+  "sync.tv.codeExpired": "Scan the new code. Check that both devices use the same pairing relay.",
+  "@sync.tv.codeExpired": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Code expired in account setup or settings."
+  },
+  "sync.tv.decline": "Decline",
+  "@sync.tv.decline": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Decline in account setup or settings."
+  },
+  "sync.tv.invite": "Add {account} on {server} to this TV?",
+  "@sync.tv.invite": {
+    "x-platforms": [
+      "roku"
+    ],
+    "placeholders": {
+      "account": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    },
+    "description": "Silo Sync on Roku. Invite in account setup or settings. The viewer sees the selected account name in {account} and the server name in {server}."
+  },
+  "sync.tv.inviteEnded": "This invitation has ended. Send another one from your phone.",
+  "@sync.tv.inviteEnded": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Invite ended in account setup or settings."
+  },
+  "sync.tv.relay": "Pairing relay",
+  "@sync.tv.relay": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Relay in account setup or settings."
+  },
+  "sync.tv.relayError": "Enter an HTTPS address for the pairing relay.",
+  "@sync.tv.relayError": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Relay error in account setup or settings."
+  },
+  "sync.tv.removed": "Removed {account} on {server} from this TV.",
+  "@sync.tv.removed": {
+    "x-platforms": [
+      "roku"
+    ],
+    "placeholders": {
+      "account": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    },
+    "description": "Silo Sync on Roku. Removed in account setup or settings. The viewer sees the selected account name in {account} and the server name in {server}."
+  },
+  "sync.tv.scan": "Scan with the Silo app to set up this TV.",
+  "@sync.tv.scan": {
+    "x-platforms": [
+      "roku"
+    ],
+    "description": "Silo Sync on Roku. Scan in account setup or settings."
+  },
+  "sync.tvCode": "TV pairing link",
+  "@sync.tvCode": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Label for the TV pairing link field."
+  },
+  "sync.tvScan": "Scan this code in Silo Sync on your phone.",
+  "@sync.tvScan": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Tv scan in account setup or settings."
+  },
+  "sync.useProfiles": "Use synced profiles for this account?",
+  "@sync.useProfiles": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Use profiles in account setup or settings."
+  },
+  "sync.useRecovery": "Use a recovery code",
+  "@sync.useRecovery": {
+    "x-platforms": [
+      "android"
+    ],
+    "description": "Silo Sync on Android phones, tablets and TV. Use recovery in account setup or settings."
+  },
+  "sync.withdraw": "Withdraw invitation",
+  "@sync.withdraw": {
+    "description": "Android Silo Sync. Cancel an invitation that has not been accepted.",
+    "x-platforms": [
+      "android"
     ]
   },
   "tab.downloads": "Downloads",
@@ -121444,6 +123247,20 @@
       "web"
     ]
   },
+  "web.admin.settings.security.endpoint.keyChallenge": "Silo app sign-in: challenge",
+  "@web.admin.settings.security.endpoint.keyChallenge": {
+    "description": "Web admin, Security settings page: rate limit row for the challenge a Silo app device asks for before each signed request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.security.endpoint.keySignIn": "Silo app sign-in: sign in and add devices",
+  "@web.admin.settings.security.endpoint.keySignIn": {
+    "description": "Web admin, Security settings page: rate limit row for Silo app devices signing in, adding a device, and app codes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.security.endpoint.login": "Sign in",
   "@web.admin.settings.security.endpoint.login": {
     "description": "Web admin, Security settings page: rate limit row for the sign-in endpoint.",
@@ -121460,7 +123277,14 @@
   },
   "web.admin.settings.security.endpoint.passwordChange": "Change password",
   "@web.admin.settings.security.endpoint.passwordChange": {
-    "description": "Web admin, Security settings page: rate limit row for the password change endpoint.",
+    "description": "Web admin, Security settings page: rate limit row for the password change endpoint. Setting an account's first password spends the same limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.security.endpoint.profileSet": "Silo app: profile changes",
+  "@web.admin.settings.security.endpoint.profileSet": {
+    "description": "Web admin, Security settings page: rate limit row for the Silo app writing an account's profiles as one document; counted per account.",
     "x-platforms": [
       "web"
     ]
@@ -121685,6 +123509,309 @@
   "web.admin.settings.security.title": "Security",
   "@web.admin.settings.security.title": {
     "description": "Web admin, Security settings page: page heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.createLinkFor": "Create a sign-in link for {username}",
+  "@web.admin.settings.signIn.appKeys.createLinkFor": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Accessible name of the Create sign-in link button beside one account. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.description": "People sign in with the Silo app on devices they’ve added, without a password, and a change here applies as soon as you confirm it.",
+  "@web.admin.settings.signIn.appKeys.description": {
+    "description": "Web admin, Sign-in settings page, Silo app group: one sentence under the switch. Unlike the other switches on the page, this one does not wait for Save: it applies when the admin confirms.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.group": "Silo app",
+  "@web.admin.settings.signIn.appKeys.group": {
+    "description": "Web admin, Sign-in settings page, Silo app group: heading of the group with the switch for signing in with the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.label": "Sign in with the Silo app",
+  "@web.admin.settings.signIn.appKeys.label": {
+    "description": "Web admin, Sign-in settings page, Silo app group: name of the switch that lets people sign in with app keys (the Silo app on devices they added).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.linkReady": "Sign-in link ready until {time}",
+  "@web.admin.settings.signIn.appKeys.linkReady": {
+    "description": "Web admin, Sign-in settings page, Silo app group: status beside an account in the list: it has a sign-in link nobody has used yet. {time}: when the link expires, a formatted date and time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.linkUnavailable": "Password sign-in is off, so this account can’t use a sign-in link. <link>Link a sign-in provider account</link> for it, or turn password sign-in back on and give it a password.",
+  "@web.admin.settings.signIn.appKeys.linkUnavailable": {
+    "description": "Web admin, Sign-in settings page: note beside an account, in the confirmation before turning off the Silo app and in the list shown while it is off, when password sign-in is off and the account is not a break-glass account, so a sign-in link can't be made for it. <link> wraps a link to that account's page in Users.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.listFailed": "Couldn’t check who still needs a way to sign in.",
+  "@web.admin.settings.signIn.appKeys.listFailed": {
+    "description": "Web admin, Sign-in settings page, Silo app group: error when the list shown while the switch is off could not be loaded; a Retry button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.listLoading": "Checking who still needs a way to sign in…",
+  "@web.admin.settings.signIn.appKeys.listLoading": {
+    "description": "Web admin, Sign-in settings page, Silo app group: screen-reader status while the list shown while the switch is off is loading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.makeAnother": "Make another link",
+  "@web.admin.settings.signIn.appKeys.makeAnother": {
+    "description": "Web admin, Sign-in settings page, Silo app group: button beside an account in the list; opens the dialog that creates a sign-in link for it, replacing any earlier one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.makeAnotherFor": "Make another sign-in link for {username}",
+  "@web.admin.settings.signIn.appKeys.makeAnotherFor": {
+    "description": "Web admin, Sign-in settings page, Silo app group: accessible name of the Make another link button beside one account. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.noLiveLink": "No live sign-in link",
+  "@web.admin.settings.signIn.appKeys.noLiveLink": {
+    "description": "Web admin, Sign-in settings page, Silo app group: status beside an account in the list: it has no unused, unexpired sign-in link (none was made, it expired, or it was used without setting a password).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.noOtherWay": "No password or sign-in provider account",
+  "@web.admin.settings.signIn.appKeys.noOtherWay": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Reason shown beside each listed account: it signs in only with the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.afterNote": "A link works once, for 24 hours. Anyone who doesn’t set a password before it expires needs another link from you.",
+  "@web.admin.settings.signIn.appKeys.offDialog.afterNote": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Under the list of accounts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.changed": "Someone’s sign-in changed in the meantime: a link was used or expired, or someone new now signs in only with the Silo app. The list is up to date again: make a link where one is missing.",
+  "@web.admin.settings.signIn.appKeys.offDialog.changed": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". After the server refused the change because an account no longer has a usable sign-in link, or a new account now signs in only with the Silo app; the list was reloaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.confirm": "Turn off",
+  "@web.admin.settings.signIn.appKeys.offDialog.confirm": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Confirm button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.effect": "Every device signed in with the Silo app is signed out now.",
+  "@web.admin.settings.signIn.appKeys.offDialog.effect": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". What turning it off does, always shown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.linksMissing": "Turn off becomes available once every account above has a sign-in link.",
+  "@web.admin.settings.signIn.appKeys.offDialog.linksMissing": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Under the list while any account lacks an unused sign-in link; Turn off stays unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.linksMissingPasswordsOff": "Turn off becomes available once every account above has a sign-in link or a sign-in provider account.",
+  "@web.admin.settings.signIn.appKeys.offDialog.linksMissingPasswordsOff": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Under the list while any account still blocks the change, when password sign-in is off; Turn off stays unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.loadFailed": "Couldn’t check which accounts sign in only with the Silo app, so it can’t be turned off yet.",
+  "@web.admin.settings.signIn.appKeys.offDialog.loadFailed": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Error when the list of accounts could not be loaded; a Retry button follows and Turn off stays unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.loading": "Checking which accounts sign in only with the Silo app…",
+  "@web.admin.settings.signIn.appKeys.offDialog.loading": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Screen-reader status while the list of accounts loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.nobody": "Every account has another way to sign in.",
+  "@web.admin.settings.signIn.appKeys.offDialog.nobody": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Shown when no account signs in only with the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.notEnded": "Devices those people approved from a Silo app device keep their own sessions: a TV, a Jellyfin app paired with Quick Connect, or a remote-playback handoff. To sign them out, <link>end that account’s sessions</link> in Users.",
+  "@web.admin.settings.signIn.appKeys.offDialog.notEnded": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". What turning it off does not end: devices signed in by device sign-in, Quick Connect or a remote-playback handoff that a Silo app device approved have sessions of their own. <link> wraps a link to the admin Users page, where an account's sessions are ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.ownSession": "You’re signed in here with the Silo app, so turning it off signs you out of this page too. You’ll need a password or the sign-in provider to sign in again.",
+  "@web.admin.settings.signIn.appKeys.offDialog.ownSession": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Warning shown when this browser's own session was opened by a Silo app key: the change ends it, so the admin is signed out of the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.ownerProtected": "The server owner is signed in with the Silo app right now. Turning it off would sign them out, so only the owner can turn it off while they are.",
+  "@web.admin.settings.signIn.appKeys.offDialog.ownerProtected": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". After the server refused the change: an admin who is not the owner can't turn it off while the owner has a session the Silo app opened. Not a temporary error.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.some": "{count, plural, one {# account signs in only with the Silo app.} other {# accounts sign in only with the Silo app.}} Create a sign-in link for each, so they can set a password.",
+  "@web.admin.settings.signIn.appKeys.offDialog.some": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Above the list of accounts that sign in only with the Silo app. {count}: how many accounts (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.somePasswordsOff": "{count, plural, one {# account signs in only with the Silo app.} other {# accounts sign in only with the Silo app.}} Password sign-in is off, so only a break-glass administrator can use a sign-in link. Everyone else needs a sign-in provider account.",
+  "@web.admin.settings.signIn.appKeys.offDialog.somePasswordsOff": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Above the list of accounts that sign in only with the Silo app, when password sign-in is also off. {count}: how many accounts (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.title": "Turn off sign in with the Silo app?",
+  "@web.admin.settings.signIn.appKeys.offDialog.title": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.offDialog.working": "Turning off…",
+  "@web.admin.settings.signIn.appKeys.offDialog.working": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches off \"Sign in with the Silo app\". Confirm button while the change is saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.onDialog.confirm": "Turn on",
+  "@web.admin.settings.signIn.appKeys.onDialog.confirm": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches \"Sign in with the Silo app\" back on. Confirm button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.onDialog.description": "Devices with a Silo app key sign back in by themselves. Nobody needs to do anything.",
+  "@web.admin.settings.signIn.appKeys.onDialog.description": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches \"Sign in with the Silo app\" back on. Body.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.onDialog.title": "Turn on sign in with the Silo app?",
+  "@web.admin.settings.signIn.appKeys.onDialog.title": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches \"Sign in with the Silo app\" back on. Title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.onDialog.working": "Turning on…",
+  "@web.admin.settings.signIn.appKeys.onDialog.working": {
+    "description": "Web admin, Sign-in settings page: confirmation that opens when the admin switches \"Sign in with the Silo app\" back on. Confirm button while the change is saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.saveFailed": "Couldn’t change this setting. Try again.",
+  "@web.admin.settings.signIn.appKeys.saveFailed": {
+    "description": "Web admin, Sign-in settings page: error in either Silo app confirmation when the change failed for another reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.settingsChanged": "The settings changed elsewhere since this page loaded. The page has the latest settings now. If you have unsaved changes on this page, discard them first, then try again.",
+  "@web.admin.settings.signIn.appKeys.settingsChanged": {
+    "description": "Web admin, Sign-in settings page: error in either Silo app confirmation when the server refused the change because the settings were saved elsewhere (another admin or another tab) since the page loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.stillOutExplain": "These accounts signed in only with the Silo app. Each needs a password, which a sign-in link lets the person set, or a sign-in provider account.",
+  "@web.admin.settings.signIn.appKeys.stillOutExplain": {
+    "description": "Web admin, Sign-in settings page, Silo app group: explanation under the heading of the list shown while the switch is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.stillOutExplainPasswordsOff": "These accounts signed in only with the Silo app. Password sign-in is off, so each needs a sign-in provider account; only a break-glass administrator can use a sign-in link to set a password.",
+  "@web.admin.settings.signIn.appKeys.stillOutExplainPasswordsOff": {
+    "description": "Web admin, Sign-in settings page, Silo app group: explanation under the heading of the list shown while the switch is off, when password sign-in is also off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.stillOutHeading": "{count, plural, one {# person hasn’t got back in yet} other {# people haven’t got back in yet}}",
+  "@web.admin.settings.signIn.appKeys.stillOutHeading": {
+    "description": "Web admin, Sign-in settings page, Silo app group: heading of the list shown while the switch is off: accounts that signed in only with the Silo app and still have no password or sign-in provider account. {count}: how many accounts (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.turnedOff": "Sign in with the Silo app is off. Devices that used it are signed out.",
+  "@web.admin.settings.signIn.appKeys.turnedOff": {
+    "description": "Web admin, Sign-in settings page: toast after the Silo app switch was turned off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.appKeys.turnedOn": "Sign in with the Silo app is on.",
+  "@web.admin.settings.signIn.appKeys.turnedOn": {
+    "description": "Web admin, Sign-in settings page: toast after the Silo app switch was turned on.",
     "x-platforms": [
       "web"
     ]
@@ -122598,6 +124725,30 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.passwordsOff.blockedExplain": "Password sign-in can't be turned off while these accounts are listed. Link each one to a {provider} account from its page in Users, or give a break-glass admin a password.",
+  "@web.admin.settings.signIn.passwordsOff.blockedExplain": {
+    "description": "Web admin, Sign-in settings page: note under the group of accounts that block turning password sign-in off; the confirm button is disabled while the group has accounts. {provider}: the name of the sign-in provider that is on. \"Users\" is the admin Users page. \"Break-glass admin\" is the admin kind that keeps password sign-in while it is off.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.passwordsOff.blockedHeading": "{count, plural, one {# account would be left with only Silo app keys, or no way in} other {# accounts would be left with only Silo app keys, or no way in}}",
+  "@web.admin.settings.signIn.passwordsOff.blockedHeading": {
+    "description": "Web admin, Sign-in settings page: heading of the group of accounts that block turning password sign-in off, in the confirmation before it: each would be left signing in only with its Silo app keys, or unable to sign in at all. {count}: how many accounts (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.passwordsOff.confirm": "Turn off password sign-in",
   "@web.admin.settings.signIn.passwordsOff.confirm": {
     "description": "Web admin, Sign-in settings page: confirm button of the confirmation before turning password sign-in off.",
@@ -122608,6 +124759,18 @@
   "web.admin.settings.signIn.passwordsOff.description": "Only break-glass admins will sign in with a password. Everyone else signs in with {provider}.",
   "@web.admin.settings.signIn.passwordsOff.description": {
     "description": "Web admin, Sign-in settings page: first line of the confirmation before password sign-in is turned off. {provider}: the name of the sign-in provider that is on, such as \"Company SSO\".",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.passwordsOff.keysOnlyExplain": "Apart from break-glass admins, an account that only app keys would sign in could no longer be given a password once password sign-in is off, so its keys would be its only way in. Link it to a {provider} account to unblock it. Revoking its keys doesn't help: that leaves it with no way in at all.",
+  "@web.admin.settings.signIn.passwordsOff.keysOnlyExplain": {
+    "description": "Web admin, Sign-in settings page: second note under the group of accounts that block turning password sign-in off, shown when an account in it is marked as signed in only by app keys. Says why it blocks (once password sign-in is off, a password would no longer sign it in, so it could not be given one), what unblocks it (linking a provider account), and that revoking its app keys is not a remedy. {provider}: the name of the sign-in provider that is on. \"Break-glass admin\" is the admin kind that keeps password sign-in while it is off. \"App keys\" are the keys Silo apps sign in with.",
     "placeholders": {
       "provider": {
         "type": "String"
@@ -122647,6 +124810,25 @@
     "placeholders": {
       "count": {
         "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.passwordsOff.linkProvider": "Link a provider account",
+  "@web.admin.settings.signIn.passwordsOff.linkProvider": {
+    "description": "Web admin, Sign-in settings page: confirmation before turning password sign-in off, group of accounts that block it. Link beside each account to that account's page in Users, where an admin links a sign-in provider account to it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.passwordsOff.linkProviderFor": "Link a provider account for {username}",
+  "@web.admin.settings.signIn.passwordsOff.linkProviderFor": {
+    "description": "Web admin, Sign-in settings page: confirmation before turning password sign-in off, group of accounts that block it. Accessible name of the link beside one account. {username}: the account's username.",
+    "placeholders": {
+      "username": {
+        "type": "String"
       }
     },
     "x-platforms": [
@@ -122717,6 +124899,18 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.passwordsOff.passwordWontHelp": "{count, plural, one {Unless this person is a break-glass administrator, a password alone won’t keep them signed in once password sign-in is off.} other {Except for a break-glass administrator, a password alone won’t keep these people signed in once password sign-in is off.}}",
+  "@web.admin.settings.signIn.passwordsOff.passwordWontHelp": {
+    "description": "Web admin, Sign-in settings page: confirmation before turning password sign-in off, group of accounts that block it. One sentence beside the list: giving these accounts a password is not enough, they need a sign-in provider account; a break-glass administrator is the exception, since a password still signs it in. {count}: how many accounts are listed (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.passwordsOff.reason.administrator": "Admin",
   "@web.admin.settings.signIn.passwordsOff.reason.administrator": {
     "description": "Web admin, Sign-in settings page: label beside an account in the confirmation before turning password sign-in off, saying it is an admin (email matching never connects admins).",
@@ -122731,9 +124925,23 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.passwordsOff.reason.keysOnly": "Only app keys would sign it in",
+  "@web.admin.settings.signIn.passwordsOff.reason.keysOnly": {
+    "description": "Web admin, Sign-in settings page: label beside an account that blocks turning password sign-in off, saying a Silo app key would be its only way to sign in afterwards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.passwordsOff.reason.noEmail": "No email",
   "@web.admin.settings.signIn.passwordsOff.reason.noEmail": {
     "description": "Web admin, Sign-in settings page: label beside an account in the confirmation before turning password sign-in off, saying it has no email address to match.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.passwordsOff.reason.noWayIn": "Couldn't sign in at all",
+  "@web.admin.settings.signIn.passwordsOff.reason.noWayIn": {
+    "description": "Web admin, Sign-in settings page: label beside an account that blocks turning password sign-in off, saying it would have no way to sign in afterwards (no password that works and its app keys need password sign-in).",
     "x-platforms": [
       "web"
     ]
@@ -132962,9 +135170,9 @@
       "web"
     ]
   },
-  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": "{profile} can come back when their app next syncs, if its profiles still include it. {name}’s phone has been asked to sync.",
+  "web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": "{profile} can come back when their app next syncs, if its profiles still include it. {name}’s device has been asked to sync.",
   "@web.admin.users.detail.profiles.setEdits.noticeHiddenWoken": {
-    "description": "Web: admin account page, Profiles tab, card listing changes made on this server to profiles that come from the person's app: status line after Allow again when a push asking the person's phone to sync was queued (it can still fail to arrive). {profile}: the profile name; {name}: the person's username.",
+    "description": "Web: admin account page, Profiles tab, card listing changes made on this server to profiles that come from the person's app: status line after Allow again when a push asking the person's device (a phone or a tablet) to sync was queued (it can still fail to arrive). {profile}: the profile name; {name}: the person's username.",
     "placeholders": {
       "profile": {
         "type": "String"
@@ -132989,9 +135197,9 @@
       "web"
     ]
   },
-  "web.admin.users.detail.profiles.setEdits.noticeWoken": "Cleared. {name}’s phone has been asked to sync.",
+  "web.admin.users.detail.profiles.setEdits.noticeWoken": "Cleared. {name}’s device has been asked to sync.",
   "@web.admin.users.detail.profiles.setEdits.noticeWoken": {
-    "description": "Web: admin account page, Profiles tab, card listing changes made on this server to profiles that come from the person's app: status line after Clear when a push asking the person's phone to sync was queued (it can still fail to arrive). {name}: the person's username.",
+    "description": "Web: admin account page, Profiles tab, card listing changes made on this server to profiles that come from the person's app: status line after Clear when a push asking the person's device (a phone or a tablet) to sync was queued (it can still fail to arrive). {name}: the person's username.",
     "placeholders": {
       "name": {
         "type": "String"
@@ -134472,14 +136680,14 @@
       "web"
     ]
   },
-  "web.admin.users.signInLinkDialog.emailUnconfirmed": "The mail server did not confirm delivery. The link below still works: copy it and send it another way.",
+  "web.admin.users.signInLinkDialog.emailUnconfirmed": "The mail server didn’t confirm delivery. The link below still works: copy it and send it another way.",
   "@web.admin.users.signInLinkDialog.emailUnconfirmed": {
     "description": "Web admin Users page, a person's page, sign-in link dialog: warning when the email may not have been sent; the link is shown below it.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.users.signInLinkDialog.failed": "Could not create a sign-in link.",
+  "web.admin.users.signInLinkDialog.failed": "Couldn’t create a sign-in link.",
   "@web.admin.users.signInLinkDialog.failed": {
     "description": "Web admin Users page, a person's page, sign-in link dialog: error when the link could not be made and the server gave no reason.",
     "x-platforms": [
@@ -134501,7 +136709,7 @@
       "web"
     ]
   },
-  "web.admin.users.signInLinkDialog.providerRequired": "Local password sign-in is off on this server, so a sign-in link would skip its sign-in provider. Ask {username} to sign in with the provider on this server's site, then use Open in Silo in their account settings.",
+  "web.admin.users.signInLinkDialog.providerRequired": "Local password sign-in is off on this server, so a sign-in link would skip its sign-in provider. Ask {username} to sign in with the provider on this server’s site, then use Open in Silo in their account settings.",
   "@web.admin.users.signInLinkDialog.providerRequired": {
     "description": "Web admin Users page, a person's page, sign-in link dialog: error when the server refuses a link because local password sign-in is off. {username}: the account's username. \"Open in Silo\" names the account settings action that gets a code for the Silo app.",
     "placeholders": {
@@ -169769,6 +171977,13 @@
       "web"
     ]
   },
+  "web.profiles.editor.sharedPinDescription": "Set the avatar, name, and access rules. Only the account holder can change a synced PIN.",
+  "@web.profiles.editor.sharedPinDescription": {
+    "description": "Profile editor shown to an administrator who can edit the shared profile but cannot set its PIN.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.editor.titleEdit": "Edit profile",
   "@web.profiles.editor.titleEdit": {
     "description": "Web profile editor dialog: title when editing a profile.",
@@ -173416,6 +175631,34 @@
       "web"
     ]
   },
+  "web.settings.account.password.add": "Set password",
+  "@web.settings.account.password.add": {
+    "description": "Web Settings → Account: button that sets the first password of an account that has none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.account.password.addDescription": "This account has no password yet. Set one to sign in on this server's site and in apps that ask for a password.",
+  "@web.settings.account.password.addDescription": {
+    "description": "Web Settings → Account: text under the Password heading when the account has no password and this profile may set one (shown in place of the line saying the current password is required).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.account.password.added": "Password set. You can now sign in with it.",
+  "@web.settings.account.password.added": {
+    "description": "Web Settings → Account: confirmation toast after the account's first password was set.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.account.password.adding": "Setting…",
+  "@web.settings.account.password.adding": {
+    "description": "Web Settings → Account: set-password button label while the new password is being saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.account.password.change": "Change password",
   "@web.settings.account.password.change": {
     "description": "Web Settings → Account: button that submits the change-password form.",
@@ -173461,6 +175704,20 @@
   "web.settings.account.password.description": "Only the primary profile can change the shared account password. Your current password is required.",
   "@web.settings.account.password.description": {
     "description": "Web Settings → Account: text under the Password section heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.account.password.error.addFailed": "Failed to set the password.",
+  "@web.settings.account.password.error.addFailed": {
+    "description": "Web Settings → Account: error when setting the account's first password failed and the server gave no reason (for example, it could not be reached).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.account.password.error.alreadySet": "This account already has a password. You can change it on this page.",
+  "@web.settings.account.password.error.alreadySet": {
+    "description": "Web Settings → Account: error toast when the account got a password elsewhere (another device, or an administrator) while this page offered to set one; the page then shows the change-password form instead.",
     "x-platforms": [
       "web"
     ]
@@ -174509,6 +176766,18 @@
       "web"
     ]
   },
+  "web.settings.appKeys.confirm.removeAppDescription": "Removing {device} signs it out and stops future downloads. Files already saved may remain on the device. To use this app again, allow it in Silo Sync.",
+  "@web.settings.appKeys.confirm.removeAppDescription": {
+    "description": "Confirmation before revoking a connected app from the account or admin page. {device} is the approved app name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.appKeys.confirm.removeDescription": "Removing {device} signs it out now and stops its key: it can’t sign in with it again. To use it again, add it again in the Silo app.",
   "@web.settings.appKeys.confirm.removeDescription": {
     "description": "Web Settings → Signed-in sessions, Silo app devices section: text of the dialog that removes a device; says what removing ends. {device}: the device's name. Shown before the person confirms, so it says what confirming will do.",
@@ -174774,7 +177043,7 @@
       "web"
     ]
   },
-  "web.settings.appKeys.row.kindApp": "Other app",
+  "web.settings.appKeys.row.kindApp": "Third-party",
   "@web.settings.appKeys.row.kindApp": {
     "description": "Web, the Silo app devices list (an account's devices on an admin's user page, and later a person's own Settings → Signed-in sessions), one device's row: label for another app the person allowed to use their account.",
     "x-platforms": [
