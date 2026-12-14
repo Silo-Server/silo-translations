@@ -47350,19 +47350,19 @@
     ],
     "description": "Apple iPhone, iPad and Mac. Destructive confirmation button. Applies only to accounts listed for sign-out on this device."
   },
-  "siloSync.matchDevice": "Match This Device to Sync",
+  "siloSync.matchDevice": "Match This Device’s Accounts to Sync",
   "@siloSync.matchDevice": {
     "x-platforms": [
       "apple"
     ],
-    "description": "Apple iPhone, iPad and Mac. Action and title for a one-time review of the accounts saved on this device."
+    "description": "Apple iPhone, iPad and Mac. Button to make the accounts on this device match the accounts already in Silo Sync. This action restores missing accounts and can sign out extra local accounts. It does not pair a device."
   },
-  "siloSync.matchEmpty": "Add an account to Silo Sync before matching this device.",
+  "siloSync.matchEmpty": "Add an account to Silo Sync before matching the accounts on this device.",
   "@siloSync.matchEmpty": {
     "x-platforms": [
       "apple"
     ],
-    "description": "Apple iPhone, iPad and Mac. An empty list cannot be used to sign out all local accounts."
+    "description": "Apple iPhone, iPad and Mac. An empty list cannot be used to make the accounts on this device match the saved accounts. This action does not pair a device."
   },
   "siloSync.matchIntro": "Restore accounts from Silo Sync first. You’ll review any extra accounts before signing out.",
   "@siloSync.matchIntro": {
