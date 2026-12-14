@@ -46944,6 +46944,27 @@
       "apple"
     ]
   },
+  "siloSync.addLoginAction": "Add to Silo Sync",
+  "@siloSync.addLoginAction": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Button that adds only the new login to the existing list after device authentication."
+  },
+  "siloSync.addLoginDetail": "Use this account on your other devices. You can choose which profiles to share later.",
+  "@siloSync.addLoginDetail": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Explains the optional sign-in offer."
+  },
+  "siloSync.addLoginQuestion": "Add this account to Silo Sync?",
+  "@siloSync.addLoginQuestion": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Title after a new personal sign-in. The username and server appear below."
+  },
   "siloSync.addPasskey": "Add a Passkey",
   "@siloSync.addPasskey": {
     "description": "Button to create a passkey for the encrypted list in Silo Sync settings.",
@@ -47300,6 +47321,90 @@
       "apple"
     ],
     "description": "Manual app code and address form."
+  },
+  "siloSync.matchAdd": "Add to this device",
+  "@siloSync.matchAdd": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Section listing accounts that need to sign in on this device."
+  },
+  "siloSync.matchBlocked": "Finish signing in and resolve pending account changes before removing anything. Then check again.",
+  "@siloSync.matchBlocked": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Safety message if a match cannot verify all required accounts."
+  },
+  "siloSync.matchComplete": "The accounts on this device match Silo Sync.",
+  "@siloSync.matchComplete": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Success after checking both sets of personal accounts."
+  },
+  "siloSync.matchConfirm": "Sign Out Listed Accounts",
+  "@siloSync.matchConfirm": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Destructive confirmation button. Applies only to accounts listed for sign-out on this device."
+  },
+  "siloSync.matchDevice": "Match This Device to Sync",
+  "@siloSync.matchDevice": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Action and title for a one-time review of the accounts saved on this device."
+  },
+  "siloSync.matchEmpty": "Add an account to Silo Sync before matching this device.",
+  "@siloSync.matchEmpty": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. An empty list cannot be used to sign out all local accounts."
+  },
+  "siloSync.matchIntro": "Restore accounts from Silo Sync first. You’ll review any extra accounts before signing out.",
+  "@siloSync.matchIntro": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. One-time local account matching, explained before confirming changes."
+  },
+  "siloSync.matchKeep": "Keep on this device",
+  "@siloSync.matchKeep": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Section of the review listing accounts already on this device and in Sync."
+  },
+  "siloSync.matchRemove": "Sign out on this device",
+  "@siloSync.matchRemove": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Section listing local accounts outside the Sync list."
+  },
+  "siloSync.matchRestore": "Restore Missing Accounts",
+  "@siloSync.matchRestore": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Button to sign in to missing accounts before reviewing removals."
+  },
+  "siloSync.matchShared": "Accounts paired for shared use stay on this device.",
+  "@siloSync.matchShared": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Explains why shared tablet logins are excluded from personal account matching."
+  },
+  "siloSync.matchWarning": "Signing out removes downloads and local data for the listed accounts on this device. Your servers and other devices keep their accounts.",
+  "@siloSync.matchWarning": {
+    "x-platforms": [
+      "apple"
+    ],
+    "description": "Apple iPhone, iPad and Mac. Warning in the local sign-out review."
   },
   "siloSync.moreOptions": "More sign-in options",
   "@siloSync.moreOptions": {
