@@ -47057,6 +47057,13 @@
       "apple"
     ]
   },
+  "siloSync.attention": "Needs Attention",
+  "@siloSync.attention": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Header of the list of work Sync still has to finish, and the value shown on the Silo Sync row in Settings while that list is not empty.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.chooseAccount": "Choose an Account",
   "@siloSync.chooseAccount": {
     "description": "Silo Sync on Apple devices. Choose account in account setup or settings.",
@@ -47078,14 +47085,14 @@
       "apple"
     ]
   },
-  "siloSync.connectServer": "Connect to a server",
+  "siloSync.connectServer": "Connect to a Server",
   "@siloSync.connectServer": {
     "description": "Open discovery, invitation and manual server setup.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.connectedApps": "Connected Apps",
+  "siloSync.connectedApps": "Connected apps",
   "@siloSync.connectedApps": {
     "description": "Connected app management in Silo Sync settings on iPhone, iPad and Mac. connectedApps.",
     "x-platforms": [
@@ -47106,7 +47113,7 @@
       "apple"
     ]
   },
-  "siloSync.copyRecovery": "Copy recovery code",
+  "siloSync.copyRecovery": "Copy Recovery Kit",
   "@siloSync.copyRecovery": {
     "x-platforms": [
       "apple"
@@ -47316,7 +47323,7 @@
       "apple"
     ]
   },
-  "siloSync.makeCode": "Create Recovery Code",
+  "siloSync.makeCode": "Create Recovery Kit",
   "@siloSync.makeCode": {
     "description": "Silo Sync on Apple devices. Make code in account setup or settings.",
     "x-platforms": [
@@ -47330,7 +47337,7 @@
     ],
     "description": "A removed account needs manual server cleanup."
   },
-  "siloSync.manualCode": "Enter an app code",
+  "siloSync.manualCode": "Enter an App Code",
   "@siloSync.manualCode": {
     "x-platforms": [
       "apple"
@@ -47421,14 +47428,14 @@
     ],
     "description": "Apple iPhone, iPad and Mac. Warning in the local sign-out review."
   },
-  "siloSync.moreOptions": "More sign-in options",
+  "siloSync.moreOptions": "More Sign-In Options",
   "@siloSync.moreOptions": {
     "description": "Open passkey, recovery and service settings.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.newRecovery": "Replace Recovery Code",
+  "siloSync.newRecovery": "Replace Recovery Kit",
   "@siloSync.newRecovery": {
     "description": "Replace an existing recovery code with a new one on the Silo Sync settings screen.",
     "x-platforms": [
@@ -47442,7 +47449,7 @@
       "apple"
     ]
   },
-  "siloSync.openTransferred": "Open transferred list",
+  "siloSync.openTransferred": "Open Transferred List",
   "@siloSync.openTransferred": {
     "x-platforms": [
       "apple"
@@ -47499,7 +47506,7 @@
       "apple"
     ]
   },
-  "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery code.",
+  "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery kit.",
   "@siloSync.passkeyAlternative": {
     "x-platforms": [
       "apple"
@@ -47520,7 +47527,7 @@
     ],
     "description": "Pending local changes warning."
   },
-  "siloSync.pendingSignIns": "Device sign-in requests",
+  "siloSync.pendingSignIns": "Device Sign-In Requests",
   "@siloSync.pendingSignIns": {
     "description": "Silo Sync. Heading for devices waiting for approval.",
     "x-platforms": [
@@ -47541,14 +47548,14 @@
       "apple"
     ]
   },
-  "siloSync.personalDevice": "Add a personal device",
+  "siloSync.personalDevice": "Add a Personal Device",
   "@siloSync.personalDevice": {
     "description": "Approve another personal device for access to the saved list.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.printRecovery": "Save printable PDF",
+  "siloSync.printRecovery": "Save Printable PDF",
   "@siloSync.printRecovery": {
     "x-platforms": [
       "apple"
@@ -47569,7 +47576,7 @@
       "apple"
     ]
   },
-  "siloSync.profileApply": "Accept changes from this server",
+  "siloSync.profileApply": "Accept Changes from This Server",
   "@siloSync.profileApply": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileApply in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47632,14 +47639,14 @@
       "apple"
     ]
   },
-  "siloSync.profileEarlier": "Move earlier",
+  "siloSync.profileEarlier": "Move Earlier",
   "@siloSync.profileEarlier": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileEarlier in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.profileLater": "Move later",
+  "siloSync.profileLater": "Move Later",
   "@siloSync.profileLater": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileLater in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47723,7 +47730,7 @@
     ],
     "description": "Shown beside recovered profiles whose digits are unknown."
   },
-  "siloSync.profileRemove": "Permanently delete profile",
+  "siloSync.profileRemove": "Permanently Delete Profile",
   "@siloSync.profileRemove": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileRemove in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47737,7 +47744,7 @@
       "apple"
     ]
   },
-  "siloSync.profileRestore": "Restore shared values",
+  "siloSync.profileRestore": "Restore Shared Values",
   "@siloSync.profileRestore": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileRestore in profile matching, settings or permanent profile deletion review for participating accounts.",
     "x-platforms": [
@@ -47793,6 +47800,27 @@
       "apple"
     ]
   },
+  "siloSync.profilesSeparate": "Separate",
+  "@siloSync.profilesSeparate": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account keeps its own profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilesShared": "Shared",
+  "@siloSync.profilesShared": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account uses synced profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilesUndecided": "Not chosen",
+  "@siloSync.profilesUndecided": {
+    "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row before the person has chosen whether this account uses synced profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.providerRenewal": "Sign in through your provider, then try again on this device.",
   "@siloSync.providerRenewal": {
     "description": "Silo Sync on Apple. Prompt when a linked account needs fresh provider authentication.",
@@ -47814,14 +47842,14 @@
       "apple"
     ]
   },
-  "siloSync.receivePrompt": "On your other phone, open Devices in Silo and choose Add a personal device. Scan this code with that phone.",
+  "siloSync.receivePrompt": "On your other phone, open Silo Sync, then Devices, and choose Add a Device. Scan this code with that phone.",
   "@siloSync.receivePrompt": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. receivePrompt.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.recoverInfo": "Enter your saved recovery code. If you created a password, enter that too.",
+  "siloSync.recoverInfo": "Enter your saved recovery kit. If you created a password, enter that too.",
   "@siloSync.recoverInfo": {
     "description": "Silo Sync on Apple devices. Recover info in account setup or settings.",
     "x-platforms": [
@@ -47835,21 +47863,21 @@
     ],
     "description": "Recovery activation success."
   },
-  "siloSync.recoveryCode": "Recovery code",
+  "siloSync.recoveryCode": "Recovery kit",
   "@siloSync.recoveryCode": {
     "description": "Silo Sync on Apple devices. Recovery code in account setup or settings.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.recoveryKit": "Recovery kit",
+  "siloSync.recoveryKit": "Recovery Kit",
   "@siloSync.recoveryKit": {
     "x-platforms": [
       "apple"
     ],
     "description": "Recovery kit section title and PDF label."
   },
-  "siloSync.recoveryOld": "The previous code is still active. Keep it until you confirm a replacement.",
+  "siloSync.recoveryOld": "The previous kit is still active. Keep it until you confirm a replacement.",
   "@siloSync.recoveryOld": {
     "x-platforms": [
       "apple"
@@ -47877,7 +47905,7 @@
     ],
     "description": "Interrupted recovery update."
   },
-  "siloSync.recoveryWarning": "Save this code somewhere private. If you choose a password, you’ll need both to recover Sync.",
+  "siloSync.recoveryWarning": "Save this kit somewhere private. If you choose a password, you’ll need both to recover Sync.",
   "@siloSync.recoveryWarning": {
     "description": "Silo Sync on Apple devices. Recovery warning in account setup or settings.",
     "x-platforms": [
@@ -47919,7 +47947,7 @@
       "apple"
     ]
   },
-  "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery code may still let this device sign in again.",
+  "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery kit may still let this device sign in again.",
   "@siloSync.removeDevicePrompt": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removeDevicePrompt.",
     "x-platforms": [
@@ -47975,7 +48003,7 @@
     ],
     "description": "TV pairing consent for a duplicate paired login."
   },
-  "siloSync.replaceWarning": "Your previous recovery code will stop working immediately. Save the new code before closing this screen.",
+  "siloSync.replaceWarning": "Your previous recovery kit will stop working immediately. Save the new kit before closing this screen.",
   "@siloSync.replaceWarning": {
     "description": "Warns before changing recovery access in the Apple Sync settings screen.",
     "x-platforms": [
@@ -47996,7 +48024,7 @@
       "apple"
     ]
   },
-  "siloSync.restoreAccounts": "Sign in to your servers",
+  "siloSync.restoreAccounts": "Sign In to Your Servers",
   "@siloSync.restoreAccounts": {
     "x-platforms": [
       "apple"
@@ -48038,14 +48066,14 @@
       "apple"
     ]
   },
-  "siloSync.revokeRecovery": "Revoke recovery code",
+  "siloSync.revokeRecovery": "Revoke Recovery Kit",
   "@siloSync.revokeRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Revoke the active recovery kit."
   },
-  "siloSync.revokeWarning": "This code and every copy of it will stop working. Keep another way to open your list.",
+  "siloSync.revokeWarning": "This kit and every copy of it will stop working. Keep another way to open your list.",
   "@siloSync.revokeWarning": {
     "x-platforms": [
       "apple"
@@ -48059,14 +48087,14 @@
       "apple"
     ]
   },
-  "siloSync.savedCode": "I saved this recovery code",
+  "siloSync.savedCode": "I Saved This Recovery Kit",
   "@siloSync.savedCode": {
     "description": "Confirmation before the app registers a persistent recovery key.",
     "x-platforms": [
       "apple"
     ]
   },
-  "siloSync.savingLater": "Choose a recovery code now or return here later.",
+  "siloSync.savingLater": "Save a recovery kit now or return here later.",
   "@siloSync.savingLater": {
     "x-platforms": [
       "apple"
@@ -48087,7 +48115,7 @@
       "apple"
     ]
   },
-  "siloSync.scanRecovery": "Scan recovery code",
+  "siloSync.scanRecovery": "Scan Recovery Kit",
   "@siloSync.scanRecovery": {
     "x-platforms": [
       "apple"
@@ -48150,7 +48178,7 @@
     ],
     "description": "Count label on the setup review."
   },
-  "siloSync.setupLater": "Not now",
+  "siloSync.setupLater": "Not Now",
   "@siloSync.setupLater": {
     "x-platforms": [
       "apple"
@@ -48171,14 +48199,14 @@
     ],
     "description": "Optional prompt after first playback."
   },
-  "siloSync.setupReview": "Choose accounts to sync",
+  "siloSync.setupReview": "Choose Accounts to Sync",
   "@siloSync.setupReview": {
     "x-platforms": [
       "apple"
     ],
     "description": "Setup selection title."
   },
-  "siloSync.setupSaveEmpty": "Save an empty list",
+  "siloSync.setupSaveEmpty": "Save an Empty List",
   "@siloSync.setupSaveEmpty": {
     "x-platforms": [
       "apple"
@@ -48192,14 +48220,14 @@
       "apple"
     ]
   },
-  "siloSync.shareRecovery": "Save to a password manager",
+  "siloSync.shareRecovery": "Save to a Password Manager",
   "@siloSync.shareRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Presents the system share sheet for the recovery key."
   },
-  "siloSync.sharedTablet": "Set up a shared iPad",
+  "siloSync.sharedTablet": "Set Up a Shared iPad",
   "@siloSync.sharedTablet": {
     "x-platforms": [
       "apple"
@@ -48403,7 +48431,7 @@
       "apple"
     ]
   },
-  "siloSync.useAnotherDevice": "Use another device",
+  "siloSync.useAnotherDevice": "Use Another Device",
   "@siloSync.useAnotherDevice": {
     "description": "Show a personal setup code for an existing trusted device.",
     "x-platforms": [
