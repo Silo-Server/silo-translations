@@ -47464,6 +47464,20 @@
       "apple"
     ]
   },
+  "siloSync.pageConnected": "Your list is open in the browser",
+  "@siloSync.pageConnected": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Status shown on the phone while the Sync page in a browser is showing the person's list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pageConnectedHelp": "Keep this screen open while you use the page. Changes you make there ask for your approval here.",
+  "@siloSync.pageConnectedHelp": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explanation under the status shown while the Sync page in a browser is showing the person's list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.pairCode": "Pairing link from TV",
   "@siloSync.pairCode": {
     "description": "Silo Sync on Apple devices. Pair code in account setup or settings.",
@@ -48059,9 +48073,23 @@
     ],
     "description": "Stale record action."
   },
-  "siloSync.reviewPage": "Show your saved servers and profiles in the browser that displayed this code? You’ll review changes here.",
+  "siloSync.reviewDeviceTitle": "Add This Device to Silo Sync?",
+  "@siloSync.reviewDeviceTitle": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by another personal device. The device name follows on its own line.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.reviewPage": "Your saved servers and profiles will appear in the browser that displayed this code. You approve each change here.",
   "@siloSync.reviewPage": {
     "description": "Ask before sending the redacted Sync list to a connected browser.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.reviewPageTitle": "Show Your Sync List in This Browser?",
+  "@siloSync.reviewPageTitle": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by the Sync page in a browser.",
     "x-platforms": [
       "apple"
     ]
