@@ -47211,6 +47211,13 @@
       "apple"
     ]
   },
+  "siloSync.existing": "I Already Use Silo Sync",
+  "@siloSync.existing": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac while Sync is off. Row that opens the ways to bring an existing list to this device: another device, a passkey or a recovery kit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.full": "Your encrypted list has reached its size limit.",
   "@siloSync.full": {
     "description": "Silo Sync on Apple devices. Full in account setup or settings.",
@@ -48073,12 +48080,26 @@
       "apple"
     ]
   },
+  "siloSync.scanOther": "Scan a Browser or App Code",
+  "@siloSync.scanOther": {
+    "description": "Add a Device menu in Silo Sync settings on iPhone, iPad and Mac. Scans the code shown by the Sync page in a browser or by a third-party app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.scanRecovery": "Scan recovery code",
   "@siloSync.scanRecovery": {
     "x-platforms": [
       "apple"
     ],
     "description": "Camera action to import a recovery kit."
+  },
+  "siloSync.security": "Security",
+  "@siloSync.security": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Row and screen title for the passkey and recovery kit that can open the encrypted list.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.serverAddress": "Server address",
   "@siloSync.serverAddress": {
@@ -48294,6 +48315,13 @@
   "siloSync.turnOff": "Turn Off Sync Here",
   "@siloSync.turnOff": {
     "description": "Disconnect just this device in Sync settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.turnOffTitle": "Turn Off Sync",
+  "@siloSync.turnOffTitle": {
+    "description": "Silo Sync settings on iPhone, iPad and Mac. Row and screen title for the choices to stop syncing on this device or everywhere.",
     "x-platforms": [
       "apple"
     ]
