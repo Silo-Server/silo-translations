@@ -48125,27 +48125,31 @@
   "@siloSync.addDevice": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. addDevice.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.addLoginAction": "Add to Silo Sync",
   "@siloSync.addLoginAction": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button that adds only the new login to the existing list after device authentication."
   },
   "siloSync.addLoginDetail": "Use this account on your other devices. You can choose which profiles to share later.",
   "@siloSync.addLoginDetail": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Explains the optional sign-in offer."
   },
   "siloSync.addLoginQuestion": "Add this account to Silo Sync?",
   "@siloSync.addLoginQuestion": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Title after a new personal sign-in. The username and server appear below."
   },
@@ -48237,7 +48241,8 @@
   "@siloSync.attention": {
     "description": "Silo Sync settings on iPhone, iPad and Mac. Header of the list of work Sync still has to finish, and the value shown on the Silo Sync row in Settings while that list is not empty.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.chooseAccount": "Choose an Account",
@@ -48523,84 +48528,96 @@
   "siloSync.matchAdd": "Add to this device",
   "@siloSync.matchAdd": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section listing accounts that need to sign in on this device."
   },
   "siloSync.matchBlocked": "Finish signing in and resolve pending account changes before removing anything. Then check again.",
   "@siloSync.matchBlocked": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Safety message if a match cannot verify all required accounts."
   },
   "siloSync.matchComplete": "The accounts on this device match Silo Sync.",
   "@siloSync.matchComplete": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Success after checking both sets of personal accounts."
   },
   "siloSync.matchConfirm": "Sign Out Listed Accounts",
   "@siloSync.matchConfirm": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Destructive confirmation button. Applies only to accounts listed for sign-out on this device."
   },
   "siloSync.matchDevice": "Match This Device’s Accounts to Sync",
   "@siloSync.matchDevice": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button to make the accounts on this device match the accounts already in Silo Sync. This action restores missing accounts and can sign out extra local accounts. It does not pair a device."
   },
   "siloSync.matchEmpty": "Add an account to Silo Sync before matching the accounts on this device.",
   "@siloSync.matchEmpty": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. An empty list cannot be used to make the accounts on this device match the saved accounts. This action does not pair a device."
   },
   "siloSync.matchIntro": "Restore accounts from Silo Sync first. You’ll review any extra accounts before signing out.",
   "@siloSync.matchIntro": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. One-time local account matching, explained before confirming changes."
   },
   "siloSync.matchKeep": "Keep on this device",
   "@siloSync.matchKeep": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section of the review listing accounts already on this device and in Sync."
   },
   "siloSync.matchRemove": "Sign out on this device",
   "@siloSync.matchRemove": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Section listing local accounts outside the Sync list."
   },
   "siloSync.matchRestore": "Restore Missing Accounts",
   "@siloSync.matchRestore": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Button to sign in to missing accounts before reviewing removals."
   },
   "siloSync.matchShared": "Accounts paired for shared use stay on this device.",
   "@siloSync.matchShared": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Explains why shared tablet logins are excluded from personal account matching."
   },
   "siloSync.matchWarning": "Signing out removes downloads and local data for the listed accounts on this device. Your servers and other devices keep their accounts.",
   "@siloSync.matchWarning": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Apple iPhone, iPad and Mac. Warning in the local sign-out review."
   },
@@ -48651,7 +48668,8 @@
   "@siloSync.pageConnectedHelp": {
     "description": "Silo Sync on iPhone, iPad and Mac. Explanation under the status shown while the Sync page in a browser is showing the person's list.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.pagePasskeyHint": "To open the page without your phone, add a passkey under Security in Silo Sync.",
@@ -48735,7 +48753,8 @@
   "@siloSync.pendingTV": {
     "description": "Silo Sync status for pending changes to a shared TV.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.personalAccess": "A personal device can access all the accounts in your encrypted list.",
@@ -49001,21 +49020,24 @@
   "@siloSync.profilesSeparate": {
     "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account keeps its own profiles.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.profilesShared": "Shared",
   "@siloSync.profilesShared": {
     "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row when this account uses synced profiles.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.profilesUndecided": "Not chosen",
   "@siloSync.profilesUndecided": {
     "description": "Account screen in Silo Sync settings on iPhone, iPad and Mac. Value of the Profiles row before the person has chosen whether this account uses synced profiles.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.providerRenewal": "Sign in through your provider, then try again on this device.",
@@ -49029,7 +49051,8 @@
   "@siloSync.ready": {
     "description": "Silo Sync on Apple devices. Ready in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.receiveDevice": "Show QR Code on This Device",
@@ -49127,7 +49150,8 @@
   "@siloSync.removalPending": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removalPending.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.removeAccount": "Remove from Sync",
@@ -49260,7 +49284,8 @@
   "@siloSync.reviewDeviceTitle": {
     "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by another personal device. The device name follows on its own line.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.reviewPage": "Your saved servers and profiles will appear in the browser that displayed this code. You approve each change here.",
@@ -49274,7 +49299,8 @@
   "@siloSync.reviewPageTitle": {
     "description": "Silo Sync on iPhone, iPad and Mac. Title of the confirmation shown right after scanning the code displayed by the Sync page in a browser.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.revokeRecovery": "Revoke Recovery Kit",
@@ -49323,7 +49349,8 @@
   "@siloSync.scanOther": {
     "description": "Add a Device menu in Silo Sync settings on iPhone, iPad and Mac. Scans the code shown by the Sync page in a browser or by a third-party app.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.scanRecovery": "Scan Recovery Kit",
@@ -49337,7 +49364,8 @@
   "@siloSync.security": {
     "description": "Silo Sync settings on iPhone, iPad and Mac. Row and screen title for the passkey and recovery kit that can open the encrypted list.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.serverAddress": "Server address",
@@ -49392,7 +49420,8 @@
   "siloSync.setupLater": "Not Now",
   "@siloSync.setupLater": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Postpones optional setup or recovery."
   },
@@ -49469,7 +49498,8 @@
   "siloSync.signOutPending": "Sign-out pending",
   "@siloSync.signOutPending": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Account-specific server cleanup status."
   },
@@ -50275,9 +50305,9 @@
       "android"
     ]
   },
-  "sync.confirmRevokeRecovery": "This code will no longer restore your list. Keep another device or a passkey available before revoking it.",
+  "sync.confirmRevokeRecovery": "This kit and every copy of it will stop working. Keep another way to open your list.",
   "@sync.confirmRevokeRecovery": {
-    "description": "Silo Sync on Android. Confirmation before withdrawing a recovery code.",
+    "description": "Silo Sync on Android. Confirmation before withdrawing a recovery kit.",
     "x-platforms": [
       "android"
     ]
@@ -50310,7 +50340,7 @@
       "android"
     ]
   },
-  "sync.customPageHelp": "Android may open custom links in your browser. Share the link with Silo, or scan or paste it in Silo Sync. If passkeys aren’t available for this site, use a recovery code or another device. Use the same pairing relay on both devices.",
+  "sync.customPageHelp": "Android may open custom links in your browser. Share the link with Silo, or scan or paste it in Silo Sync. If passkeys aren’t available for this site, use a recovery kit or another device. Use the same pairing relay on both devices.",
   "@sync.customPageHelp": {
     "x-platforms": [
       "android"
@@ -50345,7 +50375,7 @@
     ],
     "description": "The DELETE response was lost."
   },
-  "sync.deleteWarning": "This permanently deletes your encrypted list from Sync. No recovery code will restore it. Your accounts on the servers will still exist.",
+  "sync.deleteWarning": "This permanently deletes your encrypted list from Sync. No recovery kit will restore it. Your accounts on the servers will still exist.",
   "@sync.deleteWarning": {
     "x-platforms": [
       "android"
@@ -50485,12 +50515,12 @@
       "android"
     ]
   },
-  "sync.newRecoveryCode": "Create recovery code",
+  "sync.newRecoveryCode": "Create recovery kit",
   "@sync.newRecoveryCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. New recovery code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. New recovery kit in account setup or settings."
   },
   "sync.offer": "Add this account to the TV?",
   "@sync.offer": {
@@ -50506,7 +50536,7 @@
     ],
     "description": "One time invitation when leaving video playback."
   },
-  "sync.offlineWarning": "Without a recovery code or another device, you could lose access to your saved list.",
+  "sync.offlineWarning": "Without a recovery kit or another device, you could lose access to your saved list.",
   "@sync.offlineWarning": {
     "x-platforms": [
       "android"
@@ -50702,7 +50732,7 @@
       "android"
     ]
   },
-  "sync.passkeyUnavailable": "This passkey can’t open your list. Try another device or a recovery code.",
+  "sync.passkeyUnavailable": "This passkey can’t open your list. Try another device or a recovery kit.",
   "@sync.passkeyUnavailable": {
     "description": "Android Silo Sync. Recovery options if passkey access fails.",
     "x-platforms": [
@@ -50992,21 +51022,21 @@
     ],
     "description": "Confirmed a previously interrupted recovery update."
   },
-  "sync.recoveryCode": "Recovery code",
+  "sync.recoveryCode": "Recovery kit",
   "@sync.recoveryCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Recovery code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. Recovery kit in account setup or settings."
   },
-  "sync.recoveryExportFailed": "Couldn’t save the code. Choose another way to save it.",
+  "sync.recoveryExportFailed": "Couldn’t save the kit. Choose another way to save it.",
   "@sync.recoveryExportFailed": {
     "x-platforms": [
       "android"
     ],
     "description": "A document write failed or a credential provider was unavailable."
   },
-  "sync.recoveryExported": "Recovery code saved",
+  "sync.recoveryExported": "Recovery kit saved",
   "@sync.recoveryExported": {
     "x-platforms": [
       "android"
@@ -51055,12 +51085,12 @@
       "android"
     ]
   },
-  "sync.replaceRecovery": "Replace recovery code",
+  "sync.replaceRecovery": "Replace recovery kit",
   "@sync.replaceRecovery": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Action to rotate the recovery code."
+    "description": "Silo Sync on Android phones, tablets and TV. Action to rotate the recovery kit."
   },
   "sync.retry": "Sync could not finish. Check the connection and code, then try again.",
   "@sync.retry": {
@@ -51090,19 +51120,19 @@
     ],
     "description": "Confirmation was based on an older record or recovery kit."
   },
-  "sync.revokeRecovery": "Revoke recovery code",
+  "sync.revokeRecovery": "Revoke recovery kit",
   "@sync.revokeRecovery": {
-    "description": "Silo Sync on Android. Action to remove the current recovery code.",
+    "description": "Silo Sync on Android. Action to remove the current recovery kit.",
     "x-platforms": [
       "android"
     ]
   },
-  "sync.saveCode": "Save this recovery code in a password manager. Anyone with the code can open your server list unless you set a recovery password. If you set one, you’ll need both. Keep the password separate.",
+  "sync.saveCode": "Save this recovery kit in a password manager. Anyone with the kit can open your server list unless you set a recovery password. If you set one, you’ll need both. Keep the password separate.",
   "@sync.saveCode": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Save code in account setup or settings."
+    "description": "Silo Sync on Android phones, tablets and TV. Save recovery kit in account setup or settings."
   },
   "sync.saveRecoveryManager": "Save to password manager",
   "@sync.saveRecoveryManager": {
@@ -51118,12 +51148,12 @@
     ],
     "description": "Save a recovery kit with a QR code into a document chosen by the user."
   },
-  "sync.saved": "I saved my recovery code",
+  "sync.saved": "I saved my recovery kit",
   "@sync.saved": {
     "x-platforms": [
       "android"
     ],
-    "description": "Silo Sync on Android phones, tablets and TV. Required confirmation after storing a recovery code."
+    "description": "Silo Sync on Android phones, tablets and TV. Required confirmation after storing a recovery kit."
   },
   "sync.savedLogins": "Saved accounts available to add",
   "@sync.savedLogins": {
@@ -51139,7 +51169,7 @@
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Scan action in the pairing screen."
   },
-  "sync.scanDevice": "On your other phone, open Devices in Silo and choose Add a personal device. Scan this code with that phone.",
+  "sync.scanDevice": "On your other device, open Silo Sync, then Devices, and choose Add a Device. Scan this code with that device.",
   "@sync.scanDevice": {
     "description": "Android Silo Sync. Instructions beside the receiving device code.",
     "x-platforms": [
@@ -51251,7 +51281,7 @@
     ],
     "description": "Confirm a new session for a previously paired account."
   },
-  "sync.tabletScan": "On your phone, choose Set Up a TV and scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
+  "sync.tabletScan": "On your phone, choose Add a Device, then Set up a TV, and scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
   "@sync.tabletScan": {
     "x-platforms": [
       "android"
@@ -51513,7 +51543,7 @@
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Use profiles in account setup or settings."
   },
-  "sync.useRecovery": "Use a recovery code",
+  "sync.useRecovery": "Use a recovery kit",
   "@sync.useRecovery": {
     "x-platforms": [
       "android"
