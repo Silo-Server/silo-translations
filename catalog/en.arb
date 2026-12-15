@@ -47471,9 +47471,16 @@
       "apple"
     ]
   },
-  "siloSync.pageConnectedHelp": "Keep this screen open while you use the page. Changes you make there ask for your approval here. Disconnecting closes your list in the browser.",
+  "siloSync.pageConnectedHelp": "Keep this screen open to make changes from the page. After you leave, the page keeps showing your list for 15 minutes but can’t change it.",
   "@siloSync.pageConnectedHelp": {
     "description": "Silo Sync on iPhone, iPad and Mac. Explanation under the status shown while the Sync page in a browser is showing the person's list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.pagePasskeyHint": "To open the page without your phone, add a passkey under Security in Silo Sync.",
+  "@siloSync.pagePasskeyHint": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Shown while the Sync page in a browser is showing the person's list, when their list has no passkey yet. Security is the name of the Silo Sync settings row for passkeys and the recovery kit.",
     "x-platforms": [
       "apple"
     ]
