@@ -51169,12 +51169,23 @@
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Scan action in the pairing screen."
   },
-  "sync.scanDevice": "On your other device, open Silo Sync, then Devices, and choose Add a Device. Scan this code with that device.",
+  "sync.scanDevice": "On your other device, open Silo Sync. Choose {devices}, then {add_device}, then {personal_device}. Scan this code.",
   "@sync.scanDevice": {
-    "description": "Android Silo Sync. Instructions beside the receiving device code.",
+    "description": "Android Silo Sync. Instructions next to the pairing code on a new personal device. {devices} is the Devices screen. {add_device} is the Add a Device menu. {personal_device} is the Add a personal device action in that menu. The app supplies all three translated labels.",
     "x-platforms": [
       "android"
-    ]
+    ],
+    "placeholders": {
+      "devices": {
+        "type": "String"
+      },
+      "add_device": {
+        "type": "String"
+      },
+      "personal_device": {
+        "type": "String"
+      }
+    }
   },
   "sync.screenLock": "Set up a screen lock to protect your server list.",
   "@sync.screenLock": {
@@ -51281,12 +51292,23 @@
     ],
     "description": "Confirm a new session for a previously paired account."
   },
-  "sync.tabletScan": "On your phone, choose Add a Device, then Set up a TV, and scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
+  "sync.tabletScan": "On your phone, open Silo Sync. Choose {devices}, then {add_device}, then {set_up_tv}. Scan this code. Only accounts you approve will sign in here. Your personal Sync list stays on your phone.",
   "@sync.tabletScan": {
     "x-platforms": [
       "android"
     ],
-    "description": "Instructions for shared tablet pairing."
+    "description": "Android Silo Sync. Instructions next to the pairing code on a shared tablet. {devices} is the Devices screen. {add_device} is the Add a Device menu. {set_up_tv} is the Set up a TV action in that menu. The app supplies all three translated labels.",
+    "placeholders": {
+      "devices": {
+        "type": "String"
+      },
+      "add_device": {
+        "type": "String"
+      },
+      "set_up_tv": {
+        "type": "String"
+      }
+    }
   },
   "sync.tabletUnavailable": "Pairing could not start. Check your connection and pairing service, then try again.",
   "@sync.tabletUnavailable": {
