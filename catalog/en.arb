@@ -37919,7 +37919,9 @@
   "@settings.general.notPaired": {
     "description": "Apple TV Settings > General: value of the Paired Silo Profile row when no profile is paired.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.general.pairedProfile": "Paired Silo Profile",
@@ -48716,7 +48718,8 @@
   "@siloSync.accountAdded": {
     "description": "Silo Sync on Apple devices. Account added in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.accountReused": "This server reused an account ID. Replacing the saved account removes it from Sync and adds the new account without its old profile links.",
@@ -49015,7 +49018,8 @@
   "@siloSync.error": {
     "description": "Silo Sync on Apple devices. Error in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "siloSync.existing": "I Already Use Silo Sync",
@@ -49036,7 +49040,8 @@
   "@siloSync.identityError": {
     "description": "Silo Sync on Apple devices. Identity error in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.importLocal": "Include my local servers and profiles",
@@ -49337,13 +49342,15 @@
   "@siloSync.pairing": {
     "description": "Silo Sync on Apple devices. Pairing in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery kit.",
   "@siloSync.passkeyAlternative": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Alternative routes for unsupported credentials or custom hosts."
   },
@@ -49618,7 +49625,8 @@
   "@siloSync.profileUse": {
     "description": "Silo Sync on Apple devices. Profile use in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.profileWaitingLibraries": "These child profiles have no library access yet. Choose libraries for each account.",
@@ -49692,7 +49700,8 @@
   "@siloSync.recoverInfo": {
     "description": "Silo Sync on Apple devices. Recover info in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.recoveryActive": "Your new recovery kit is active.",
@@ -49825,14 +49834,16 @@
   "siloSync.replacePersonKeyPrompt": "Another list already has a key for this account. Open that list to keep using it, or replace its key. The old key will stop working for new devices. Devices already signed in keep their own keys.",
   "@siloSync.replacePersonKeyPrompt": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Explains the effect on existing devices and the alternative before replacing an unfamiliar key on the selected account."
   },
   "siloSync.replacePersonKeyTitle": "Replace this account’s Sync key?",
   "@siloSync.replacePersonKeyTitle": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Confirmation title when a server already holds a different person key."
   },
@@ -49867,7 +49878,8 @@
   "siloSync.restoreAccounts": "Sign In to Your Servers",
   "@siloSync.restoreAccounts": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Guided sign-in progress and retry."
   },
@@ -49953,7 +49965,8 @@
   "siloSync.savingLater": "Save a recovery kit now or return here later.",
   "@siloSync.savingLater": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Recovery setup prompt."
   },
@@ -50018,7 +50031,8 @@
   "siloSync.setupDetails": "Only the accounts you choose will be added. Each server may ask you to verify your main profile. You can add more accounts later.",
   "@siloSync.setupDetails": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Setup review instructions."
   },
@@ -50032,7 +50046,8 @@
   "siloSync.setupIncluded": "Accounts to save",
   "@siloSync.setupIncluded": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Count label on the setup review."
   },
@@ -50054,7 +50069,8 @@
   "siloSync.setupOffer": "Use your servers on other devices?",
   "@siloSync.setupOffer": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Optional prompt after first playback."
   },
@@ -50104,14 +50120,17 @@
   "@siloSync.showQR": {
     "description": "Silo Sync on Apple devices. Show q r in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "siloSync.signIn": "Sign in to Sync",
   "@siloSync.signIn": {
     "description": "Silo Sync on Apple devices. Sign in in account setup or settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "siloSync.signOutPending": "Sign-out pending",
@@ -50132,7 +50151,8 @@
   "siloSync.skipWarning": "If you lose every device and other way to open Sync, you can’t recover this list. You can still sign in to each server separately.",
   "@siloSync.skipWarning": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Warn before skipping recovery setup."
   },
@@ -50252,7 +50272,8 @@
   "siloSync.tvInviteRetry": "This invitation has ended. Ask for another invitation.",
   "@siloSync.tvInviteRetry": {
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "description": "Shown when the TV can no longer use an offer."
   },
@@ -51939,7 +51960,8 @@
   "sync.title": "Silo Sync",
   "@sync.title": {
     "x-platforms": [
-      "android"
+      "android",
+      "roku"
     ],
     "description": "Silo Sync on Android phones, tablets and TV. Title in account setup or settings."
   },
@@ -52081,7 +52103,8 @@
   "@sync.tvCodeUnavailable": {
     "description": "TV setup when the relay cannot provide a code.",
     "x-platforms": [
-      "android"
+      "android",
+      "roku"
     ]
   },
   "sync.tvDecline": "Decline permanently",
