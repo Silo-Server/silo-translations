@@ -45848,6 +45848,625 @@
       "android"
     ]
   },
+  "shell.mediaActions.access": "Library access for Siri and Shortcuts",
+  "@shell.mediaActions.access": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.add": "Add to Silo Watchlist",
+  "@shell.mediaActions.add": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.addDescription": "Add a movie or show from this profile’s library to its watchlist.",
+  "@shell.mediaActions.addDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.ambiguous": "Choose the title in Silo, then try again.",
+  "@shell.mediaActions.ambiguous": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioAuthorSeparator": "by",
+  "@shell.mediaActions.audioAuthorSeparator": {
+    "description": "Apple media actions. The word linking an audiobook title to its author, as in Dune by Frank Herbert. Use the natural short separator in this language.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioConfirm": "Play this audiobook?",
+  "@shell.mediaActions.audioConfirm": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioLast": "Play Last",
+  "@shell.mediaActions.audioLast": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioNext": "Play Next",
+  "@shell.mediaActions.audioNext": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioQueue": "Playback Queue",
+  "@shell.mediaActions.audioQueue": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioRepeat": "Repeat",
+  "@shell.mediaActions.audioRepeat": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.audioShuffle": "Shuffle",
+  "@shell.mediaActions.audioShuffle": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.cancelled": "Action canceled.",
+  "@shell.mediaActions.cancelled": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captions": "Change Subtitles in Silo",
+  "@shell.mediaActions.captions": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captionsDescription": "Choose a subtitle language for the current video or turn subtitles off.",
+  "@shell.mediaActions.captionsDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.captionsEnabled": "Show Subtitles",
+  "@shell.mediaActions.captionsEnabled": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.changed": "Your profile or playback session changed. Try again.",
+  "@shell.mediaActions.changed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.chooseSubtitle": "Choose a subtitle track",
+  "@shell.mediaActions.chooseSubtitle": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.count": "Number of Episodes",
+  "@shell.mediaActions.count": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.countDescription": "Choose between one and ten episodes.",
+  "@shell.mediaActions.countDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.disclosure": "Allow Siri and Shortcuts to find and play titles and run actions for this profile on this device. Titles and artwork may stay in system history after you switch profiles or turn this off.",
+  "@shell.mediaActions.disclosure": {
+    "description": "Apple media actions. Explanation under the per-profile opt-in switch. The system can retain media metadata in its history.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.download": "Download Next Episodes in Silo",
+  "@shell.mediaActions.download": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadDescription": "Save the next unwatched episodes from a show for offline playback.",
+  "@shell.mediaActions.downloadDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadEmpty": "No more unwatched episodes are available to download.",
+  "@shell.mediaActions.downloadEmpty": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadEstimate": "Estimated storage",
+  "@shell.mediaActions.downloadEstimate": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadExisting": "Already added",
+  "@shell.mediaActions.downloadExisting": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadFailed": "Failed",
+  "@shell.mediaActions.downloadFailed": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadGap": "Silo stopped at a gap in the episode list.",
+  "@shell.mediaActions.downloadGap": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadMobile": "Transfers may use cellular data.",
+  "@shell.mediaActions.downloadMobile": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadPreview": "Queue these downloads?",
+  "@shell.mediaActions.downloadPreview": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadQueued": "Queued",
+  "@shell.mediaActions.downloadQueued": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadShort": "Only the episodes shown will be queued.",
+  "@shell.mediaActions.downloadShort": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadSpace": "There isn’t enough space for these downloads.",
+  "@shell.mediaActions.downloadSpace": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadUnattempted": "Not attempted",
+  "@shell.mediaActions.downloadUnattempted": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadUncertain": "Check in Downloads",
+  "@shell.mediaActions.downloadUncertain": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.downloadWiFi": "Transfers wait for Wi-Fi or a wired connection.",
+  "@shell.mediaActions.downloadWiFi": {
+    "description": "Apple media actions. One-time offline episode download action, preview, or status shown in Shortcuts. Queued means accepted for download, not finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.emptyRoom": "Create a lobby without selecting a title?",
+  "@shell.mediaActions.emptyRoom": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.episode": "Episode Number",
+  "@shell.mediaActions.episode": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.episodeDescription": "The number of the episode within its season.",
+  "@shell.mediaActions.episodeDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.existingRoom": "You already have a Watch Party open.",
+  "@shell.mediaActions.existingRoom": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.forcedSubtitle": "Only forced subtitles are available. Show them for signs and some dialogue?",
+  "@shell.mediaActions.forcedSubtitle": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.language": "Subtitle Language",
+  "@shell.mediaActions.language": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.languageDescription": "Choose an available language, such as English or Spanish.",
+  "@shell.mediaActions.languageDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.locked": "Open Silo and check that media access is enabled in General settings for your current profile.",
+  "@shell.mediaActions.locked": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.mark": "Mark Episode as Watched",
+  "@shell.mediaActions.mark": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.markDescription": "Mark the selected episode as watched for the current profile.",
+  "@shell.mediaActions.markDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.noMatch": "No matching title is available in this profile.",
+  "@shell.mediaActions.noMatch": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.openTrailer": "Open the trailer in YouTube?",
+  "@shell.mediaActions.openTrailer": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.openYouTube": "Open YouTube",
+  "@shell.mediaActions.openYouTube": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.party": "Start a Watch Party in Silo",
+  "@shell.mediaActions.party": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.partyDescription": "Create a lobby in Silo. You decide who to invite and when to start playback.",
+  "@shell.mediaActions.partyDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.partyReady": "Your Watch Party lobby is ready.",
+  "@shell.mediaActions.partyReady": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.play": "Play a Title in Silo",
+  "@shell.mediaActions.play": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playAudiobook": "Play Audiobook",
+  "@shell.mediaActions.playAudiobook": {
+    "description": "Apple media actions. Audiobook action or queue option shown by the system.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playVideo": "Play Library Video",
+  "@shell.mediaActions.playVideo": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.playVideoTrailer": "Play Library Trailer",
+  "@shell.mediaActions.playVideoTrailer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.remove": "Remove from Silo Watchlist",
+  "@shell.mediaActions.remove": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.removeDescription": "Remove a movie or show from this profile’s watchlist.",
+  "@shell.mediaActions.removeDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.replacePlayback": "Replace current playback?",
+  "@shell.mediaActions.replacePlayback": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.season": "Season Number",
+  "@shell.mediaActions.season": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.seasonDescription": "For a specific episode, enter the season and episode numbers.",
+  "@shell.mediaActions.seasonDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.selectionFailed": "The lobby is open. Choose your title in Silo.",
+  "@shell.mediaActions.selectionFailed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.skip": "Skip Intro in Silo",
+  "@shell.mediaActions.skip": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.skipDescription": "Skip the intro of the video playing on this device.",
+  "@shell.mediaActions.skipDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.title": "Movie or Show",
+  "@shell.mediaActions.title": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.titleDescription": "Enter a title or use the one open in Silo.",
+  "@shell.mediaActions.titleDescription": {
+    "description": "Apple media actions. Concise description of a Shortcuts action or parameter. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.trailerConfirm": "Play the trailer for {title}?",
+  "@shell.mediaActions.trailerConfirm": {
+    "description": "Apple media actions. Confirmation before starting playback. The title is the selected movie, show or episode.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "shell.mediaActions.unavailable": "Open Silo to continue.",
+  "@shell.mediaActions.unavailable": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.unconfirmed": "Silo couldn’t confirm the change. Check in the app before trying again.",
+  "@shell.mediaActions.unconfirmed": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.unsupported": "This action isn’t available right now.",
+  "@shell.mediaActions.unsupported": {
+    "description": "Apple media actions. Shortcuts action, parameter label or message for media in the viewer’s current Silo profile. Keep Silo as the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoActor": "Actor",
+  "@shell.mediaActions.videoActor": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoConfirm": "Play {title}?",
+  "@shell.mediaActions.videoConfirm": {
+    "description": "Apple media actions. Confirmation before starting playback. The title is the selected movie, show or episode.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "shell.mediaActions.videoCreator": "Creator",
+  "@shell.mediaActions.videoCreator": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoDirector": "Director",
+  "@shell.mediaActions.videoDirector": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoEpisode": "Episode",
+  "@shell.mediaActions.videoEpisode": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoExecutiveProducer": "Executive Producer",
+  "@shell.mediaActions.videoExecutiveProducer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoHeadshot": "Headshot",
+  "@shell.mediaActions.videoHeadshot": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoHero": "Hero Image",
+  "@shell.mediaActions.videoHero": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoImage": "Image",
+  "@shell.mediaActions.videoImage": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoLogo": "Logo",
+  "@shell.mediaActions.videoLogo": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoMovie": "Movie",
+  "@shell.mediaActions.videoMovie": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoOther": "Other",
+  "@shell.mediaActions.videoOther": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoPerson": "Person",
+  "@shell.mediaActions.videoPerson": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoPoster": "Poster",
+  "@shell.mediaActions.videoPoster": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoProducer": "Producer",
+  "@shell.mediaActions.videoProducer": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoShow": "TV Show",
+  "@shell.mediaActions.videoShow": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoWidePoster": "Wide Poster",
+  "@shell.mediaActions.videoWidePoster": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.mediaActions.videoWriter": "Writer",
+  "@shell.mediaActions.videoWriter": {
+    "description": "Apple media actions. Video action, person role, artwork category or content type in the system media picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "shell.membership.checkStatus": "Check Status",
   "@shell.membership.checkStatus": {
     "description": "Phone and Android TV: button in the Change Not Saved / Change Not Confirmed dialogs that asks the server again whether a Favorites or Watchlist change landed.",
