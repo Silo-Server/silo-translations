@@ -25848,6 +25848,7 @@
   "@player.error.directUnavailable": {
     "description": "Apple iOS/tvOS/macOS: video player error screen when the Connection path setting is Direct only and no direct connection can carry the video; shown above a Switch to Automatic button. \"Direct only\" is the setting's choice of that name.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -26099,6 +26100,7 @@
   "@player.error.switchToAutomatic": {
     "description": "Apple iOS/tvOS/macOS: button on the video player error screen under player.error.directUnavailable; sets the Connection path setting to Automatic and plays the video again. \"Automatic\" is the setting's choice of that name.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -28679,6 +28681,7 @@
   "@player.stats.connectionPathDirect": {
     "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over a direct connection to the server.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -28686,6 +28689,7 @@
   "@player.stats.connectionPathLocal": {
     "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over the local network.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -28693,6 +28697,7 @@
   "@player.stats.connectionPathRegular": {
     "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over the server's regular address, neither a direct connection nor the local network.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -37134,6 +37139,7 @@
   "@settings.connection.directSpeed": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: label of the row under settings.connection.speed that shows how fast the direct connection to the server is, as Test speed measured it. \"Direct\" is the same word as in the Connection path setting's Direct only choice (settingsManifest.playback.connection_path.option.direct_only).",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
@@ -37141,6 +37147,7 @@
   "@settings.connection.directUnavailable": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: line of the settings.connection.directSpeed row when the last speed test found no direct connection to the server to measure. \"Direct\" is the same word as in the Connection path setting's Direct only choice.",
     "x-platforms": [
+      "android",
       "apple"
     ]
   },
