@@ -25901,6 +25901,13 @@
       "apple"
     ]
   },
+  "player.error.directUnavailable": "A direct connection isn’t available right now, and this device is set to Direct only.",
+  "@player.error.directUnavailable": {
+    "description": "Apple iOS/tvOS/macOS: video player error screen when the Connection path setting is Direct only and no direct connection can carry the video; shown above a Switch to Automatic button. \"Direct only\" is the setting's choice of that name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "player.error.incompatiblePlan": "The server returned an incompatible protocol V3 playback plan.",
   "@player.error.incompatiblePlan": {
     "description": "Apple iOS/tvOS/macOS: player error when the server's playback plan can't be used by this app version. Used by the audiobook player. Keep \"V3\" as is.",
@@ -26143,6 +26150,13 @@
     "description": "Android phone and TV: player error screen when a newer playback request replaced this one.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "player.error.switchToAutomatic": "Switch to Automatic",
+  "@player.error.switchToAutomatic": {
+    "description": "Apple iOS/tvOS/macOS: button on the video player error screen under player.error.directUnavailable; sets the Connection path setting to Automatic and plays the video again. \"Automatic\" is the setting's choice of that name.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "player.error.unauthenticatedTransport": "This server did not honor authenticated media transport for the playback plan.",
@@ -28714,6 +28728,27 @@
         "type": "int"
       }
     },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.stats.connectionPathDirect": "Direct",
+  "@player.stats.connectionPathDirect": {
+    "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over a direct connection to the server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.stats.connectionPathLocal": "Local",
+  "@player.stats.connectionPathLocal": {
+    "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over the local network.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.stats.connectionPathRegular": "Regular",
+  "@player.stats.connectionPathRegular": {
+    "description": "Apple iOS/tvOS/macOS: playback stats, value of the Connection path row when the video's data travels over the server's regular address, neither a direct connection nor the local network.",
     "x-platforms": [
       "apple"
     ]
