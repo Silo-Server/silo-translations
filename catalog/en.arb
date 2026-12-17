@@ -37376,6 +37376,20 @@
       "apple"
     ]
   },
+  "settings.connection.directSpeed": "Direct connection speed",
+  "@settings.connection.directSpeed": {
+    "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: label of the row under settings.connection.speed that shows how fast the direct connection to the server is, as Test speed measured it. \"Direct\" is the same word as in the Connection path setting's Direct only choice (settingsManifest.playback.connection_path.option.direct_only).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.connection.directUnavailable": "Direct unavailable",
+  "@settings.connection.directUnavailable": {
+    "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: line of the settings.connection.directSpeed row when the last speed test found no direct connection to the server to measure. \"Direct\" is the same word as in the Connection path setting's Direct only choice.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.connection.duringPlayback": "Faster than {rate} · seen during playback {age}",
   "@settings.connection.duringPlayback": {
     "description": "Connection Speed line for a speed reached while playing a video, which is a minimum. {rate}: the speed, such as 20 Mbps; {age}: how long ago, such as 2 hours ago. Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: line under Connection speed.",
