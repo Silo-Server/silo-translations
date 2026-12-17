@@ -45051,6 +45051,15 @@
       "roku"
     ]
   },
+  "setup.error.jellyfinCompat": "This address is for Jellyfin-compatible apps. Use your main Silo server address instead.",
+  "@setup.error.jellyfinCompat": {
+    "description": "Error on the server setup screen on Apple (iPhone, iPad, Mac, Apple TV), Android (phone, tablet, Android TV), and Roku when the address points to Silo’s Jellyfin compatibility API instead of the main Silo server API. Keep Jellyfin and Silo unchanged.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "setup.error.originMismatch": "This server answered for a different address. Check the URL and try again.",
   "@setup.error.originMismatch": {
     "description": "Error on the Roku server address screen when the server replied as a different address than the one entered, for example behind a proxy.",
