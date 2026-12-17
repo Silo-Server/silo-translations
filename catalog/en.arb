@@ -26642,7 +26642,8 @@
     "description": "TV player (Android TV, Apple TV), Info tab: column heading over the Video, Audio, Subtitles and Chapter rows (shown in capitals).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.hud.onlyOnThisAppleTv": "Only on this Apple TV",
@@ -27130,7 +27131,8 @@
     "description": "Android TV: player Info panel, Stream column; row label for the video codec in use, such as HEVC. Apple iOS/tvOS/macOS: Video row of the playback stats panel (codec, size, bitrate).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.hud.working": "Working…",
@@ -28991,21 +28993,24 @@
   "@player.stats.playMethodDirectPlay": {
     "description": "Apple iOS/tvOS: stats summary; line under the status naming how the file plays, followed by its container.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playMethodRemuxed": "Remuxed by the server",
   "@player.stats.playMethodRemuxed": {
     "description": "Apple iOS/tvOS: stats summary; the same line when the server repackages the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playMethodTranscoded": "Transcoded by the server",
   "@player.stats.playMethodTranscoded": {
     "description": "Apple iOS/tvOS: stats summary; the same line when the server transcodes the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.stats.playbackRate": "Playback rate",
