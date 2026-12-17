@@ -19520,14 +19520,14 @@
       "android"
     ]
   },
-  "home.hiddenSectionsBody": "Choose which rows appear in Settings → Interface → Home Sections.",
+  "home.hiddenSectionsBody": "Choose which rows appear in Settings → Appearance → Home Sections.",
   "@home.hiddenSectionsBody": {
     "description": "Android phone: body under the 'Home sections are hidden' heading, telling the user where to turn Home rows back on. The arrows separate the settings path.",
     "x-platforms": [
       "android"
     ]
   },
-  "home.hiddenSectionsBodyTv": "Choose which rows appear in Settings → General → Home Sections.",
+  "home.hiddenSectionsBodyTv": "Choose which rows appear in Settings → Appearance → Home Sections.",
   "@home.hiddenSectionsBodyTv": {
     "description": "Android TV: body under the 'Home sections are hidden' heading, telling the user where to turn Home rows back on. The arrows separate the settings path.",
     "x-platforms": [
@@ -36455,6 +36455,13 @@
       "roku"
     ]
   },
+  "settings.about.sourceCodeScan": "Scan this code with your phone or enter the address below to view the source code.",
+  "@settings.about.sourceCodeScan": {
+    "description": "Android TV Source Code dialog instructions above the QR code.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.about.title": "About",
   "@settings.about.title": {
     "description": "Heading of the group with the app version and privacy policy. On Android phone and Apple (iPhone, iPad, Mac) it is a group in the Settings overview; on Android TV it is in Settings > Server.",
@@ -38150,6 +38157,13 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "settings.general.advisoryAgeSaveFailed": "Couldn’t save the advisory age setting.",
+  "@settings.general.advisoryAgeSaveFailed": {
+    "description": "Android Appearance error below the advisory age switch when the server could not save the change.",
+    "x-platforms": [
+      "android"
     ]
   },
   "settings.general.appLanguageFooter": "Menus and buttons for this profile.",
@@ -43107,6 +43121,13 @@
   "settings.video.forceHdrPassthrough": "Force HDR Passthrough",
   "@settings.video.forceHdrPassthrough": {
     "description": "Android TV Settings > Playback > Streaming: switch that allows HDR playback even when the TV doesn't report HDR support.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.video.forceHdrWarning": "Unsupported HDR formats can cause a black screen or incorrect colors.",
+  "@settings.video.forceHdrWarning": {
+    "description": "Android TV caption when Force HDR Passthrough has focus in advanced playback settings.",
     "x-platforms": [
       "android"
     ]
@@ -57374,9 +57395,9 @@
       "android"
     ]
   },
-  "watchParty.hub.turnedOff": "Watch Party is turned off. Turn it on in Settings, under Experimental.",
+  "watchParty.hub.turnedOff": "Watch Party is turned off. Turn it on in Settings → General → Features.",
   "@watchParty.hub.turnedOff": {
-    "description": "Phone: Watch Party hub banner when the device-local Experimental > Watch Party setting is off.",
+    "description": "Android phone Watch Party hub banner when Watch Party is off on this device.",
     "x-platforms": [
       "android"
     ]
