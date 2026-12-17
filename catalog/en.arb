@@ -13588,6 +13588,38 @@
       "apple"
     ]
   },
+  "downloads.device.storageFull": "Download storage limit reached",
+  "@downloads.device.storageFull": {
+    "description": "Apple iOS/macOS and Android phone, Downloads. Reason a download is waiting. The viewer can raise the limit or remove a download.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "downloads.device.storageHelp": "The limit applies to all Silo downloads on this device. Lowering it keeps existing files.",
+  "@downloads.device.storageHelp": {
+    "description": "Apple iOS/macOS and Android phone, Downloads. Caption below the storage limit. All profiles share the same space.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "downloads.device.storageLimit": "Storage limit",
+  "@downloads.device.storageLimit": {
+    "description": "Apple iOS/macOS and Android phone, Downloads. Row and picker title for the maximum space all Silo downloads can use on this device.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "downloads.device.storageUnlimited": "Unlimited",
+  "@downloads.device.storageUnlimited": {
+    "description": "Apple iOS/macOS and Android phone, Downloads. First option in the storage picker. Silo imposes no download size limit.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "downloads.empty.body": "Tap Download on a movie, show, audiobook, or book to save the original file here for offline use.",
   "@downloads.empty.body": {
     "description": "Android phone: Downloads screen; message under \"No downloads yet\". \"Download\" is the name of the button on a title's page.",
