@@ -4222,7 +4222,8 @@
   "@collections.addTo.emptyBody": {
     "description": "Empty state message in the iOS Add to Collection sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.addTo.emptyTv": "No Personal Collections",
@@ -4236,21 +4237,24 @@
   "@collections.addTo.loading": {
     "description": "Loading row label in the tvOS Add to Collection submenu.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.addTo.menuAction": "Add to Collection…",
   "@collections.addTo.menuAction": {
     "description": "Menu action on title pages and cards to open the Add to Collection sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.addTo.title": "Add to Collection",
   "@collections.addTo.title": {
     "description": "Sheet title and tvOS submenu title for adding a title to personal collections.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.audio": "{name}, collection, {count}",
@@ -9609,14 +9613,16 @@
   "@detail.more.downloadOptions": {
     "description": "Apple iOS: item in a movie page's More menu that opens the download quality and version choices.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.more.findTrailers": "Find Trailers",
   "@detail.more.findTrailers": {
     "description": "Apple iOS: item in a movie or series page's More menu that asks the server to look for trailers now.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.more.goToSeason": "Go to Season {season}",
@@ -11027,49 +11033,56 @@
   "@detail.trailerFetch.cooldown": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when the server already looked for this title's trailers recently and won't look again yet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.disabled": "Trailers are disabled for this library",
   "@detail.trailerFetch.disabled": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when online trailers are turned off for the title's library.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.failed": "Couldn't reach the server — try again",
   "@detail.trailerFetch.failed": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when the request to the server failed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.finding": "Finding trailers…",
   "@detail.trailerFetch.finding": {
     "description": "Apple iOS and tvOS: status on a title page while the server looks for trailers after Find Trailers.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.notFound": "No trailers found",
   "@detail.trailerFetch.notFound": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when the server found no trailers.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.rateLimited": "Please wait a moment and try again",
   "@detail.trailerFetch.rateLimited": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when the user asked too often in a short time.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailerFetch.unplayable": "No playable trailers here",
   "@detail.trailerFetch.unplayable": {
     "description": "Apple iOS and tvOS: status on a title page after Find Trailers when trailers were found but this device can't play them.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.trailers": "Trailers & More",
@@ -15163,7 +15176,8 @@
   "@downloads.options.title": {
     "description": "Apple iOS/macOS: Download Options sheet; title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.trackCount": "{count, plural, one {{count_text} track} other {{count_text} tracks}}",
