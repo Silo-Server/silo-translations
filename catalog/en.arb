@@ -11833,6 +11833,28 @@
       "android"
     ]
   },
+  "diagnostics.disclosure.hosted": "{days, plural, one {Sent to Silo Diagnostics with app version, device info, and logs—never your account, profile, or server. Deleted after # day.} other {Sent to Silo Diagnostics with app version, device info, and logs—never your account, profile, or server. Deleted after # days.}}",
+  "@diagnostics.disclosure.hosted": {
+    "description": "Privacy disclosure shown when diagnostics reports are sent to hosted Silo Diagnostics. {days} is the retention period in days.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "diagnostics.disclosure.selfHosted": "Sent to your Silo server with device info, recent playback session IDs, and logs.",
+  "@diagnostics.disclosure.selfHosted": {
+    "description": "Privacy disclosure shown when diagnostics reports are sent to the user’s own Silo server.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "diagnostics.erase.confirm": "Delete",
   "@diagnostics.erase.confirm": {
     "description": "Destructive button that deletes diagnostics reports: Roku dialog for deleting sent reports; Apple swipe action on a pending report (iPhone, iPad) and confirm button for deleting one (Apple TV).",
@@ -11856,7 +11878,7 @@
       "roku"
     ]
   },
-  "diagnostics.hostedDisclosure": "{days, plural, one {Hosted reports use a pseudonymous installation credential that is not linked to your Silo account. They omit account, profile, server address, and playback session identifiers, are retained for up to # day, and are never sent automatically.} other {Hosted reports use a pseudonymous installation credential that is not linked to your Silo account. They omit account, profile, server address, and playback session identifiers, are retained for up to # days, and are never sent automatically.}}",
+  "diagnostics.hostedDisclosure": "{days, plural, one {Sent to Silo Diagnostics with app version, device info, and logs—never your account, profile, or server. Deleted after # day.} other {Sent to Silo Diagnostics with app version, device info, and logs—never your account, profile, or server. Deleted after # days.}}",
   "@diagnostics.hostedDisclosure": {
     "description": "Apple Settings > Diagnostics (iPhone, iPad) and Apple TV Settings > Diagnostics, and the diagnostics prompt: privacy note shown when reports go to Silo Diagnostics, the Silo project's hosted service. {days}: how many days the service keeps a report (30 today).",
     "placeholders": {
@@ -11865,21 +11887,24 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
-  "diagnostics.manual.hostedFooter": "A hosted report includes device capability details and recent redacted diagnostic logs. It omits account, profile, server address, and playback session identifiers.",
+  "diagnostics.manual.hostedFooter": "Includes device info and recent redacted logs—never your account, profile, server, or playback IDs.",
   "@diagnostics.manual.hostedFooter": {
     "description": "Apple Settings > Diagnostics (iPhone, iPad): footer under Send Diagnostics Now when reports go to Silo Diagnostics, the hosted service.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
-  "diagnostics.manual.selfHostedFooter": "A manual report includes device capability details, recent playback session identifiers, and recent diagnostic logs for this server.",
+  "diagnostics.manual.selfHostedFooter": "Includes device info, recent playback session IDs, and recent logs for your server.",
   "@diagnostics.manual.selfHostedFooter": {
     "description": "Apple Settings > Diagnostics (iPhone, iPad): footer under Send Diagnostics Now when reports go to the user's own server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "diagnostics.notice.consentReset": "Consent changed; Crash Reports was reset to Ask.",
@@ -36277,14 +36302,18 @@
   "@settings.about.acknowledgements": {
     "description": "Apple Settings (iPhone, iPad, Mac) About group row, Apple TV Settings > Server > About row, and the title of the page or overlay it opens, listing the outside services Silo uses and the open source licenses.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.acknowledgementsLabel": "Acknowledgements and open-source licenses",
   "@settings.about.acknowledgementsLabel": {
     "description": "Apple TV Settings > Server > Acknowledgements overlay: VoiceOver label of the scrolling text with the services and the license texts.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.appVersion": "App Version",
@@ -36299,49 +36328,63 @@
   "@settings.about.creditAdvisoryAges": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Services: Common Sense Media and MDBList.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditDiceBear": "Generated profile avatars, loaded from DiceBear when shown.",
   "@settings.about.creditDiceBear": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Service: DiceBear (keep the name).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditImdb": "Ratings shown on titles, when your server provides them.",
   "@settings.about.creditImdb": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Service: IMDb.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditRottenTomatoes": "Critic and audience scores shown on titles, when your server provides them.",
   "@settings.about.creditRottenTomatoes": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Service: Rotten Tomatoes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditSubtitleSearch": "Subtitle search results, found through your server.",
   "@settings.about.creditSubtitleSearch": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Services: OpenSubtitles, SubDL and Subsource.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditTmdb": "Ratings, and the search results, discovery rows, and artwork in Requests.",
   "@settings.about.creditTmdb": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Service: TMDB (The Movie Database). Requests is the name of Silo's media request section.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditYouTube": "Trailer thumbnails. Trailers open in the YouTube app or website.",
   "@settings.about.creditYouTube": {
     "description": "Apple Acknowledgements (all Apple apps): what Silo uses this outside service for, under its name or logo. Service: YouTube (keep the name).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.creditsHeaderTv": "CREDITS",
@@ -36362,21 +36405,27 @@
   "@settings.about.openSourceFooter": {
     "description": "Apple Settings > About > Acknowledgements (iPhone, iPad, Mac): explanation under the Open Source Licenses row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.openSourceHeader": "Open Source",
   "@settings.about.openSourceHeader": {
     "description": "Apple Settings > About > Acknowledgements (iPhone, iPad, Mac): heading of the group with the Open Source Licenses row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.openSourceLicenses": "Open Source Licenses",
   "@settings.about.openSourceLicenses": {
     "description": "Apple Settings > About > Acknowledgements (iPhone, iPad, Mac): row that opens the license texts, and that page's title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.privacyPolicy": "Privacy Policy",
@@ -36384,21 +36433,26 @@
     "description": "Label for Silo's privacy policy. On Android phone it is a Settings overview row that opens the policy in the browser. On TV it is an action, or the heading of the screen, that shows the policy as a QR code (Android TV: Settings > Server > About; also Apple TV).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.about.servicesHeader": "Services",
   "@settings.about.servicesHeader": {
     "description": "Apple Settings > About > Acknowledgements (iPhone, iPad, Mac): heading of the list of outside services whose data or artwork Silo shows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.sourceCode": "Source Code",
   "@settings.about.sourceCode": {
     "description": "Apple Settings (iPhone, iPad, Mac): About group row that opens Silo's source code on the web.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.title": "About",
@@ -36406,14 +36460,17 @@
     "description": "Heading of the group with the app version and privacy policy. On Android phone and Apple (iPhone, iPad, Mac) it is a group in the Settings overview; on Android TV it is in Settings > Server.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.about.trademarkNotice": "These names and logos belong to their owners. Silo is not affiliated with or endorsed by them.",
   "@settings.about.trademarkNotice": {
     "description": "Apple Acknowledgements (all Apple apps): notice under the list of outside services (TMDB, IMDb, Rotten Tomatoes and others).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.about.version": "Version",
@@ -36421,7 +36478,8 @@
     "description": "Settings overview row label beside the app's version and build number. Shown on Android phone and Apple (iPhone, iPad, Mac).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.account.admin": "Admin",
@@ -36827,6 +36885,22 @@
       "apple"
     ]
   },
+  "settings.appearance.customizeRows": "Customize rows",
+  "@settings.appearance.customizeRows": {
+    "description": "Trailing value or subtitle on the Home screen row.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.appearance.homeScreen": "Home screen",
+  "@settings.appearance.homeScreen": {
+    "description": "Row label opening the Home screen row editor.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.audio.directHdAudio": "Direct HD Audio Passthrough",
   "@settings.audio.directHdAudio": {
     "description": "Android TV Settings > Playback > Streaming: switch that makes Silo send Dolby TrueHD, DTS and DTS-HD to an HDMI receiver itself, bypassing Android's audio conversion. Off by default.",
@@ -36834,7 +36908,7 @@
       "android"
     ]
   },
-  "settings.audio.directHdAudioFooter": "Direct HD Audio Passthrough sends Dolby TrueHD, DTS and DTS-HD to your receiver unchanged, bypassing Android's audio processing. Turn it on if a receiver connected over HDMI decodes these formats but shows Dolby Digital Plus, PCM or plain DTS for them, as on Fire TV with Surround Sound set to Dolby Digital Plus. If you hear no sound, turn it off.",
+  "settings.audio.directHdAudioFooter": "Pass TrueHD and DTS to your receiver. Turn off if sound stops.",
   "@settings.audio.directHdAudioFooter": {
     "description": "Android TV Settings > Playback > Streaming: help text under the Direct HD Audio Passthrough switch. Dolby TrueHD, DTS, DTS-HD, Dolby Digital Plus, PCM, Fire TV and Surround Sound are product or setting names.",
     "x-platforms": [
@@ -37022,12 +37096,136 @@
       "android"
     ]
   },
+  "settings.category.accountServer": "Account & Server",
+  "@settings.category.accountServer": {
+    "description": "Title of the Account & Server settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.accountServerSubtitle": "Servers, accounts, and sign-in",
+  "@settings.category.accountServerSubtitle": {
+    "description": "Short summary under the Account & Server settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.appearance": "Appearance",
+  "@settings.category.appearance": {
+    "description": "Title of the Appearance settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.appearanceSubtitle": "Home, cards, and title pages",
+  "@settings.category.appearanceSubtitle": {
+    "description": "Short summary under the Appearance settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.downloads": "Downloads",
+  "@settings.category.downloads": {
+    "description": "Title of the Downloads settings category.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.category.downloadsSubtitle": "Quality, cleanup, and storage",
+  "@settings.category.downloadsSubtitle": {
+    "description": "Short summary under the Downloads settings category.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.category.general": "General",
+  "@settings.category.general": {
+    "description": "Title of the General settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.generalSubtitle": "App, languages, and features",
+  "@settings.category.generalSubtitle": {
+    "description": "Short summary under the General settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.playback": "Playback",
+  "@settings.category.playback": {
+    "description": "Title of the Playback settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.playbackSubtitle": "Quality, audio, and episodes",
+  "@settings.category.playbackSubtitle": {
+    "description": "Short summary under the Playback settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.category.server": "Server",
   "@settings.category.server": {
     "description": "Name of the Server category in the left rail of Android TV and Apple TV Settings, and the heading of its pane (active server, accounts, app version).",
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "settings.category.subtitles": "Subtitles",
+  "@settings.category.subtitles": {
+    "description": "Title of the Subtitles settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.subtitlesSubtitle": "Tracks and caption style",
+  "@settings.category.subtitlesSubtitle": {
+    "description": "Short summary under the Subtitles settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.supportAbout": "Support & About",
+  "@settings.category.supportAbout": {
+    "description": "Title of the Support & About settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.category.supportAboutSubtitle": "Diagnostics, version, and legal",
+  "@settings.category.supportAboutSubtitle": {
+    "description": "Short summary under the Support & About settings category.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.connection.age.days": "{count, plural, one {# day ago} other {# days ago}}",
@@ -37665,7 +37863,7 @@
       "roku"
     ]
   },
-  "settings.diagnostics.footer": "Reports go to Silo Diagnostics with device and app details and recent logs, never your account, profile, server address, or library IDs, and are kept up to 30 days. siloserver.org/privacy",
+  "settings.diagnostics.footer": "Sent to Silo Diagnostics with app version, device info, and logs—never your account, profile, or server. Deleted after 30 days. siloserver.org/privacy",
   "@settings.diagnostics.footer": {
     "description": "Privacy footnote at the bottom of the Roku Diagnostics pane about what reports contain and how long they are kept. Ends with a web address that should stay unchanged.",
     "x-platforms": [
@@ -37729,6 +37927,20 @@
       "roku"
     ]
   },
+  "settings.downloads.autoDeleteNewSubscriptions": "Auto-delete for new subscriptions",
+  "@settings.downloads.autoDeleteNewSubscriptions": {
+    "description": "Toggle making new series download monitors delete watched episodes by default.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.downloads.autoDeleteNewSubscriptionsCaption": "Default for newly monitored shows.",
+  "@settings.downloads.autoDeleteNewSubscriptionsCaption": {
+    "description": "Short caption under Auto-delete for new subscriptions.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.downloads.cleanup": "Cleanup",
   "@settings.downloads.cleanup": {
     "description": "Android phone: heading of the group on Settings → Downloads about removing finished downloads.",
@@ -37757,11 +37969,12 @@
       "android"
     ]
   },
-  "settings.downloads.qualityFooter": "Quality used for new downloads.",
+  "settings.downloads.qualityFooter": "Default quality for new downloads.",
   "@settings.downloads.qualityFooter": {
     "description": "Android phone: footer under the Downloads group on Settings → Downloads, explaining the Quality row.",
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "settings.downloads.removeAll": "Remove All Downloads",
@@ -37815,6 +38028,22 @@
   "@settings.downloads.storage": {
     "description": "Android phone: heading of the group on Settings → Downloads showing space used by downloads.",
     "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.downloads.suggestRemovingWatched": "Suggest removing watched",
+  "@settings.downloads.suggestRemovingWatched": {
+    "description": "Toggle offering to remove finished downloads from the Downloads tab.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.downloads.suggestRemovingWatchedCaption": "Offer to clear finished items in Downloads.",
+  "@settings.downloads.suggestRemovingWatchedCaption": {
+    "description": "Short caption under Suggest removing watched.",
+    "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -37914,11 +38143,36 @@
       "roku"
     ]
   },
+  "settings.general.appLanguageFooter": "Menus and buttons for this profile.",
+  "@settings.general.appLanguageFooter": {
+    "description": "Caption under the App language setting.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.general.appleTvUserHeaderTv": "APPLE TV USER",
   "@settings.general.appleTvUserHeaderTv": {
     "description": "Apple TV Settings > General: uppercase heading of the group that pairs the person signed in to tvOS with a Silo profile. Keep it uppercase where the script has case.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.general.audiobooksSubtitle": "Show audiobook libraries in navigation.",
+  "@settings.general.audiobooksSubtitle": {
+    "description": "Short caption under the Audiobooks toggle.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.general.audiobooksTitle": "Audiobooks",
+  "@settings.general.audiobooksTitle": {
+    "description": "Toggle label for showing audiobook libraries in navigation.",
+    "x-platforms": [
+      "apple",
+      "android"
     ]
   },
   "settings.general.cardsHeaderTv": "CARDS & POSTERS",
@@ -37933,6 +38187,15 @@
     "description": "Apple TV Settings > General: explanation under Use Synced TV Settings. TV-family choices are the settings shared by the profile's TVs.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.general.metadataLanguageFooter": "Titles, descriptions, and artwork when available.",
+  "@settings.general.metadataLanguageFooter": {
+    "description": "Caption under the Metadata language setting.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.general.notPaired": "Not paired",
@@ -37965,6 +38228,13 @@
       "apple"
     ]
   },
+  "settings.general.pairingSeparateShort": "Separate per Apple TV user.",
+  "@settings.general.pairingSeparateShort": {
+    "description": "Short caption when Apple TV user pairing is separate per user.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.general.pairingShared": "This Apple TV user context is not set to keep separate app preferences. Silo uses the profile pairing available to the current app context, and you can change it here at any time.",
   "@settings.general.pairingShared": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS doesn't keep separate app data for the current Apple TV user.",
@@ -37975,6 +38245,13 @@
   "settings.general.pairingSharedAskEveryTime": "This Apple TV user context is not set to keep separate app preferences. Silo uses the profile pairing available to the current app context, and you can change it here at any time. Ask Every Time is on, so Silo will still show Who's Watching at launch.",
   "@settings.general.pairingSharedAskEveryTime": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS doesn't keep separate app data for the current Apple TV user and Profile Selection is Every Time. Ask Every Time names the Every Time choice; Who's Watching is the profile picker screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.pairingSharedShort": "Shared across Apple TV users.",
+  "@settings.general.pairingSharedShort": {
+    "description": "Short caption when Apple TV user pairing is shared.",
     "x-platforms": [
       "apple"
     ]
@@ -38067,14 +38344,18 @@
   "@settings.general.showAdvisoryAge": {
     "description": "Apple Settings > General (iPhone, iPad, Mac): switch that shows a suggested minimum viewer age on movie and show details.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
-  "settings.general.showAdvisoryAgeFooter": "Show a suggested minimum viewer age, such as Common Sense Media’s, on movie and show details. This does not change what the profile may watch.",
+  "settings.general.showAdvisoryAgeFooter": "Suggested viewer ages. Doesn’t restrict playback.",
   "@settings.general.showAdvisoryAgeFooter": {
     "description": "Apple Settings > General (iPhone, iPad, Mac): explanation under the Show Advisory Age switch. Common Sense Media is an organization's name; keep it as is.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.general.syncSourceHeaderTv": "SYNC SOURCE",
@@ -38173,6 +38454,22 @@
     "description": "Apple TV Settings > General: button that drops this Apple TV's older own card settings and uses the ones synced across the profile's TVs.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.general.watchPartySubtitle": "Watch together in sync.",
+  "@settings.general.watchPartySubtitle": {
+    "description": "Short caption under the Watch Party toggle.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.general.watchPartyTitle": "Watch Party",
+  "@settings.general.watchPartyTitle": {
+    "description": "Toggle label for enabling Watch Party.",
+    "x-platforms": [
+      "apple",
+      "android"
     ]
   },
   "settings.heldChange.body": "A change couldn’t be saved to the server. It stays on this device until you try again or discard it.",
@@ -38524,7 +38821,7 @@
       "apple"
     ]
   },
-  "settings.interface.title": "Interface",
+  "settings.interface.title": "Appearance",
   "@settings.interface.title": {
     "description": "Settings overview row and page title for appearance options on Android phone and Apple (iPhone, iPad, Mac): poster cards, title art and theme music. Android also includes app language and Home rows.",
     "x-platforms": [
@@ -38691,12 +38988,13 @@
       "android"
     ]
   },
-  "settings.metadataLanguageNote": "Translates descriptions and taglines into your preferred language when available. Titles are never translated.",
+  "settings.metadataLanguageNote": "Titles, descriptions, and artwork when available.",
   "@settings.metadataLanguageNote": {
     "description": "Help text under the Roku metadata language row explaining descriptions and taglines are translated when available but titles are not. Apple Settings > Subtitles (iPhone, iPad, Mac) and Apple TV Settings > Subtitles: footer under Metadata Language.",
     "x-platforms": [
       "roku",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.month.1": "Jan",
@@ -39072,14 +39370,14 @@
       "apple"
     ]
   },
-  "settings.overview.generalSubtitle": "Profile selection and app startup",
+  "settings.overview.generalSubtitle": "App, languages, and features",
   "@settings.overview.generalSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the General row, read by VoiceOver as the row's hint.",
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.overview.interfaceSubtitle": "Cards, posters, and title pages",
+  "settings.overview.interfaceSubtitle": "Home, cards, and title pages",
   "@settings.overview.interfaceSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Interface row, read by VoiceOver as the row's hint.",
     "x-platforms": [
@@ -39100,7 +39398,7 @@
       "android"
     ]
   },
-  "settings.overview.playbackSubtitle": "Quality, language, and episode behavior",
+  "settings.overview.playbackSubtitle": "Quality, audio, and episodes",
   "@settings.overview.playbackSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Playback row, read by VoiceOver as the row's hint.",
     "x-platforms": [
@@ -39143,7 +39441,7 @@
       "apple"
     ]
   },
-  "settings.overview.subtitlesSubtitle": "Language, behavior, and appearance",
+  "settings.overview.subtitlesSubtitle": "Tracks and caption style",
   "@settings.overview.subtitlesSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Subtitles row, read by VoiceOver as the row's hint.",
     "x-platforms": [
@@ -39230,7 +39528,23 @@
       "roku"
     ]
   },
-  "settings.playback.atmosFooter": "With TrueHD Atmos and DTS:X on, those tracks keep their height channels but play as compressed audio.",
+  "settings.playback.advanced": "Advanced",
+  "@settings.playback.advanced": {
+    "description": "Navigation row label opening advanced playback and hardware settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.playback.advancedSubtitle": "HDR, passthrough, and buffering",
+  "@settings.playback.advancedSubtitle": {
+    "description": "Subtitle on the Playback Advanced navigation row.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.playback.atmosFooter": "Keeps Atmos and DTS:X height channels using compressed output.",
   "@settings.playback.atmosFooter": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: sentence in the Streaming footer about the TrueHD Atmos and DTS:X switch. TrueHD Atmos and DTS:X are audio format names.",
     "x-platforms": [
@@ -39242,6 +39556,15 @@
     "description": "Apple TV Settings > Playback: last sentence of the Streaming footer; it refers to the TrueHD Atmos and DTS:X switch.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.playback.audioEpisodesSection": "Audio & episodes",
+  "@settings.playback.audioEpisodesSection": {
+    "description": "Section header for audio language, next episode, and skipping.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.playback.backgroundPlayback": "Background Playback",
@@ -39256,6 +39579,22 @@
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: row and picker title for how much video the player loads ahead.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.playback.bufferAheadMinimal": "Minimal (4 segments)",
+  "@settings.playback.bufferAheadMinimal": {
+    "description": "Buffer ahead option using a short 4-segment cache window.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.playback.bufferingAutoCaption": "Applies when quality is set to Auto.",
+  "@settings.playback.bufferingAutoCaption": {
+    "description": "Short caption under Lower quality when buffering.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.playback.cellular": "Cellular",
@@ -39273,6 +39612,23 @@
       "android"
     ]
   },
+  "settings.playback.cellularQualityCaption": "Used on mobile data and hotspots. Capped at 2 Mbps with Data Saver.",
+  "@settings.playback.cellularQualityCaption": {
+    "description": "Short caption under Cellular quality.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.playback.customBadge": "Custom",
+  "@settings.playback.customBadge": {
+    "description": "Short badge marking a playback setting overridden on this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.playback.deinterlacing": "Deinterlacing",
   "@settings.playback.deinterlacing": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: row and picker title for how interlaced video is converted.",
@@ -39287,7 +39643,7 @@
       "apple"
     ]
   },
-  "settings.playback.hdrFooter": "With HDR off, videos the server converts for this device are sent in SDR, without Dolby Vision.",
+  "settings.playback.hdrFooter": "When off, transcoded video plays in SDR.",
   "@settings.playback.hdrFooter": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: first sentence of the Streaming footer, explaining the HDR switch. SDR is standard dynamic range.",
     "x-platforms": [
@@ -39315,6 +39671,51 @@
       "apple"
     ]
   },
+  "settings.playback.nextEpisode": "Next episode",
+  "@settings.playback.nextEpisode": {
+    "description": "Label for the combined Next episode behavior control.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.nextEpisodeAsk": "Ask",
+  "@settings.playback.nextEpisodeAsk": {
+    "description": "Option for Next episode that shows the Next Up prompt without auto-playing.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.nextEpisodeAutoPlay": "Auto-play",
+  "@settings.playback.nextEpisodeAutoPlay": {
+    "description": "Option for Next episode that automatically plays the next episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.nextEpisodeCaption": "What happens when an episode ends.",
+  "@settings.playback.nextEpisodeCaption": {
+    "description": "Short caption under the Next episode control.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.nextEpisodeOff": "Off",
+  "@settings.playback.nextEpisodeOff": {
+    "description": "Option for Next episode that disables Next Up and auto-play.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.playback.pictureInPicture": "Picture-in-Picture",
   "@settings.playback.pictureInPicture": {
     "description": "Android phone: switch on Settings → Playback that keeps video playing in a floating window when you leave the player.",
@@ -39334,6 +39735,42 @@
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: button under Not Saved that dismisses the refused-change message.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.playback.resetForDevice": "Reset playback for this device",
+  "@settings.playback.resetForDevice": {
+    "description": "Action button clearing this device’s playback overrides.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.resetForDeviceCaption": "Use your profile’s playback defaults here.",
+  "@settings.playback.resetForDeviceCaption": {
+    "description": "Caption under Reset playback for this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.resetForDeviceConfirmMessage": "Clears this device’s playback overrides. Subtitles and hardware settings stay as they are.",
+  "@settings.playback.resetForDeviceConfirmMessage": {
+    "description": "Confirmation dialog message for Reset playback for this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.resetForDeviceConfirmTitle": "Reset playback for this device?",
+  "@settings.playback.resetForDeviceConfirmTitle": {
+    "description": "Confirmation dialog title for Reset playback for this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.playback.seekCache": "Seek Cache",
@@ -39411,6 +39848,24 @@
     "description": "Apple TV Settings > Playback: uppercase section heading over the video skip intervals. Keep it uppercase where the script has case.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.playback.videoQualityCaption": "Auto plays the original file when your connection allows.",
+  "@settings.playback.videoQualityCaption": {
+    "description": "Short caption under the Video quality section.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.playback.videoQualitySection": "Video quality",
+  "@settings.playback.videoQualitySection": {
+    "description": "Section header for resolution, bitrate, and connection speed.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.privacyPolicy.scanPrompt": "Scan this code with your phone or tablet to read Silo's privacy policy.",
@@ -39852,7 +40307,7 @@
       "android"
     ]
   },
-  "settings.rail.diagnostics": "Reports and support",
+  "settings.rail.diagnostics": "Diagnostics, version, and legal",
   "@settings.rail.diagnostics": {
     "description": "Very short subtitle under the Diagnostics category in the narrow left rail of Android TV and Apple TV Settings. One line; keep it short.",
     "x-platforms": [
@@ -39860,7 +40315,7 @@
       "android"
     ]
   },
-  "settings.rail.general": "App and navigation",
+  "settings.rail.general": "App, languages, and features",
   "@settings.rail.general": {
     "description": "Very short subtitle under the General category in the narrow left rail of Android TV and Apple TV Settings. One line; keep it short.",
     "x-platforms": [
@@ -39868,7 +40323,7 @@
       "android"
     ]
   },
-  "settings.rail.server": "Connection and version",
+  "settings.rail.server": "Servers, accounts, and sign-in",
   "@settings.rail.server": {
     "description": "Very short subtitle under the Server category in the narrow left rail of Android TV and Apple TV Settings. One line; keep it short.",
     "x-platforms": [
@@ -39876,7 +40331,7 @@
       "android"
     ]
   },
-  "settings.rail.subtitles": "Language and appearance",
+  "settings.rail.subtitles": "Tracks and caption style",
   "@settings.rail.subtitles": {
     "description": "Very short subtitle under the Subtitles category in the narrow left rail of Android TV and Apple TV Settings. One line; keep it short.",
     "x-platforms": [
@@ -39884,21 +40339,21 @@
       "android"
     ]
   },
-  "settings.railDescription.diagnostics": "Reports and logs",
+  "settings.railDescription.diagnostics": "Diagnostics, version, and legal",
   "@settings.railDescription.diagnostics": {
     "description": "Very short subtitle under the Diagnostics category in the narrow Roku settings side list.",
     "x-platforms": [
       "roku"
     ]
   },
-  "settings.railDescription.general": "Title art",
+  "settings.railDescription.general": "App, languages, and features",
   "@settings.railDescription.general": {
     "description": "Very short subtitle under the General category in the narrow Roku settings side list. Refers to the title art option.",
     "x-platforms": [
       "roku"
     ]
   },
-  "settings.railDescription.playback": "Quality and episodes",
+  "settings.railDescription.playback": "Quality, audio, and episodes",
   "@settings.railDescription.playback": {
     "description": "Very short subtitle under the Playback category in the narrow settings side list on Roku, Android TV and Apple TV.",
     "x-platforms": [
@@ -39907,14 +40362,14 @@
       "roku"
     ]
   },
-  "settings.railDescription.server": "Servers and accounts",
+  "settings.railDescription.server": "Servers, accounts, and sign-in",
   "@settings.railDescription.server": {
     "description": "Very short subtitle under the Accounts category in the narrow Roku settings side list.",
     "x-platforms": [
       "roku"
     ]
   },
-  "settings.railDescription.subtitles": "Language and behavior",
+  "settings.railDescription.subtitles": "Tracks and caption style",
   "@settings.railDescription.subtitles": {
     "description": "Very short subtitle under the Subtitles category in the narrow Roku settings side list.",
     "x-platforms": [
@@ -40250,6 +40705,14 @@
       "android"
     ]
   },
+  "settings.section.cards": "Cards",
+  "@settings.section.cards": {
+    "description": "Section header for media card size settings.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.section.connection": "Connection",
   "@settings.section.connection": {
     "description": "Section heading in Roku Playback settings for the connection speed test.",
@@ -40274,6 +40737,31 @@
   "settings.section.episodes": "Episodes",
   "@settings.section.episodes": {
     "description": "Section heading in Playback settings grouping episode options such as autoplay and skipping (Roku; Android Settings → Playback). Apple Settings > Playback (iPhone, iPad, Mac): section heading.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.section.features": "Features",
+  "@settings.section.features": {
+    "description": "Section header for optional app features such as Audiobooks and Watch Party.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.section.home": "Home",
+  "@settings.section.home": {
+    "description": "Section header for Home screen customization.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.section.languages": "Languages",
+  "@settings.section.languages": {
+    "description": "Section header for app and metadata language preferences.",
     "x-platforms": [
       "apple",
       "android",
@@ -40321,6 +40809,15 @@
       "roku"
     ]
   },
+  "settings.section.startup": "Startup",
+  "@settings.section.startup": {
+    "description": "Section header for startup preferences such as profile selection.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.section.streaming": "Streaming",
   "@settings.section.streaming": {
     "description": "Section heading in Playback settings grouping streaming options such as resolution, bitrate and audio (Roku; Android Settings → Playback). Apple Settings > Playback (iPhone, iPad, Mac): section heading.",
@@ -40333,6 +40830,15 @@
   "settings.section.themeMusic": "Theme Music",
   "@settings.section.themeMusic": {
     "description": "Section heading in settings grouping the theme music options. Shown in Roku settings, Android Settings → Interface, and Apple Settings > Interface on iPhone, iPad and Mac.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.section.titlePages": "Title Pages",
+  "@settings.section.titlePages": {
+    "description": "Section header for title page display preferences.",
     "x-platforms": [
       "apple",
       "android",
@@ -41537,12 +42043,13 @@
       "roku"
     ]
   },
-  "settings.spoilers.footer": "Applies to episodes you have not started, on every device that uses this profile.",
+  "settings.spoilers.footer": "Hides spoilers until you start an episode.",
   "@settings.spoilers.footer": {
     "description": "Android phone and TV. Phone: note under the two spoiler switches on Settings → Playback, saying where they apply. TV: Settings > Playback > Spoilers: help text under the two spoiler switches. Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: note under the spoiler switches.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.spoilers.hideOverviews": "Hide an episode’s description until you start watching it. Applies to episodes you have not started, on every device that uses this profile.",
@@ -42039,6 +42546,30 @@
       "android"
     ]
   },
+  "settings.subtitles.previewDolbyVision": "Dolby Vision",
+  "@settings.subtitles.previewDolbyVision": {
+    "description": "Dynamic range chip label for Dolby Vision subtitle preview.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.previewHdr": "HDR",
+  "@settings.subtitles.previewHdr": {
+    "description": "Dynamic range chip label for HDR subtitle preview.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.previewSdr": "SDR",
+  "@settings.subtitles.previewSdr": {
+    "description": "Dynamic range chip label for SDR subtitle preview.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.profile": "Profile",
   "@settings.subtitles.profile": {
     "description": "Android phone and TV. Phone: heading of the first group on Settings → Subtitles (language, behavior and forced subtitles, saved for the profile). TV: Settings > Subtitles: heading of the group with the profile's subtitle language and behavior. Apple Settings > Subtitles (iPhone, iPad, Mac): same group heading.",
@@ -42092,6 +42623,30 @@
       "apple"
     ]
   },
+  "settings.subtitles.resetStyle": "Reset subtitle style",
+  "@settings.subtitles.resetStyle": {
+    "description": "Action button resetting subtitle style and brightness to defaults.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.resetStyleMessage": "Restores font, color, background, position, and brightness to defaults.",
+  "@settings.subtitles.resetStyleMessage": {
+    "description": "Confirmation message for resetting subtitle style.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.resetStyleTitle": "Reset subtitle style?",
+  "@settings.subtitles.resetStyleTitle": {
+    "description": "Confirmation title for resetting subtitle style.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.resetTitle": "Reset subtitle appearance?",
   "@settings.subtitles.resetTitle": {
     "description": "Android TV Settings > Subtitles: title of the dialog confirming Reset Appearance.",
@@ -42104,6 +42659,13 @@
     "description": "Apple TV Settings > Subtitles: title of the dialog confirming Reset Appearance.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.subtitles.rokuCaptionsNote": "Follows Roku Settings › Accessibility › Captions.",
+  "@settings.subtitles.rokuCaptionsNote": {
+    "description": "Informational note on Roku explaining where subtitle appearance is configured.",
+    "x-platforms": [
+      "roku"
     ]
   },
   "settings.subtitles.saveFailed": "Couldn't save: {message}",
@@ -42241,6 +42803,30 @@
       "android"
     ]
   },
+  "settings.subtitles.thisDeviceOnly": "This device only",
+  "@settings.subtitles.thisDeviceOnly": {
+    "description": "Toggle label keeping subtitle style, timing, and brightness on this device only.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.thisDeviceOnlyOffCaption": "Shared across your devices.",
+  "@settings.subtitles.thisDeviceOnlyOffCaption": {
+    "description": "Caption when This device only is off for subtitles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.subtitles.thisDeviceOnlyOnCaption": "Style, timing, and brightness stay on this device.",
+  "@settings.subtitles.thisDeviceOnlyOnCaption": {
+    "description": "Caption when This device only is on for subtitles.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "settings.subtitles.tvHeader.appearance": "APPEARANCE",
   "@settings.subtitles.tvHeader.appearance": {
     "description": "Apple TV Settings > Subtitles: uppercase section heading over the subtitle preview and style options. Keep it uppercase where the script has case.",
@@ -42284,6 +42870,23 @@
       "apple"
     ]
   },
+  "settings.subtitles.useSystemCaptions": "Use system captions",
+  "@settings.subtitles.useSystemCaptions": {
+    "description": "Toggle label delegating subtitle styling to the operating system.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "settings.themeMusic.caption": "Play a show’s theme while viewing its page.",
+  "@settings.themeMusic.caption": {
+    "description": "Short caption under the Theme music setting.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.themeMusic.enabled": "Theme Music",
   "@settings.themeMusic.enabled": {
     "description": "Android phone: switch on Settings → Interface that plays a title's theme music on its page.",
@@ -42296,6 +42899,42 @@
     "description": "Android phone and TV. Phone: footer under Theme Music on Settings → Interface. TV: Settings > General > Theme Music: help text under the two theme music switches.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "settings.themeMusic.loop": "Loop",
+  "@settings.themeMusic.loop": {
+    "description": "Choice looping theme music while viewing a title page.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.themeMusic.off": "Off",
+  "@settings.themeMusic.off": {
+    "description": "Choice disabling theme music on title pages.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.themeMusic.once": "Once",
+  "@settings.themeMusic.once": {
+    "description": "Choice playing theme music once when opening a title page.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.themeMusic.title": "Theme music",
+  "@settings.themeMusic.title": {
+    "description": "Label for the Theme music setting.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.title": "Settings",
@@ -42328,12 +42967,13 @@
       "android"
     ]
   },
-  "settings.titleArt.footer": "Use logo artwork as the title when available.",
+  "settings.titleArt.footer": "Show logo artwork instead of plain text.",
   "@settings.titleArt.footer": {
     "description": "Android TV Settings > General > Title Pages: help text under the Show title art switch. Apple: description of the Show Title Art switch (VoiceOver hint on iPhone, iPad and Apple TV; shown under the switch on Mac).",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.titleArt.footer.allOffPhone": "Use logo artwork as the title when available. Title art is off on every device signed into this profile. Changing it here changes it everywhere. Turn off “Apply to all devices” to choose for this phone only.",
@@ -42488,7 +43128,7 @@
       "apple"
     ]
   },
-  "settingsManifest.catalog.hide_unwatched_episode_images.description": "Blur an episode's thumbnail until you start watching it, so the image does not give away the story.",
+  "settingsManifest.catalog.hide_unwatched_episode_images.description": "Blur an episode's thumbnail until you start watching it.",
   "@settingsManifest.catalog.hide_unwatched_episode_images.description": {
     "description": "Help text under the catalog.hide_unwatched_episode_images setting. From the server's settings manifest.",
     "x-platforms": [
@@ -42524,7 +43164,7 @@
       "android"
     ]
   },
-  "settingsManifest.catalog.metadata_language.description": "Fallback language Silo prefers for titles, descriptions, and artwork.",
+  "settingsManifest.catalog.metadata_language.description": "Preferred language for titles, descriptions, and artwork when available.",
   "@settingsManifest.catalog.metadata_language.description": {
     "description": "Help text under the catalog.metadata_language setting. From the server's settings manifest.",
     "x-platforms": [
@@ -42570,7 +43210,7 @@
       "android"
     ]
   },
-  "settingsManifest.catalog.show_advisory_age.description": "Show a recommended minimum viewer age from an advisory service, such as Common Sense Media, on item detail.",
+  "settingsManifest.catalog.show_advisory_age.description": "Show suggested viewer ages on title pages. Doesn't restrict playback.",
   "@settingsManifest.catalog.show_advisory_age.description": {
     "description": "Help text under the catalog.show_advisory_age setting. From the server's settings manifest.",
     "x-platforms": [
@@ -42756,7 +43396,7 @@
       "android"
     ]
   },
-  "settingsManifest.nav.show_audiobooks.description": "Show the Audiobooks section in navigation.",
+  "settingsManifest.nav.show_audiobooks.description": "Show audiobook libraries in navigation.",
   "@settingsManifest.nav.show_audiobooks.description": {
     "description": "Help text under the nav.show_audiobooks setting. From the server's settings manifest.",
     "x-platforms": [
