@@ -177312,14 +177312,16 @@
   "@web.profiles.allowedTitles.allow": {
     "description": "Web profile editor dialog: button on a search result that allows it for the profile.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.allowed": "Allowed",
   "@web.profiles.allowedTitles.allowed": {
     "description": "Web profile editor dialog: disabled button on a search result that is already allowed.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.collectionsFailed": "Couldn't load the allowed collections.",
@@ -177333,7 +177335,8 @@
   "@web.profiles.allowedTitles.collectionsHeading": {
     "description": "Web profile editor dialog: heading and list label of the collections this limited profile may watch.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.collectionsStale": "The allowed collections may be out of date.",
@@ -177347,14 +177350,16 @@
   "@web.profiles.allowedTitles.heading": {
     "description": "Web profile editor dialog: heading and list label of the titles this limited profile may watch above its limit.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.hint": "Titles this profile can watch even though they're above its limit.",
   "@web.profiles.allowedTitles.hint": {
     "description": "Web profile editor dialog: explanation under Allowed titles.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.loading": "Loading…",
@@ -177368,14 +177373,16 @@
   "@web.profiles.allowedTitles.noMatch": {
     "description": "Web profile editor dialog: empty state of the allowed-title search.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.none": "No titles allowed yet.",
   "@web.profiles.allowedTitles.none": {
     "description": "Web profile editor dialog: empty state of Allowed titles.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.resultType": "{type, select, movie {movie} series {series} other {{type}}}",
@@ -177394,7 +177401,8 @@
   "@web.profiles.allowedTitles.results": {
     "description": "Web profile editor dialog: screen-reader label of the allowed-title search results.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.resultsStale": "These results may be out of date.",
@@ -177415,7 +177423,8 @@
   "@web.profiles.allowedTitles.searchLabel": {
     "description": "Web profile editor dialog: screen-reader label of the search box that adds allowed titles.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.searchPlaceholder": "Add a movie or series",
@@ -177466,7 +177475,8 @@
   "@web.profiles.allowedTitles.showMore": {
     "description": "Web profile editor dialog: button that loads more allowed titles.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.stopAllowing": "Stop allowing {name}",
@@ -177478,7 +177488,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.profiles.allowedTitles.titleCount": "{count, plural, one {{count_text} title} other {{count_text} titles}}",
