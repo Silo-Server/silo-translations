@@ -31602,6 +31602,13 @@
       "apple"
     ]
   },
+  "profiles.edit.allowancesError": "Silo couldn’t check whether you can allow individual titles.",
+  "@profiles.edit.allowancesError": {
+    "description": "Profile editor error beside the retry button when the server could not confirm support for exceptions to the profile’s rating or age limit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "profiles.edit.initials": "Use Initials",
   "@profiles.edit.initials": {
     "description": "Apple profile editor. Button that removes the avatar and shows initials instead.",
@@ -31647,6 +31654,13 @@
   "profiles.edit.photoOnly": "The photo was saved. Check the other changes before trying again.",
   "@profiles.edit.photoOnly": {
     "description": "Apple profile editor. Message when the photo upload succeeded but the following update failed.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.photoUnconfirmed": "The photo was saved. Silo couldn’t confirm the other changes. Check the profile before trying again.",
+  "@profiles.edit.photoUnconfirmed": {
+    "description": "Profile editor alert after the photo upload succeeded but the server did not confirm the following changes to the same profile.",
     "x-platforms": [
       "apple"
     ]
