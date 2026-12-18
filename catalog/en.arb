@@ -50149,6 +50149,13 @@
       "apple"
     ]
   },
+  "siloSync.manage.addressSignIn": "Silo Sync saves this server’s address. On a new device, you’ll sign in to this server with your password or provider.",
+  "@siloSync.manage.addressSignIn": {
+    "description": "Apple Silo Sync account and setup information. Explains the result when the server cannot sign in a new device automatically. The current device already has a working login.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.manage.advanced": "Advanced",
   "@siloSync.manage.advanced": {
     "description": "Apple Silo Sync settings. Page with the service configuration, connected apps, browser access and account matching.",
@@ -50334,6 +50341,13 @@
       "apple"
     ]
   },
+  "siloSync.manage.profilesOptional": "You can use this account without sharing profiles.",
+  "@siloSync.manage.profilesOptional": {
+    "description": "Apple Silo Sync. Reassurance beside optional profile linking. The account works without copying profiles from another account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.manage.protect": "Lock or erase the lost device and remove its access to your password manager. Keep every method the device could use selected.",
   "@siloSync.manage.protect": {
     "description": "Apple Silo Sync settings. Instructions for protecting a missing device before replacing affected methods.",
@@ -50446,6 +50460,18 @@
   "siloSync.manage.shareMore": "Share Another Account",
   "@siloSync.manage.shareMore": {
     "description": "Apple Silo Sync settings. Action that allows a person to invite a linked TV to an additional account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.signedInHere": "Signed in on this {device}",
+  "@siloSync.manage.signedInHere": {
+    "description": "Apple Silo Sync. Status of a working local server login. {device} is iPhone, iPad or Mac.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "apple"
     ]
