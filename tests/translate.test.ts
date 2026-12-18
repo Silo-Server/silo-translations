@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { fingerprint, makeBatches, namedLabels, select, valueHash, type State, type Work } from "../tools/translate.ts";
+import { buildPrompt, fingerprint, makeBatches, namedLabels, select, valueHash, type State, type Work } from "../tools/translate.ts";
 import { checkRepository } from "../tools/lib/check.ts";
 import type { SourceEntry } from "../tools/lib/catalog.ts";
 import { canonicalText } from "../tools/lib/format.ts";
@@ -318,6 +318,43 @@ test("translate: --retranslate resends Opus values under a prefix and keeps a pe
     .flatMap((p) => (JSON.parse(p.slice(p.indexOf("Strings to translate:") + 21)) as { key: string }[]).map((i) => i.key));
   assert.ok(sent.includes("common.cancel") && sent.includes("catalog.seasons"));
   assert.ok(!sent.includes("common.kept"), "the person's value is not resent");
+});
+
+test("translate: a mixed batch scopes glossary guidance and literal examples to each string", () => {
+  const literal = { "x-literals": [{ text: "user", after: "e.g. " }] };
+  const root = makeRepo({ en: {
+    ...entry("mixed.short", "Adding to library", { "x-maxLength": 12 }),
+    ...entry("mixed.library", "Library"),
+    ...entry("mixed.literal", "Target type, e.g. user", literal),
+    ...entry("mixed.user", "User"),
+    ...entry("mixed.both", "User type, e.g. user", literal),
+    ...entry("mixed.lookup", "Authorize via plex.tv to discover your servers"),
+    ...entry("mixed.discover", "Discover"),
+  } }, "term,note,sv\nLibrary,,bibliotek\nUser,,användare\nDiscover,,Utforska\n");
+  const checked = checkRepository(root);
+  const swedish = checked.locales.targets.find((l) => l.tag === "sv")!;
+  const batch: Work[] = checked.catalog.entries.map((entry) => ({ entry, reason: "missing" }));
+  const prompt = buildPrompt(root, checked, swedish, batch, new Map());
+  const items = JSON.parse(prompt.split("\nStrings to translate:\n")[1]!) as {
+    key: string; glossaryTerms?: string[]; compactTranslation?: string; keepVerbatim?: string[];
+  }[];
+  assert.deepEqual(Object.fromEntries(items.map((item) => [
+    item.key, [item.glossaryTerms, item.compactTranslation, item.keepVerbatim],
+  ])), {
+    "mixed.short": [undefined, "Läggs till", undefined],
+    "mixed.library": [["Library"], undefined, undefined],
+    "mixed.literal": [undefined, undefined, ["user"]],
+    "mixed.user": [["User"], undefined, undefined],
+    "mixed.both": [["User"], undefined, ["user"]],
+    "mixed.lookup": [undefined, undefined, undefined],
+    "mixed.discover": [["Discover"], undefined, undefined],
+  });
+  const definitions = JSON.parse(prompt.split("Glossary terms in this batch:\n")[1]!.split("\n\n")[0]!) as {
+    term: string; required: string;
+  }[];
+  assert.deepEqual(Object.fromEntries(definitions.map((d) => [d.term, d.required])), {
+    Library: "bibliotek", User: "användare", Discover: "Utforska",
+  });
 });
 
 test("translate: the prompt carries the current wording of labels a string names", () => {
