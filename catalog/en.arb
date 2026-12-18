@@ -49791,6 +49791,139 @@
       "apple"
     ]
   },
+  "siloSync.code.access": "Connect a Browser or App",
+  "@siloSync.code.access": {
+    "description": "Apple server sign-in with a single use code. Action in Silo Sync Advanced for browser sessions and app permissions.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.check": "Check the server",
+  "@siloSync.code.check": {
+    "description": "Apple server sign-in with a single use code. Heading before using a code. The person confirms the web address.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.field": "Code",
+  "@siloSync.code.field": {
+    "description": "Apple server sign-in with a single use code. Concealed field for a pasted or typed sign-in code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.format": "Check the address and copy the full code from the server’s page.",
+  "@siloSync.code.format": {
+    "description": "Apple server sign-in with a single use code. Incomplete or malformed pasted code or address.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.help": "Use the code from your server’s website or invitation.",
+  "@siloSync.code.help": {
+    "description": "Apple server sign-in with a single use code. Instructions above the QR scanner button and manual entry fields.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.later": "You can open this account in Change Account when playback ends.",
+  "@siloSync.code.later": {
+    "description": "Apple server sign-in with a single use code. The account was saved but switching is temporarily blocked.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.local": "Check that the address matches the page that gave you the code. This account will be saved on this device.",
+  "@siloSync.code.local": {
+    "description": "Apple server sign-in with a single use code. Confirmation when Sync is off.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.nameTaken": "That name or email is already in use. Choose another on the invitation page.",
+  "@siloSync.code.nameTaken": {
+    "description": "Apple server sign-in with a single use code. The server refused an invitation because a name or email was taken.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.open": "Open Account",
+  "@siloSync.code.open": {
+    "description": "Apple server sign-in with a single use code. Switch to a newly saved account when another account is active.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.scan": "Scan QR Code",
+  "@siloSync.code.scan": {
+    "description": "Apple server sign-in with a single use code. Button that opens the camera.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.secure": "Silo couldn’t verify a secure connection. Check the server’s HTTPS address before using a code.",
+  "@siloSync.code.secure": {
+    "description": "Apple server sign-in with a single use code. The app cannot send a code to an untrusted destination.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.sync": "Check that the address matches the page that gave you the code. This account will also be added to Silo Sync.",
+  "@siloSync.code.sync": {
+    "description": "Apple server sign-in with a single use code. Confirmation when Sync is on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.title": "Sign In with a Code",
+  "@siloSync.code.title": {
+    "description": "Apple server sign-in with a single use code. Secondary action on server setup and the login screen. Also the sheet title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.unsupported": "This server isn’t accepting codes. Choose another way to sign in.",
+  "@siloSync.code.unsupported": {
+    "description": "Apple server sign-in with a single use code. When app codes are disabled on the server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.use": "Use Code",
+  "@siloSync.code.use": {
+    "description": "Apple server sign-in with a single use code. Confirmation button that redeems the code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.useAccess": "To connect a browser or app, open Advanced in Silo Sync.",
+  "@siloSync.code.useAccess": {
+    "description": "Apple server sign-in with a single use code. A browser or permission code was scanned in account sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.useSignIn": "To sign in here, choose Sign In with a Code on the server setup screen.",
+  "@siloSync.code.useSignIn": {
+    "description": "Apple server sign-in with a single use code. A server code was presented in the wrong scanner.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.wrongAccount": "That code is for a different account. Get a code for the account you want to sign in to.",
+  "@siloSync.code.wrongAccount": {
+    "description": "Apple server sign-in with a single use code. A request to renew a specific account returned another identity.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.code.wrongServer": "This code is for a different server. Check the address on the server’s page.",
+  "@siloSync.code.wrongServer": {
+    "description": "Apple server sign-in with a single use code. A scan does not match the chosen server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.confirmAccess": "I can sign in without Sync",
   "@siloSync.confirmAccess": {
     "description": "Person confirms access by password or provider to this account.",
@@ -143969,6 +144102,27 @@
       }
     }
   },
+  "web.auth.appCode.addressCopied": "Address copied",
+  "@web.auth.appCode.addressCopied": {
+    "description": "Web page showing a single use code for Silo. Confirms that the server address was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appCode.addressFailed": "Couldn’t copy the address. Select it and copy it by hand.",
+  "@web.auth.appCode.addressFailed": {
+    "description": "Web page showing a single use code for Silo. Clipboard unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appCode.appleSteps": "On iPhone, iPad or Mac, choose Sign In with a Code in Silo. If you’re on the same device, paste the server address and code.",
+  "@web.auth.appCode.appleSteps": {
+    "description": "Web page showing a single use code for Silo. Instruction for the Apple app on setup and login. Match the wording of siloSync.code.title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.auth.appCode.code": "Code",
   "@web.auth.appCode.code": {
     "description": "Web: label above a one-time code to type in the Silo app (account settings, and the invite page when the code may not go in a link).",
@@ -143979,6 +144133,13 @@
   "web.auth.appCode.codeCopied": "Code copied",
   "@web.auth.appCode.codeCopied": {
     "description": "Web: short confirmation after the person copies a one-time code for the Silo app to the clipboard.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appCode.copyAddress": "Copy address",
+  "@web.auth.appCode.copyAddress": {
+    "description": "Web page showing a single use code for Silo. Copies the server URL without any code.",
     "x-platforms": [
       "web"
     ]
@@ -144021,6 +144182,20 @@
   "web.auth.appCode.manual": "Enter the code manually",
   "@web.auth.appCode.manual": {
     "description": "Expand the address and copyable code below a scannable QR code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appCode.manualJoin": "Enter the server address and code in Silo to create your account. Anyone with this code can join in your place. Keep it private.",
+  "@web.auth.appCode.manualJoin": {
+    "description": "Web page showing a single use code for Silo. Shown for a new account invitation when there is no QR code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.appCode.manualSession": "Enter the server address and code in Silo to sign in. Anyone with this code can sign in to this account. Keep it private.",
+  "@web.auth.appCode.manualSession": {
+    "description": "Web page showing a single use code for Silo. Shown for an existing account when there is no QR code.",
     "x-platforms": [
       "web"
     ]
