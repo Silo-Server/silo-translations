@@ -49439,6 +49439,13 @@
       "apple"
     ]
   },
+  "siloSync.accessDeclined": "Access declined",
+  "@siloSync.accessDeclined": {
+    "description": "Status when this server declined a sign-in request.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.accountAccess": "Use this account on a paired TV",
   "@siloSync.accountAccess": {
     "description": "Silo Sync label for the list of TVs that can receive invitations.",
@@ -49471,6 +49478,13 @@
   "siloSync.accounts": "Accounts in Sync",
   "@siloSync.accounts": {
     "description": "Silo Sync on Apple devices. Accounts in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addAnotherPasskey": "Add Another Passkey",
+  "@siloSync.addAnotherPasskey": {
+    "description": "Apple iPhone, iPad and Mac. Button to register an additional passkey without overwriting existing entries.",
     "x-platforms": [
       "apple"
     ]
@@ -49517,6 +49531,27 @@
   "siloSync.addPassword": "Add a Password",
   "@siloSync.addPassword": {
     "description": "Add local password to an eligible server account during Sync exit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addedLogin": "Added to Silo Sync",
+  "@siloSync.addedLogin": {
+    "description": "Apple iPhone, iPad and Mac. Confirmation shown after the selected account has been added to Silo Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addingLogin": "Adding to Silo Sync…",
+  "@siloSync.addingLogin": {
+    "description": "Apple iPhone, iPad and Mac. Status while the app adds the selected server account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.addressSaved": "Address saved",
+  "@siloSync.addressSaved": {
+    "description": "Short status for a server that still requires signing in directly.",
     "x-platforms": [
       "apple"
     ]
@@ -49597,6 +49632,48 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "siloSync.backupChoice": "Save a passkey, a recovery kit or both. Without either, you may need to sign in to each server again.",
+  "@siloSync.backupChoice": {
+    "description": "Apple iPhone, iPad and Mac. Explains why to save a recovery method.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.backupIntro": "Get your servers back on a new device",
+  "@siloSync.backupIntro": {
+    "description": "Apple iPhone, iPad and Mac. Heading that introduces the choice of sign-in methods.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.backupOn": "Silo Sync is on",
+  "@siloSync.backupOn": {
+    "description": "Apple iPhone, iPad and Mac. Confirmation that the service accepted setup, even if some servers still need attention.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.backupReminder": "Save a passkey or recovery kit",
+  "@siloSync.backupReminder": {
+    "description": "Apple iPhone, iPad and Mac. Reminder in Settings when no recovery method was saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.backupSection": "Sign-In & Recovery",
+  "@siloSync.backupSection": {
+    "description": "Apple iPhone, iPad and Mac. Settings section containing passkeys and the recovery kit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.changeSelection": "Change",
+  "@siloSync.changeSelection": {
+    "description": "Apple iPhone, iPad and Mac. Button to review and select accounts in Silo Sync setup.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "siloSync.chooseAccount": "Choose an Account",
@@ -49853,6 +49930,76 @@
       "apple"
     ]
   },
+  "siloSync.kitCheckAgain": "Check Again",
+  "@siloSync.kitCheckAgain": {
+    "description": "Apple iPhone, iPad and Mac. Looks up the result of saving a recovery kit after an interruption.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitCheckPending": "Keep this copy until Silo Sync confirms that your kit was saved.",
+  "@siloSync.kitCheckPending": {
+    "description": "Apple iPhone, iPad and Mac. The first recovery kit upload was interrupted.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitFailed": "Your kit wasn’t saved. Create a new kit to try again.",
+  "@siloSync.kitFailed": {
+    "description": "Apple iPhone, iPad and Mac. The service confirmed that a first recovery kit was not saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitInstructions": "On your new device, choose Sign In with Silo Sync, then Use a Recovery Kit. Scan the QR code or enter the full text below.",
+  "@siloSync.kitInstructions": {
+    "description": "Apple iPhone, iPad and Mac. Restore instructions on the recovery kit printout.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitNoPasskey": "Verify a passkey before revoking this kit so you can still sign in on a new device.",
+  "@siloSync.kitNoPasskey": {
+    "description": "Apple iPhone, iPad and Mac. Explains how to retain access before removing a recovery kit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitPassword": "Recovery password",
+  "@siloSync.kitPassword": {
+    "description": "Required password field when a recovery kit is protected.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitPrivacy": "Keep a copy somewhere you can reach without this device. Anyone with your kit and its password, if set, can open your server list.",
+  "@siloSync.kitPrivacy": {
+    "description": "Apple iPhone, iPad and Mac. Recovery kit safety guidance.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitReplaced": "New recovery kit saved. Your old kit no longer works.",
+  "@siloSync.kitReplaced": {
+    "description": "Apple iPhone, iPad and Mac. Confirms that the old recovery kit has been replaced.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitSaved": "Recovery kit saved",
+  "@siloSync.kitSaved": {
+    "description": "Apple iPhone, iPad and Mac. Confirms the recovery kit has been activated.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.kitVerifiedCopy": "I checked the full code, including the service address if present.",
+  "@siloSync.kitVerifiedCopy": {
+    "description": "Apple iPhone, iPad and Mac. Required confirmation that the entire recovery code was copied correctly.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.localAccounts": "Add a saved account",
   "@siloSync.localAccounts": {
     "description": "Silo Sync on Apple devices. Local accounts in account setup or settings.",
@@ -49863,6 +50010,374 @@
   "siloSync.makeCode": "Create Recovery Kit",
   "@siloSync.makeCode": {
     "description": "Silo Sync on Apple devices. Make code in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.accountsReady": "{count, plural, one {{ready} of # account ready} other {{ready} of # accounts ready}}",
+  "@siloSync.manage.accountsReady": {
+    "description": "Apple Silo Sync settings. Server row. {count} is the number of logins, {ready} is how many can currently be used.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "ready": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.added": "Added {date}",
+  "@siloSync.manage.added": {
+    "description": "Apple Silo Sync settings. Date of registration. {date} is a formatted date.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.advanced": "Advanced",
+  "@siloSync.manage.advanced": {
+    "description": "Apple Silo Sync settings. Page with the service configuration, connected apps, browser access and account matching.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.allLogins": "Remove {server} from Sync",
+  "@siloSync.manage.allLogins": {
+    "description": "Apple Silo Sync settings. Destructive action affecting all synced accounts at the server named {server}.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.browser": "Browser access",
+  "@siloSync.manage.browser": {
+    "description": "Apple Silo Sync settings. Section for approving a connection from the Sync page in a browser.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.cleanup": "Finish the pending changes before leaving Sync.",
+  "@siloSync.manage.cleanup": {
+    "description": "Apple Silo Sync settings. Message when a sign-out or unfinished write needs this device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.decline": "Decline",
+  "@siloSync.manage.decline": {
+    "description": "Apple Silo Sync settings. Refuse a pending device sign-in for the current admin account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.deleteAccess": "I know how to sign in to these accounts without Sync",
+  "@siloSync.manage.deleteAccess": {
+    "description": "Apple Silo Sync settings. Switch requiring acknowledgement of alternate access before permanent deletion.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.deleteScope": "This permanently deletes your encrypted copy and TV inboxes. Your server accounts, libraries and watch history stay on your servers. You can’t undo this.",
+  "@siloSync.manage.deleteScope": {
+    "description": "Apple Silo Sync settings. Warning shown before permanent deletion of the Sync record.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.details": "Account Details",
+  "@siloSync.manage.details": {
+    "description": "Apple Silo Sync settings. Link to manage the selected account, including sign-in and device requests.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.devices": "Personal devices",
+  "@siloSync.manage.devices": {
+    "description": "Apple Silo Sync settings. Heading for personal devices that can access accounts in the list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.hosted": "Silo runs the hosted Sync service. You don’t need a separate account.",
+  "@siloSync.manage.hosted": {
+    "description": "Apple Silo Sync settings. Description of the default hosted service only.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.invitations": "Pending invitations",
+  "@siloSync.manage.invitations": {
+    "description": "Apple Silo Sync settings. Unexpired invitations sent to this TV. They might not have been accepted.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.kit": "your recovery kit",
+  "@siloSync.manage.kit": {
+    "description": "Apple Silo Sync settings. A method to restore Sync, shown as an item in a list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.lastDevice": "This is your last personal device. Check that you can still use a saved sign-in method.",
+  "@siloSync.manage.lastDevice": {
+    "description": "Apple Silo Sync settings. Warning before turning off Sync when there are no other personal devices.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.leaving": "Turn Off or Delete",
+  "@siloSync.manage.leaving": {
+    "description": "Apple Silo Sync settings. Menu for turning off locally, stopping everywhere or deleting the encrypted copy.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.lost": "Lost or Stolen?",
+  "@siloSync.manage.lost": {
+    "description": "Apple Silo Sync settings. Link to remove a device and review sign-in methods it could still use.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.lostWarning": "Remove this device, secure your password manager and replace the ways the device could get back in.",
+  "@siloSync.manage.lostWarning": {
+    "description": "Apple Silo Sync settings. Warning before removing a missing device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.noBackup": "Save a passkey or a recovery kit before turning off Sync on your last device.",
+  "@siloSync.manage.noBackup": {
+    "description": "Apple Silo Sync settings. Warning when local deactivation would strand access to a remote record.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.noExposure": "None of These Were Exposed",
+  "@siloSync.manage.noExposure": {
+    "description": "Apple Silo Sync settings. Confirmation when a person deliberately excludes all sign-in methods from replacement.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.onlyHere": "Only on this {device}",
+  "@siloSync.manage.onlyHere": {
+    "description": "Apple Silo Sync settings. Group of saved logins not included in Sync. {device} is iPhone, iPad or Mac.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.options": "Options",
+  "@siloSync.manage.options": {
+    "description": "Apple Silo Sync settings. Section with profile, privacy, advanced and exit controls.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.otherAccess": "These accounts stay in Sync",
+  "@siloSync.manage.otherAccess": {
+    "description": "Apple Silo Sync settings. Header for unaffected logins on the same server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.otherDevice": "another personal device",
+  "@siloSync.manage.otherDevice": {
+    "description": "Apple Silo Sync settings. A method to restore Sync, shown as an item in a list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.passkey": "a saved passkey",
+  "@siloSync.manage.passkey": {
+    "description": "Apple Silo Sync settings. A method to restore Sync, shown as an item in a list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.privacy": "What can Silo Sync see?",
+  "@siloSync.manage.privacy": {
+    "description": "Apple Silo Sync settings. Title of a help page about what is sent when someone uses Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.private": "This device encrypts your server addresses, sign-in keys, account names, device names and profiles before sending them. The Sync service can’t read them. Your viewing history stays on your servers.",
+  "@siloSync.manage.private": {
+    "description": "Apple Silo Sync settings. Privacy explanation for data inside the encrypted list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.protect": "Lock or erase the lost device and remove its access to your password manager. Keep every method the device could use selected.",
+  "@siloSync.manage.protect": {
+    "description": "Apple Silo Sync settings. Instructions for protecting a missing device before replacing affected methods.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.protected": "I Secured the Device",
+  "@siloSync.manage.protected": {
+    "description": "Apple Silo Sync settings. Continue to replacement after securing the device and its password manager.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.removeScope": "Silo signs these accounts out on this device and other devices using Sync. Your accounts stay on the server. Offline devices may take longer to sign out.",
+  "@siloSync.manage.removeScope": {
+    "description": "Apple Silo Sync settings. Confirmation for removing one login or all logins on a server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.removeTV": "Remove TV",
+  "@siloSync.manage.removeTV": {
+    "description": "Apple Silo Sync settings. Button and confirmation title for removing a paired TV.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.replaceDone": "The selected sign-in methods are no longer active.",
+  "@siloSync.manage.replaceDone": {
+    "description": "Apple Silo Sync settings. Completion after all selected methods have been retired.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.replaceMethods": "Add and verify a replacement before removing each exposed passkey. Replace the recovery kit if the lost device could access it.",
+  "@siloSync.manage.replaceMethods": {
+    "description": "Apple Silo Sync settings. Instructions on resuming replacement after a lost device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.requestNotice": "Only approve a device you recognize. Check the account and device name first.",
+  "@siloSync.manage.requestNotice": {
+    "description": "Apple Silo Sync settings. Reminder shown with pending sign-in requests for administrator accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.return": "You can turn Sync back on with {methods}. This device may still appear in your list.",
+  "@siloSync.manage.return": {
+    "description": "Apple Silo Sync settings. Before turning off locally. {methods} is a formatted list of the available ways to restore Sync.",
+    "placeholders": {
+      "methods": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.secure": "Finish securing your account",
+  "@siloSync.manage.secure": {
+    "description": "Apple Silo Sync settings. Action to resume a review of credentials exposed on a lost device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.serverCount": "{count, plural, one {# server} other {# servers}}",
+  "@siloSync.manage.serverCount": {
+    "description": "Apple Silo Sync settings. Number of distinct servers in the accounts shared with a TV. {count} is a server count.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.servers": "Your servers",
+  "@siloSync.manage.servers": {
+    "description": "Apple Silo Sync settings. Group of linked servers. Each row summarizes all included users on that server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.serversReady": "{count, plural, one {{ready} of # server ready} other {{ready} of # servers ready}}",
+  "@siloSync.manage.serversReady": {
+    "description": "Apple Silo Sync settings. Status summary. {count} is the number of servers, {ready} is how many have all their logins ready.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "ready": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.serviceInfo": "The service sees random identifiers, device registrations and when data changes. Encrypted lists have a fixed size. The network provider processes your IP address.",
+  "@siloSync.manage.serviceInfo": {
+    "description": "Apple Silo Sync settings. Privacy explanation for the metadata visible to the service.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.shareMore": "Share Another Account",
+  "@siloSync.manage.shareMore": {
+    "description": "Apple Silo Sync settings. Action that allows a person to invite a linked TV to an additional account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.thisDevice": "This {device}",
+  "@siloSync.manage.thisDevice": {
+    "description": "Apple Silo Sync settings. Identifies the current device in the access list. {device} is iPhone, iPad or Mac.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.trustedBrowser": "A browser you approve can display your servers and profiles. Only approve a browser you trust.",
+  "@siloSync.manage.trustedBrowser": {
+    "description": "Apple Silo Sync settings. Privacy explanation for showing the list on the web.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.tvScope": "This ends the listed pairings and withdraws pending invitations. Separate sign-ins on the TV stay active.",
+  "@siloSync.manage.tvScope": {
+    "description": "Apple Silo Sync settings. Scope of access affected when removing one paired TV.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.manage.tvs": "TVs",
+  "@siloSync.manage.tvs": {
+    "description": "Apple Silo Sync settings. Group of linked TVs and shared tablets.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.managePasskeys": "Manage",
+  "@siloSync.managePasskeys": {
+    "description": "Apple iPhone, iPad and Mac. Button next to saved passkeys to open the full list.",
     "x-platforms": [
       "apple"
     ]
@@ -49984,6 +50499,13 @@
       "apple"
     ]
   },
+  "siloSync.needsPIN": "Needs the main profile PIN",
+  "@siloSync.needsPIN": {
+    "description": "Account status when the main profile PIN is required.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.newRecovery": "Replace Recovery Kit",
   "@siloSync.newRecovery": {
     "description": "Replace an existing recovery code with a new one on the Silo Sync settings screen.",
@@ -50004,6 +50526,13 @@
       "apple"
     ],
     "description": "Open with the app key restored to the new device."
+  },
+  "siloSync.otherWays": "Other ways to sign in",
+  "@siloSync.otherWays": {
+    "description": "Heading for alternatives to a Silo Sync passkey.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.page": "Sync page address",
   "@siloSync.page": {
@@ -50078,6 +50607,18 @@
       "roku"
     ]
   },
+  "siloSync.passkeyAdded": "Added {date}",
+  "@siloSync.passkeyAdded": {
+    "description": "Apple iPhone, iPad and Mac. Passkey creation date. {date} is a localized date.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "siloSync.passkeyAlternative": "This passkey can’t open Sync here. Use another device or your recovery kit.",
   "@siloSync.passkeyAlternative": {
     "x-platforms": [
@@ -50085,6 +50626,191 @@
       "android"
     ],
     "description": "Alternative routes for unsupported credentials or custom hosts."
+  },
+  "siloSync.passkeyApprovalIncomplete": "Passkey saved. To approve admin sign-ins, verify this passkey when you’re signed in to all your admin accounts and their servers are online.",
+  "@siloSync.passkeyApprovalIncomplete": {
+    "description": "Apple iPhone, iPad and Mac. The passkey opens Sync, but some servers could not enable administrator sign-in with it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyBackupHint": "Choose another password manager or a compatible security key. Saving to the same manager can replace your existing passkey.",
+  "@siloSync.passkeyBackupHint": {
+    "description": "Apple iPhone, iPad and Mac. Explains how to create an independent backup passkey.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyCheckFailed": "This passkey couldn’t be verified. Try again before relying on it.",
+  "@siloSync.passkeyCheckFailed": {
+    "description": "Apple iPhone, iPad and Mac. Failed test of one saved passkey.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyDuplicate": "This passkey is already saved. Try a different password manager or security key.",
+  "@siloSync.passkeyDuplicate": {
+    "description": "Apple iPhone, iPad and Mac. An attempted registration matched an existing credential.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyLimit": "Silo Sync has reached its limit. Review your devices and saved sign-in methods before adding another.",
+  "@siloSync.passkeyLimit": {
+    "description": "Apple iPhone, iPad and Mac. The maximum number of passkeys, device sign-in keys and recovery kits has been reached.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyLocalName": "Only this device uses the name you choose here.",
+  "@siloSync.passkeyLocalName": {
+    "description": "Apple iPhone, iPad and Mac. Note below the private passkey nickname field.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyName": "Passkey {number}",
+  "@siloSync.passkeyName": {
+    "description": "Apple iPhone, iPad and Mac. Default name in the list. {number} is the position of the passkey, for example 2.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "siloSync.passkeyRefresh": "Check your saved passkeys before trying again. A password manager may have created a passkey even if Silo couldn’t finish saving it.",
+  "@siloSync.passkeyRefresh": {
+    "description": "Apple iPhone, iPad and Mac. Registration may have completed in one place while an update to Silo Sync was interrupted.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyRemovalFailed": "Silo couldn’t complete removal on every server. Check your connection and try again.",
+  "@siloSync.passkeyRemovalFailed": {
+    "description": "Apple iPhone, iPad and Mac. Partial or uncertain removal of a passkey that authorizes administrator sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyRemoveWarning": "This passkey and its synced copies will stop working. Devices already signed in will stay connected.",
+  "@siloSync.passkeyRemoveWarning": {
+    "description": "Apple iPhone, iPad and Mac. Explains the effect of removing a passkey.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyRemoved": "Passkey removed. You can delete its copy from your password manager or security key.",
+  "@siloSync.passkeyRemoved": {
+    "description": "Apple iPhone, iPad and Mac. Confirms the service retired a particular credential.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyRename": "Name this passkey",
+  "@siloSync.passkeyRename": {
+    "description": "Apple iPhone, iPad and Mac. Field for a private passkey nickname.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySafety": "Verify a different passkey or save a recovery kit before removing this one.",
+  "@siloSync.passkeySafety": {
+    "description": "Apple iPhone, iPad and Mac. Protects the last usable recovery method.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySaved": "Passkey saved",
+  "@siloSync.passkeySaved": {
+    "description": "Apple iPhone, iPad and Mac. Confirms a passkey was registered.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySavedStatus": "Saved",
+  "@siloSync.passkeySavedStatus": {
+    "description": "Apple iPhone, iPad and Mac. Label for a registered passkey that has not yet been tested on this device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySettings": "Check your password settings",
+  "@siloSync.passkeySettings": {
+    "description": "Apple iPhone, iPad and Mac. Heading for the illustrated help when passkeys are unavailable.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySettingsCloud": "For Apple Passwords, check that Passwords and Keychain syncing is on in your iCloud settings.",
+  "@siloSync.passkeySettingsCloud": {
+    "description": "Apple iPhone, iPad and Mac. Instructions for people who use Apple Passwords.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySettingsMac": "In System Settings, open General → AutoFill & Passwords. Turn on password and passkey autofill, then enable your password manager.",
+  "@siloSync.passkeySettingsMac": {
+    "description": "Apple iPhone, iPad and Mac. Instructions for a Mac. Use Apple’s localized names for these settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySettingsPhone": "In Settings, open General → AutoFill & Passwords. Turn on AutoFill Passwords and Passkeys, then enable your password manager.",
+  "@siloSync.passkeySettingsPhone": {
+    "description": "Apple iPhone, iPad and Mac. Instructions for an iPhone or iPad. Use Apple’s localized names for these settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeySurvivors": "You can still sign in with",
+  "@siloSync.passkeySurvivors": {
+    "description": "Apple iPhone, iPad and Mac. Heading above the surviving verified methods listed in a removal confirmation.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyUnsupported": "This provider can’t open your encrypted Sync data. Try another provider or save a recovery kit.",
+  "@siloSync.passkeyUnsupported": {
+    "description": "Apple iPhone, iPad and Mac. A password manager or hardware key lacks the required passkey support.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyVerified": "Verified",
+  "@siloSync.passkeyVerified": {
+    "description": "Apple iPhone, iPad and Mac. Label for a passkey that successfully opened this encrypted list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passkeyVerifiedOn": "Verified {date}",
+  "@siloSync.passkeyVerifiedOn": {
+    "description": "Apple iPhone, iPad and Mac. Passkey verification date. {date} is a localized date.",
+    "x-platforms": [
+      "apple"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "siloSync.passkeys": "Passkeys",
+  "@siloSync.passkeys": {
+    "description": "Apple iPhone, iPad and Mac. Heading for the list of independent passkey registrations.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.passwordManager": "Password Manager",
+  "@siloSync.passwordManager": {
+    "description": "Apple iPhone, iPad and Mac. Use a passkey from one of the credential managers enabled in system settings.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.passwordNeeded": "Add a password or confirm you can sign in through your provider before continuing.",
   "@siloSync.passwordNeeded": {
@@ -50125,6 +50851,13 @@
   "siloSync.personalDevice": "Add a Personal Device",
   "@siloSync.personalDevice": {
     "description": "Approve another personal device for access to the saved list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.previousSetup": "This version of Silo can’t open your earlier Sync setup. Your saved data is still on this device. You can sign in to a server directly.",
+  "@siloSync.previousSetup": {
+    "description": "Shown in Silo Sync when an older encrypted setup is present on this device and the current version cannot read it. Direct sign-in to a server remains available.",
     "x-platforms": [
       "apple"
     ]
@@ -50178,9 +50911,23 @@
       "apple"
     ]
   },
+  "siloSync.profileChildDisabled": "Child profile · Cannot be selected",
+  "@siloSync.profileChildDisabled": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Reason a child profile cannot serve as a personal identity.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileChoice": "Use synced profiles for this account?",
   "@siloSync.profileChoice": {
     "description": "Silo Sync on Apple devices. Profile choice in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileChooseSource": "Choose the account to copy from",
+  "@siloSync.profileChooseSource": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading above the available source accounts before linking profiles manually.",
     "x-platforms": [
       "apple"
     ]
@@ -50220,6 +50967,27 @@
       "apple"
     ]
   },
+  "siloSync.profileIdentity": "Which profile is yours?",
+  "@siloSync.profileIdentity": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading when choosing the main profile to link on another server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileInclude": "Profiles to include",
+  "@siloSync.profileInclude": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading above the main and optional personal profiles to share.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileKeepLimits": "Each server keeps its library access and limits set by the owner.",
+  "@siloSync.profileKeepLimits": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Note below a list of profile values to copy.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileLater": "Move Later",
   "@siloSync.profileLater": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileLater in profile matching, settings or permanent profile deletion review for participating accounts.",
@@ -50237,6 +51005,34 @@
   "siloSync.profileLimit": "Choose fewer profiles or check the matches. Local profiles still take up places.",
   "@siloSync.profileLimit": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileLimit in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLink": "Use the Same Profile",
+  "@siloSync.profileLink": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Confirms the reviewed profile sharing choices on the selected accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLinkComplete": "Profiles linked",
+  "@siloSync.profileLinkComplete": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Confirmation after the servers accept the shared profile.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileLinkHelp": "Review the name, picture, settings and PIN before sharing. Keep an account separate if its main profile belongs to someone else.",
+  "@siloSync.profileLinkHelp": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Help on the Silo Sync profiles overview.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileMain": "Main profile",
+  "@siloSync.profileMain": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Label for the primary profile that must be included to link an account.",
     "x-platforms": [
       "apple"
     ]
@@ -50269,6 +51065,20 @@
       "apple"
     ]
   },
+  "siloSync.profileNoPicture": "No picture",
+  "@siloSync.profileNoPicture": {
+    "description": "Silo Sync on iPhone, iPad and Mac. An account has no profile picture for the reviewed profile.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileNotSet": "Not set",
+  "@siloSync.profileNotSet": {
+    "description": "Silo Sync on iPhone, iPad and Mac. There is no value for the reviewed profile setting.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileOffline": "Offline or unavailable",
   "@siloSync.profileOffline": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileOffline in profile matching, settings or permanent profile deletion review for participating accounts.",
@@ -50283,6 +51093,13 @@
       "apple"
     ]
   },
+  "siloSync.profileOwnership": "Only link these main profiles if both belong to you. Your watch history stays on each server.",
+  "@siloSync.profileOwnership": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Guidance before a person confirms which two profiles are theirs.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profilePINWarning": "Participating servers receive the PIN. Avoid reusing a sensitive PIN.",
   "@siloSync.profilePINWarning": {
     "description": "Silo Sync on iPhone, iPad and Mac. profilePINWarning in profile matching, settings or permanent profile deletion review for participating accounts.",
@@ -50293,6 +51110,34 @@
   "siloSync.profilePending": "Some profile changes still need review or delivery. Check this account and try again.",
   "@siloSync.profilePending": {
     "description": "Silo Sync on iPhone, iPad and Mac. profilePending in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilePhoto": "Picture",
+  "@siloSync.profilePhoto": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Profile picture shown in a comparison before linking two main profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilePinConfirm": "Verify the PIN on the account you chose. It will protect the linked main profiles and replace their previous PINs.",
+  "@siloSync.profilePinConfirm": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains the final PIN verification before linking profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profilePinSource": "Which PIN should both use?",
+  "@siloSync.profilePinSource": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading above a choice between the two servers whose PIN can be used.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileProtected": "PIN required",
+  "@siloSync.profileProtected": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Indicates a main profile on one of the selected servers has a PIN.",
     "x-platforms": [
       "apple"
     ]
@@ -50318,6 +51163,13 @@
       "apple"
     ]
   },
+  "siloSync.profileReplacedValues": "Replace these values",
+  "@siloSync.profileReplacedValues": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Labels the destination values that the shared profile will replace.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileRestore": "Restore Shared Values",
   "@siloSync.profileRestore": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileRestore in profile matching, settings or permanent profile deletion review for participating accounts.",
@@ -50332,9 +51184,30 @@
       "apple"
     ]
   },
+  "siloSync.profileReviewChanges": "What will change",
+  "@siloSync.profileReviewChanges": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading on the review of changes before linking two main profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSecondary": "Secondary profile · Link the main profiles first",
+  "@siloSync.profileSecondary": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Reason an additional profile cannot represent an account in the identity picker.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileSeparate": "Keep Profiles Separate",
   "@siloSync.profileSeparate": {
     "description": "Silo Sync on Apple devices. Profile separate in account setup or settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSeparateThat": "Make This Account Separate",
+  "@siloSync.profileSeparateThat": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Stops sharing profiles for a particular account and keeps its local profiles.",
     "x-platforms": [
       "apple"
     ]
@@ -50346,9 +51219,51 @@
       "apple"
     ]
   },
+  "siloSync.profileSettings": "Settings",
+  "@siloSync.profileSettings": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading for settings compared before linking two profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSourceValues": "Use these values",
+  "@siloSync.profileSourceValues": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Labels the source of the reviewed profile values.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSuggest": "Are these both you?",
+  "@siloSync.profileSuggest": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading above a suggested pair of main profiles on different servers.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSuggestDecline": "No Thanks",
+  "@siloSync.profileSuggestDecline": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Dismisses a suggested profile match without changing either account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileSuggestReview": "Yes, Review Profiles",
+  "@siloSync.profileSuggestReview": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Opens a draft of a suggested match. The person confirms the link later.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.profileTypeName": "Type the exact profile name to confirm",
   "@siloSync.profileTypeName": {
     "description": "Silo Sync on iPhone, iPad and Mac. profileTypeName in profile matching, settings or permanent profile deletion review for participating accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileUndoHere": "Undo on This Account",
+  "@siloSync.profileUndoHere": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Restores shared values on a server after an edit on that account.",
     "x-platforms": [
       "apple"
     ]
@@ -50359,6 +51274,34 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "siloSync.profileUseDefault": "Use the server default",
+  "@siloSync.profileUseDefault": {
+    "description": "Silo Sync on iPhone, iPad and Mac. A profile setting is reset to the server default.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileUseEverywhere": "Use on All Linked Accounts",
+  "@siloSync.profileUseEverywhere": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Accepts a change made on one server for the other linked accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileVerifyApply": "Verify and Apply",
+  "@siloSync.profileVerifyApply": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Checks the chosen PIN on the original server and applies the reviewed link.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.profileVerifyMain": "Verify the main profile",
+  "@siloSync.profileVerifyMain": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Prompt to enter the current PIN for the named profile before review.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "siloSync.profileWaitingLibraries": "These child profiles have no library access yet. Choose libraries for each account.",
@@ -50506,6 +51449,13 @@
       "apple"
     ]
   },
+  "siloSync.remindLater": "Remind Me Later",
+  "@siloSync.remindLater": {
+    "description": "Apple iPhone, iPad and Mac. Defers choosing a recovery method.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.removalPending": "Server removal pending",
   "@siloSync.removalPending": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removalPending.",
@@ -50531,6 +51481,13 @@
   "siloSync.removeDevicePrompt": "This device will lose access to Sync. Server access may continue until each server confirms removal. A shared passkey or recovery kit may still let this device sign in again.",
   "@siloSync.removeDevicePrompt": {
     "description": "Personal device pairing and removal in Silo Sync settings on iPhone, iPad and Mac. removeDevicePrompt.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.removePasskey": "Remove Passkey",
+  "@siloSync.removePasskey": {
+    "description": "Apple iPhone, iPad and Mac. Destructive button for one passkey.",
     "x-platforms": [
       "apple"
     ]
@@ -50615,12 +51572,68 @@
     ],
     "description": "Guided sign-in progress and retry."
   },
+  "siloSync.restoreApproval": "Waiting for approval",
+  "@siloSync.restoreApproval": {
+    "description": "Status when the server has a pending sign-in request for this device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreApprovalHelp": "Sign in to this server and approve this device in Accounts → Device Sign-In Requests. You can also approve it from another device signed in to the same account.",
+  "@siloSync.restoreApprovalHelp": {
+    "description": "Fallback guidance for an administrator whose device is waiting for approval.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreDeniedHelp": "Check with the person who runs this server before you try again.",
+  "@siloSync.restoreDeniedHelp": {
+    "description": "Instructions for a rejected request. The app cannot approve or retry it automatically.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreKeepLocal": "Keep Local Logins Separate",
+  "@siloSync.restoreKeepLocal": {
+    "description": "Continue a restore without enrolling the existing local logins.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.restoreLater": "Server unavailable. Sign in later.",
   "@siloSync.restoreLater": {
     "x-platforms": [
       "apple"
     ],
     "description": "Offline account during restoration."
+  },
+  "siloSync.restoreLaterHelp": "You can finish signing in later in Settings → Silo Sync.",
+  "@siloSync.restoreLaterHelp": {
+    "description": "Shown below a list when at least one account is usable and others need attention.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreLocalHelp": "These logins are already on this device. You can keep them separate and add them to Silo Sync later.",
+  "@siloSync.restoreLocalHelp": {
+    "description": "Review of local logins on a server also in the restored list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreLocalNotice": "This device has saved Sync data. You’ll review it before combining lists.",
+  "@siloSync.restoreLocalNotice": {
+    "description": "Contextual notice only when there is an existing local Sync list on this device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreLocalSection": "On this device",
+  "@siloSync.restoreLocalSection": {
+    "description": "Heading for local accounts in a restore review.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.restoreManual": "Sign in on this server with your password or provider.",
   "@siloSync.restoreManual": {
@@ -50629,12 +51642,54 @@
     ],
     "description": "Account requires direct sign-in."
   },
+  "siloSync.restoreNoneReady": "Finish one sign-in to start watching.",
+  "@siloSync.restoreNoneReady": {
+    "description": "Shown after restoring the list when no account has a working session yet.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreOfferPasskey": "Save a passkey to sign in next time without a recovery kit or another device.",
+  "@siloSync.restoreOfferPasskey": {
+    "description": "Optional passkey offer after restoring through pairing or a recovery kit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreOffline": "Couldn’t connect",
+  "@siloSync.restoreOffline": {
+    "description": "Short status beside a server that did not respond during sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.restorePending": "Waiting to sign in",
   "@siloSync.restorePending": {
     "x-platforms": [
       "apple"
     ],
     "description": "Queued account on a new device."
+  },
+  "siloSync.restoreReady": "Ready",
+  "@siloSync.restoreReady": {
+    "description": "Short status beside an account with a verified session on this device.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.restoreReviewTitle": "Review saved logins",
+  "@siloSync.restoreReviewTitle": {
+    "description": "Heading for the existing accounts in an incoming Silo Sync setup.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.reviewAccounts": "Review Accounts",
+  "@siloSync.reviewAccounts": {
+    "description": "Button to review account access and individual sign-in problems.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.reviewAgain": "The saved list changed. Review it before confirming again.",
   "@siloSync.reviewAgain": {
@@ -50666,6 +51721,13 @@
       "android"
     ]
   },
+  "siloSync.reviewSignIn": "Review Sign-In",
+  "@siloSync.reviewSignIn": {
+    "description": "Apple iPhone, iPad and Mac. Button to review a change to the sign-in key for one server account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.revokeRecovery": "Revoke Recovery Kit",
   "@siloSync.revokeRecovery": {
     "x-platforms": [
@@ -50683,6 +51745,20 @@
   "siloSync.sameAccount": "Is this the same account?",
   "@siloSync.sameAccount": {
     "description": "Silo Sync. Prompt when an account creation time is unknown.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.saveKit": "Save a Recovery Kit",
+  "@siloSync.saveKit": {
+    "description": "Apple iPhone, iPad and Mac. Action to create a recovery kit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.savePasskey": "Save a Passkey",
+  "@siloSync.savePasskey": {
+    "description": "Apple iPhone, iPad and Mac. Action to register a passkey.",
     "x-platforms": [
       "apple"
     ]
@@ -50760,6 +51836,13 @@
       "apple"
     ]
   },
+  "siloSync.setupBenefit": "Use your servers on a new device without entering their addresses again. You don’t need another account or password.",
+  "@siloSync.setupBenefit": {
+    "description": "Apple iPhone, iPad and Mac. Benefit shown when offering to turn on Silo Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.setupDetails": "Only the accounts you choose will be added. Each server may ask you to verify your main profile. You can add more accounts later.",
   "@siloSync.setupDetails": {
     "x-platforms": [
@@ -50806,6 +51889,13 @@
     ],
     "description": "Optional prompt after first playback."
   },
+  "siloSync.setupPrivacy": "Silo encrypts your sign-in details on this device. The Sync service can’t read them.",
+  "@siloSync.setupPrivacy": {
+    "description": "Apple iPhone, iPad and Mac. Explains what the Silo Sync service can see in the setup offer.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.setupReview": "Choose Accounts to Sync",
   "@siloSync.setupReview": {
     "x-platforms": [
@@ -50820,6 +51910,20 @@
     ],
     "description": "Explicit opt in for creating an empty list."
   },
+  "siloSync.setupSeparateProfiles": "Choose which accounts to sync. You can review profile sharing separately.",
+  "@siloSync.setupSeparateProfiles": {
+    "description": "Apple iPhone, iPad and Mac. Explanation on the list of server accounts in Silo Sync setup.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.setupTitle": "Your servers on all your devices",
+  "@siloSync.setupTitle": {
+    "description": "Apple iPhone, iPad and Mac. Title for the optional Silo Sync setup offer.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.shareAddresses": "Share server addresses only",
   "@siloSync.shareAddresses": {
     "description": "Silo Sync choice to hand an app the server name and addresses for a separate sign-in.",
@@ -50833,6 +51937,20 @@
       "apple"
     ],
     "description": "Presents the system share sheet for the recovery key."
+  },
+  "siloSync.sharedAccountsHelp": "Only the accounts you choose will be added. Your personal Sync list and passkeys stay here.",
+  "@siloSync.sharedAccountsHelp": {
+    "description": "Below the account chooser on a personal iPhone or iPad when sharing accounts with a TV or shared iPad.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharedCompare": "Check that your phone shows the same code before you approve.",
+  "@siloSync.sharedCompare": {
+    "description": "Above the code on a shared iPad during setup. The person compares it with the code on their phone.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.sharedTablet": "Set Up a Shared iPad",
   "@siloSync.sharedTablet": {
@@ -50865,6 +51983,13 @@
       "android"
     ]
   },
+  "siloSync.signInWithSync": "Sign In with Silo Sync",
+  "@siloSync.signInWithSync": {
+    "description": "Button on the server address screen that opens the system passkey prompt. Keep the product name Silo Sync.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.signOutPending": "Sign-out pending",
   "@siloSync.signOutPending": {
     "x-platforms": [
@@ -50887,6 +52012,13 @@
       "android"
     ],
     "description": "Warn before skipping recovery setup."
+  },
+  "siloSync.startWatching": "Start Watching",
+  "@siloSync.startWatching": {
+    "description": "Button to open a working account while other servers finish signing in.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.stop": "Stop Using Silo Sync",
   "@siloSync.stop": {
@@ -50952,6 +52084,13 @@
       "apple"
     ]
   },
+  "siloSync.tryPasskeyAgain": "Try Passkey Again",
+  "@siloSync.tryPasskeyAgain": {
+    "description": "Retry button after canceling or failing a passkey request.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.turnOff": "Turn Off Sync Here",
   "@siloSync.turnOff": {
     "description": "Disconnect just this device in Sync settings.",
@@ -50973,6 +52112,27 @@
       "apple"
     ]
   },
+  "siloSync.turnOnSync": "Turn On Silo Sync",
+  "@siloSync.turnOnSync": {
+    "description": "Apple iPhone, iPad and Mac. Button to turn on Silo Sync for the selected accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.tvAccountSelection": "Choose accounts on your phone",
+  "@siloSync.tvAccountSelection": {
+    "description": "Large title on Apple TV after a phone or tablet connects for setup.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.tvAccountSelectionHelp": "Only the accounts you approve will appear on this TV. Your passkeys and personal Sync list stay on your phone.",
+  "@siloSync.tvAccountSelectionHelp": {
+    "description": "Apple TV setup. Explains what the phone shares with the TV while the person chooses accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.tvCodeUnavailable": "The code is unavailable. Open Silo on a phone on the same Wi-Fi to find this TV.",
   "@siloSync.tvCodeUnavailable": {
     "description": "TV setup when the relay cannot provide a code.",
@@ -50986,6 +52146,13 @@
       "apple"
     ],
     "description": "iPhone QR pairing confirmation."
+  },
+  "siloSync.tvConnected": "Connected",
+  "@siloSync.tvConnected": {
+    "description": "Status next to an account that signed in on a TV or shared iPad, and the paired status in Apple TV Settings.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.tvInboxPending": "The TV is signed in. Pair again to enable invitations.",
   "@siloSync.tvInboxPending": {
@@ -51001,6 +52168,20 @@
       "apple"
     ]
   },
+  "siloSync.tvInvitationsHelp": "New invitations appear in Change Account and Settings on your Apple TV.",
+  "@siloSync.tvInvitationsHelp": {
+    "description": "On a phone or tablet, after an Apple TV has signed in and confirmed its invitation inbox.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.tvInvitationsUnavailable": "Invitations unavailable",
+  "@siloSync.tvInvitationsUnavailable": {
+    "description": "Status when a TV or shared iPad cannot receive new account invitations. The existing sign-ins are still usable.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.tvInviteRetry": "This invitation has ended. Ask for another invitation.",
   "@siloSync.tvInviteRetry": {
     "x-platforms": [
@@ -51009,12 +52190,33 @@
     ],
     "description": "Shown when the TV can no longer use an offer."
   },
+  "siloSync.tvNearbyHelp": "Scan the code on your TV or choose a TV on the same Wi-Fi network.",
+  "@siloSync.tvNearbyHelp": {
+    "description": "On iPhone and iPad, above Scan Code and the nearby TV list on the Set Up a TV sheet.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.tvPairingLink": "Enter a Pairing Link",
+  "@siloSync.tvPairingLink": {
+    "description": "Return to manual input of a full pairing link from the camera scanner during TV setup.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.tvRemoved": "Removed from this TV",
   "@siloSync.tvRemoved": {
     "x-platforms": [
       "apple"
     ],
     "description": "Label next to the account and server removed by Sync."
+  },
+  "siloSync.tvRetryOnPhone": "On your phone, retry the account or finish setup.",
+  "@siloSync.tvRetryOnPhone": {
+    "description": "A TV or shared iPad is waiting for the person to decide whether to retry a sign-in that failed.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.tvSetupHelp": "Scan this code with your phone, or open Silo on the same Wi-Fi and choose this TV.",
   "@siloSync.tvSetupHelp": {
@@ -51058,9 +52260,23 @@
       "apple"
     ]
   },
+  "siloSync.useRecoveryKit": "Use a Recovery Kit",
+  "@siloSync.useRecoveryKit": {
+    "description": "Open the form to scan a printed kit or enter its full code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.useRemote": "Use the remote",
   "@siloSync.useRemote": {
     "description": "Show nearby servers and the address form on Apple TV.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.useSecurityKey": "Use a Security Key",
+  "@siloSync.useSecurityKey": {
+    "description": "Apple iPhone, iPad and Mac. Action to use a physical security key for a passkey.",
     "x-platforms": [
       "apple"
     ]
@@ -51071,6 +52287,20 @@
       "apple"
     ],
     "description": "TV pairing consent above a custom store URL."
+  },
+  "siloSync.verifyPasskey": "Verify Passkey",
+  "@siloSync.verifyPasskey": {
+    "description": "Apple iPhone, iPad and Mac. Button to test access using this specific passkey.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.verifyPasskeyHelp": "Check that this passkey opens Silo Sync without adding another device.",
+  "@siloSync.verifyPasskeyHelp": {
+    "description": "Apple iPhone, iPad and Mac. Explanation of an isolated test of a single passkey.",
+    "x-platforms": [
+      "apple"
+    ]
   },
   "siloSync.welcomeBack": "Welcome back",
   "@siloSync.welcomeBack": {
