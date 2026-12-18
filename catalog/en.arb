@@ -51616,6 +51616,25 @@
       "apple"
     ]
   },
+  "siloSync.rateLimitedLater": "Too many requests. Try again later.",
+  "@siloSync.rateLimitedLater": {
+    "description": "Apple Silo Sync. A temporary request limit was reached and the service did not give a usable retry time.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.rateLimitedUntil": "Too many requests. Try again at {time}.",
+  "@siloSync.rateLimitedUntil": {
+    "description": "Apple Silo Sync. A temporary limit has been reached. {time} is the earliest local time to retry, formatted by the app with seconds.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.ready": "Sync is up to date.",
   "@siloSync.ready": {
     "description": "Silo Sync on Apple devices. Ready in account setup or settings.",
