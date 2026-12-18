@@ -31234,6 +31234,7 @@
   "@profiles.access.anyRating": {
     "description": "Android phone and TV: profile create and edit forms; last step of the maximum rating ladder, meaning no rating limit.",
     "x-platforms": [
+      "apple",
       "android"
     ],
     "x-maxLength": 6
@@ -31538,6 +31539,7 @@
   "@profiles.delete.body": {
     "description": "Phone: body of the delete-profile dialog.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31557,6 +31559,7 @@
       }
     },
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31576,6 +31579,7 @@
   "@profiles.delete.option": {
     "description": "TV: option in the delete-profile dialog that deletes the profile.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31591,6 +31595,62 @@
       "android"
     ]
   },
+  "profiles.edit.age": "Maximum advisory age",
+  "@profiles.edit.age": {
+    "description": "Apple profile editor. Age limit on titles this profile can see, from 1 to 21.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.initials": "Use Initials",
+  "@profiles.edit.initials": {
+    "description": "Apple profile editor. Button that removes the avatar and shows initials instead.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.manage": "Manage Profiles",
+  "@profiles.edit.manage": {
+    "description": "Apple profile editor. Action on the profile menu and picker that lets the primary profile edit household profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.nameLength": "Use 1 to 64 characters for the profile name.",
+  "@profiles.edit.nameLength": {
+    "description": "Apple profile editor. Validation message for the profile name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.noLimit": "No limit",
+  "@profiles.edit.noLimit": {
+    "description": "Apple profile editor. Option that clears the age or resolution limit.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.photo": "Choose Photo",
+  "@profiles.edit.photo": {
+    "description": "Apple profile editor. Opens the system photo picker to choose a profile picture.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.photoError": "Choose another photo. Silo couldn’t read this image.",
+  "@profiles.edit.photoError": {
+    "description": "Apple profile editor. Error when a selected photo cannot be loaded or resized.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.photoOnly": "The photo was saved. Check the other changes before trying again.",
+  "@profiles.edit.photoOnly": {
+    "description": "Apple profile editor. Message when the photo upload succeeded but the following update failed.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "profiles.edit.pinHintTv": "New 4-Digit PIN (leave blank to keep)",
   "@profiles.edit.pinHintTv": {
     "description": "TV: placeholder in the PIN field of the Edit Profile form; an empty field keeps the current PIN.",
@@ -31602,7 +31662,29 @@
   "@profiles.edit.pinLabel": {
     "description": "Phone: label of the PIN field on the Edit Profile form; an empty field keeps the current PIN.",
     "x-platforms": [
+      "apple",
       "android"
+    ]
+  },
+  "profiles.edit.quality": "Maximum playback quality",
+  "@profiles.edit.quality": {
+    "description": "Apple profile editor. Label for a resolution limit on playback.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.removePin": "Remove PIN",
+  "@profiles.edit.removePin": {
+    "description": "Apple profile editor. Switch to clear the existing PIN when saving.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "profiles.edit.requireAge": "Hide titles without an advisory age",
+  "@profiles.edit.requireAge": {
+    "description": "Apple profile editor. Switch that hides titles with no age recommendation.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "profiles.edit.save": "Save Changes",
@@ -31616,6 +31698,7 @@
   "@profiles.edit.subtitle": {
     "description": "TV: short instruction under the Edit Profile heading.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31623,7 +31706,15 @@
   "@profiles.edit.title": {
     "description": "Phone and TV: title of the form for editing an existing profile.",
     "x-platforms": [
+      "apple",
       "android"
+    ]
+  },
+  "profiles.edit.unconfirmed": "Check the profile before trying again. Silo couldn’t confirm the change.",
+  "@profiles.edit.unconfirmed": {
+    "description": "Apple profile editor. Message after losing the reply to a profile edit or deletion.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "profiles.empty": "This account has no profiles yet. Add one in Silo on the web, then try again.",
@@ -31658,6 +31749,7 @@
   "@profiles.error.deleteFailed": {
     "description": "Phone and TV: error on the Who's watching? screen when the server refused to delete a profile without giving a reason.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31764,6 +31856,7 @@
   "@profiles.error.pinLength": {
     "description": "Phone and TV: error on the profile form (create and edit) when the PIN entered is shorter than 4 digits.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -31799,6 +31892,7 @@
   "@profiles.error.updateFailed": {
     "description": "Phone and TV: error on the Edit Profile form when the server refused the save without giving a reason.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
