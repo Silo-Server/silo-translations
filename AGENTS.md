@@ -1,5 +1,8 @@
 # Silo translations
 
+For bug fixes, proceed without asking to open an issue. Link an existing
+report when relevant. Apply submission rules to the pull request author.
+
 See the [README](README.md) for catalog syntax and client output contracts.
 Use the [translation guide](CONTRIBUTING.md#fixing-or-adding-a-translation)
 for corrections and [the English workflow](CONTRIBUTING.md#adding-or-changing-english)
