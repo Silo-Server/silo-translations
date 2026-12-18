@@ -121710,7 +121710,7 @@
   },
   "web.admin.settings.playback.watch.minResume": "Show in Continue Watching after",
   "@web.admin.settings.playback.watch.minResume": {
-    "description": "Web admin, Playback settings page: label of the progress percentage an item needs before it appears in Continue Watching; a % sign follows the field.",
+    "description": "Web admin, Playback settings page: label of how far into playback an item must get before it appears in Continue Watching; a number box and a unit picker (a percentage of the runtime, or minutes into playback) follow it.",
     "x-platforms": [
       "web"
     ]
@@ -121718,6 +121718,32 @@
   "web.admin.settings.playback.watch.minResumeDescription": "Progress below this is ignored.",
   "@web.admin.settings.playback.watch.minResumeDescription": {
     "description": "Web admin, Playback settings page: help under \"Show in Continue Watching after\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.watch.minResumeUnit.label": "Unit",
+  "@web.admin.settings.playback.watch.minResumeUnit.label": {
+    "description": "Web admin, Playback settings page: accessible name of the picker after the \"Show in Continue Watching after\" number box, which chooses whether the number is a percentage of the runtime or minutes into playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.watch.minResumeUnit.minutes": "{count, plural, one {minute into playback} other {minutes into playback}}",
+  "@web.admin.settings.playback.watch.minResumeUnit.minutes": {
+    "description": "Web admin, Playback settings page: option in the unit picker after the \"Show in Continue Watching after\" number box; reads after the number, as in \"Show in Continue Watching after 1 minute into playback\". {count}: the number of minutes in the box.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.watch.minResumeUnit.percent": "% of the runtime",
+  "@web.admin.settings.playback.watch.minResumeUnit.percent": {
+    "description": "Web admin, Playback settings page: option in the unit picker after the \"Show in Continue Watching after\" number box; reads after the number, as in \"Show in Continue Watching after 5 % of the runtime\".",
     "x-platforms": [
       "web"
     ]
@@ -127666,7 +127692,7 @@
       "web"
     ]
   },
-  "web.admin.settings.search.playback.setting.showInContinueWatchingAfter": "Show in Continue Watching after (%)",
+  "web.admin.settings.search.playback.setting.showInContinueWatchingAfter": "Show in Continue Watching after",
   "@web.admin.settings.search.playback.setting.showInContinueWatchingAfter": {
     "description": "Web admin, settings search: a group heading or setting on the Playback settings page, as the admin search indexes it and lists it under a matching result. Use the wording the page itself shows.",
     "x-platforms": [
