@@ -113919,7 +113919,7 @@
       }
     }
   },
-  "web.admin.settings.appearance.customOverlays.description": "Manage custom poster badges defined through the v2 API with an <code>admin:overlays</code> API key, including filter/sort rules, collections, metadata fields, and external tools such as Kometa.",
+  "web.admin.settings.appearance.customOverlays.description": "Manage custom poster badges defined through the v2 API with an <code>admin:overlays</code> API key, backed by explicit title lists or collections and often kept in sync by external tools such as Kometa.",
   "@web.admin.settings.appearance.customOverlays.description": {
     "description": "Web admin, Appearance settings page, Custom overlays section: introductory text explaining how custom overlays work. <code>…</code> marks the API key scope name, which stays as it is.",
     "x-platforms": [
@@ -113940,13 +113940,6 @@
       "web"
     ]
   },
-  "web.admin.settings.appearance.customOverlays.error.refreshFailed": "Failed to refresh custom overlay.",
-  "@web.admin.settings.appearance.customOverlays.error.refreshFailed": {
-    "description": "Web admin, Appearance settings page: fallback error toast when queueing a rule overlay refresh fails.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.settings.appearance.customOverlays.error.updateFailed": "Failed to update custom overlay.",
   "@web.admin.settings.appearance.customOverlays.error.updateFailed": {
     "description": "Web admin, Appearance settings page: fallback error toast when updating a custom overlay fails.",
@@ -113957,32 +113950,6 @@
   "web.admin.settings.appearance.customOverlays.loading": "Loading custom overlays…",
   "@web.admin.settings.appearance.customOverlays.loading": {
     "description": "Web admin, Appearance settings page, Custom overlays section: loading status while fetching custom overlays.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.appearance.customOverlays.refreshLabel": "Refresh {name}",
-  "@web.admin.settings.appearance.customOverlays.refreshLabel": {
-    "description": "Web admin, Appearance settings page, Custom overlays list: accessible name of the refresh button for one rule overlay. {name}: custom overlay name.",
-    "x-platforms": [
-      "web"
-    ],
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "web.admin.settings.appearance.customOverlays.refreshTitle": "Refresh rule matches",
-  "@web.admin.settings.appearance.customOverlays.refreshTitle": {
-    "description": "Web admin, Appearance settings page, Custom overlays list: tooltip on the button that queues an immediate refresh of a rule overlay.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.appearance.customOverlays.refreshing": "Refreshing…",
-  "@web.admin.settings.appearance.customOverlays.refreshing": {
-    "description": "Web admin, Appearance settings page, Custom overlays list: badge shown while a rule overlay is recomputing in the background.",
     "x-platforms": [
       "web"
     ]
@@ -114013,42 +113980,9 @@
       "web"
     ]
   },
-  "web.admin.settings.appearance.customOverlays.source.rule": "Filter / Sort rule",
-  "@web.admin.settings.appearance.customOverlays.source.rule": {
-    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that a custom overlay is backed by a dynamic filter or sort rule.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.settings.appearance.customOverlays.statusError.collectionDeleted": "Backing collection was deleted.",
   "@web.admin.settings.appearance.customOverlays.statusError.collectionDeleted": {
     "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a collection-backed custom overlay's collection no longer exists.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.appearance.customOverlays.statusError.invalidRule": "Rule definition is invalid.",
-  "@web.admin.settings.appearance.customOverlays.statusError.invalidRule": {
-    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a stored rule overlay's filter or sort definition fails validation.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.appearance.customOverlays.statusError.matchCapExceeded": "Matched more than {max} titles. Narrow the rules or add a limit.",
-  "@web.admin.settings.appearance.customOverlays.statusError.matchCapExceeded": {
-    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a rule overlay matches more than the server's maximum allowed titles. {max} is the formatted maximum title count.",
-    "placeholders": {
-      "max": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.appearance.customOverlays.statusError.refreshFailed": "Refresh failed. Try refreshing again.",
-  "@web.admin.settings.appearance.customOverlays.statusError.refreshFailed": {
-    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when the last background refresh of a rule overlay failed.",
     "x-platforms": [
       "web"
     ]
