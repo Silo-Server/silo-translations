@@ -45125,6 +45125,24 @@
       "android"
     ]
   },
+  "settingsManifest.ui.custom_card_overlays.description": "Per-profile overrides for server-defined custom poster badges.",
+  "@settingsManifest.ui.custom_card_overlays.description": {
+    "description": "Help text under the ui.custom_card_overlays setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.ui.custom_card_overlays.label": "Custom poster badges",
+  "@settingsManifest.ui.custom_card_overlays.label": {
+    "description": "Label of the ui.custom_card_overlays setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
   "settingsManifest.ui.custom_css.description": "Raw CSS applied on top of the selected theme.",
   "@settingsManifest.ui.custom_css.description": {
     "description": "Help text under the ui.custom_css setting. From the server's settings manifest.",
@@ -113862,6 +113880,209 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.appearance.customOverlays.deleteConfirm.confirm": "Delete",
+  "@web.admin.settings.appearance.customOverlays.deleteConfirm.confirm": {
+    "description": "Web admin, Appearance settings page, Delete custom overlay confirmation dialog: destructive confirm button label.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.deleteConfirm.description": "This removes the custom overlay and its badge assignments from all cards. Uploaded images stay in the image library.",
+  "@web.admin.settings.appearance.customOverlays.deleteConfirm.description": {
+    "description": "Web admin, Appearance settings page, Delete custom overlay confirmation dialog: body text explaining what deleting an overlay removes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.deleteConfirm.title": "Delete “{name}”?",
+  "@web.admin.settings.appearance.customOverlays.deleteConfirm.title": {
+    "description": "Web admin, Appearance settings page, Delete custom overlay confirmation dialog: heading naming the overlay being deleted. {name}: custom overlay name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.settings.appearance.customOverlays.deleteLabel": "Delete {name}",
+  "@web.admin.settings.appearance.customOverlays.deleteLabel": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: accessible name of the delete button for one custom overlay. {name}: custom overlay name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.settings.appearance.customOverlays.description": "Manage custom poster badges defined through the v2 API with an <code>admin:overlays</code> API key, including filter/sort rules, collections, metadata fields, and external tools such as Kometa.",
+  "@web.admin.settings.appearance.customOverlays.description": {
+    "description": "Web admin, Appearance settings page, Custom overlays section: introductory text explaining how custom overlays work. <code>…</code> marks the API key scope name, which stays as it is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.empty": "No custom overlays yet. Define them over the v2 API or connect a third-party overlay tool with an admin:overlays API key.",
+  "@web.admin.settings.appearance.customOverlays.empty": {
+    "description": "Web admin, Appearance settings page, Custom overlays section: empty-state notice when no custom overlays exist.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.error.deleteFailed": "Failed to delete custom overlay.",
+  "@web.admin.settings.appearance.customOverlays.error.deleteFailed": {
+    "description": "Web admin, Appearance settings page: fallback error toast when deleting a custom overlay fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.error.refreshFailed": "Failed to refresh custom overlay.",
+  "@web.admin.settings.appearance.customOverlays.error.refreshFailed": {
+    "description": "Web admin, Appearance settings page: fallback error toast when queueing a rule overlay refresh fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.error.updateFailed": "Failed to update custom overlay.",
+  "@web.admin.settings.appearance.customOverlays.error.updateFailed": {
+    "description": "Web admin, Appearance settings page: fallback error toast when updating a custom overlay fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.loading": "Loading custom overlays…",
+  "@web.admin.settings.appearance.customOverlays.loading": {
+    "description": "Web admin, Appearance settings page, Custom overlays section: loading status while fetching custom overlays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.refreshLabel": "Refresh {name}",
+  "@web.admin.settings.appearance.customOverlays.refreshLabel": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: accessible name of the refresh button for one rule overlay. {name}: custom overlay name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.settings.appearance.customOverlays.refreshTitle": "Refresh rule matches",
+  "@web.admin.settings.appearance.customOverlays.refreshTitle": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: tooltip on the button that queues an immediate refresh of a rule overlay.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.refreshing": "Refreshing…",
+  "@web.admin.settings.appearance.customOverlays.refreshing": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: badge shown while a rule overlay is recomputing in the background.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.source.all": "All titles",
+  "@web.admin.settings.appearance.customOverlays.source.all": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that a custom overlay applies to all titles in its media scope.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.source.apiItems": "API · Explicit items",
+  "@web.admin.settings.appearance.customOverlays.source.apiItems": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that an overlay uses explicit item assignments over the API.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.source.apiManaged": "API · {tool}",
+  "@web.admin.settings.appearance.customOverlays.source.apiManaged": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that an external tool manages an explicit-items overlay. {tool}: integration name such as Kometa.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.settings.appearance.customOverlays.source.collection": "Collection",
+  "@web.admin.settings.appearance.customOverlays.source.collection": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that a custom overlay is backed by a server collection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.source.field": "Field · {field}",
+  "@web.admin.settings.appearance.customOverlays.source.field": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that an overlay displays a metadata field value. {field}: translated name of the metadata field.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.settings.appearance.customOverlays.source.rule": "Filter / Sort rule",
+  "@web.admin.settings.appearance.customOverlays.source.rule": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: pill showing that a custom overlay is backed by a dynamic filter or sort rule.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.statusError.collectionDeleted": "Backing collection was deleted.",
+  "@web.admin.settings.appearance.customOverlays.statusError.collectionDeleted": {
+    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a collection-backed custom overlay's collection no longer exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.statusError.invalidRule": "Rule definition is invalid.",
+  "@web.admin.settings.appearance.customOverlays.statusError.invalidRule": {
+    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a stored rule overlay's filter or sort definition fails validation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.statusError.matchCapExceeded": "Matched more than {max} titles. Narrow the rules or add a limit.",
+  "@web.admin.settings.appearance.customOverlays.statusError.matchCapExceeded": {
+    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when a rule overlay matches more than the server's maximum allowed titles. {max} is the formatted maximum title count.",
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.statusError.refreshFailed": "Refresh failed. Try refreshing again.",
+  "@web.admin.settings.appearance.customOverlays.statusError.refreshFailed": {
+    "description": "Web admin, Appearance settings page, Custom overlays: inline status error when the last background refresh of a rule overlay failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.appearance.customOverlays.titleCount": "{count, plural, one {# title} other {# titles}}",
+  "@web.admin.settings.appearance.customOverlays.titleCount": {
+    "description": "Web admin, Appearance settings page, Custom overlays list: count of catalog titles currently carrying a custom overlay. {count}: number of titles.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "web.admin.settings.appearance.loading": "Loading...",
   "@web.admin.settings.appearance.loading": {
