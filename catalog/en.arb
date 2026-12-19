@@ -174771,6 +174771,13 @@
       "web"
     ]
   },
+  "web.onboarding.sheet.deviceOverride": "This device keeps its own setting. Change it in <link>Your Devices</link>.",
+  "@web.onboarding.sheet.deviceOverride": {
+    "description": "Web introduction sheet: line under a choice (quality or subtitles) when this device has its own value for it, so the profile-wide choice made here does not change what plays on this device. <link> wraps the name of the Settings > Your Devices page and opens it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.onboarding.sheet.favorites": "Favorites shape what Silo suggests.",
   "@web.onboarding.sheet.favorites": {
     "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): sentence about favorites, shown with the Pick favorites button.",
