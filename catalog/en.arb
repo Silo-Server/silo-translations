@@ -191632,9 +191632,9 @@
       "web"
     ]
   },
-  "web.settings.setupDevice.codeInstructions": "In the Silo app, choose Scan setup code and point your camera here. Only scan it with your own phone or tablet.",
+  "web.settings.setupDevice.codeInstructions": "Scan this code with the Silo app on your phone or tablet. Only scan it with your own device.",
   "@web.settings.setupDevice.codeInstructions": {
-    "description": "Web account settings, Your Devices page: instructions under the setup code. 'Scan setup code' is the name of the button in the Silo app on iPhone and Android; keep it consistent with that string.",
+    "description": "Web account settings, Your Devices page: instructions under the setup code, which the Silo app's own scanner reads (a phone's camera app can't open it).",
     "x-platforms": [
       "web"
     ]
@@ -191653,6 +191653,13 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.keyReplaced": "Your account key changed after that device signed in. Remove any devices you don't recognize below, and ask your server's administrator to reset your account key.",
+  "@web.settings.setupDevice.keyReplaced": {
+    "description": "Web account settings, Your Devices page: warning after removing the device that used the setup code, when the account's app key (the key the Silo app uses to add new devices) was replaced after that device signed in, so removing the device alone may not be enough.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.notYou": "Not you? Remove it",
   "@web.settings.setupDevice.notYou": {
     "description": "Web account settings, Your Devices page: button under a used setup code that signs the device that used it out and removes it from the account.",
@@ -191660,9 +191667,9 @@
       "web"
     ]
   },
-  "web.settings.setupDevice.removeFailed": "Couldn't remove it. Try again from your device list.",
+  "web.settings.setupDevice.removeFailed": "Couldn't remove it. Try again.",
   "@web.settings.setupDevice.removeFailed": {
-    "description": "Web account settings, Your Devices page: error when removing the device that used the setup code fails.",
+    "description": "Web account settings, Your Devices page: error when removing the device that used the setup code fails; the remove button stays so the person can try again.",
     "x-platforms": [
       "web"
     ]
@@ -191694,7 +191701,7 @@
       "web"
     ]
   },
-  "web.settings.setupDevice.usedBy": "Used by {device} just now.",
+  "web.settings.setupDevice.usedBy": "Used by {device}.",
   "@web.settings.setupDevice.usedBy": {
     "description": "Web account settings, Your Devices page: line under the heading once the setup code was used. {device} is the device name the app reported.",
     "placeholders": {
