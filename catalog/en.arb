@@ -191618,6 +191618,108 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.action": "Show a setup code",
+  "@web.settings.setupDevice.action": {
+    "description": "Web account settings, Your Devices page: button that makes a one-time setup code and shows it as a scannable code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.another": "Set up another device",
+  "@web.settings.setupDevice.another": {
+    "description": "Web account settings, Your Devices page: button after a setup code was used, which shows a new code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.codeInstructions": "In the Silo app, choose Scan setup code and point your camera here. Only scan it with your own phone or tablet.",
+  "@web.settings.setupDevice.codeInstructions": {
+    "description": "Web account settings, Your Devices page: instructions under the setup code. 'Scan setup code' is the name of the button in the Silo app on iPhone and Android; keep it consistent with that string.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.codeTitle": "Scan this with your phone or tablet",
+  "@web.settings.setupDevice.codeTitle": {
+    "description": "Web account settings, Your Devices page: heading above the one-time setup code while it is valid.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.description": "Show a code, then scan it with the Silo app on your phone or tablet. It signs in as you, with no password.",
+  "@web.settings.setupDevice.description": {
+    "description": "Web account settings, Your Devices page: description of the Set up a phone or tablet section before a code is shown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.notYou": "Not you? Remove it",
+  "@web.settings.setupDevice.notYou": {
+    "description": "Web account settings, Your Devices page: button under a used setup code that signs the device that used it out and removes it from the account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.removeFailed": "Couldn't remove it. Try again from your device list.",
+  "@web.settings.setupDevice.removeFailed": {
+    "description": "Web account settings, Your Devices page: error when removing the device that used the setup code fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.removed": "{device} was removed and signed out.",
+  "@web.settings.setupDevice.removed": {
+    "description": "Web account settings, Your Devices page: confirmation after removing the device that used the setup code.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.title": "Set up a phone or tablet",
+  "@web.settings.setupDevice.title": {
+    "description": "Web account settings, Your Devices page: heading of the section that signs the Silo app on a phone or tablet in to this account with a one-time setup code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.unknownDevice": "Your phone or tablet",
+  "@web.settings.setupDevice.unknownDevice": {
+    "description": "Web account settings, Your Devices page: stands in for the device name when the device that used the setup code has since been removed or sent no name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.usedBy": "Used by {device} just now.",
+  "@web.settings.setupDevice.usedBy": {
+    "description": "Web account settings, Your Devices page: line under the heading once the setup code was used. {device} is the device name the app reported.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.usedTitle": "{device} is set up",
+  "@web.settings.setupDevice.usedTitle": {
+    "description": "Web account settings, Your Devices page: heading shown once the setup code was used. {device} is the name the app reported, such as 'Alex's iPhone'.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.sidebar.backToApp": "Back to App",
   "@web.settings.sidebar.backToApp": {
     "description": "Web Settings sidebar: link at the top of the sidebar that leaves settings.",
