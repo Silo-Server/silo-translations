@@ -924,6 +924,86 @@
       "android"
     ]
   },
+  "appClip.checking.title": "Checking your server",
+  "@appClip.checking.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading while it checks the server the link names. The server's address shows under it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.getSilo": "Get Silo",
+  "@appClip.getSilo": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Button that shows the App Store card for the full Silo app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.invalid.body": "Open the setup link on your Silo server again, or get Silo and enter its address.",
+  "@appClip.invalid.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.invalid.title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.invalid.title": "This isn't a Silo setup link",
+  "@appClip.invalid.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the link isn't a Silo setup link, or its address isn't a Silo server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.pending.body": "Silo couldn't reach {host} from here. Get Silo, and it tries again when it opens.",
+  "@appClip.pending.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.pending.title. {host}: the server's address, such as media.example.com.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.pending.title": "Almost ready",
+  "@appClip.pending.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the server couldn't be reached from the App Clip (a home server seen from mobile data, say). The address is still saved for the app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.ready.body": "Get Silo to start watching. It opens ready for this server.",
+  "@appClip.ready.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.ready.title. The App Store card for the full app shows below.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.ready.title": "{server} is ready",
+  "@appClip.ready.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading once the server checked out. {server}: the server's name, such as \"Sam's Cinema\".",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.waiting.body": "Open the setup link from your Silo server to continue.",
+  "@appClip.waiting.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.waiting.title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.waiting.title": "Set up Silo",
+  "@appClip.waiting.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the App Clip opens without a setup link.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "apple.infoPlist.ios.nsCameraUsageDescription": "Silo uses your camera to scan a server invitation or pair a TV.",
   "@apple.infoPlist.ios.nsCameraUsageDescription": {
     "description": "iOS camera permission prompt when scanning a Silo invitation or TV code.",
