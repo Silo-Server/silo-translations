@@ -7,6 +7,9 @@ import { categoriesFor, categoryOf, integerSamples } from "../lib/plural.ts";
 import { escapeBidi, languagesFor, positional, positions, render, type Files, type GenInput, type Language } from "./common.ts";
 
 const FILE = "iosApp/iosApp/Localizable.xcstrings";
+/** The App Clip's own catalog: only `appClip.*`, so the Clip stays under Apple's size limit. */
+const CLIP_FILE = "iosApp/AppClip/Localizable.xcstrings";
+const CLIP_PREFIX = "appClip.";
 // %lld is Int and %lf Double in Xcode's generated symbols (%d would be Int32, %f Float).
 const SPECIFIER = { String: "@", int: "lld", double: "lf" } as const;
 
@@ -152,12 +155,18 @@ function catalog(input: GenInput, languages: Language[], entries: SourceEntry[],
  * (iosApp/InfoPlist/<iOS|tvOS|macOS>/) for its Info.plist strings, keyed by the plist key. The
  * three InfoPlist catalogs are always written, so the project's references stay valid. Which
  * languages ship is decided by the app strings alone; a translated prompt doesn't ship a language.
+ *
+ * The App Clip gets iosApp/AppClip/Localizable.xcstrings with only the `appClip.*` keys, in the
+ * same languages: the whole catalog in every language is larger than an App Clip may be. It is
+ * always written too, and the keys stay in the app's catalog as well.
  */
 export function generateApple(input: GenInput): Files {
   const entries = input.entries.filter((e) => inScope(e, "apple"));
   const app = entries.filter((e) => !isInfoPlist(e));
   const languages = languagesFor({ ...input, entries: app }, "apple", false);
   const files: Files = new Map([[FILE, catalog(input, languages, app, (e) => e.key, true)]]);
+  const clip = app.filter((e) => e.key.startsWith(CLIP_PREFIX));
+  files.set(CLIP_FILE, catalog(input, languages, clip, (e) => e.key, true));
   for (const [name, dir] of Object.entries(INFO_PLIST_APPS)) {
     const own = entries.filter((e) => infoPlistApp(e) === name);
     files.set(`iosApp/InfoPlist/${dir}/InfoPlist.xcstrings`, catalog(input, languages, own, (e) => e.plistKey!, false));
