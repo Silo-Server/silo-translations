@@ -11342,7 +11342,9 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "detail.versionSpoken": "Version, {value}",
@@ -168209,24 +168211,15 @@
   },
   "web.issues.activity.author.admin": "Admin",
   "@web.issues.activity.author.admin": {
-    "description": "Issue page, timeline: author of an entry by a server administrator whose name isn't shown, or one that came from the admins' issue tracker.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: author of an entry by a server administrator whose name isn't shown, or one that came from the admins' issue tracker."
   },
   "web.issues.activity.author.system": "Server",
   "@web.issues.activity.author.system": {
-    "description": "Issue page, timeline: author of an entry the server made itself.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: author of an entry the server made itself."
   },
   "web.issues.activity.author.you": "You",
   "@web.issues.activity.author.you": {
-    "description": "Issue page, timeline: author of an entry the user wrote.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: author of an entry the user wrote."
   },
   "web.issues.activity.byline": "{author} · {date}",
   "@web.issues.activity.byline": {
@@ -168238,31 +168231,19 @@
       "date": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.activity.dismissed": "Dismissed",
   "@web.issues.activity.dismissed": {
-    "description": "Issue page, timeline: entry recording that the issue was dismissed.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: entry recording that the issue was dismissed."
   },
   "web.issues.activity.reopened": "Reopened",
   "@web.issues.activity.reopened": {
-    "description": "Issue page, timeline: entry recording that the issue was reopened.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: entry recording that the issue was reopened."
   },
   "web.issues.activity.resolved": "Resolved",
   "@web.issues.activity.resolved": {
-    "description": "Issue page, timeline: entry recording that the issue was resolved.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: entry recording that the issue was resolved."
   },
   "web.issues.activity.statusChanged": "Status changed to {status}",
   "@web.issues.activity.statusChanged": {
@@ -168271,325 +168252,187 @@
       "status": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.activity.updated": "Updated",
   "@web.issues.activity.updated": {
-    "description": "Issue page, timeline: entry recording a change without a known status.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page, timeline: entry recording a change without a known status."
   },
   "web.issues.category.audio": "Audio",
   "@web.issues.category.audio": {
-    "description": "Issues: name of the category for issues with the sound (out of sync, missing, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for issues with the sound (out of sync, missing, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.category.metadata": "Details or artwork",
   "@web.issues.category.metadata": {
-    "description": "Issues: name of the category for wrong details about a title, such as its description, cast or poster. Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for wrong details about a title, such as its description, cast or poster. Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.category.otherProblem": "Other",
   "@web.issues.category.otherProblem": {
-    "description": "Issues: name of the category for any other issue; an issue in it must say what is wrong. Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for any other issue; an issue in it must say what is wrong. Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.category.subtitles": "Subtitles",
   "@web.issues.category.subtitles": {
-    "description": "Issues: name of the category for issues with subtitles (missing, out of sync, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for issues with subtitles (missing, out of sync, wrong language). Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.category.version": "Wrong version or edition",
   "@web.issues.category.version": {
-    "description": "Issues: name of the category for a file that is the wrong cut or edition of the title (for example a theatrical cut labelled as the director's cut). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for a file that is the wrong cut or edition of the title (for example a theatrical cut labelled as the director's cut). Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.category.video": "Video",
   "@web.issues.category.video": {
-    "description": "Issues: name of the category for issues with the picture (glitches, wrong aspect ratio, artifacts). Shown on a choice chip in the Report an issue dialog and as a label on issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: name of the category for issues with the picture (glitches, wrong aspect ratio, artifacts). Shown on a choice chip in the Report an issue dialog and as a label on issues."
   },
   "web.issues.detail.actionFailed": "Something went wrong. Try again.",
   "@web.issues.detail.actionFailed": {
-    "description": "Issue page: error when an action on the issue failed for an unknown reason.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: error when an action on the issue failed for an unknown reason."
   },
   "web.issues.detail.adminNote": "Admin note",
   "@web.issues.detail.adminNote": {
-    "description": "Issue page: heading above the note the server's administrator left when resolving or dismissing the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: heading above the note the server's administrator left when resolving or dismissing the issue."
   },
   "web.issues.detail.back": "All issues",
   "@web.issues.detail.back": {
-    "description": "Issue page: link back to the list of the user's issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: link back to the list of the user's issues."
   },
   "web.issues.detail.commentLabel": "Add a comment",
   "@web.issues.detail.commentLabel": {
-    "description": "Issue page: label of the box where the user writes a comment for the server's administrators.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the box where the user writes a comment for the server's administrators."
   },
   "web.issues.detail.commentPlaceholder": "Only you and the admins see comments",
   "@web.issues.detail.commentPlaceholder": {
-    "description": "Issue page: placeholder in the comment box.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: placeholder in the comment box."
   },
   "web.issues.detail.commentSend": "Send comment",
   "@web.issues.detail.commentSend": {
-    "description": "Issue page: button that sends the comment.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: button that sends the comment."
   },
   "web.issues.detail.commentSharedWithTracker": "Comments also go to the issue tracker your server's administrators use.",
   "@web.issues.detail.commentSharedWithTracker": {
-    "description": "Issue page: note under the comment box when comments are also sent to the outside issue tracker the server's administrators chose.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: note under the comment box when comments are also sent to the outside issue tracker the server's administrators chose."
   },
   "web.issues.detail.dismissedAt": "Dismissed",
   "@web.issues.detail.dismissedAt": {
-    "description": "Issue page: label of the date the server's administrator dismissed the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the date the server's administrator dismissed the issue."
   },
   "web.issues.detail.fixedForMe": "It's fixed for me",
   "@web.issues.detail.fixedForMe": {
-    "description": "Issue page: button the user presses when the issue no longer happens for them.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: button the user presses when the issue no longer happens for them."
   },
   "web.issues.detail.fixedForMeHint": "Tells the admins it works for you now.",
   "@web.issues.detail.fixedForMeHint": {
-    "description": "Issue page: hint under the It's fixed for me button, telling it apart from Withdraw issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: hint under the It's fixed for me button, telling it apart from Withdraw issue."
   },
   "web.issues.detail.fixedThanks": "Thanks. We let the admins know.",
   "@web.issues.detail.fixedThanks": {
-    "description": "Issue page: confirmation after the user pressed It's fixed for me. Deliberately neutral: it does not say whether the issue was closed.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: confirmation after the user pressed It's fixed for me. Deliberately neutral: it does not say whether the issue was closed."
   },
   "web.issues.detail.loadFailed": "Couldn't load this issue.",
   "@web.issues.detail.loadFailed": {
-    "description": "Issue page: shown when the issue failed to load.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: shown when the issue failed to load."
   },
   "web.issues.detail.notFound": "This issue doesn't exist or was withdrawn.",
   "@web.issues.detail.notFound": {
-    "description": "Issue page: shown when the issue can't be found.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: shown when the issue can't be found."
   },
   "web.issues.detail.playbackAttached": "Playback details were included.",
   "@web.issues.detail.playbackAttached": {
-    "description": "Issue page: note that the issue carries details about the user's playback, because it was reported from the player.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: note that the issue carries details about the user's playback, because it was reported from the player."
   },
   "web.issues.detail.position": "Timestamp",
   "@web.issues.detail.position": {
-    "description": "Issue page: label of the playback position where the user reported the issue from the player, such as 12:34.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the playback position where the user reported the issue from the player, such as 12:34."
   },
   "web.issues.detail.reopen": "Reopen",
   "@web.issues.detail.reopen": {
-    "description": "Issue page: button that reopens a resolved or dismissed issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: button that reopens a resolved or dismissed issue."
   },
   "web.issues.detail.reopenConflict": "Another open issue already covers this.",
   "@web.issues.detail.reopenConflict": {
-    "description": "Issue page: error when reopening is refused because another open issue covers the same title, version and category.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: error when reopening is refused because another open issue covers the same title, version and category."
   },
   "web.issues.detail.reopenHint": "Still happening? Reopen it.",
   "@web.issues.detail.reopenHint": {
-    "description": "Issue page: line above the comment box on a resolved or dismissed issue, pointing the user to the Reopen button next to it.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: line above the comment box on a resolved or dismissed issue, pointing the user to the Reopen button next to it."
   },
   "web.issues.detail.reopened": "Issue reopened",
   "@web.issues.detail.reopened": {
-    "description": "Issue page: confirmation after the issue was reopened.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: confirmation after the issue was reopened."
   },
   "web.issues.detail.reported": "Reported",
   "@web.issues.detail.reported": {
-    "description": "Issue page: label of the date the user reported the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the date the user reported the issue."
   },
   "web.issues.detail.resolvedAt": "Resolved",
   "@web.issues.detail.resolvedAt": {
-    "description": "Issue page: label of the date the issue was resolved.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the date the issue was resolved."
   },
   "web.issues.detail.timeline": "Updates",
   "@web.issues.detail.timeline": {
-    "description": "Issue page: heading of the issue's timeline (replies, status changes, the user's comments).",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: heading of the issue's timeline (replies, status changes, the user's comments)."
   },
   "web.issues.detail.updated": "Last update",
   "@web.issues.detail.updated": {
-    "description": "Issue page: label of the date the issue last changed.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the date the issue last changed."
   },
   "web.issues.detail.version": "Version",
   "@web.issues.detail.version": {
-    "description": "Issue page: label of the version (file) the issue is about.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: label of the version (file) the issue is about."
   },
   "web.issues.detail.withdraw": "Withdraw issue",
   "@web.issues.detail.withdraw": {
-    "description": "Issue page: button, and the confirm dialog's confirm button, that withdraws (deletes) the user's issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: button, and the confirm dialog's confirm button, that withdraws (deletes) the user's issue."
   },
   "web.issues.detail.withdrawConfirm.description": "Your issue and comments will be deleted.",
   "@web.issues.detail.withdrawConfirm.description": {
-    "description": "Issue page: text of the dialog confirming that the user wants to withdraw their issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: text of the dialog confirming that the user wants to withdraw their issue."
   },
   "web.issues.detail.withdrawConfirm.title": "Withdraw this issue?",
   "@web.issues.detail.withdrawConfirm.title": {
-    "description": "Issue page: title of the dialog confirming that the user wants to withdraw their issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: title of the dialog confirming that the user wants to withdraw their issue."
   },
   "web.issues.detail.withdrawHint": "Removes your report and your comments from this server.",
   "@web.issues.detail.withdrawHint": {
-    "description": "Issue page: hint under the Withdraw issue button, telling it apart from It's fixed for me.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: hint under the Withdraw issue button, telling it apart from It's fixed for me."
   },
   "web.issues.detail.withdrawn": "Issue withdrawn",
   "@web.issues.detail.withdrawn": {
-    "description": "Issue page: confirmation after the issue was withdrawn.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: confirmation after the issue was withdrawn."
   },
   "web.issues.detail.yourDescription": "What you said",
   "@web.issues.detail.yourDescription": {
-    "description": "Issue page: heading above the description the user wrote.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: heading above the description the user wrote."
   },
   "web.issues.list.empty.detail": "If something doesn't play right or looks wrong, choose Report an issue from a title's menu or the player.",
   "@web.issues.list.empty.detail": {
-    "description": "Issues page: explanation in the empty state, telling the user where to report an issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: explanation in the empty state, telling the user where to report an issue."
   },
   "web.issues.list.empty.title": "No issues yet",
   "@web.issues.list.empty.title": {
-    "description": "Issues page: heading of the empty state when the user has reported nothing.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: heading of the empty state when the user has reported nothing."
   },
   "web.issues.list.filter.all": "All",
   "@web.issues.list.filter.all": {
-    "description": "Issues page: status filter button that shows every issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: status filter button that shows every issue."
   },
   "web.issues.list.filter.label": "Filter by status",
   "@web.issues.list.filter.label": {
-    "description": "Issues page: accessible name of the row of status filter buttons.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: accessible name of the row of status filter buttons."
   },
   "web.issues.list.loadFailed": "Couldn't load your issues.",
   "@web.issues.list.loadFailed": {
-    "description": "Issues page: shown when the list failed to load.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: shown when the list failed to load."
   },
   "web.issues.list.loadMore": "Load more",
   "@web.issues.list.loadMore": {
-    "description": "Issues page: button that loads the next page of issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: button that loads the next page of issues."
   },
   "web.issues.list.loadingMore": "Loading…",
   "@web.issues.list.loadingMore": {
-    "description": "Issues page: the Load more button's label while the next page loads.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: the Load more button's label while the next page loads."
   },
   "web.issues.list.noMatches": "No issues with this status",
   "@web.issues.list.noMatches": {
-    "description": "Issues page: shown when a status filter matches none of the user's issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: shown when a status filter matches none of the user's issues."
   },
   "web.issues.list.rowDetail": "{detail} · {category} · {date}",
   "@web.issues.list.rowDetail": {
@@ -168604,10 +168447,7 @@
       "date": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.list.rowDetailNoTarget": "{category} · {date}",
   "@web.issues.list.rowDetailNoTarget": {
@@ -168619,16 +168459,14 @@
       "date": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.notice.dismissed": "Your issue was dismissed",
   "@web.issues.notice.dismissed": {
     "description": "Notification inbox and pop-up: an administrator dismissed (closed without fixing) an issue the user reported.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.dismissedNote": "Dismissed: {note}",
@@ -168640,14 +168478,16 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.reply": "An admin replied to your issue",
   "@web.issues.notice.reply": {
     "description": "Notification inbox and pop-up: an administrator replied to an issue the user reported, when the reply itself isn't shown.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.replyNote": "Admin replied: {note}",
@@ -168659,14 +168499,16 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.resolved": "Your issue was resolved",
   "@web.issues.notice.resolved": {
     "description": "Notification inbox and pop-up: an administrator resolved an issue the user reported.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.resolvedNote": "Resolved: {note}",
@@ -168678,7 +168520,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.subjectEpisode": "{title} · {code}",
@@ -168693,7 +168536,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.notice.subjectSeason": "{title} · Season {season}",
@@ -168715,50 +168559,33 @@
   "@web.issues.notice.untitled": {
     "description": "Notification inbox and pop-up: heading of a notice about an issue the user reported, when they can no longer open the title so it isn't named.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.issues.page.subtitle": "Issues you reported on this server.",
   "@web.issues.page.subtitle": {
-    "description": "Issues page: line under the heading.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page: line under the heading."
   },
   "web.issues.page.title": "Issues",
   "@web.issues.page.title": {
-    "description": "Issues page (the user's own issues): page heading and browser tab title.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues page (the user's own issues): page heading and browser tab title."
   },
   "web.issues.receipt.detail": "You can no longer open this title, so only the issue's status is shown.",
   "@web.issues.receipt.detail": {
-    "description": "Issue page: explanation shown on an issue about a title the user can no longer open.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issue page: explanation shown on an issue about a title the user can no longer open."
   },
   "web.issues.receipt.title": "A title you can no longer open",
   "@web.issues.receipt.title": {
-    "description": "Issues: stands in for the title of an issue about a title the user can no longer open, or one that left the library.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: stands in for the title of an issue about a title the user can no longer open, or one that left the library."
   },
   "web.issues.report.categoryLabel": "What's wrong?",
   "@web.issues.report.categoryLabel": {
-    "description": "Report an issue dialog: label above the category choice chips (Video, Audio, Subtitles…).",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: label above the category choice chips (Video, Audio, Subtitles…)."
   },
   "web.issues.report.description": "Only you and the admins can see your report.",
   "@web.issues.report.description": {
-    "description": "Report an issue dialog: second sentence of the note at the bottom, after the one saying what's included (web.issues.report.playbackIncluded or web.issues.report.titleIncluded); says who can read the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: second sentence of the note at the bottom, after the one saying what's included (web.issues.report.playbackIncluded or web.issues.report.titleIncluded); says who can read the issue."
   },
   "web.issues.report.descriptionChannels": "Let the admins know what's wrong. Other people on this server don't see it in Silo, but it's also sent, with your name, to the notification channels the admins use.",
   "@web.issues.report.descriptionChannels": {
@@ -168769,10 +168596,7 @@
   },
   "web.issues.report.descriptionTracker": "Only you and the admins can see your report in Silo. It's also sent, with your name, to the issue tracker the admins use.",
   "@web.issues.report.descriptionTracker": {
-    "description": "Report an issue dialog: shown instead of web.issues.report.description, in the same place, when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: shown instead of web.issues.report.description, in the same place, when the server sends new issues to an outside issue tracker (such as a project board) along with the reporter's profile name."
   },
   "web.issues.report.descriptionTrackerAndChannels": "Let the admins know what's wrong. Other people on this server don't see it in Silo, but it's also sent, with your name, to the issue tracker and notification channels the admins use.",
   "@web.issues.report.descriptionTrackerAndChannels": {
@@ -168783,66 +168607,39 @@
   },
   "web.issues.report.error.disabled": "Issues are turned off on this server.",
   "@web.issues.report.error.disabled": {
-    "description": "Report an issue dialog: error when the administrator turned issues off.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: error when the administrator turned issues off."
   },
   "web.issues.report.error.generic": "Couldn't report this issue. Try again.",
   "@web.issues.report.error.generic": {
-    "description": "Report an issue dialog: error when reporting failed for another reason.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: error when reporting failed for another reason."
   },
   "web.issues.report.error.later": "You can't report more issues right now. Try again later.",
   "@web.issues.report.error.later": {
-    "description": "Report an issue dialog: error when the account made many issue reports and updates in the last day, or sent too many requests. It clears with time, which can take hours for the daily limit, so say \"later\", not \"in a moment\".",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: error when the account made many issue reports and updates in the last day, or sent too many requests. It clears with time, which can take hours for the daily limit, so say \"later\", not \"in a moment\"."
   },
   "web.issues.report.error.quota": "You have too many open issues. You can report more once some are resolved.",
   "@web.issues.report.error.quota": {
-    "description": "Report an issue dialog: error when the account has reached its limit of open issues.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: error when the account has reached its limit of open issues."
   },
   "web.issues.report.error.unavailable": "This title isn't available to you anymore.",
   "@web.issues.report.error.unavailable": {
-    "description": "Report an issue dialog: error when the server says the user can no longer open the title.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: error when the server says the user can no longer open the title."
   },
   "web.issues.report.noteLabel": "Details (optional)",
   "@web.issues.report.noteLabel": {
-    "description": "Report an issue dialog: label of the text box for describing the issue, when describing it is optional.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: label of the text box for describing the issue, when describing it is optional."
   },
   "web.issues.report.noteLabelRequired": "Details",
   "@web.issues.report.noteLabelRequired": {
-    "description": "Report an issue dialog: label of the text box for describing the issue, when the Other category is chosen and a description is required.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: label of the text box for describing the issue, when the Other category is chosen and a description is required."
   },
   "web.issues.report.notePlaceholder": "For example, the audio is out of sync after the opening credits",
   "@web.issues.report.notePlaceholder": {
-    "description": "Report an issue dialog: placeholder text in the description box, an example of a useful description.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: placeholder text in the description box, an example of a useful description."
   },
   "web.issues.report.noteRequiredHint": "Describe the issue to report it under Other.",
   "@web.issues.report.noteRequiredHint": {
-    "description": "Report an issue dialog: hint under the Details box when the Other category is chosen and the box is empty; the Report issue button stays disabled until the user writes something.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: hint under the Details box when the Other category is chosen and the box is empty; the Report issue button stays disabled until the user writes something."
   },
   "web.issues.report.noteTooLong": "Keep it under {max} characters.",
   "@web.issues.report.noteTooLong": {
@@ -168851,31 +168648,19 @@
       "max": {
         "type": "int"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.report.playbackIncluded": "Playback details (version and timestamp) are included.",
   "@web.issues.report.playbackIncluded": {
-    "description": "Report an issue dialog opened from the player: first sentence of the note at the bottom, saying that playback details (the playing version and the timestamp) are sent with the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog opened from the player: first sentence of the note at the bottom, saying that playback details (the playing version and the timestamp) are sent with the issue."
   },
   "web.issues.report.send": "Report issue",
   "@web.issues.report.send": {
-    "description": "Report an issue dialog: button that reports the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: button that reports the issue."
   },
   "web.issues.report.sending": "Sending…",
   "@web.issues.report.sending": {
-    "description": "Report an issue dialog: the Report issue button's label while the issue is being sent.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: the Report issue button's label while the issue is being sent."
   },
   "web.issues.report.sent.description": "Thanks. You'll be notified when an admin replies or updates it.",
   "@web.issues.report.sent.description": {
@@ -168886,24 +168671,15 @@
   },
   "web.issues.report.sent.title": "Issue reported",
   "@web.issues.report.sent.title": {
-    "description": "Report an issue dialog: title shown after the issue was reported.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: title shown after the issue was reported."
   },
   "web.issues.report.sent.view": "View issue",
   "@web.issues.report.sent.view": {
-    "description": "Report an issue dialog: button shown after reporting that opens the issue the user just reported.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: button shown after reporting that opens the issue the user just reported."
   },
   "web.issues.report.subjectAtPosition": "{subject} · at {position}",
   "@web.issues.report.subjectAtPosition": {
     "description": "Report an issue dialog opened from the player: names what is being reported and where playback was. {subject}: the title, with the episode when there is one, such as 1883 · S1E2 · Behind Us, a Cliff; {position}: the playback position, such as 12:34.",
-    "x-platforms": [
-      "web"
-    ],
     "placeholders": {
       "subject": {
         "type": "String"
@@ -168915,24 +168691,15 @@
   },
   "web.issues.report.title": "Report an issue",
   "@web.issues.report.title": {
-    "description": "Report an issue dialog, opened from a title's page or the player: title of the dialog.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog, opened from a title's page or the player: title of the dialog."
   },
   "web.issues.report.titleIncluded": "Details about this title are included.",
   "@web.issues.report.titleIncluded": {
-    "description": "Report an issue dialog opened from a movie, series, season or episode page: first sentence of the note at the bottom, saying that the title being reported (and the version, when one is picked) is sent with the issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog opened from a movie, series, season or episode page: first sentence of the note at the bottom, saying that the title being reported (and the version, when one is picked) is sent with the issue."
   },
   "web.issues.report.versionLabel": "Version",
   "@web.issues.report.versionLabel": {
-    "description": "Report an issue dialog: label of the picker that chooses which version (file) of the movie or episode the issue is about.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Report an issue dialog: label of the picker that chooses which version (file) of the movie or episode the issue is about."
   },
   "web.issues.sidebar.label": "Issues",
   "@web.issues.sidebar.label": {
@@ -168943,24 +168710,15 @@
   },
   "web.issues.status.dismissed": "Dismissed",
   "@web.issues.status.dismissed": {
-    "description": "Issues: status of a reported issue the server's administrator closed without fixing it. Shown as a badge on the user's issues and in the admin queue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: status of a reported issue the server's administrator closed without fixing it. Shown as a badge on the user's issues and in the admin queue."
   },
   "web.issues.status.open": "Open",
   "@web.issues.status.open": {
-    "description": "Issues: status of a reported issue nobody has resolved or closed yet. Shown as a badge on the user's issues and in the admin queue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: status of a reported issue nobody has resolved or closed yet. Shown as a badge on the user's issues and in the admin queue."
   },
   "web.issues.status.resolved": "Resolved",
   "@web.issues.status.resolved": {
-    "description": "Issues: status of a reported issue that was fixed. Shown as a badge on the user's issues and in the admin queue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: status of a reported issue that was fixed. Shown as a badge on the user's issues and in the admin queue."
   },
   "web.issues.target.episodeWithTitle": "{code} · {title}",
   "@web.issues.target.episodeWithTitle": {
@@ -168972,10 +168730,7 @@
       "title": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.target.season": "Season {season}",
   "@web.issues.target.season": {
@@ -168992,9 +168747,6 @@
   "web.issues.target.titleWithDetail": "{title} · {detail}",
   "@web.issues.target.titleWithDetail": {
     "description": "Issues: a title with the season or episode an issue is about, such as 1883 · S1E2 · Behind Us, a Cliff. Shown in the Report an issue dialog and the admin Issues queue's title filter. {title}: the movie's or series' title; {detail}: the season or episode, such as Season 2 or S1E2 · Pilot.",
-    "x-platforms": [
-      "web"
-    ],
     "placeholders": {
       "title": {
         "type": "String"
@@ -169006,17 +168758,11 @@
   },
   "web.issues.target.untitled": "Untitled",
   "@web.issues.target.untitled": {
-    "description": "Issues: stands in for a title's name when an issue kept none.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: stands in for a title's name when an issue kept none."
   },
   "web.issues.version.all": "All versions",
   "@web.issues.version.all": {
-    "description": "Issues: the issue is about every version of the title rather than one file. Shown as an option of the version picker in the Report an issue dialog and as the version of an issue.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: the issue is about every version of the title rather than one file. Shown as an option of the version picker in the Report an issue dialog and as the version of an issue."
   },
   "web.issues.version.editionQuality": "{edition} · {quality}",
   "@web.issues.version.editionQuality": {
@@ -169028,14 +168774,11 @@
       "quality": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.version.part": "{label} · Part {part}",
   "@web.issues.version.part": {
-    "description": "Report an issue dialog, version picker: label of one part of a title split across files. {label}: the version's label; {part}: the part number.",
+    "description": "Report an issue dialog, version picker: label for one part of a title split across files. {part} is the part number and {label} is the version’s label.",
     "placeholders": {
       "part": {
         "type": "int"
@@ -169043,17 +168786,11 @@
       "label": {
         "type": "String"
       }
-    },
-    "x-platforms": [
-      "web"
-    ]
+    }
   },
   "web.issues.version.unnamed": "Specific version",
   "@web.issues.version.unnamed": {
-    "description": "Issues: the version of an issue when the server gave it no label.",
-    "x-platforms": [
-      "web"
-    ]
+    "description": "Issues: the version of an issue when the server gave it no label."
   },
   "web.item.arrangeSeasons.addSeason": "Add season",
   "@web.item.arrangeSeasons.addSeason": {
