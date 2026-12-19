@@ -22948,6 +22948,243 @@
       "android"
     ]
   },
+  "onboarding.finishSetup.action": "Continue",
+  "@onboarding.finishSetup.action": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Button that reopens the introduction.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.body": "Choose your quality and subtitles once, and they follow you to every screen.",
+  "@onboarding.finishSetup.body": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card text.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.dismiss": "Dismiss",
+  "@onboarding.finishSetup.dismiss": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Accessibility label of the ✕ button that hides the card for good.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.title": "Finish setting up",
+  "@onboarding.finishSetup.title": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.favorites": "Favorites",
+  "@onboarding.gettingStarted.favorites": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens For You, where suggestions start from the titles you pick.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.favoritesCaption": "Pick a few titles you love so suggestions start from your taste.",
+  "@onboarding.gettingStarted.favoritesCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Favorites row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.introCaption": "The welcome, quality limit, and subtitles, on one screen.",
+  "@onboarding.gettingStarted.introCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Caption under the introduction row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.playback": "Playback Preferences",
+  "@onboarding.gettingStarted.playback": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens the Playback settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.playbackCaption": "Quality, subtitles, and the rest of how Silo plays things.",
+  "@onboarding.gettingStarted.playbackCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Playback Preferences row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.replay": "Show Introduction Again",
+  "@onboarding.gettingStarted.replay": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that reopens the introduction with the current values.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.resume": "Finish the Introduction",
+  "@onboarding.gettingStarted.resume": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). The same row when the introduction was left unanswered.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.searchTerms": "getting started, introduction, welcome, favorites, setup",
+  "@onboarding.gettingStarted.searchTerms": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Comma-separated search keywords that make Settings search show the Getting Started row. Keep the commas between terms; matching ignores case and finds any term containing the typed text. Translate each term as people would search for it in your language. These add to the English keywords, which always match too; never shown on screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.subtitle": "Introduction, playback, and favorites",
+  "@onboarding.gettingStarted.subtitle": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Getting Started row in the Settings list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.title": "Getting Started",
+  "@onboarding.gettingStarted.title": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Settings category and page title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.deviceOverride": "This device keeps its own playback settings, so your choice here applies on your other devices.",
+  "@onboarding.intro.deviceOverride": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Note under the choices when this device has its own value for quality or subtitles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.favorites": "Favorites shape what Silo suggests.",
+  "@onboarding.intro.favorites": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line shown when recommendations are on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.lead": "Choose how Silo plays things for you. You can change this anytime in Settings.",
+  "@onboarding.intro.lead": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line under the heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.loadFailed": "The introduction couldn't be loaded.",
+  "@onboarding.intro.loadFailed": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Shown instead of the sheet when it couldn't be loaded; a Retry button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.pickFavorites": "Pick favorites",
+  "@onboarding.intro.pickFavorites": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Button that saves the choices and opens For You to pick favorites.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.quality4K": "4K",
+  "@onboarding.intro.quality4K": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: up to 4K (2160p).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.qualityAuto": "Auto",
+  "@onboarding.intro.qualityAuto": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: Silo picks the quality.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.qualityLabel": "Quality limit",
+  "@onboarding.intro.qualityLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the segmented control for the highest video quality Silo plays.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.qualityOriginal": "Original quality",
+  "@onboarding.intro.qualityOriginal": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: the file as it is, without lowering quality. Shown only when the profile already uses it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.saveFailed": "Your choices couldn't be saved. Try again.",
+  "@onboarding.intro.saveFailed": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Error under the choices when saving failed.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.skip": "Skip",
+  "@onboarding.intro.skip": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Button that closes the sheet without saving anything.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.start": "Start watching",
+  "@onboarding.intro.start": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Primary button that saves the choices and closes the sheet.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.always": "Always on",
+  "@onboarding.intro.subtitles.always": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles always on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.auto": "Only for foreign audio",
+  "@onboarding.intro.subtitles.auto": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles turn on when the audio isn't in the profile's language.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.off": "Off unless I turn them on",
+  "@onboarding.intro.subtitles.off": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles stay off until the viewer turns them on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitlesLabel": "Subtitles",
+  "@onboarding.intro.subtitlesLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the subtitle mode menu.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.title": "Welcome to {server}, {name}",
+  "@onboarding.intro.title": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading. {server}: the server's name, such as \"Sam's Cinema\". {name}: the profile's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.titleNoName": "Welcome to {server}",
+  "@onboarding.intro.titleNoName": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading when the profile has no name. {server}: the server's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "options.auto": "Auto",
   "@options.auto": {
     "description": "Roku player options panel: quality option where quality is chosen automatically. Apple iOS/tvOS/macOS: Auto choice in the player Quality menu, quality settings and the Remote Control quality list. Apple iOS: value on the iPhone and iPad player's Quality button when quality is chosen automatically.",
