@@ -191694,6 +191694,13 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.undoUnavailable": "This setup can't be undone here anymore. Remove the device from your device list below, and if you don't recognize it, ask your server's administrator to reset your account key.",
+  "@web.settings.setupDevice.undoUnavailable": {
+    "description": "Web account settings, Your Devices page: error when the setup a device used can no longer be undone from the panel (the one-time code was cleaned up). Removing the device from the list doesn't remove the account key that setup may have added, so an administrator may need to reset it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.unknownDevice": "Your phone or tablet",
   "@web.settings.setupDevice.unknownDevice": {
     "description": "Web account settings, Your Devices page: stands in for the device name when the device that used the setup code has since been removed or sent no name.",
