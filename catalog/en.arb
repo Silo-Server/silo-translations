@@ -25684,6 +25684,14 @@
       "android"
     ]
   },
+  "player.controls.lockTouches": "Lock controls",
+  "@player.controls.lockTouches": {
+    "description": "Action in the mobile video playback menu that disables touch gestures and hides the controls until the viewer unlocks them. Playback continues. This does not lock screen rotation.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.controls.nextEpisode": "Next S{season}·E{episode}",
   "@player.controls.nextEpisode": {
     "description": "Android phone: button in the player's tabletop (half-folded) layout that plays the next episode. {season}: its season number. {episode}: its episode number.",
@@ -25829,6 +25837,14 @@
     "description": "Apple iOS: screen reader label of the Picture in Picture button in the iPhone and iPad video player while Picture in Picture is on.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "player.controls.unlockTouches": "Unlock controls",
+  "@player.controls.unlockTouches": {
+    "description": "Button revealed by tapping the video while touch controls are locked. Restores player controls and gestures without changing playback or screen rotation.",
+    "x-platforms": [
+      "apple",
+      "android"
     ]
   },
   "player.controls.volume": "Media volume",
@@ -27731,7 +27747,8 @@
   "@player.orientation.lock": {
     "description": "Apple iOS: screen reader label of the rotation lock button in the iPhone video player while rotation is unlocked; pressing it keeps the current orientation.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.lockHint": "Stops phone movement rotating video. The rotate button still works",
@@ -27766,21 +27783,24 @@
   "@player.orientation.rotateToLandscape": {
     "description": "Apple iOS: screen reader label of the rotate button in the iPhone video player when pressing it turns the screen sideways.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.rotateToPortrait": "Rotate to Portrait",
   "@player.orientation.rotateToPortrait": {
     "description": "Apple iOS: screen reader label of the rotate button in the iPhone video player when pressing it turns the screen upright.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.unlock": "Unlock screen rotation",
   "@player.orientation.unlock": {
     "description": "Apple iOS: screen reader label of the rotation lock button in the iPhone video player while rotation is locked; pressing it lets the video turn with the phone.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.unlockHint": "Allows video to follow phone orientation",
@@ -27973,14 +27993,16 @@
   "@player.scrubber.fineSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid far up off the seek bar and the playhead moves at the slowest, finest speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.scrubber.halfSpeed": "Half-Speed Scrubbing",
   "@player.scrubber.halfSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid up off the seek bar and the playhead moves at half speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.scrubber.hint": "Select to jump here · Back to cancel",
@@ -27995,7 +28017,8 @@
   "@player.scrubber.quarterSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid further up off the seek bar and the playhead moves at a quarter of the speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.seek.holdHint": "← → speed  ·  ◉ play  ·  ↩ cancel",
