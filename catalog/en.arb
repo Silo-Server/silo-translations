@@ -52326,6 +52326,216 @@
     ],
     "description": "Shared iPad pairing guidance."
   },
+  "siloSync.sharing.advanced": "Advanced Profile Options",
+  "@siloSync.sharing.advanced": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Action to open the detailed editor for manual matching and profile selection.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.chooseTarget": "Choose an account to update",
+  "@siloSync.sharing.chooseTarget": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Section title above accounts that can receive the starting profile.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.confirmPIN": "Re-enter the selected PIN to protect all linked main profiles.",
+  "@siloSync.sharing.confirmPIN": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Final check of the selected PIN before applying to all accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.consent": "Both main profiles are mine",
+  "@siloSync.sharing.consent": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explicit ownership confirmation before linking profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.details": "Compare Profile Details",
+  "@siloSync.sharing.details": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Disclosure for the two profiles’ current values including settings and restrictions.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.duplicate": "Another profile on this account already uses that name. Rename it or review your profiles manually.",
+  "@siloSync.sharing.duplicate": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains a conflict between the starting name and another local profile on the receiving account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.extras": "Add Other Profiles",
+  "@siloSync.sharing.extras": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Optional extra profiles that can be added to the destination account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.extrasHelp": "Choose any additional profiles to create on the account being updated. You can manage other profiles later.",
+  "@siloSync.sharing.extrasHelp": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Only eligible additional adult profiles can be selected during linking.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.finish": "These accounts now share a main profile. Watch history stays on each server.",
+  "@siloSync.sharing.finish": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Success message after each selected server has accepted profile sharing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.intro": "Link main profiles to keep their name, picture, settings and PIN in sync. Sign-ins, watch history and library access stay separate.",
+  "@siloSync.sharing.intro": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Overview explaining the effects of optional profile sharing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.join": "Use Shared Profiles",
+  "@siloSync.sharing.join": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Opens a preview of the current shared set for an additional account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.keep": "Profile to use",
+  "@siloSync.sharing.keep": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Label above the main profile that provides the initial values.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.link": "Link Profiles",
+  "@siloSync.sharing.link": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Action to link two main profiles after review, or open the linking flow from a separate account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.loadFailed": "Couldn’t load both profiles. Check that both servers are online and try again.",
+  "@siloSync.sharing.loadFailed": {
+    "description": "Silo Sync on iPhone, iPad and Mac. The app could not fetch profiles to prepare a preview. No link has been saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.manage": "Manage Sharing",
+  "@siloSync.sharing.manage": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Action for an account already sharing profiles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.ongoing": "Choose whose settings to start with. Once linked, changes sync across both accounts.",
+  "@siloSync.sharing.ongoing": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains direction for the first link and ongoing sharing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.ownerOnly": "Only adult main profiles can be linked.",
+  "@siloSync.sharing.ownerOnly": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains why a child profile cannot be used in the guided link.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.participating": "Already sharing",
+  "@siloSync.sharing.participating": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Section heading above all the accounts sharing the existing profile set.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.pending": "Review Profile Changes",
+  "@siloSync.sharing.pending": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Action taking the user to real pending profile work.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.pin": "PIN to use",
+  "@siloSync.sharing.pin": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading for choosing the existing main profile PIN that will protect all linked accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.pinOthers": "This PIN will also apply to",
+  "@siloSync.sharing.pinOthers": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Heading before other accounts whose main profiles will receive the selected PIN.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.replace": "Profile to update",
+  "@siloSync.sharing.replace": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Label above the existing main profile whose values will change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.saved": "Your shared profiles are saved in Silo Sync. Review them before using them on this account.",
+  "@siloSync.sharing.saved": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains rejoining a saved profile set when no account is actively sharing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.signIn": "Sign in to this account first.",
+  "@siloSync.sharing.signIn": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Status of a saved login that needs authentication before profile sharing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.solo": "Add another account to Silo Sync to share a main profile.",
+  "@siloSync.sharing.solo": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains how to start sharing when only one account is saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.source": "Start with the profile from",
+  "@siloSync.sharing.source": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Section label above the account choices providing the initial values.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.target": "Account to update",
+  "@siloSync.sharing.target": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Label for the destination account before linking.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.title": "Profile Sharing",
+  "@siloSync.sharing.title": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Settings title and link to manage optional sharing between Silo Sync accounts.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.unavailable": "Open the account in Silo Sync to finish setup before linking profiles.",
+  "@siloSync.sharing.unavailable": {
+    "description": "Silo Sync on iPhone, iPad and Mac. Explains why none of the other accounts can currently be used as a source.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "siloSync.sharing.waiting": "Sharing saved. These accounts still need to sync.",
+  "@siloSync.sharing.waiting": {
+    "description": "Silo Sync on iPhone, iPad and Mac. After committing the link, one or more accounts failed delivery. A retry is available.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "siloSync.showQR": "Set Up with Silo Sync",
   "@siloSync.showQR": {
     "description": "Silo Sync on Apple devices. Show q r in account setup or settings.",
