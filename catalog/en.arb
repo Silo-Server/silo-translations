@@ -49206,6 +49206,65 @@
       "android"
     ]
   },
+  "signIn.setupCode.continueAs": "Continue as {name}",
+  "@signIn.setupCode.continueAs": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Primary button that signs in with the code. {name}: the account name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.differentAccount": "Use a different account",
+  "@signIn.setupCode.differentAccount": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Button that drops the code and keeps the normal sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.expired": "That code expired or was already used. Show a new one on your computer and scan it, or sign in below.",
+  "@signIn.setupCode.expired": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the code can't sign in; the normal sign-in follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.failed": "Silo couldn't sign in with that code. Try again, or sign in below.",
+  "@signIn.setupCode.failed": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when checking or using the code failed for another reason, such as no connection.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.scan": "Scan the code on your computer",
+  "@signIn.setupCode.scan": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Button that opens the camera to scan the setup code shown on the computer (Settings → Your Devices → Set up a phone or tablet).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.signedInOnWeb": "Signed in on the web as {name}",
+  "@signIn.setupCode.signedInOnWeb": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Line above the Continue button. {name}: the account name the code belongs to.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.wrongServer": "That code is for a different server. Sign in below.",
+  "@signIn.setupCode.wrongServer": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the scanned code belongs to another Silo server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "signIn.show": "Show",
   "@signIn.show": {
     "description": "Short button next to the Roku password field that shows the typed password in plain text.",
