@@ -46295,6 +46295,62 @@
       "apple"
     ]
   },
+  "setup.scan.button": "Scan setup code",
+  "@setup.scan.button": {
+    "description": "Apple (iPhone, iPad): button on the first server setup screen that opens the camera to scan the setup code a Silo web page shows on a computer (Settings → Your Devices or Open in Silo).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.cameraDenied": "Silo needs camera access to scan the code. Turn it on in Settings, or paste the address instead.",
+  "@setup.scan.cameraDenied": {
+    "description": "Apple (iPhone, iPad): shown in the scan sheet when camera access is off for Silo. An Open Settings button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.hint": "Point your camera at the code on your computer.",
+  "@setup.scan.hint": {
+    "description": "Apple (iPhone, iPad): instruction shown over the live camera view while scanning a Silo setup code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.notSilo": "That isn't a Silo code. Scan the code on your computer.",
+  "@setup.scan.notSilo": {
+    "description": "Apple (iPhone, iPad): shown over the live camera view when the camera read a QR code that isn't a Silo setup code. The camera keeps scanning.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.openSettings": "Open Settings",
+  "@setup.scan.openSettings": {
+    "description": "Apple (iPhone, iPad): button in the scan sheet, under the camera-access message, that opens Silo's page in the system Settings app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.title": "Scan setup code",
+  "@setup.scan.title": {
+    "description": "Apple (iPhone, iPad): navigation title of the camera sheet that scans a Silo setup code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.unavailable": "This device can't scan codes. Paste or type the address instead.",
+  "@setup.scan.unavailable": {
+    "description": "Apple (iPhone, iPad): shown in the scan sheet when this device's camera can't scan codes.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scanOrPasteBody": "Scan the code on your computer, or paste the address.",
+  "@setup.scanOrPasteBody": {
+    "description": "Apple (iPhone, iPad): helper line under \"Connect to your server\" on the first server setup screen, on devices that can scan. It points to the Scan setup code and Paste buttons just below. Devices without a camera show setup.body instead.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "setup.scheme.auto": "Auto",
   "@setup.scheme.auto": {
     "description": "Roku and Android TV: option in the advanced protocol selector that lets the app choose between HTTPS and HTTP automatically. Apple (iPhone, iPad, Mac, Apple TV): same protocol option.",
