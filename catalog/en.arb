@@ -46154,6 +46154,20 @@
       "apple"
     ]
   },
+  "setup.paste.empty": "Copy your server’s address, then paste it here.",
+  "@setup.paste.empty": {
+    "description": "Android phone and tablet: shown under the Scan setup code and Paste buttons when Paste finds nothing usable on the clipboard (empty, or several lines of text).",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "setup.paste.label": "Paste",
+  "@setup.paste.label": {
+    "description": "Android phone and tablet: button beside Scan setup code on the first server setup screen. It pastes a server address, setup link or setup code from the clipboard and connects.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "setup.phone.aside": "No phone nearby?",
   "@setup.phone.aside": {
     "description": "Roku and Android TV: small lead-in text above the option to type the server address manually instead of using a phone. Apple TV: same text.",
@@ -46402,9 +46416,10 @@
   },
   "setup.scan.button": "Scan setup code",
   "@setup.scan.button": {
-    "description": "Apple (iPhone, iPad): button on the first server setup screen that opens the camera to scan the setup code a Silo web page shows on a computer (Settings → Your Devices or Open in Silo).",
+    "description": "Apple (iPhone, iPad): button on the first server setup screen that opens the camera to scan the setup code a Silo web page shows on a computer (Settings → Your Devices or Open in Silo). Android phone and tablet: same button on the first server setup screen.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.scan.cameraDenied": "Silo needs camera access to scan the code. Turn it on in Settings, or paste the address instead.",
@@ -46423,9 +46438,10 @@
   },
   "setup.scan.notSilo": "That isn't a Silo code. Scan the code on your computer.",
   "@setup.scan.notSilo": {
-    "description": "Apple (iPhone, iPad): shown over the live camera view when the camera read a QR code that isn't a Silo setup code. The camera keeps scanning.",
+    "description": "Apple (iPhone, iPad): shown over the live camera view when the camera read a QR code that isn't a Silo setup code. The camera keeps scanning. Android phone and tablet: shown under the Scan setup code and Paste buttons after the scanner closed on a QR code that isn't a Silo setup code, server address or setup link.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.scan.openSettings": "Open Settings",
@@ -46444,16 +46460,18 @@
   },
   "setup.scan.unavailable": "This device can't scan codes. Paste or type the address instead.",
   "@setup.scan.unavailable": {
-    "description": "Apple (iPhone, iPad): shown in the scan sheet when this device's camera can't scan codes.",
+    "description": "Apple (iPhone, iPad): shown in the scan sheet when this device's camera can't scan codes. Android phone and tablet: shown under the Scan setup code and Paste buttons when the scanner can't start, for example on a device without Google Play services.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.scanOrPasteBody": "Scan the code on your computer, or paste the address.",
   "@setup.scanOrPasteBody": {
-    "description": "Apple (iPhone, iPad): helper line under \"Connect to your server\" on the first server setup screen, on devices that can scan. It points to the Scan setup code and Paste buttons just below. Devices without a camera show setup.body instead.",
+    "description": "Apple (iPhone, iPad): helper line under \"Connect to your server\" on the first server setup screen, on devices that can scan. It points to the Scan setup code and Paste buttons just below. Devices without a camera show setup.body instead. Android phone and tablet: same line on the first server setup screen, above the Scan setup code and Paste buttons.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.scheme.auto": "Auto",
