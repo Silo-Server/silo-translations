@@ -113947,6 +113947,13 @@
       "web"
     ]
   },
+  "web.admin.settings.appearance.customOverlays.group": "Custom overlays",
+  "@web.admin.settings.appearance.customOverlays.group": {
+    "description": "Web admin, Appearance settings page: heading of the section that lists server-defined custom card overlays (custom poster badges defined over the API).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.appearance.customOverlays.loading": "Loading custom overlays…",
   "@web.admin.settings.appearance.customOverlays.loading": {
     "description": "Web admin, Appearance settings page, Custom overlays section: loading status while fetching custom overlays.",
@@ -188956,6 +188963,13 @@
   "web.settings.overlays.badge.year.label": "Year",
   "@web.settings.overlays.badge.year.label": {
     "description": "Web Settings → Navigation & Cards → Badges, and admin Settings → Appearance: name of a card badge in the badge list (the badge's id is year). Badge text itself, such as 4K or Atmos, is data and not translated.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.overlays.category.custom.title": "Custom",
+  "@web.settings.overlays.category.custom.title": {
+    "description": "Web Settings → Navigation & Cards → Badges: heading of the group of server-defined custom badges, next to groups such as Media Info and Status & Awards. An adjective describing the badges in the group, not a value state.",
     "x-platforms": [
       "web"
     ]
