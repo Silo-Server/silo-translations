@@ -18031,7 +18031,7 @@
   },
   "firstRun.tour.next": "Next",
   "@firstRun.tour.next": {
-    "description": "Android phone first-run feature tour: main button on the middle steps, which goes to the next step. Apple: same button on the first-run tour.",
+    "description": "Android phone first-run feature tour: main button on the middle steps, which goes to the next step. Apple: same button on the first-run tour, and on the onboarding introduction's playback step, where it saves the choices and shows the next step.",
     "x-platforms": [
       "apple",
       "android"
@@ -201681,7 +201681,7 @@
   },
   "onboarding.intro.favorites": "Favorites shape what Silo suggests.",
   "@onboarding.intro.favorites": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line shown when recommendations are on.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Text on the Pick favorites step, under its heading.",
     "x-platforms": [
       "apple"
     ]
@@ -201702,7 +201702,7 @@
   },
   "onboarding.intro.pickFavorites": "Pick favorites",
   "@onboarding.intro.pickFavorites": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Button that saves the choices and opens For You to pick favorites.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Main button on the Pick favorites step, which opens the screen for choosing favorite titles.",
     "x-platforms": [
       "apple"
     ]
@@ -201744,14 +201744,14 @@
   },
   "onboarding.intro.skip": "Skip",
   "@onboarding.intro.skip": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Button that closes the sheet without saving anything.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Accessibility label of the close (✕) button, which closes the introduction without saving anything.",
     "x-platforms": [
       "apple"
     ]
   },
   "onboarding.intro.start": "Start watching",
   "@onboarding.intro.start": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Primary button that saves the choices and closes the sheet.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that ends the introduction now, saving the playback choices if they are on screen and keeping what earlier steps saved.",
     "x-platforms": [
       "apple"
     ]
@@ -201805,6 +201805,35 @@
     "placeholders": {
       "server": {
         "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.favoritesTitle": "Pick a few favorites",
+  "@onboarding.intro.favoritesTitle": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Heading of the Pick favorites step.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.notNow": "Not now",
+  "@onboarding.intro.notNow": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that skips that step without saving it and shows the next step (or ends the introduction on the last step).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.stepCount": "Step {step} of {total}",
+  "@onboarding.intro.stepCount": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Small progress line above each step. {step}: this step's number. {total}: how many steps there are (2 or 3).",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
       }
     },
     "x-platforms": [
