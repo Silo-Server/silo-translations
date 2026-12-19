@@ -16807,6 +16807,10 @@
   "@error.permission_denied": {
     "description": "Error message shown when the server answers with the v2 problem type `permission_denied` (server title: \"Permission denied\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.personal_import_not_allowed": "Your server admin doesn’t allow this import.",
+  "@error.personal_import_not_allowed": {
+    "description": "Error message shown when the server answers with the v2 problem type `personal_import_not_allowed` (server title: \"Personal import not allowed\"): the server's personal import policy refuses a watch history import the person started from their own settings, because an admin turned personal imports off or allows only servers the admin set up. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.playback_session_ended": "This playback session ended. Start playing again.",
   "@error.playback_session_ended": {
     "description": "Error message shown when the server answers with the v2 problem type `playback_session_ended` (server title: \"Playback session ended\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -94174,6 +94178,118 @@
   "web.admin.historyImport.plexLimits.watchlists": "Watchlists",
   "@web.admin.historyImport.plexLimits.watchlists": {
     "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.description": "Choose what people can import watch history from in their own settings. Imports you run on this page aren’t affected.",
+  "@web.admin.historyImport.policy.description": {
+    "description": "Web admin, History Import page, Personal imports card: text under the card title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.loadFailed": "Couldn’t load personal import settings.",
+  "@web.admin.historyImport.policy.loadFailed": {
+    "description": "Web admin, History Import page, Personal imports card: shown in the card when the settings could not be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.adminSources": "Only servers I set up",
+  "@web.admin.historyImport.policy.mode.adminSources": {
+    "description": "Web admin, History Import page, Personal imports card: radio option: people can import only from the Plex, Emby and Jellyfin servers the admin added on this page. 'I' is the admin reading the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.adminSourcesHint": "The servers listed on this page.",
+  "@web.admin.historyImport.policy.mode.adminSourcesHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Only servers I set up' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.label": "People can import from",
+  "@web.admin.historyImport.policy.mode.label": {
+    "description": "Web admin, History Import page, Personal imports card: accessible name of the radio group that sets what people may import from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.off": "Nothing",
+  "@web.admin.historyImport.policy.mode.off": {
+    "description": "Web admin, History Import page, Personal imports card: radio option: people can't import watch history from Plex, Emby or Jellyfin themselves.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.offHint": "Personal imports are off.",
+  "@web.admin.historyImport.policy.mode.offHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Nothing' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.ownServers": "Also their own servers",
+  "@web.admin.historyImport.policy.mode.ownServers": {
+    "description": "Web admin, History Import page, Personal imports card: radio option (the default): people can also sign in to their own Plex, Emby or Jellyfin server to import from it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.ownServersHint": "People can also sign in to their own Plex, Emby or Jellyfin server.",
+  "@web.admin.historyImport.policy.mode.ownServersHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Also their own servers' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.description": "Choose which services people can import watch history from. Sending history to them isn’t affected.",
+  "@web.admin.historyImport.policy.providers.description": {
+    "description": "Web admin, History Import page, Personal imports card: text under 'Connected services'. Turning a service off stops importing from it; exports and scrobbles to it continue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.none": "No installed service can import watch history.",
+  "@web.admin.historyImport.policy.providers.none": {
+    "description": "Web admin, History Import page, Personal imports card: shown under 'Connected services' when no installed watch-provider plugin can import.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.title": "Connected services",
+  "@web.admin.historyImport.policy.providers.title": {
+    "description": "Web admin, History Import page, Personal imports card: heading above one switch per installed watch-provider plugin (such as Simkl or MDBList).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.save": "Save",
+  "@web.admin.historyImport.policy.save": {
+    "description": "Web admin, History Import page, Personal imports card: button that saves the personal import settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.saveFailed": "Couldn’t save personal import settings.",
+  "@web.admin.historyImport.policy.saveFailed": {
+    "description": "Web admin, History Import page, Personal imports card: toast when saving failed without a server message.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.saved": "Personal import settings saved.",
+  "@web.admin.historyImport.policy.saved": {
+    "description": "Web admin, History Import page, Personal imports card: toast after saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.title": "Personal imports",
+  "@web.admin.historyImport.policy.title": {
+    "description": "Web admin, History Import page, Personal imports card: card title. Covers the watch history imports people start themselves in Settings, as opposed to the imports the admin runs on this page.",
     "x-platforms": [
       "web"
     ]
@@ -186000,6 +186116,34 @@
       "web"
     ]
   },
+  "web.settings.historyImport.policy.adminSourcesOnly": "Your server admin allows imports only from servers they set up.",
+  "@web.settings.historyImport.policy.adminSourcesOnly": {
+    "description": "Web Settings → History Import: shown above the new import form when only servers the admin set up may be used, so signing in to your own server is hidden.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.childProfile": "Child profiles can’t import watch history.",
+  "@web.settings.historyImport.policy.childProfile": {
+    "description": "Web Settings → History Import: shown instead of the new import form on a child profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.noAdminSources": "Your server admin allows imports only from servers they set up, and none are set up yet.",
+  "@web.settings.historyImport.policy.noAdminSources": {
+    "description": "Web Settings → History Import: shown instead of the new import form when only servers the admin set up may be used and there are none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.off": "Your server admin has turned off importing watch history.",
+  "@web.settings.historyImport.policy.off": {
+    "description": "Web Settings → History Import: shown instead of the new import form when the admin turned personal imports off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.historyImport.processedSoFar": "{processed} processed so far",
   "@web.settings.historyImport.processedSoFar": {
     "description": "Web Settings → History Import: progress under the bar of a running import. {processed}: items processed so far, formatted.",
@@ -193326,6 +193470,18 @@
     "description": "Web Settings → Watch Providers: hint under a failed sync's error. {time}: when it failed, already formatted (for example '5m ago').",
     "placeholders": {
       "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.watchProviders.importBlocked": "Your server admin turned off importing from {provider}. Sending your history to it still works.",
+  "@web.settings.watchProviders.importBlocked": {
+    "description": "Web Settings → Watch Providers: shown on a provider's card when the admin blocked importing from it. {provider}: the provider's name (for example Simkl).",
+    "placeholders": {
+      "provider": {
         "type": "String"
       }
     },
