@@ -174780,14 +174780,21 @@
   },
   "web.onboarding.sheet.favorites": "Favorites shape what Silo suggests.",
   "@web.onboarding.sheet.favorites": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): sentence about favorites, shown with the Pick favorites button.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): sentence on the favorites step, shown with the Pick favorites button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.favoritesTitle": "Pick a few favorites",
+  "@web.onboarding.sheet.favoritesTitle": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading of the favorites step.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.intro": "Choose how Silo plays things for you. You can change this anytime in Settings.",
   "@web.onboarding.sheet.intro": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): line under the heading.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): line under the heading.",
     "x-platforms": [
       "web"
     ]
@@ -174795,6 +174802,13 @@
   "web.onboarding.sheet.loadFailed": "The introduction could not be loaded.",
   "@web.onboarding.sheet.loadFailed": {
     "description": "Web introduction sheet: error shown where the sheet would open (the Finish setting up card, Settings > Getting started) when it could not be loaded; a Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.notNow": "Not now",
+  "@web.onboarding.sheet.notNow": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button on every step that leaves that step for now and goes to the next one, or ends the introduction on the last step.",
     "x-platforms": [
       "web"
     ]
@@ -174808,42 +174822,42 @@
   },
   "web.onboarding.sheet.qualityAuto": "Auto",
   "@web.onboarding.sheet.qualityAuto": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): quality choice that lets Silo pick the quality.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): quality choice that lets Silo pick the quality.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.qualityLabel": "Quality limit",
   "@web.onboarding.sheet.qualityLabel": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): label of the choice of the highest video quality to stream.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): label of the choice of the highest video quality to stream.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.reload": "Reload",
   "@web.onboarding.sheet.reload": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): button shown with the save error; reloads the page.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button shown with the save error; reloads the page.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.saveFailed": "Your choices could not be saved.",
   "@web.onboarding.sheet.saveFailed": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): error shown when saving failed.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): error shown when saving failed.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.skip": "Skip",
   "@web.onboarding.sheet.skip": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): button that closes the sheet without saving anything.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): accessible name of the close control in the corner, read aloud by screen readers. Closing skips the whole introduction without saving anything.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.start": "Start watching",
   "@web.onboarding.sheet.start": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): main button. Saves the choices and closes the sheet.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button on every step that ends the introduction now. On the playback settings step it also saves the choices.",
     "x-platforms": [
       "web"
     ]
@@ -174857,35 +174871,35 @@
   },
   "web.onboarding.sheet.subtitles.always": "Always on",
   "@web.onboarding.sheet.subtitles.always": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): subtitle choice: always show subtitles.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: always show subtitles.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitles.auto": "Only for foreign audio",
   "@web.onboarding.sheet.subtitles.auto": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): subtitle choice: show subtitles only when the audio is in another language.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: show subtitles only when the audio is in another language.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitles.off": "Off unless I turn them on",
   "@web.onboarding.sheet.subtitles.off": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): subtitle choice: never show subtitles automatically.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: never show subtitles automatically.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitlesLabel": "Subtitles",
   "@web.onboarding.sheet.subtitlesLabel": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): label of the subtitle choice.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): label of the subtitle choice.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.title": "Welcome to {server}, {name}",
   "@web.onboarding.sheet.title": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): heading. {server}: the server name. {name}: the profile name.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading. {server}: the server name. {name}: the profile name.",
     "x-platforms": [
       "web"
     ],
@@ -174900,7 +174914,7 @@
   },
   "web.onboarding.sheet.titleNoName": "Welcome to {server}",
   "@web.onboarding.sheet.titleNoName": {
-    "description": "Web introduction sheet (one screen shown on Home the first time a profile uses Silo): heading when the profile has no name. {server}: the server name.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading when the profile has no name. {server}: the server name.",
     "x-platforms": [
       "web"
     ],
