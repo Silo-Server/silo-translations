@@ -191660,6 +191660,13 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.adminSignIn": "Setup codes can’t sign in an administrator’s account. Sign in to the Silo app on your phone or tablet instead.",
+  "@web.settings.setupDevice.adminSignIn": {
+    "description": "Web account settings, Your Devices page: shown to an administrator in place of the Show a setup code button, on a server where a setup code is the only code the Silo app can use. A code that can travel in a link never signs in an administrator, so they sign in on the device itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.another": "Set up another device",
   "@web.settings.setupDevice.another": {
     "description": "Web account settings, Your Devices page: button after a setup code was used, which shows a new code.",
