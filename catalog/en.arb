@@ -38785,15 +38785,19 @@
   },
   "settings.gettingStarted.caption": "See the welcome again, and what you can finish setting up on your phone.",
   "@settings.gettingStarted.caption": {
-    "description": "Roku Settings: help shown under the list while Show Welcome Again (settings.gettingStarted.replay) is focused.",
+    "description": "Roku Settings: help shown under the list while Show Welcome Again (settings.gettingStarted.replay) is focused. Android TV Settings → General: line under the Show Welcome Again row. Apple TV: the explainer shown under the list while that row is focused.",
     "x-platforms": [
+      "apple",
+      "android",
       "roku"
     ]
   },
   "settings.gettingStarted.replay": "Show Welcome Again",
   "@settings.gettingStarted.replay": {
-    "description": "Roku Settings → General → Getting Started: row that opens the TV welcome again, with what to finish setting up on a phone.",
+    "description": "Roku Settings → General → Getting Started: row that opens the TV welcome again, with what to finish setting up on a phone. Android TV Settings → General → Getting Started: same row, opening the Android TV welcome again. Apple TV: row in Settings → General → Getting Started that opens the TV welcome again, with what to finish on a phone.",
     "x-platforms": [
+      "apple",
+      "android",
       "roku"
     ]
   },
@@ -41078,8 +41082,10 @@
   },
   "settings.section.gettingStarted": "Getting Started",
   "@settings.section.gettingStarted": {
-    "description": "Roku Settings → General: section header above the row that shows the TV welcome again.",
+    "description": "Roku Settings → General: section header above the row that shows the TV welcome again. Android TV Settings → General: same section header. Apple TV: section header in Settings → General.",
     "x-platforms": [
+      "apple",
+      "android",
       "roku"
     ]
   },
