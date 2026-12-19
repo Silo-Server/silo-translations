@@ -37952,6 +37952,14 @@
     ],
     "x-maxLength": 75
   },
+  "settings.control.rewatchNextUp": "Show rewatches in Next Up",
+  "@settings.control.rewatchNextUp": {
+    "description": "Toggle row label in Roku Settings -> Appearance -> Home that controls whether rewatching a completed TV show keeps advancing episodes in Continue Watching and Next Up.",
+    "x-platforms": [
+      "roku"
+    ],
+    "x-maxLength": 75
+  },
   "settings.control.skipBack": "Skip Back",
   "@settings.control.skipBack": {
     "description": "Row label in Playback settings for how far the skip back button jumps (Roku; Android Settings → Playback, video and audiobook groups). Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: video and audiobook groups.",
@@ -38726,6 +38734,13 @@
     "description": "Apple Settings (iPhone, iPad, Mac, Apple TV): button that sends a settings change the server didn't save again. Shown under Not Saved.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "settings.home.rewatchNextUpFooter": "Keep advancing episodes in Continue Watching and Next Up when you rewatch a completed show.",
+  "@settings.home.rewatchNextUpFooter": {
+    "description": "Help text below the detail list in Roku Settings -> Appearance -> Home when Show rewatches in Next Up is focused.",
+    "x-platforms": [
+      "roku"
     ]
   },
   "settings.homeSections.description": "Choose which Home rows are visible and edit the order in which they appear on this Android TV.",
@@ -40977,7 +40992,8 @@
     "description": "Section header for Home screen customization.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "settings.section.languages": "Languages",
@@ -45387,6 +45403,24 @@
   "settingsManifest.ui.next_up_new_releases_first.label": "Show new episodes first",
   "@settingsManifest.ui.next_up_new_releases_first.label": {
     "description": "Label of the ui.next_up_new_releases_first setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.ui.next_up_rewatch.description": "Keep advancing episodes in Continue Watching and Next Up when you rewatch a completed show.",
+  "@settingsManifest.ui.next_up_rewatch.description": {
+    "description": "Help text under the ui.next_up_rewatch setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.ui.next_up_rewatch.label": "Show rewatches in Next Up",
+  "@settingsManifest.ui.next_up_rewatch.label": {
+    "description": "Label of the ui.next_up_rewatch setting in settings screens. From the server's settings manifest.",
     "x-platforms": [
       "web",
       "apple",
