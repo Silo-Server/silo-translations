@@ -73182,6 +73182,27 @@
       "web"
     ]
   },
+  "web.admin.backups.schedule.beforeUpgrade": "Back up before upgrades",
+  "@web.admin.backups.schedule.beforeUpgrade": {
+    "description": "Web admin, Backups page: toggle for the database backup Silo takes when a new version starts, before it changes the database.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.backups.schedule.beforeUpgradeDescription": "Saves the database before a new version changes it. Without this copy, a failed upgrade can only go back to the last nightly or manual backup.",
+  "@web.admin.backups.schedule.beforeUpgradeDescription": {
+    "description": "Web admin, Backups page: description of the Back up before upgrades toggle, warning what turning it off gives up.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.backups.schedule.beforeUpgradeNightlyOff": "Nightly backups is off, so Silo takes no backup before upgrades either.",
+  "@web.admin.backups.schedule.beforeUpgradeNightlyOff": {
+    "description": "Web admin, Backups page: description of the Back up before upgrades toggle while the Nightly backups toggle is off, which also stops this backup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.backups.schedule.enabled": "Nightly backups",
   "@web.admin.backups.schedule.enabled": {
     "description": "Web admin, Backups page: toggle that turns the nightly backup on or off.",
