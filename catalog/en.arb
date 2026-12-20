@@ -4961,7 +4961,7 @@
   },
   "common.back": "Back",
   "@common.back": {
-    "description": "Back button that returns to the previous screen or panel. Roku: for example in the Up Next panel and on screens that cannot load content. Android phone: screen reader label of the back chevron in a player menu panel, the ebook reader's back arrow, and back buttons in Remote Control and Downloads. Android TV: the Back button of the player's Up Next panel, the server address screen, and the secondary button of the audiobook player's error screen. Apple iOS and tvOS: button in the subtitle search sheet or panel after a search failed, returning to the language list. Web: back buttons in admin pages such as backup restore and AI providers."
+    "description": "Back button that returns to the previous screen or panel. Roku: for example in the Up Next panel and on screens that cannot load content. Android phone: screen reader label of the back chevron in a player menu panel, the ebook reader's back arrow, and back buttons in Remote Control and Downloads. Android TV: the server address screen and the secondary button of the audiobook player's error screen. Apple iOS and tvOS: button in the subtitle search sheet or panel after a search failed, returning to the language list. Web: back buttons in admin pages such as backup restore and AI providers."
   },
   "common.cancel": "Cancel",
   "@common.cancel": {
@@ -57112,9 +57112,10 @@
   },
   "upNext.close": "Exit Playback",
   "@upNext.close": {
-    "description": "Apple iOS and tvOS: button on the player's Up Next screen that leaves the player and returns to the screen playback started from. The Keep Watching button beside it returns to the video.",
+    "description": "Button on the player's Up Next screen that leaves the player and returns to the screen playback started from: on Apple iOS and tvOS, and on the Android phone and Android TV Up Next panels. The Keep Watching button beside it returns to the video.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "x-maxLength": 24
   },
@@ -57329,7 +57330,7 @@
   },
   "upNext.playNow": "Play Next Up",
   "@upNext.playNow": {
-    "description": "Primary pill button that starts the next episode immediately: on the Up Next panel (Roku, Android phone and TV), on the web player's Playing Next screen, and as the primary button on the Apple iOS and tvOS player's Up Next screen.",
+    "description": "Primary pill button that starts the next item immediately: the next episode, or in a shuffle the next random pick, which can be a film. The label names neither an episode nor a film, and it says that the button plays. On the Up Next panel (Roku, Android phone and TV), on the web player's Playing Next screen, and as the primary button on the Apple iOS and tvOS player's Up Next screen.",
     "x-maxLength": 24
   },
   "upNext.playingNextIn": "{seconds, plural, one {Playing next in # second} other {Playing next in # seconds}}",
