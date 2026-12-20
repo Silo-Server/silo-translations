@@ -23116,6 +23116,18 @@
       "apple"
     ]
   },
+  "onboarding.intro.qualityMax": "Your server limits quality to {max}.",
+  "@onboarding.intro.qualityMax": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Note under the quality limit choices when the server's administrator caps quality; higher choices are left out. {max}: the highest allowed choice, such as 1080p or 4K.",
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "onboarding.intro.qualityOriginal": "Original quality",
   "@onboarding.intro.qualityOriginal": {
     "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: the file as it is, without lowering quality. Shown only when the profile already uses it.",
