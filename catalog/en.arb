@@ -55082,6 +55082,170 @@
       "android"
     ]
   },
+  "tasteSeed.back": "Back",
+  "@tasteSeed.back": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button in a refinement round that goes back to the previous round or the grid.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.continue": "Continue",
+  "@tasteSeed.continue": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button under the empty message that leaves the screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.deselect": "Deselect {title}",
+  "@tasteSeed.deselect": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility label of a picked title's thumbnail at the top, which removes the pick. {title}: the movie or show's title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.done": "Done",
+  "@tasteSeed.done": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button that saves the picks and closes the screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.emptyBody": "Once your library has matched content, you'll see popular titles here.",
+  "@tasteSeed.emptyBody": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Text under the empty heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.emptyTitle": "No items to show yet",
+  "@tasteSeed.emptyTitle": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Heading when the server has no titles to offer.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.end": "That's everything popular on this server.",
+  "@tasteSeed.end": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Line at the end of the grid when there are no more titles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.gridLabel": "Popular titles to choose from",
+  "@tasteSeed.gridLabel": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility label of the grid of titles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.loadFailed": "Popular titles couldn't be loaded.",
+  "@tasteSeed.loadFailed": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Message when the titles can't be read; a Try again button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.loadingMore": "Loading more",
+  "@tasteSeed.loadingMore": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Line at the end of the grid while more titles load.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.moreLikeThis": "More like this",
+  "@tasteSeed.moreLikeThis": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Heading of a refinement round of titles ranked from the picks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.picked": "Picked",
+  "@tasteSeed.picked": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility value of a title card that is picked.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.prompt": "{count, plural, one {Select at least # title to personalize your recommendations} other {Select at least # titles to personalize your recommendations}}",
+  "@tasteSeed.prompt": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line under the title before anything is picked. {count}: how many picks are needed (3).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.refine": "Refine your taste profile",
+  "@tasteSeed.refine": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button shown once enough titles are picked, which offers rounds of titles ranked from the picks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.roundCount": "Step {step} of {total}",
+  "@tasteSeed.roundCount": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Progress line in a refinement round. {step}: this round's number. {total}: how many rounds there are (up to 3).",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.saveFailed": "Some of your picks couldn't be saved. Try again.",
+  "@tasteSeed.saveFailed": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Message when saving the picks fails; Done tries again.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.selectedCount": "{count, plural, one {# selected} other {# selected}}",
+  "@tasteSeed.selectedCount": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line once enough titles are picked. {count}: how many are picked.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.selectedCountMore": "{remaining, plural, one {{count} selected — # more to continue} other {{count} selected — # more to continue}}",
+  "@tasteSeed.selectedCountMore": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line while too few titles are picked. {remaining}: how many more are needed (selects the form). {count}: how many are picked, as digits.",
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.title": "Pick what you love",
+  "@tasteSeed.title": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Screen title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "topBar.accountMenu": "Account and menu",
   "@topBar.accountMenu": {
     "description": "Android phone: accessibility label of the avatar button in a tab's top bar, shown before the profile loads; it opens the profile menu.",
