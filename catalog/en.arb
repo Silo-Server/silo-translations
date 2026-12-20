@@ -49145,6 +49145,20 @@
       "android"
     ]
   },
+  "signIn.setupCode.cantApprove": "This phone's sign-in can't approve other devices. Approve the TV from another device, or sign out and sign in again on this phone.",
+  "@signIn.setupCode.cantApprove": {
+    "description": "Apple (iPhone, iPad, Mac): a phone signed in with a setup code (one tap from the web) has a narrower session; the server refuses some actions for it but doesn't say how the session was opened, so this explains the refusal. Shown when approving a TV's sign-in from this phone is refused.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.cantHandOff": "This phone's sign-in can't hand playback to a TV. Sign in on the TV, or sign out and sign in again on this phone.",
+  "@signIn.setupCode.cantHandOff": {
+    "description": "Apple (iPhone, iPad, Mac): a phone signed in with a setup code (one tap from the web) has a narrower session; the server refuses some actions for it but doesn't say how the session was opened, so this explains the refusal. Shown when sending playback from this phone to a TV is refused.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "signIn.setupCode.continueAs": "Continue as {name}",
   "@signIn.setupCode.continueAs": {
     "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Primary button that signs in with the code. {name}: the account name. Android phone and tablet: the main button on that one-tap sign-in screen.",
@@ -49180,6 +49194,13 @@
       "apple"
     ]
   },
+  "signIn.setupCode.rateLimited": "Too many tries. Wait a moment, then try again.",
+  "@signIn.setupCode.rateLimited": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the server asks the app to slow down; a Try again button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "signIn.setupCode.scan": "Scan the code on your computer",
   "@signIn.setupCode.scan": {
     "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Button that opens the camera to scan the setup code shown on the computer (Settings → Your Devices → Set up a phone or tablet).",
@@ -49198,6 +49219,13 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "signIn.setupCode.unavailable": "Silo can't check this code right now. Try again in a moment.",
+  "@signIn.setupCode.unavailable": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the server couldn't run its checks for the code just now; a Try again button follows. Not a refusal.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "signIn.setupCode.wrongServer": "That code is for a different server. Sign in below.",
