@@ -175061,6 +175061,41 @@
       }
     }
   },
+  "web.onboarding.sheet.watchHistory.description": "Import what you’ve already watched elsewhere, so Continue Watching and your suggestions pick up where you left off.",
+  "@web.onboarding.sheet.watchHistory.description": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites), watch history step: one line under the heading saying what importing does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.import": "Import my history",
+  "@web.onboarding.sheet.watchHistory.import": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites), watch history step: button that closes the introduction and opens the Import History settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.ownServers": "Your own Plex, Emby or Jellyfin server",
+  "@web.onboarding.sheet.watchHistory.ownServers": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites), watch history step: list item shown when the person may sign in to their own media server to import from it. Plex, Emby and Jellyfin are product names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.sourcesLabel": "You can import from",
+  "@web.onboarding.sheet.watchHistory.sourcesLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites), watch history step: label above the list of places this profile may import watch history from (servers an admin set up, the person's own server, watch services).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.title": "Bring your watch history",
+  "@web.onboarding.sheet.watchHistory.title": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites), watch history step: heading of the step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.onboarding.tips.dismiss": "Dismiss tip",
   "@web.onboarding.tips.dismiss": {
     "description": "Web onboarding tips: name of the close button on a tip. Not visible text.",
