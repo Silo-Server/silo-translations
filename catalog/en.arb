@@ -174748,6 +174748,19 @@
       "web"
     ]
   },
+  "web.onboarding.sheet.qualityMax": "This profile can play up to {quality}.",
+  "@web.onboarding.sheet.qualityMax": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): note under the quality choices when an administrator limits this profile's quality. Higher choices are shown but can't be picked. quality is the highest allowed, such as 1080p or 4K.",
+    "placeholders": {
+      "quality": {
+        "type": "String",
+        "example": "1080p"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.onboarding.sheet.reload": "Reload",
   "@web.onboarding.sheet.reload": {
     "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button shown with the save error; reloads the page.",
@@ -185451,30 +185464,30 @@
       "web"
     ]
   },
-  "web.settings.gettingStarted.intro.description": "The welcome, quality limit and subtitles, on one screen.",
+  "web.settings.gettingStarted.intro.description": "A few quick steps: playback settings, your watch history and favorites.",
   "@web.settings.gettingStarted.intro.description": {
-    "description": "Web Settings > Getting started page: text of the introduction section.",
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: text of the introduction section.",
     "x-platforms": [
       "web"
     ]
   },
   "web.settings.gettingStarted.intro.replay": "Show introduction again",
   "@web.settings.gettingStarted.intro.replay": {
-    "description": "Web Settings > Getting started page: button shown after the introduction was finished or skipped.",
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: button shown after the introduction was finished or skipped.",
     "x-platforms": [
       "web"
     ]
   },
   "web.settings.gettingStarted.intro.resume": "Resume introduction",
   "@web.settings.gettingStarted.intro.resume": {
-    "description": "Web Settings > Getting started page: button shown while the introduction is unfinished.",
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: button shown while the introduction is unfinished.",
     "x-platforms": [
       "web"
     ]
   },
   "web.settings.gettingStarted.intro.title": "Introduction",
   "@web.settings.gettingStarted.intro.title": {
-    "description": "Web Settings > Getting started page: heading of the introduction section.",
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: heading of the introduction section.",
     "x-platforms": [
       "web"
     ]
