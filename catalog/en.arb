@@ -22950,30 +22950,34 @@
   },
   "onboarding.finishSetup.action": "Continue",
   "@onboarding.finishSetup.action": {
-    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Button that reopens the introduction.",
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Button that reopens the introduction. Android phone and tablet: same text on the Finish setting up card at the top of Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.finishSetup.body": "Choose your quality and subtitles once, and they follow you to every screen.",
   "@onboarding.finishSetup.body": {
-    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card text.",
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card text. Android phone and tablet: same text on the Finish setting up card at the top of Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.finishSetup.dismiss": "Dismiss",
   "@onboarding.finishSetup.dismiss": {
-    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Accessibility label of the ✕ button that hides the card for good.",
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Accessibility label of the ✕ button that hides the card for good. Android phone and tablet: same text on the Finish setting up card at the top of Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.finishSetup.title": "Finish setting up",
   "@onboarding.finishSetup.title": {
-    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card heading.",
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card heading. Android phone and tablet: same text on the Finish setting up card at the top of Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.favorites": "Favorites",
@@ -22992,37 +22996,42 @@
   },
   "onboarding.gettingStarted.introCaption": "The welcome, quality limit, and subtitles, on one screen.",
   "@onboarding.gettingStarted.introCaption": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Caption under the introduction row.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Caption under the introduction row. Android phone and tablet: same text on the Settings → General → Getting Started page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.playback": "Playback Preferences",
   "@onboarding.gettingStarted.playback": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens the Playback settings.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens the Playback settings. Android phone and tablet: same text on the Settings → General → Getting Started page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.playbackCaption": "Quality, subtitles, and the rest of how Silo plays things.",
   "@onboarding.gettingStarted.playbackCaption": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Playback Preferences row.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Playback Preferences row. Android phone and tablet: same text on the Settings → General → Getting Started page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.replay": "Show Introduction Again",
   "@onboarding.gettingStarted.replay": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that reopens the introduction with the current values.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that reopens the introduction with the current values. Android phone and tablet: same text on the Settings → General → Getting Started page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.resume": "Finish the Introduction",
   "@onboarding.gettingStarted.resume": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). The same row when the introduction was left unanswered.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). The same row when the introduction was left unanswered. Android phone and tablet: same text on the Settings → General → Getting Started page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.gettingStarted.searchTerms": "getting started, introduction, welcome, favorites, setup",
@@ -23039,114 +23048,136 @@
       "apple"
     ]
   },
+  "onboarding.gettingStarted.subtitleNoFavorites": "Introduction and playback",
+  "@onboarding.gettingStarted.subtitleNoFavorites": {
+    "description": "Android phone and tablet: subtitle of the Getting Started row in Settings → General. Android has no favorites picker, so it leaves favorites out (onboarding.gettingStarted.subtitle on Apple).",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "onboarding.gettingStarted.title": "Getting Started",
   "@onboarding.gettingStarted.title": {
-    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Settings category and page title.",
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Settings category and page title. Android phone and tablet: Settings → General row and page title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.deviceOverride": "This device keeps its own playback settings, so your choice here applies on your other devices.",
   "@onboarding.intro.deviceOverride": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Note under the choices when this device has its own value for quality or subtitles.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Note under the choices when this device has its own value for quality or subtitles. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.favorites": "Favorites shape what Silo suggests.",
   "@onboarding.intro.favorites": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Text on the Pick favorites step, under its heading.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Text on the Pick favorites step, under its heading. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.favoritesTitle": "Pick a few favorites",
   "@onboarding.intro.favoritesTitle": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Heading of the Pick favorites step.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Heading of the Pick favorites step. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.lead": "Choose how Silo plays things for you. You can change this anytime in Settings.",
   "@onboarding.intro.lead": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line under the heading.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line under the heading. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.loadFailed": "The introduction couldn't be loaded.",
   "@onboarding.intro.loadFailed": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Shown instead of the sheet when it couldn't be loaded; a Retry button follows.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Shown instead of the sheet when it couldn't be loaded; a Retry button follows. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.notNow": "Not now",
   "@onboarding.intro.notNow": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that skips that step without saving it and shows the next step (or ends the introduction on the last step).",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that skips that step without saving it and shows the next step (or ends the introduction on the last step). Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.pickFavorites": "Pick favorites",
   "@onboarding.intro.pickFavorites": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Main button on the Pick favorites step, which opens the screen for choosing favorite titles.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Main button on the Pick favorites step, which opens the screen for choosing favorite titles. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.quality4K": "4K",
   "@onboarding.intro.quality4K": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: up to 4K (2160p).",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: up to 4K (2160p). Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.qualityAuto": "Auto",
   "@onboarding.intro.qualityAuto": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: Silo picks the quality.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: Silo picks the quality. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.qualityLabel": "Quality limit",
   "@onboarding.intro.qualityLabel": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the segmented control for the highest video quality Silo plays.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the segmented control for the highest video quality Silo plays. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.qualityOriginal": "Original quality",
   "@onboarding.intro.qualityOriginal": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: the file as it is, without lowering quality. Shown only when the profile already uses it.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Quality option: the file as it is, without lowering quality. Shown only when the profile already uses it. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.saveFailed": "Your choices couldn't be saved. Try again.",
   "@onboarding.intro.saveFailed": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Error under the choices when saving failed.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Error under the choices when saving failed. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.skip": "Skip",
   "@onboarding.intro.skip": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Accessibility label of the close (✕) button, which closes the introduction without saving anything.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Accessibility label of the close (✕) button, which closes the introduction without saving anything. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.start": "Start watching",
   "@onboarding.intro.start": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that ends the introduction now, saving the playback choices if they are on screen and keeping what earlier steps saved.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that ends the introduction now, saving the playback choices if they are on screen and keeping what earlier steps saved. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.stepCount": "Step {step} of {total}",
   "@onboarding.intro.stepCount": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Small progress line above each step. {step}: this step's number. {total}: how many steps there are (2 or 3).",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Small progress line above each step. {step}: this step's number. {total}: how many steps there are (2 or 3). Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "placeholders": {
       "step": {
         "type": "int"
@@ -23156,40 +23187,45 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.subtitles.always": "Always on",
   "@onboarding.intro.subtitles.always": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles always on.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles always on. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.subtitles.auto": "Only for foreign audio",
   "@onboarding.intro.subtitles.auto": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles turn on when the audio isn't in the profile's language.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles turn on when the audio isn't in the profile's language. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.subtitles.off": "Off unless I turn them on",
   "@onboarding.intro.subtitles.off": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles stay off until the viewer turns them on.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles stay off until the viewer turns them on. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.subtitlesLabel": "Subtitles",
   "@onboarding.intro.subtitlesLabel": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the subtitle mode menu.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the subtitle mode menu. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.title": "Welcome to {server}, {name}",
   "@onboarding.intro.title": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading. {server}: the server's name, such as \"Sam's Cinema\". {name}: the profile's name.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading. {server}: the server's name, such as \"Sam's Cinema\". {name}: the profile's name. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "placeholders": {
       "server": {
         "type": "String"
@@ -23199,19 +23235,42 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "onboarding.intro.titleNoName": "Welcome to {server}",
   "@onboarding.intro.titleNoName": {
-    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading when the profile has no name. {server}: the server's name.",
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading when the profile has no name. {server}: the server's name. Android phone and tablet: same text in the same place in the introduction after first sign-in.",
     "placeholders": {
       "server": {
         "type": "String"
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "onboarding.tips.dismiss": "Dismiss tip",
+  "@onboarding.tips.dismiss": {
+    "description": "Android phone and tablet: accessibility label of the close button on a tip card.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "onboarding.tips.requestsAfterEmptySearch.action": "Show what I can request",
+  "@onboarding.tips.requestsAfterEmptySearch.action": {
+    "description": "Android phone and tablet: button on the Requests tip under empty search results. Opens Requests.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "onboarding.tips.requestsAfterEmptySearch.body": "Not on this server yet? Request it, and you will hear when it is added.",
+  "@onboarding.tips.requestsAfterEmptySearch.body": {
+    "description": "Android phone and tablet: tip under search results when a search finds nothing and this profile can request titles. Shown once.",
+    "x-platforms": [
+      "android"
     ]
   },
   "options.auto": "Auto",
