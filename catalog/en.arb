@@ -191736,6 +191736,19 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.removedLeftover": "Anything {device} set up while it was signed in, such as other devices or API keys, wasn’t removed. Check <devices>Your Devices</devices> and <sessions>Signed-in sessions</sessions>.",
+  "@web.settings.setupDevice.removedLeftover": {
+    "description": "Web account settings, Your Devices page: shown under 'X was removed and signed out.' after the person removed a phone or tablet that used their setup code. Removing it doesn't undo what that device did while signed in. {device} is the device's name. <devices> links to the device list; <sessions> links to the list of signed-in sessions.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.title": "Set up a phone or tablet",
   "@web.settings.setupDevice.title": {
     "description": "Web account settings, Your Devices page: heading of the section that signs the Silo app on a phone or tablet in to this account with a one-time setup code.",
