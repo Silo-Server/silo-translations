@@ -174694,7 +174694,7 @@
       "web"
     ]
   },
-  "web.onboarding.finishSetup.body": "Choose your quality and subtitles once, and they follow you to every screen.",
+  "web.onboarding.finishSetup.body": "Choose your languages and subtitles once, and they follow you to every screen.",
   "@web.onboarding.finishSetup.body": {
     "description": "Web Home card shown once after an introduction was left unfinished: text under the heading.",
     "x-platforms": [
@@ -174771,6 +174771,13 @@
       "web"
     ]
   },
+  "web.onboarding.sheet.audioLanguageLabel": "Audio language",
+  "@web.onboarding.sheet.audioLanguageLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the spoken-language picker. Its first choice is Original language, the language each title was made in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.onboarding.sheet.deviceOverride": "This device keeps its own setting. Change it in <link>Your Devices</link>.",
   "@web.onboarding.sheet.deviceOverride": {
     "description": "Web introduction sheet: line under a choice (quality or subtitles) when this device has its own value for it, so the profile-wide choice made here does not change what plays on this device. <link> wraps the name of the Settings > Your Devices page and opens it.",
@@ -174780,21 +174787,28 @@
   },
   "web.onboarding.sheet.favorites": "Favorites shape what Silo suggests.",
   "@web.onboarding.sheet.favorites": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): sentence on the favorites step, shown with the Pick favorites button.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): sentence on the favorites step, shown with the Pick favorites button.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.favoritesTitle": "Pick a few favorites",
   "@web.onboarding.sheet.favoritesTitle": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading of the favorites step.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading of the favorites step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.howYouWatch": "How you watch",
+  "@web.onboarding.sheet.howYouWatch": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading of the first step's choices: which languages to hear and read, and whether to skip intros and recaps. Quality is deliberately not part of it.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.intro": "Choose how Silo plays things for you. You can change this anytime in Settings.",
   "@web.onboarding.sheet.intro": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): line under the heading.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): line under the heading.",
     "x-platforms": [
       "web"
     ]
@@ -174808,7 +174822,7 @@
   },
   "web.onboarding.sheet.notNow": "Not now",
   "@web.onboarding.sheet.notNow": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button on every step that leaves that step for now and goes to the next one, or ends the introduction on the last step.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button on every step that leaves that step for now and goes to the next one, or ends the introduction on the last step.",
     "x-platforms": [
       "web"
     ]
@@ -174820,99 +174834,93 @@
       "web"
     ]
   },
-  "web.onboarding.sheet.qualityAuto": "Auto",
-  "@web.onboarding.sheet.qualityAuto": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): quality choice that lets Silo pick the quality.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.onboarding.sheet.qualityLabel": "Quality limit",
-  "@web.onboarding.sheet.qualityLabel": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): label of the choice of the highest video quality to stream.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.onboarding.sheet.qualityMax": "This profile can play up to {quality}.",
-  "@web.onboarding.sheet.qualityMax": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): note under the quality choices when an administrator limits this profile's quality. Higher choices are shown but can't be picked. quality is the highest allowed, such as 1080p or 4K.",
-    "placeholders": {
-      "quality": {
-        "type": "String",
-        "example": "1080p"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.onboarding.sheet.reload": "Reload",
   "@web.onboarding.sheet.reload": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button shown with the save error; reloads the page.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button shown with the save error; reloads the page.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.saveFailed": "Your choices could not be saved.",
   "@web.onboarding.sheet.saveFailed": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): error shown when saving failed.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): error shown when saving failed.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.skip": "Skip",
   "@web.onboarding.sheet.skip": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): accessible name of the close control in the corner, read aloud by screen readers. Closing skips the whole introduction without saving anything.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): accessible name of the close control in the corner, read aloud by screen readers. Closing skips the whole introduction without saving anything.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipIntros": "Skip intros automatically",
+  "@web.onboarding.sheet.skipIntros": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): switch: jump past a show's opening titles without asking. Off means Silo offers a Skip Intro button instead.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipLabel": "Skip intros and recaps",
+  "@web.onboarding.sheet.skipLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the group of two switches. Shown only when the server has intro or recap markers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipRecaps": "Skip recaps automatically",
+  "@web.onboarding.sheet.skipRecaps": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): switch: jump past \"previously on\" recaps without asking.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.start": "Start watching",
   "@web.onboarding.sheet.start": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): button on every step that ends the introduction now. On the playback settings step it also saves the choices.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button on every step that ends the introduction now. On the playback settings step it also saves the choices.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.onboarding.sheet.subtitleLanguageHint": "Silo turns subtitles on in your subtitle language. Choose one in <link>Language & Subtitles</link>.",
-  "@web.onboarding.sheet.subtitleLanguageHint": {
-    "description": "Web introduction sheet: line under the subtitle choices when the profile has no subtitle language yet, so Silo cannot tell which subtitle track to show. <link> wraps the name of the Settings > Language & Subtitles page and opens it.",
+  "web.onboarding.sheet.subtitleLanguageLabel": "Subtitle language",
+  "@web.onboarding.sheet.subtitleLanguageLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the subtitle-language picker, under the choice of when subtitles show.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitles.always": "Always on",
   "@web.onboarding.sheet.subtitles.always": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: always show subtitles.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: always show subtitles.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitles.auto": "Only for foreign audio",
   "@web.onboarding.sheet.subtitles.auto": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: show subtitles only when the audio is in another language.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: show subtitles only when the audio is in another language.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitles.off": "Off unless I turn them on",
   "@web.onboarding.sheet.subtitles.off": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): subtitle choice: never show subtitles automatically.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: never show subtitles automatically.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.subtitlesLabel": "Subtitles",
   "@web.onboarding.sheet.subtitlesLabel": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): label of the subtitle choice.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the subtitle choice.",
     "x-platforms": [
       "web"
     ]
   },
   "web.onboarding.sheet.title": "Welcome to {server}, {name}",
   "@web.onboarding.sheet.title": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading. {server}: the server name. {name}: the profile name.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading. {server}: the server name. {name}: the profile name.",
     "x-platforms": [
       "web"
     ],
@@ -174927,7 +174935,7 @@
   },
   "web.onboarding.sheet.titleNoName": "Welcome to {server}",
   "@web.onboarding.sheet.titleNoName": {
-    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: playback settings, watch history, favorites): heading when the profile has no name. {server}: the server name.",
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading when the profile has no name. {server}: the server name.",
     "x-platforms": [
       "web"
     ],
@@ -185621,7 +185629,7 @@
       "web"
     ]
   },
-  "web.settings.gettingStarted.playback.description": "Quality, subtitles and the rest of how Silo plays things.",
+  "web.settings.gettingStarted.playback.description": "Languages, subtitles and the rest of how Silo plays things.",
   "@web.settings.gettingStarted.playback.description": {
     "description": "Web Settings > Getting started page: text of the playback section.",
     "x-platforms": [
