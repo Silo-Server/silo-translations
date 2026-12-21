@@ -924,6 +924,20 @@
       "android"
     ]
   },
+  "appClip.checking.slowBody": "This can take a little longer on a slow connection.",
+  "@appClip.checking.slowBody": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Line under the spinner when checking the server is slow.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.checking.slowTitle": "Still checking…",
+  "@appClip.checking.slowTitle": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Title when checking the server takes more than a few seconds (a slow connection, or the Local Network prompt), replacing \"Checking your server\" so it doesn't look stuck. The server's address shows under it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "appClip.checking.title": "Checking your server",
   "@appClip.checking.title": {
     "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading while it checks the server the link names. The server's address shows under it.",
@@ -948,6 +962,13 @@
   "appClip.invalid.title": "This isn't a Silo setup link",
   "@appClip.invalid.title": {
     "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the link isn't a Silo setup link, or its address isn't a Silo server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.opening.title": "Getting Silo ready",
+  "@appClip.opening.title": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Title while the Clip has just opened and the setup link is on its way, with a spinner. Shown for a moment only.",
     "x-platforms": [
       "apple"
     ]
