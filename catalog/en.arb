@@ -182190,6 +182190,21 @@
       "web"
     ]
   },
+  "web.requests.system.waitingCount": "{count, plural, one {, {count_text} needs approval} other {, {count_text} need approval}}",
+  "@web.requests.system.waitingCount": {
+    "description": "Web Requests page and sidebar: screen-reader text after the Queue tab and the Requests item, read after the visible count badge. Starts with a comma because it follows the item's name. {count}: number of media requests waiting for the viewer's approval (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.requests.system.yoursIntro": "Requests from your account, newest first.",
   "@web.requests.system.yoursIntro": {
     "description": "Web Requests page, Yours tab: line above the list while a plugin runs requests.",
