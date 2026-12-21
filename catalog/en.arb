@@ -34686,6 +34686,34 @@
       "roku"
     ]
   },
+  "requests.permission.request.4k.description": "Ask for the 4K version of a title.",
+  "@requests.permission.request.4k.description": {
+    "description": "Web, request permissions: what the Request in 4K permission allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "requests.permission.request.4k.name": "Request in 4K",
+  "@requests.permission.request.4k.name": {
+    "description": "Web, request permissions: name of the permission to request the 4K version of a title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "requests.permission.request.approve.description": "Approve and decline other people’s requests.",
+  "@requests.permission.request.approve.description": {
+    "description": "Web, request permissions: what the Approve requests permission allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "requests.permission.request.approve.name": "Approve requests",
+  "@requests.permission.request.approve.name": {
+    "description": "Web, request permissions: name of the permission to approve and decline other people's requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "requests.reason.already_available": "Already in your library",
   "@requests.reason.already_available": {
     "description": "Reason shown on the Roku request detail screen: the title is already in the user's library, so it cannot be requested. Apple (iPhone, iPad, Mac, Apple TV): same reason on request chips, status lines and error messages. Android phone and TV request screens: same reason on the detail page and in My Requests rows.",
@@ -111403,6 +111431,20 @@
       "web"
     ]
   },
+  "web.admin.requests.page.system.earlierDetail": "Made before a plugin took over. The ones still open finish here.",
+  "@web.admin.requests.page.system.earlierDetail": {
+    "description": "Web admin, Requests page while a plugin runs requests: line under the Silo's own requests heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.page.system.earlierTitle": "Silo’s own requests",
+  "@web.admin.requests.page.system.earlierTitle": {
+    "description": "Web admin, Requests page while a plugin runs requests: heading over the queue of the built-in request system.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.page.title": "Requests",
   "@web.admin.requests.page.title": {
     "description": "Web admin, Requests page: page title.",
@@ -125305,6 +125347,157 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.permissions.accept": "Use suggestions",
+  "@web.admin.settings.requests.permissions.accept": {
+    "description": "Web admin, Requests settings page, Permissions: button that saves the suggested settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.acceptFailed": "Couldn’t save the suggestions.",
+  "@web.admin.settings.requests.permissions.acceptFailed": {
+    "description": "Web admin, Requests settings page, Permissions: error after accepting failed without a reason from the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.accepted": "Suggested permissions saved",
+  "@web.admin.settings.requests.permissions.accepted": {
+    "description": "Web admin, Requests settings page, Permissions: toast after the suggestions were accepted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.added": "{count, plural, one {The plugin added {count_text} setting. It’s off until you allow it.} other {The plugin added {count_text} settings. They’re off until you allow them.}}",
+  "@web.admin.settings.requests.permissions.added": {
+    "description": "Web admin, Requests settings page, Permissions: notice after a newer version of the request plugin added permissions. The new rows carry a New badge.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      },
+      "count_text": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "web.admin.settings.requests.permissions.administrator": "Administrators: {value}",
+  "@web.admin.settings.requests.permissions.administrator": {
+    "description": "Web admin, request permissions of an administrator's account: what a permission resolves to when the account says nothing. {value} is Allowed or no limit.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "Allowed"
+      }
+    }
+  },
+  "web.admin.settings.requests.permissions.alwaysApproves": "Administrators can always approve requests.",
+  "@web.admin.settings.requests.permissions.alwaysApproves": {
+    "description": "Web admin, request permissions of an administrator's account: shown instead of the choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.description": "Defaults for everyone. Access groups and accounts can have their own.",
+  "@web.admin.settings.requests.permissions.description": {
+    "description": "Web admin, Requests settings page: line under the Permissions heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.label": "Permissions",
+  "@web.admin.settings.requests.permissions.label": {
+    "description": "Web admin, Requests settings page: heading of the section with the permissions a request plugin adds.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.levelWithLimit": "{level}, {limit}",
+  "@web.admin.settings.requests.permissions.levelWithLimit": {
+    "description": "Web admin, an account's request permissions: value of one permission. {limit} is such as 5 requests per 7 days.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "Allowed"
+      },
+      "limit": {
+        "type": "String",
+        "example": "5 requests per 7 days"
+      }
+    }
+  },
+  "web.admin.settings.requests.permissions.loadFailed": "Couldn’t load the request permissions.",
+  "@web.admin.settings.requests.permissions.loadFailed": {
+    "description": "Web admin, request permissions on the Requests settings page, an access group or an account: error with a Retry button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.loading": "Loading request permissions…",
+  "@web.admin.settings.requests.permissions.loading": {
+    "description": "Web admin, request permissions on the Requests settings page, an access group or an account: shown and spoken while they load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.saveFailed": "The request permissions were not saved. {reason}",
+  "@web.admin.settings.requests.permissions.saveFailed": {
+    "description": "Web admin, Requests settings page, an access group or an account: error after saving. {reason} is a sentence.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "Try again."
+      }
+    }
+  },
+  "web.admin.settings.requests.permissions.suggestedBody": "Until you set them, these permissions are off for everyone but administrators.",
+  "@web.admin.settings.requests.permissions.suggestedBody": {
+    "description": "Web admin, Requests settings page, Permissions: text of the notice, above the list of suggested settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.suggestedTitle": "Start with the plugin’s suggestions?",
+  "@web.admin.settings.requests.permissions.suggestedTitle": {
+    "description": "Web admin, Requests settings page, Permissions: title of a notice when a request plugin was just chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.suggestion": "{permission}, {media}: {level}",
+  "@web.admin.settings.requests.permissions.suggestion": {
+    "description": "Web admin, Requests settings page, Permissions: one suggested setting. {level} is Needs approval or Allowed.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "permission": {
+        "type": "String",
+        "example": "Request in 4K"
+      },
+      "media": {
+        "type": "String",
+        "example": "Movies"
+      },
+      "level": {
+        "type": "String",
+        "example": "Needs approval"
+      }
+    }
+  },
   "web.admin.settings.requests.presets.adding": "Adding…",
   "@web.admin.settings.requests.presets.adding": {
     "description": "Web admin, Requests settings page, Add a rule dialog: the Add rule button while the rule is saved.",
@@ -126572,6 +126765,185 @@
   "web.admin.settings.requests.shared.saving": "Saving…",
   "@web.admin.settings.requests.shared.saving": {
     "description": "Web admin, Requests settings page: a rule, Everything else or server editor's save button while it saves.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.builtIn": "Silo (built in)",
+  "@web.admin.settings.requests.system.builtIn": {
+    "description": "Web admin, Requests settings page: first choice of the dropdown, the request system that comes with Silo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.choice": "Run requests with",
+  "@web.admin.settings.requests.system.choice": {
+    "description": "Web admin, Requests settings page: label of the dropdown that chooses the built-in request system or a plugin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.choiceDescription": "A plugin can decide what people can ask for and where requests go. Limits and approval stay in Silo.",
+  "@web.admin.settings.requests.system.choiceDescription": {
+    "description": "Web admin, Requests settings page: line under the Run requests with dropdown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.confirm": "Switch",
+  "@web.admin.settings.requests.system.confirm": {
+    "description": "Web admin, Requests settings page: button that confirms another request system.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.confirmNew": "New requests go to {name}.",
+  "@web.admin.settings.requests.system.confirmNew": {
+    "description": "Web admin, Requests settings page: dialog text before another request system is chosen, first sentence. {name} is a plugin, or the built-in system's name from the dropdown.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.confirmStayBuiltIn": "Requests made so far stay with Silo’s built-in system, which finishes the ones still open.",
+  "@web.admin.settings.requests.system.confirmStayBuiltIn": {
+    "description": "Web admin, Requests settings page: dialog text before a plugin is chosen to run requests, second sentence.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.confirmStayPlugin": "Requests made with {name} stay with it. They are hidden and on hold until you choose it again.",
+  "@web.admin.settings.requests.system.confirmStayPlugin": {
+    "description": "Web admin, Requests settings page: dialog text before leaving a request plugin, second sentence. {name} is the plugin that runs requests now.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.confirmTitle": "Run requests with {name}?",
+  "@web.admin.settings.requests.system.confirmTitle": {
+    "description": "Web admin, Requests settings page: title of the dialog before another request system is chosen.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.conflict": "Someone else changed this. Check the settings and try again.",
+  "@web.admin.settings.requests.system.conflict": {
+    "description": "Web admin, Requests settings page: error when another administrator changed the request system in the meantime.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.label": "Request system",
+  "@web.admin.settings.requests.system.label": {
+    "description": "Web admin, Requests settings page: heading of the section that chooses what runs media requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.missing": "{plugin} (not installed or turned off)",
+  "@web.admin.settings.requests.system.missing": {
+    "description": "Web admin, Requests settings page: the current choice when the plugin that runs requests was removed or turned off. {plugin} is its ID.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "plugin": {
+        "type": "String",
+        "example": "silo.requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.notReady": "{name} can’t take requests yet: {problem}",
+  "@web.admin.settings.requests.system.notReady": {
+    "description": "Web admin, Requests settings page: warning under the dropdown. {problem} is a sentence from the plugin.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      },
+      "problem": {
+        "type": "String",
+        "example": "Add a server first."
+      }
+    }
+  },
+  "web.admin.settings.requests.system.notReadyNoReason": "{name} can’t take requests yet.",
+  "@web.admin.settings.requests.system.notReadyNoReason": {
+    "description": "Web admin, Requests settings page: warning under the dropdown when the plugin gives no reason.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.openSettings": "Plugin settings",
+  "@web.admin.settings.requests.system.openSettings": {
+    "description": "Web admin, Requests settings page: link to the settings of the plugin that runs requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.saveFailed": "Couldn’t change the request system.",
+  "@web.admin.settings.requests.system.saveFailed": {
+    "description": "Web admin, Requests settings page: error after the change failed without a reason from the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.saved": "Request system changed",
+  "@web.admin.settings.requests.system.saved": {
+    "description": "Web admin, Requests settings page: toast after another request system was chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.shareEmail": "Share requesters’ email addresses",
+  "@web.admin.settings.requests.system.shareEmail": {
+    "description": "Web admin, Requests settings page: label of a switch, shown only for a plugin that uses email addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.shareEmailDescription": "{name} gets the account email address of everyone who requests something. It uses it to match people to accounts on another service.",
+  "@web.admin.settings.requests.system.shareEmailDescription": {
+    "description": "Web admin, Requests settings page: line under the switch that shares email addresses with the plugin.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.admin.settings.requests.system.shareEmailSaved": "Email sharing updated",
+  "@web.admin.settings.requests.system.shareEmailSaved": {
+    "description": "Web admin, Requests settings page: toast after the email switch was changed.",
     "x-platforms": [
       "web"
     ]
@@ -137402,6 +137774,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.requests.permissions": "Request permissions",
+  "@web.admin.users.detail.access.requests.permissions": {
+    "description": "Web admin, account page, Requests card: name of the part with the request plugin's permissions, in the list of unsaved changes and before the rows.",
     "x-platforms": [
       "web"
     ]
@@ -158684,6 +159063,13 @@
   "web.detail.actions.reportIssue": "Report an Issue",
   "@web.detail.actions.reportIssue": {
     "description": "Web: item in the More menu of a movie, series, season or episode page (whose items are in Title Case, like Add to Collection) that opens the Report an issue dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.actions.request": "Request",
+  "@web.detail.actions.request": {
+    "description": "Web, item page of a movie or series in the library, More menu: opens the request form, to ask for more of the title than the library has.",
     "x-platforms": [
       "web"
     ]
@@ -180910,6 +181296,176 @@
       "web"
     ]
   },
+  "web.requests.permissions.access": "Access",
+  "@web.requests.permissions.access": {
+    "description": "Web, request permissions: spoken name of the dropdown that sets a permission to off, needs approval or allowed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.customLimit": "<max></max><unit>requests per</unit><window></window><unit>days</unit>",
+  "@web.requests.permissions.customLimit": {
+    "description": "Web, request permissions: line of controls for a custom limit. <max></max> and <window></window> are number fields, so the line reads \"5 requests per 7 days\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.days": "Days in the limit window",
+  "@web.requests.permissions.days": {
+    "description": "Web, request permissions: spoken name of the number field for how many days a custom limit covers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.errorMaxRequests": "Enter a whole number of requests, 0 or more.",
+  "@web.requests.permissions.errorMaxRequests": {
+    "description": "Web, request permissions: error under a custom limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.errorWindowDays": "Use 1 to {days} days.",
+  "@web.requests.permissions.errorWindowDays": {
+    "description": "Web, request permissions: error under a custom limit. {days} is the longest window allowed.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "3650"
+      }
+    }
+  },
+  "web.requests.permissions.household.conflict": "Someone else changed these permissions. Reload them, then save again.",
+  "@web.requests.permissions.household.conflict": {
+    "description": "Web, profile editor in a household: error when the permissions were changed elsewhere since they were loaded, with a Reload button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.heading": "Request permissions",
+  "@web.requests.permissions.household.heading": {
+    "description": "Web, profile editor in a household: heading over what this profile may ask for.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.inherit": "Same as the account",
+  "@web.requests.permissions.household.inherit": {
+    "description": "Web, profile editor in a household: choice that adds no restriction of its own for this profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.intro": "You can make these stricter for this profile. It never gets more than your account has.",
+  "@web.requests.permissions.household.intro": {
+    "description": "Web, profile editor in a household: line under the Request permissions heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.loadFailed": "Couldn’t load the request permissions.",
+  "@web.requests.permissions.household.loadFailed": {
+    "description": "Web, profile editor in a household: error with a Retry button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.loading": "Loading request permissions…",
+  "@web.requests.permissions.household.loading": {
+    "description": "Web, profile editor in a household: shown and spoken while the request permissions load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.reload": "Reload",
+  "@web.requests.permissions.household.reload": {
+    "description": "Web, profile editor in a household: button that loads the request permissions again after someone else changed them. Edits made here are dropped.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.household.saveFailed": "Couldn’t save the request permissions.",
+  "@web.requests.permissions.household.saveFailed": {
+    "description": "Web, profile editor in a household: error after saving failed without a reason from the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.levelAllowed": "Allowed",
+  "@web.requests.permissions.levelAllowed": {
+    "description": "Web, request permissions: level of a permission that can be used without approval.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.levelApproval": "Needs approval",
+  "@web.requests.permissions.levelApproval": {
+    "description": "Web, request permissions: level of a permission where someone has to approve each request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.levelOff": "Off",
+  "@web.requests.permissions.levelOff": {
+    "description": "Web, request permissions: level of a permission nobody in this group, account or profile has.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.limit": "Limit",
+  "@web.requests.permissions.limit": {
+    "description": "Web, request permissions: spoken name of the dropdown that sets a permission's request limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.limitCustom": "Custom limit",
+  "@web.requests.permissions.limitCustom": {
+    "description": "Web, request permissions: choice in the limit dropdown that shows fields for a number of requests and of days.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.limitNone": "No limit",
+  "@web.requests.permissions.limitNone": {
+    "description": "Web, request permissions: choice in the limit dropdown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.max": "Requests allowed",
+  "@web.requests.permissions.max": {
+    "description": "Web, request permissions: spoken name of the number field for how many requests a custom limit allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.new": "New",
+  "@web.requests.permissions.new": {
+    "description": "Web admin, request permissions: badge on a permission a newer version of the request plugin added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.permissions.rowLabel": "{permission}, {media}",
+  "@web.requests.permissions.rowLabel": {
+    "description": "Web, request permissions: spoken name of the controls for one permission and one kind of title. {media} is Movies or Series.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "permission": {
+        "type": "String",
+        "example": "Request in 4K"
+      },
+      "media": {
+        "type": "String",
+        "example": "Movies"
+      }
+    }
+  },
   "web.requests.remove.action": "Remove request",
   "@web.requests.remove.action": {
     "description": "Web Requests page: button on a failed request that deletes it, and the remove dialog's confirm button.",
@@ -181342,6 +181898,308 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.actionFailed": "That didn’t go through. Try again.",
+  "@web.requests.system.actionFailed": {
+    "description": "Web, Requests: error after an action on a request (approve, cancel, …) failed without a reason from the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.actionFor": "{action}: {title}",
+  "@web.requests.system.actionFor": {
+    "description": "Web, Requests: spoken name of a button on a request, so buttons of different requests can be told apart. {action} is the button's own text from the request plugin, such as Approve; {title} is the requested movie or series.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Approve"
+      },
+      "title": {
+        "type": "String",
+        "example": "Severance"
+      }
+    }
+  },
+  "web.requests.system.allEmpty": "There are no requests yet.",
+  "@web.requests.system.allEmpty": {
+    "description": "Web Requests page, Queue tab: shown when nobody has requested anything.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.allIntro": "Every request on this server, newest first.",
+  "@web.requests.system.allIntro": {
+    "description": "Web Requests page, Queue tab: line above the list of all requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.another": "Make another request",
+  "@web.requests.system.another": {
+    "description": "Web title page: button that opens the request form for a title that already has a request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.cannotFinish": "This request needs a choice this page can’t show, so it can’t be finished here.",
+  "@web.requests.system.cannotFinish": {
+    "description": "Web, form a request plugin sends (Request on a title page or card): shown when the form has a required field of a kind this version of the web app can't draw. The submit button is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.choose": "Choose…",
+  "@web.requests.system.choose": {
+    "description": "Web, form a request plugin sends: placeholder of a dropdown with nothing chosen yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.chooseError": "Choose an option.",
+  "@web.requests.system.chooseError": {
+    "description": "Web, form a request plugin sends: error under a required dropdown or list of checkboxes with nothing chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.earlier": "Earlier requests",
+  "@web.requests.system.earlier": {
+    "description": "Web Requests page, Yours tab: heading over open requests made before the server changed how it runs requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.earlierFailed": "Couldn’t check for earlier requests.",
+  "@web.requests.system.earlierFailed": {
+    "description": "Web Requests page, Yours tab: error with a Retry button when open requests made before the server changed how it runs requests could not be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.earlierIntro": "Made before this server changed how it runs requests. They are still on their way.",
+  "@web.requests.system.earlierIntro": {
+    "description": "Web Requests page, Yours tab: line under the Earlier requests heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.enterError": "Enter a value.",
+  "@web.requests.system.enterError": {
+    "description": "Web, form a request plugin sends: error under a required text field left empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.formOutdated": "The form changed. Check your choices and send it again.",
+  "@web.requests.system.formOutdated": {
+    "description": "Web, form a request plugin sends: shown above the fields after the request changed on the server while the form was open.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.loadMoreFailed": "Couldn’t load more requests.",
+  "@web.requests.system.loadMoreFailed": {
+    "description": "Web Requests page: error at the end of a list of requests, with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.loading": "Loading requests…",
+  "@web.requests.system.loading": {
+    "description": "Web Requests page: spoken while a list of requests loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.noOptions": "There is nothing you can choose here.",
+  "@web.requests.system.noOptions": {
+    "description": "Web, form a request plugin sends: shown for a required choice when the person may use none of its options. The submit button is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.notReady": "Requests are unavailable right now",
+  "@web.requests.system.notReady": {
+    "description": "Web title page: text of the turned-off request button while the request plugin is not set up or not running.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.offline": "{name} isn’t available right now. You can see requests, but not make or change them.",
+  "@web.requests.system.offline": {
+    "description": "Web Requests page: notice above the list while the request plugin is not set up or not running. {name} is the plugin's name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Silo Requests"
+      }
+    }
+  },
+  "web.requests.system.offlineUnnamed": "The request system isn’t available right now. You can see requests, but not make or change them.",
+  "@web.requests.system.offlineUnnamed": {
+    "description": "Web Requests page: notice above the list while the request plugin is not running and its name is not known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.attention": "Needs attention",
+  "@web.requests.system.phase.attention": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it is stuck until someone steps in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.done": "Done",
+  "@web.requests.system.phase.done": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it is finished.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.ended": "Ended",
+  "@web.requests.system.phase.ended": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it was declined, cancelled or given up.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.removed": "Removed",
+  "@web.requests.system.phase.removed": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it was delivered and has left the library since.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.waiting": "Waiting",
+  "@web.requests.system.phase.waiting": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it waits, for approval or a release.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.phase.working": "In progress",
+  "@web.requests.system.phase.working": {
+    "description": "Web, Requests: state of one part of a request, such as a season or a version, when the request plugin gives no text for it: it is being worked on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.queue": "Queue",
+  "@web.requests.system.queue": {
+    "description": "Web Requests page: tab with other people's requests, for people who may approve them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.queueEmpty": "Nothing is waiting for approval.",
+  "@web.requests.system.queueEmpty": {
+    "description": "Web Requests page, Queue tab: shown when no request waits for approval.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.queueFailed": "Couldn’t load the requests.",
+  "@web.requests.system.queueFailed": {
+    "description": "Web Requests page, Queue tab: error with a Retry button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.queueIntro": "Requests that wait for your decision, newest first.",
+  "@web.requests.system.queueIntro": {
+    "description": "Web Requests page, Queue tab: line above the list of requests waiting for approval.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.recordChanged": "This request has changed since you opened it. Check it and try again.",
+  "@web.requests.system.recordChanged": {
+    "description": "Web, Requests: toast after an action (approve, cancel, …) on a request that was changed by someone else in the meantime. The list is read again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.requestedBy": "Requested by {name}",
+  "@web.requests.system.requestedBy": {
+    "description": "Web, Requests: line on a request made by someone else. {name} is their profile or account name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Alex"
+      }
+    }
+  },
+  "web.requests.system.required": "Required",
+  "@web.requests.system.required": {
+    "description": "Web, form a request plugin sends: small tag after the label of a field that has to be filled in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.show": "Requests to show",
+  "@web.requests.system.show": {
+    "description": "Web Requests page, Queue tab: spoken name of the switch between waiting requests and all requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.unconfirmed": "We couldn’t confirm that it went through. Trying again won’t send it twice.",
+  "@web.requests.system.unconfirmed": {
+    "description": "Web, Requests: error after the connection failed while a request or an action on one was being sent. Sending again is safe.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.updated": "Request updated",
+  "@web.requests.system.updated": {
+    "description": "Web, Requests: toast after an action on a request (approve, cancel, …) succeeded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.updatingForm": "Updating the form…",
+  "@web.requests.system.updatingForm": {
+    "description": "Web, form a request plugin sends: spoken and shown while the fields are read again after a choice that changes them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.viewAll": "All requests",
+  "@web.requests.system.viewAll": {
+    "description": "Web Requests page, Queue tab: choice that lists every request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.viewWaiting": "Waiting for approval",
+  "@web.requests.system.viewWaiting": {
+    "description": "Web Requests page, Queue tab: choice that lists only requests waiting for approval.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.yoursIntro": "Requests from your account, newest first.",
+  "@web.requests.system.yoursIntro": {
+    "description": "Web Requests page, Yours tab: line above the list while a plugin runs requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.yoursIntroProfile": "Requests this profile made, newest first.",
+  "@web.requests.system.yoursIntroProfile": {
+    "description": "Web Requests page, Yours tab: line above the list for a profile that may no longer request.",
     "x-platforms": [
       "web"
     ]
