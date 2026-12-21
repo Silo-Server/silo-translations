@@ -49206,6 +49206,19 @@
       "android"
     ]
   },
+  "signIn.setupCode.alreadySignedIn": "You’re already signed in as {name}",
+  "@signIn.setupCode.alreadySignedIn": {
+    "description": "Apple sign-in (iPhone, iPad, Mac): a short note that disappears by itself, shown after a setup code was scanned, pasted or opened for an account already signed in on this device. The app switches to that account instead of signing in again. {name}: the account's username.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "alex"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "signIn.setupCode.cantApprove": "This phone's sign-in can't approve other devices. Approve the TV from another device, or sign out and sign in again on this phone.",
   "@signIn.setupCode.cantApprove": {
     "description": "Apple (iPhone, iPad, Mac): a phone signed in with a setup code (one tap from the web) has a narrower session; the server refuses some actions for it but doesn't say how the session was opened, so this explains the refusal. Shown when approving a TV's sign-in from this phone is refused.",
