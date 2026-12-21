@@ -49255,6 +49255,19 @@
       "apple"
     ]
   },
+  "signIn.setupCode.onServer": "on {server}",
+  "@signIn.setupCode.onServer": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code. Line under \"Signed in on the web as {name}\", naming the server's address, so the person can check where they're signing in (the server name above is whatever the admin typed). {server}: the server's host, with the port when it isn't the default, such as media.example.com or silo.example.net:9106. Never translate or change it.",
+    "placeholders": {
+      "server": {
+        "type": "String",
+        "example": "media.example.com"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "signIn.setupCode.rateLimited": "Too many tries. Wait a moment, then try again.",
   "@signIn.setupCode.rateLimited": {
     "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the server asks the app to slow down; a Try again button follows.",
