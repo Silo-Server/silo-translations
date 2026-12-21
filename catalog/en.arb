@@ -33729,6 +33729,19 @@
       "android"
     ]
   },
+  "remote.devices.skipped": "Couldn’t start playback on {name}.",
+  "@remote.devices.skipped": {
+    "description": "Silo Remote. Shown after the viewer moves a video to another screen, or plays it on several at once, and some screens did not start because they were busy, asleep or refused. {name}: the name of one screen, or a list of screen names already formatted for the language.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.devices.stopAll": "Stop everywhere",
   "@remote.devices.stopAll": {
     "description": "Silo Remote. Stop playback on every screen in this group.",
