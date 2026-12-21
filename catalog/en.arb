@@ -33603,6 +33603,156 @@
       "apple"
     ]
   },
+  "remote.devices.accept": "Accept",
+  "@remote.devices.accept": {
+    "description": "Silo Remote. Allow playback to start on this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.add": "Add",
+  "@remote.devices.add": {
+    "description": "Silo Remote. Play the same video on this additional screen in sync.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.all": "Play on all TVs",
+  "@remote.devices.all": {
+    "description": "Silo Remote. Play this video together on all available TVs.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.decline": "Decline",
+  "@remote.devices.decline": {
+    "description": "Silo Remote. Decline a request to play a video on this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.failed": "Couldn’t change playback. Try again.",
+  "@remote.devices.failed": {
+    "description": "Silo Remote. Shown when changing which screens play a video fails.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.here": "Play here",
+  "@remote.devices.here": {
+    "description": "Silo Remote. Continue the video from another screen on the device in hand.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.invite": "Play on this device?",
+  "@remote.devices.invite": {
+    "description": "Silo Remote. Ask the receiving viewer whether to start a video sent by another device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.joining": "Joining playback…",
+  "@remote.devices.joining": {
+    "description": "Silo Remote. Status while this screen joins synchronized playback.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.limit": "No streams available. Move playback instead.",
+  "@remote.devices.limit": {
+    "description": "Silo Remote. Adding a screen would exceed the account limit. The viewer can transfer the existing stream.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.move": "Move",
+  "@remote.devices.move": {
+    "description": "Silo Remote. Stop playback on its current screen and continue on the selected device.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.moving": "Moving playback…",
+  "@remote.devices.moving": {
+    "description": "Silo Remote. Status while a video moves between screens.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.name": "Group name",
+  "@remote.devices.name": {
+    "description": "Silo Remote. Label for the name of a saved set of screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.only": "Only here",
+  "@remote.devices.only": {
+    "description": "Silo Remote. Continue playback only on this screen and stop the other screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.remove": "Remove",
+  "@remote.devices.remove": {
+    "description": "Silo Remote. Remove a single screen from synchronized playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.save": "Save group",
+  "@remote.devices.save": {
+    "description": "Silo Remote. Save the current set of screens for later.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.stopAll": "Stop everywhere",
+  "@remote.devices.stopAll": {
+    "description": "Silo Remote. Stop playback on every screen in this group.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.thisDevice": "This device",
+  "@remote.devices.thisDevice": {
+    "description": "Silo Remote. Label for the current phone or tablet in a list of screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.title": "Play on",
+  "@remote.devices.title": {
+    "description": "Silo Remote. Title of the destination list while a video is playing.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.error.chooseTvFirst": "Choose a TV from Home before playing.",
   "@remote.error.chooseTvFirst": {
     "description": "Apple iOS: Remote Control error when playback is sent to a TV but no TV is connected.",
