@@ -192105,9 +192105,9 @@
       "web"
     ]
   },
-  "web.settings.setupDevice.opening": "Getting a fresh link…",
+  "web.settings.setupDevice.opening": "Getting a new code…",
   "@web.settings.setupDevice.opening": {
-    "description": "Web, Set up a phone or tablet panel (account settings): shown briefly when the code was about to expire, while a new one is made before the Silo app opens.",
+    "description": "Web, Set up a phone or tablet panel and the Continue in the Silo App offer: status announced after the person taps Continue in the Silo App while the code was about to expire, while a new code is made. The tap doesn't open the app; the next one does.",
     "x-platforms": [
       "web"
     ]
@@ -192145,6 +192145,13 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.tapAgain": "Tap again to open Silo",
+  "@web.settings.setupDevice.tapAgain": {
+    "description": "Web, Set up a phone or tablet panel and the Continue in the Silo App offer: status announced once a new code replaced one that was about to expire. The person taps Continue in the Silo App again to open the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.title": "Set up a phone or tablet",
   "@web.settings.setupDevice.title": {
     "description": "Web account settings, Your Devices page: heading of the section that signs the Silo app on a phone or tablet in to this account with a one-time setup code.",
@@ -192162,6 +192169,13 @@
   "web.settings.setupDevice.unknownDevice": "Your phone or tablet",
   "@web.settings.setupDevice.unknownDevice": {
     "description": "Web account settings, Your Devices page: stands in for the device name when the device that used the setup code has since been removed or sent no name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.useCodeInstead": "Use a code instead",
+  "@web.settings.setupDevice.useCodeInstead": {
+    "description": "Web, Set up a phone or tablet panel on a phone or tablet: small secondary link under the Continue in the Silo App button. It shows the server address and the code to paste into the Silo app, for when the button doesn't open the app.",
     "x-platforms": [
       "web"
     ]
