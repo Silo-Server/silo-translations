@@ -1338,6 +1338,13 @@
       "android"
     ]
   },
+  "audiobook.player.audioOutput": "Audio output",
+  "@audiobook.player.audioOutput": {
+    "description": "Android phone and tablet: full audiobook player; screen reader label of the icon button that opens the system's output switcher, where the listener chooses the speaker or headphones to play on.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "audiobook.player.eyebrow": "AUDIOBOOK",
   "@audiobook.player.eyebrow": {
     "description": "Android TV: audiobook player; small all-caps label above the book title. Use capitals if the language has them.",
@@ -4230,7 +4237,8 @@
   "@collections.addTo.emptyTv": {
     "description": "Empty state row label in the tvOS Add to Collection submenu.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.addTo.loading": "Loading collections…",
@@ -4605,7 +4613,8 @@
   "@collections.error.unconfirmedChange": {
     "description": "Apple iOS and tvOS: error in a collection or group sheet when the answer to an edit was lost. Reload is the button below it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.error.unconfirmedCreate": "Silo couldn't confirm this was created. Check the list before trying again.",
@@ -4771,21 +4780,31 @@
   "@collections.pin.household": {
     "description": "Menu section header for household sharing toggle.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "collections.pin.loadFailed": "Couldn't load where this collection shows.",
+  "@collections.pin.loadFailed": {
+    "description": "Android phone and TV: message beside the Pin to Home control on a collection's page when the Home or library page layouts can't be read. A Retry button follows.",
+    "x-platforms": [
+      "android"
     ]
   },
   "collections.pin.notOnHome": "Not on Home",
   "@collections.pin.notOnHome": {
     "description": "tvOS popover detail text when a collection is not pinned on Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.onHome": "On Home",
   "@collections.pin.onHome": {
     "description": "Active pin pill label when a collection is pinned to Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.onlyThisProfile": "Only this profile",
@@ -4799,28 +4818,32 @@
   "@collections.pin.pinToHome": {
     "description": "Inactive pin pill label to pin a collection to Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.pinnedOnHome": "Pinned on Home",
   "@collections.pin.pinnedOnHome": {
     "description": "tvOS popover detail text when a collection is pinned on Home.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.pinnedOnLibrary": "Pinned on Library page",
   "@collections.pin.pinnedOnLibrary": {
     "description": "tvOS popover detail text when a collection is pinned on a library page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.shareWithHousehold": "Share with Household Profiles",
   "@collections.pin.shareWithHousehold": {
     "description": "Menu button to toggle sharing a personal collection with household profiles.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.pin.shareWithProfilesTv": "Share with Profiles",
@@ -4828,6 +4851,13 @@
     "description": "tvOS popover action to toggle sharing a personal collection with household profiles.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "collections.pin.updateFailed": "Couldn't update this collection. Try again.",
+  "@collections.pin.updateFailed": {
+    "description": "Android phone and TV: message on a collection's page when pinning, unpinning or sharing it fails and the server gave no reason.",
+    "x-platforms": [
+      "android"
     ]
   },
   "collections.pin.visibleToHousehold": "Visible to household profiles",
@@ -4841,7 +4871,8 @@
   "@collections.pin.whereItShows": {
     "description": "Menu section header and accessibility label for collection placement controls.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "collections.posterCard.byOwner": "by {owner}",
@@ -8106,7 +8137,8 @@
   "@detail.audiobook.nowBadge": {
     "description": "Apple tvOS: small uppercase badge on the chapter the user is currently in, in an audiobook's chapter picker.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.audiobook.open": "Open",
@@ -8285,7 +8317,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.audiobook.wantToListen": "Want to Listen",
@@ -9004,7 +9037,8 @@
     "description": "Apple iOS and tvOS: error on a series page when the selected season's episodes failed to load, shown with a Retry button.",
     "x-platforms": [
       "apple",
-      "web"
+      "web",
+      "android"
     ]
   },
   "detail.error.loadFailed": "Failed to load details",
@@ -9018,7 +9052,8 @@
   "@detail.error.loadSeasons": {
     "description": "Apple iOS and tvOS: error on a series page when its seasons failed to load, shown with a Retry button.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.error.missing": "This title is no longer available.",
@@ -9870,7 +9905,8 @@
   "@detail.nowPlaying": {
     "description": "Apple iOS: primary button on an audiobook page while that book is playing; opens the player.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.nowViewing": "NOW VIEWING",
@@ -9903,21 +9939,24 @@
   "@detail.offlineChoice.body": {
     "description": "Apple iOS: message of the dialog shown on Play when the title is also downloaded.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.offlineChoice.stream": "Stream from Server",
   "@detail.offlineChoice.stream": {
     "description": "Apple iOS: button in the downloaded-title dialog that streams from the server instead of playing the download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.offlineChoice.title": "Downloaded on This Device",
   "@detail.offlineChoice.title": {
     "description": "Apple iOS: title of the dialog shown on Play when the title is also downloaded, asking whether to play the download or stream.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.overviewMore": "MORE",
@@ -10010,7 +10049,8 @@
   "@detail.playDownloaded": {
     "description": "Apple iOS: button in the downloaded-title dialog that plays the copy saved on the device.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.playDownloadedDetails": "Play Downloaded ({details})",
@@ -10022,7 +10062,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.playEpisode": "Play S{season}:E{episode}",
@@ -10112,7 +10153,8 @@
   "@detail.playbackOptionsLoading": {
     "description": "Apple iOS: spoken label of the version, audio and subtitle selectors on a series page while the selected episode's options load.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.change": "Double tap to change",
@@ -10126,28 +10168,32 @@
   "@detail.rating.a11y.label": {
     "description": "Apple iOS and macOS: spoken (VoiceOver) label of the row of stars the viewer drags or swipes to set their own rating of a movie or series. Apple tvOS: the same label for the star button while the viewer edits their rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.none": "No rating",
   "@detail.rating.a11y.none": {
     "description": "Apple iOS and macOS and Apple tvOS: spoken (VoiceOver) value of the star rating control when no star is filled, so saving it leaves the title unrated.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.rateThis": "Rate this",
   "@detail.rating.a11y.rateThis": {
     "description": "Apple iOS and macOS: spoken (VoiceOver) label of the Rate chip on a movie or series page when the viewer has not rated the title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.remove": "Remove rating",
   "@detail.rating.a11y.remove": {
     "description": "Apple iOS and macOS: spoken (VoiceOver) label of the Clear button in the open star rating row; pressing it removes the viewer's rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.value": "{value} of 5",
@@ -10159,7 +10205,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.yours": "Your rating, {value} of 5",
@@ -10171,7 +10218,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.a11y.yoursSeries": "Your series rating, {value} of 5",
@@ -10183,35 +10231,40 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.clear": "Clear",
   "@detail.rating.clear": {
     "description": "Apple iOS and macOS: button at the start of the open star rating row on a movie or series page; pressing it removes the viewer's rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.hint.editing": "Left and right change it by half a star · Select to save · Back to cancel",
   "@detail.rating.hint.editing": {
     "description": "Apple tvOS: hint under a movie page's action row while the viewer edits their star rating. Left and right are the remote's directions; Select and Back are its buttons.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.hint.editingNone": "No rating · Select to remove it · Back to cancel",
   "@detail.rating.hint.editingNone": {
     "description": "Apple tvOS: hint under a movie or series page's action row while the viewer edits their star rating and has moved it down to no stars. Select and Back are the remote's buttons.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.hint.editingSeries": "Rating the whole series, not this episode · Left and right to change · Select to save",
   "@detail.rating.hint.editingSeries": {
     "description": "Apple tvOS: hint under a series page's action row while the viewer edits their star rating of the series. Left and right are the remote's directions; Select is its button.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.hint.rateMovie": "Rate this movie",
@@ -10225,7 +10278,8 @@
   "@detail.rating.hint.rateSeries": {
     "description": "Apple tvOS: hint under a series page's action row while the star button is focused and the viewer has not rated the series. Also the spoken (VoiceOver) label of that button.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.hint.rated": "Your rating: {value} · Select to change · Hold Select to remove",
@@ -10280,63 +10334,79 @@
   "@detail.rating.rate": {
     "description": "Apple iOS and macOS: label of the chip on a movie or series page, after the external scores, that opens the viewer's own star rating control when they have not rated the title. Apple tvOS: title of the star button in a movie page's action row while it is focused. A verb: give this title your own rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.rateSeries": "Rate Series",
   "@detail.rating.rateSeries": {
     "description": "Apple tvOS: title of the star button in a series page's action row while it is focused. Pressing it rates the whole series, not an episode.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.removed": "Rating removed",
   "@detail.rating.removed": {
     "description": "Apple iOS and macOS: message of the toast at the bottom of a movie or series page after the viewer removed their own rating, shown with an Undo button. Apple tvOS: hint under the action row for a few seconds after the viewer removed their rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "detail.rating.saveFailed": "Couldn’t save your rating. Try again.",
+  "@detail.rating.saveFailed": {
+    "description": "Android phone and TV: message on a movie or series page when setting or removing the viewer's own star rating failed and the server gave no reason. The page goes back to the rating it had before. Phone: in the bar at the bottom of the page. TV: in the hint line under the action row.",
+    "x-platforms": [
+      "android"
     ]
   },
   "detail.rating.saved": "Saved",
   "@detail.rating.saved": {
     "description": "Apple tvOS: hint under a movie page's action row for a few seconds after the viewer saved their own rating.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.savedSeries": "Saved for the whole series",
   "@detail.rating.savedSeries": {
     "description": "Apple tvOS: hint under a series page's action row for a few seconds after the viewer saved their own rating of the series.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.seriesCaption": "SERIES",
   "@detail.rating.seriesCaption": {
     "description": "Apple tvOS: small uppercase caption at the start of the star rating control on a series page while the viewer edits their rating, saying the rating is for the whole series.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.undo": "Undo",
   "@detail.rating.undo": {
     "description": "Apple iOS and macOS: button in the Rating removed toast on a movie or series page; pressing it puts back the rating the viewer just removed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.you": "You",
   "@detail.rating.you": {
     "description": "Apple iOS and macOS: label before a star and the viewer's own score (You ★ 4.5) on the chip that shows their rating of a movie or series, beside the external scores such as IMDb. Apple tvOS: the same label for the viewer's score in a movie page's metadata line.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.rating.yourSeriesRating": "Your series rating",
   "@detail.rating.yourSeriesRating": {
     "description": "Apple tvOS: label before a star and the viewer's own score (Your series rating ★ 4.5) in a series page's metadata line. The line otherwise describes the selected episode, so this says the score is for the whole series.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "detail.readout.audio": "AUDIO",
@@ -13171,7 +13241,8 @@
   "@downloads.action.delete": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; menu item that deletes the downloaded file from this device.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.discard": "Discard Download",
@@ -13185,7 +13256,8 @@
   "@downloads.action.failedLabel": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; screen reader label when the download failed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.keep": "Keep Download",
@@ -13220,21 +13292,24 @@
   "@downloads.action.pause": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; menu item that pauses the running download. Also: Downloads tab, row of a download in progress; context-menu item that pauses the download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.pausedLabel": "Download paused",
   "@downloads.action.pausedLabel": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; screen reader label while the download is paused.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.preparingLabel": "Preparing download",
   "@downloads.action.preparingLabel": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; screen reader label while the server prepares the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.progressValue": "{percent} percent",
@@ -13246,7 +13321,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.read": "Read",
@@ -13267,21 +13343,24 @@
   "@downloads.action.remove": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; menu item that removes a failed download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.resume": "Resume",
   "@downloads.action.resume": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; menu item that resumes a paused download. Also: Downloads tab, row of a download in progress; context-menu item that resumes a paused download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.retryWithOptions": "Retry With Options",
   "@downloads.action.retryWithOptions": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; menu item on a failed download that opens the Download Options sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.action.revokedLabel": "Downloaded (re-download no longer allowed)",
@@ -13302,7 +13381,8 @@
   "@downloads.action.started": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; short caption above the button after a one-tap download starts.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.cancel": "Cancel",
@@ -13324,7 +13404,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.minutesLeft": "{minutes} min left",
@@ -13336,7 +13417,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.noLongerAvailable": "No longer available",
@@ -13350,21 +13432,36 @@
   "@downloads.activeRow.pauseDownload": {
     "description": "Apple iOS/macOS: Downloads tab, row of a download in progress; VoiceOver label of the progress ring button while downloading.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.paused": "Paused",
   "@downloads.activeRow.paused": {
     "description": "Apple iOS/macOS: Downloads tab, row of a download in progress; start of the status line of a paused download; percent and sizes follow after separators.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.resumeDownload": "Resume download",
   "@downloads.activeRow.resumeDownload": {
     "description": "Apple iOS/macOS: Downloads tab, row of a download in progress; VoiceOver label of the progress ring button while paused.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "downloads.activeRow.speed": "{size}/s",
+  "@downloads.activeRow.speed": {
+    "description": "Android phone: Downloads screen, row of a download in progress; part of the status line: transfer speed. {size}: amount of data per second, already formatted, such as 12 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
     ]
   },
   "downloads.activeRow.starting": "Starting…",
@@ -13378,7 +13475,8 @@
   "@downloads.activeRow.underMinuteLeft": {
     "description": "Apple iOS/macOS: Downloads tab, row of a download in progress; part of the status line: estimated time left is under a minute.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activeRow.waiting": "Waiting…",
@@ -13400,7 +13498,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activity.bytesRate": "{downloaded} of {total} · {rate}",
@@ -13418,7 +13517,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activity.complete": "Complete",
@@ -13440,14 +13540,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activity.completedOne": "Download complete",
   "@downloads.activity.completedOne": {
     "description": "Apple iOS: downloads Live Activity on the Lock Screen and in the Dynamic Island; title after the single download finished.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activity.contextPosition": "{context} · {current} of {total}",
@@ -13465,7 +13567,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.activity.continuingInBackground": "Continuing in background…",
@@ -13509,7 +13612,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.bulk.body": "{count, plural, one {This removes the downloaded copy from this device. Nothing is deleted from the server library.} other {This removes the downloaded copies from this device. Nothing is deleted from the server library.}}",
@@ -13580,14 +13684,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.caption.preparing": "Preparing",
   "@downloads.caption.preparing": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; caption under the button while the server registers or prepares the download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.device.storageFull": "Download storage limit reached",
@@ -13784,14 +13890,16 @@
   "@downloads.error.monitorChanged": {
     "description": "Apple iOS/macOS: error message in the series download sheet when another device changed the monitor.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.error.monitorRemoved": "This series is no longer monitored.",
   "@downloads.error.monitorRemoved": {
     "description": "Apple iOS/macOS: error message in the series download sheet when the monitor was removed elsewhere.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.error.monitoredFailed": "Monitored download failed",
@@ -13805,7 +13913,8 @@
   "@downloads.error.monitoringUncertain": {
     "description": "Apple iOS/macOS: error message in the series download sheet when the connection dropped while saving monitoring.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.error.needsLogin": "Downloads need a saved login.",
@@ -13855,7 +13964,8 @@
   "@downloads.error.profileChangedMonitoring": {
     "description": "Apple iOS/macOS: error message in the series download sheet when the user switched profile while saving monitoring.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.error.refresh": "Failed to refresh downloads",
@@ -13883,28 +13993,32 @@
   "@downloads.failure.forbidden": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.generic": "Download failed",
   "@downloads.failure.generic": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …). Used when no specific reason is known.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.moveFailed": "Couldn't save the file",
   "@downloads.failure.moveFailed": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.notFound": "No longer available on the server",
   "@downloads.failure.notFound": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.serverError": "The server had a problem",
@@ -13918,7 +14032,8 @@
   "@downloads.failure.serverFailed": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.sizeMismatch": "The file arrived incomplete",
@@ -13932,28 +14047,32 @@
   "@downloads.failure.storageFull": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.failure.unauthorized": "Sign-in expired",
   "@downloads.failure.unauthorized": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.large.chooseOptions": "Choose Options…",
   "@downloads.large.chooseOptions": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; large download confirmation button that opens the Download Options sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.large.downloadAnyway": "Download Anyway",
   "@downloads.large.downloadAnyway": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; large download confirmation button that starts the download with default options.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.large.message": "{warning} Download anyway?",
@@ -13965,7 +14084,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.large.messageDefault": "This download is large. Download anyway?",
@@ -14006,7 +14126,8 @@
   "@downloads.large.title": {
     "description": "Apple iOS/macOS: Download button in the movie or episode detail action row; title of the confirmation shown before a large download starts.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.large.upTo": "This download may be up to {size}.",
@@ -14105,7 +14226,8 @@
   "@downloads.manager.deleteAllEpisodes": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); context-menu item on a downloaded series that deletes all its episodes. Also in the offline series screen's menu.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.manager.deleteDownload": "Delete Download",
@@ -14133,7 +14255,8 @@
   "@downloads.manager.emptyMonitorHintTap": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); second empty-state sentence on iPhone and iPad when the server offers series monitoring.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.manager.emptyTitle": "No Downloads",
@@ -14147,7 +14270,8 @@
   "@downloads.manager.keep": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); cancel button of the delete and cancel confirmations, which keeps the downloads. Also on the offline series delete alert and, in the series Download sheet, the Stop monitoring alert (keeps the monitor).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.manager.lockScreenProgress": "Show Progress on Lock Screen",
@@ -14161,14 +14285,16 @@
   "@downloads.manager.sectionDownloading": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); header above the group of downloads in progress; the count follows it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.manager.sectionNeedsAttention": "Needs attention",
   "@downloads.manager.sectionNeedsAttention": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); header above the group of failed downloads; the count follows it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.manager.selectAllInProgress": "Select All In Progress",
@@ -14189,7 +14315,8 @@
   "@downloads.manager.unavailableTitle": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); empty-state title when downloads are turned off for the profile.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.episodeOn": "Episode {episode} downloads {date}",
@@ -14204,7 +14331,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.episodeToday": "Episode {episode} downloads today",
@@ -14216,7 +14344,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.episodeTomorrow": "Episode {episode} downloads tomorrow",
@@ -14228,14 +14357,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.paused": "Monitoring is paused",
   "@downloads.monitor.headline.paused": {
     "description": "Apple iOS/macOS: series page, auto download headline: monitoring is paused.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.seasonOn": "Season {season} downloads {date}",
@@ -14250,7 +14381,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.seasonToday": "Season {season} downloads today",
@@ -14262,7 +14394,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.headline.seasonTomorrow": "Season {season} downloads tomorrow",
@@ -14274,14 +14407,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.mode.all": "All Episodes",
   "@downloads.monitor.mode.all": {
     "description": "Apple iOS/macOS: series download sheet, monitoring rule choice: download every episode of the series.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.mode.custom": "Custom",
@@ -14295,14 +14430,16 @@
   "@downloads.monitor.mode.future": {
     "description": "Apple iOS/macOS: series download sheet, monitoring rule choice: download episodes that air from now on.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.mode.lastSeason": "Last Season",
   "@downloads.monitor.mode.lastSeason": {
     "description": "Apple iOS/macOS: series download sheet, monitoring rule choice: download the latest season and new episodes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.episodeOn": "Episode {episode} on {date}",
@@ -14317,7 +14454,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.episodeToday": "Episode {episode} today",
@@ -14329,7 +14467,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.episodeTomorrow": "Episode {episode} tomorrow",
@@ -14341,7 +14480,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.seasonStartsOn": "Season {season} starts on {date}",
@@ -14356,7 +14496,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.seasonStartsToday": "Season {season} starts today",
@@ -14368,7 +14509,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.next.seasonStartsTomorrow": "Season {season} starts tomorrow",
@@ -14380,28 +14522,32 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.rule.all": "All episodes",
   "@downloads.monitor.rule.all": {
     "description": "Apple iOS/macOS: Auto Downloads list and series page, summary of what a monitored series downloads: every episode.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.rule.future": "Future episodes",
   "@downloads.monitor.rule.future": {
     "description": "Apple iOS/macOS: Auto Downloads list and series page, summary of what a monitored series downloads: episodes that air from now on.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.rule.lastSeason": "Last season",
   "@downloads.monitor.rule.lastSeason": {
     "description": "Apple iOS/macOS: Auto Downloads list and series page, summary of what a monitored series downloads: the latest season, when its number is unknown.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.rule.lastSeasonFrom": "Last season · Season {season} on",
@@ -14413,14 +14559,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.rule.unknown": "Monitored",
   "@downloads.monitor.rule.unknown": {
     "description": "Apple iOS/macOS: Auto Downloads list and series page, summary of what a monitored series downloads, when the rule is one this app doesn't know.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.seasons.list": "Seasons {seasons}",
@@ -14432,14 +14580,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.seasons.none": "No seasons",
   "@downloads.monitor.seasons.none": {
     "description": "Apple iOS/macOS: Auto Downloads list and series page, summary of what a monitored series downloads: a custom rule with no seasons picked.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.seasons.single": "Season {season}",
@@ -14451,7 +14601,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.downloading": "Downloading Episode {episode} · {percent}%",
@@ -14466,7 +14617,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.downloadingUnnamed": "Downloading an episode · {percent}%",
@@ -14478,14 +14630,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.monitoring": "Monitoring",
   "@downloads.monitor.status.monitoring": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series and series page headline, when the airing calendar hasn't loaded; also the screen reader value of the series page Download button while the series is monitored.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.outOfSpace": "Out of space · {limit} limit",
@@ -14497,21 +14651,24 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.paused": "Paused",
   "@downloads.monitor.status.paused": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series: monitoring is paused.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.status.upToDate": "Up to date",
   "@downloads.monitor.status.upToDate": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series and headline on the series page: nothing is due.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.connection": "Episode {episode} waits for a connection",
@@ -14523,7 +14680,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.next": "Episode {episode} is next",
@@ -14535,7 +14693,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.preparing": "Preparing Episode {episode}",
@@ -14547,35 +14706,40 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.unnamedConnection": "An episode waits for a connection",
   "@downloads.monitor.waiting.unnamedConnection": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series: an episode without a number waits for a network connection.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.unnamedNext": "An episode is next",
   "@downloads.monitor.waiting.unnamedNext": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series: an episode without a number is queued.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.unnamedPreparing": "Preparing an episode",
   "@downloads.monitor.waiting.unnamedPreparing": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series: the server prepares the file of an episode without a number.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.unnamedWifi": "An episode waits for Wi-Fi",
   "@downloads.monitor.waiting.unnamedWifi": {
     "description": "Apple iOS/macOS: Auto Downloads list, status line of a monitored series: an episode without a number waits for Wi-Fi (Wi-Fi only is on).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitor.waiting.wifi": "Episode {episode} waits for Wi-Fi",
@@ -14587,7 +14751,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.bannerAccessibility": "Monitoring. {headline}. {rule}",
@@ -14602,14 +14767,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.bannerHint": "Shows monitoring options",
   "@downloads.monitorList.bannerHint": {
     "description": "Apple iOS/macOS: series page; VoiceOver hint of the monitoring banner.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.emptyBody": "Open a series, tap Download, and choose Monitor to get new episodes on this {device} automatically.",
@@ -14624,11 +14791,19 @@
       "apple"
     ]
   },
+  "downloads.monitorList.emptyBodyDevice": "Open a series, tap Download, and choose Monitor to get new episodes on this device automatically.",
+  "@downloads.monitorList.emptyBodyDevice": {
+    "description": "Android phone and tablet: Monitored screen (series this device downloads automatically), opened from the Downloads tab; empty-state text. Download is the button on a series page and Monitor the choice in it (downloads.seriesSheet.monitor).",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "downloads.monitorList.emptyTitle": "No Monitored Series",
   "@downloads.monitorList.emptyTitle": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; empty-state title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.entryCount": "{count, plural, one {{count_text} series} other {{count_text} series}}",
@@ -14643,7 +14818,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.entryCountNext": "{count, plural, one {{count_text} series · next episode {day}} other {{count_text} series · next episode {day}}}",
@@ -14661,7 +14837,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.entryCountNextToday": "{count, plural, one {{count_text} series · next episode today} other {{count_text} series · next episode today}}",
@@ -14676,7 +14853,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.entryCountNextTomorrow": "{count, plural, one {{count_text} series · next episode tomorrow} other {{count_text} series · next episode tomorrow}}",
@@ -14691,42 +14869,48 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.entryEmpty": "Keep new episodes coming automatically",
   "@downloads.monitorList.entryEmpty": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; subtitle of the Monitored row on the Downloads tab when no series is monitored yet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.footer": "New episodes download after they air. To add a series, tap Download on it and choose Monitor.",
   "@downloads.monitorList.footer": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; note under the list when downloads may use cellular data.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.footerWifi": "New episodes download after they air, over Wi-Fi. To add a series, tap Download on it and choose Monitor.",
   "@downloads.monitorList.footerWifi": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; note under the list when downloads are Wi-Fi only.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.goToSeries": "Go to Series",
   "@downloads.monitorList.goToSeries": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; context-menu item that opens the series page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitorList.options": "Options",
   "@downloads.monitorList.options": {
     "description": "Apple iOS/macOS: Monitored screen (series this device downloads automatically), opened from the Downloads tab; context-menu item that opens the monitor's options.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.monitored.active": "{count, plural, one {# active monitor} other {# active monitors}}",
@@ -14800,7 +14984,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.notification.defaultTitle": "Download",
@@ -14826,7 +15011,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.notification.failed": "{title} didn't download: {reason}",
@@ -14841,7 +15027,23 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "downloads.notification.failedCount": "{count, plural, one {{count_text} download failed} other {{count_text} downloads failed}}",
+  "@downloads.notification.failedCount": {
+    "description": "Android phone and tablet: title of the notification that sums up several failed downloads; the text below it lists their names. {count}: number of downloads; {count_text}: the same number as text.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
     ]
   },
   "downloads.notification.newEpisodes": "{count, plural, one {{count_text} new episode is downloading} other {{count_text} new episodes are downloading}}",
@@ -14856,7 +15058,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.notification.newEpisodesOfSeries": "{count, plural, one {{count_text} new episode of {series} is downloading} other {{count_text} new episodes of {series} are downloading}}",
@@ -14874,7 +15077,29 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "downloads.notification.progressChannelDescription": "Progress of offline downloads",
+  "@downloads.notification.progressChannelDescription": {
+    "description": "Android phone: description of the Downloads notification category, which shows running downloads, in the system's app notification settings. Finished and failed downloads have their own category (downloads.notification.resultsChannelName).",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "downloads.notification.resultsChannelDescription": "When downloads finish or fail, and when new episodes of a monitored series start downloading",
+  "@downloads.notification.resultsChannelDescription": {
+    "description": "Android phone: description of the Finished and failed downloads notification category in the system's app notification settings.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "downloads.notification.resultsChannelName": "Finished and failed downloads",
+  "@downloads.notification.resultsChannelName": {
+    "description": "Android phone: name of the notification category for downloads that finished or failed, in the system's app notification settings, listed next to the Downloads category for running ones.",
+    "x-platforms": [
+      "android"
     ]
   },
   "downloads.notification.starting": "Starting…",
@@ -14924,7 +15149,8 @@
   "@downloads.offlineDetail.delete": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); action under the play button, and the destructive button of its confirmation, that deletes the download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.deleteMessage": "This frees {size} on this device.",
@@ -14936,70 +15162,80 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.deleteTitle": "Delete this download?",
   "@downloads.offlineDetail.deleteTitle": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); title of the delete confirmation.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.deliveryRemux": "Remux",
   "@downloads.offlineDetail.deliveryRemux": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); part of the Quality row: the file was repackaged on the server without re-encoding.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.deliveryTranscode": "Transcode",
   "@downloads.offlineDetail.deliveryTranscode": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); part of the Quality row: the file was re-encoded on the server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.factAudio": "Audio",
   "@downloads.offlineDetail.factAudio": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); row label in the Download section for the audio codec (shown in capitals).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.factDownloaded": "Downloaded",
   "@downloads.offlineDetail.factDownloaded": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); row label in the Download section for the date it was downloaded (shown in capitals).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.factSize": "Size",
   "@downloads.offlineDetail.factSize": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); row label in the Download section (shown in capitals).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.factSubtitles": "Subtitles",
   "@downloads.offlineDetail.factSubtitles": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); row label in the Download section for the subtitle languages (shown in capitals).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.removed": "Download Removed",
   "@downloads.offlineDetail.removed": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); empty-state title when the download was deleted.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.section": "Download",
   "@downloads.offlineDetail.section": {
     "description": "Apple iOS/macOS: offline download screen (one downloaded movie or episode); heading of the section describing the downloaded copy.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineDetail.subtitleTracks": "{count, plural, one {{count_text} track} other {{count_text} tracks}}",
@@ -15014,7 +15250,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlinePlay.playEpisode": "Play {episode}",
@@ -15026,7 +15263,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlinePlay.resume": "Resume",
@@ -15057,7 +15295,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineSeries.availability": "{count, plural, one {Downloaded · {count_text} episode · {size}} other {Downloaded · {count_text} episodes · {size}}}",
@@ -15075,7 +15314,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineSeries.episodes": "Episodes",
@@ -15096,7 +15336,8 @@
   "@downloads.offlineSeries.noEpisodes": {
     "description": "Apple iOS/macOS: offline series screen (a downloaded series, opened from the Downloads tab); empty-state text when its downloads are gone.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.offlineSeries.seasonOnDevice": "{count, plural, one {{count_text} on this device · {size}} other {{count_text} on this device · {size}}}",
@@ -15114,7 +15355,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.audioFileDefault": "File default",
@@ -15147,21 +15389,24 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.includedMedia": "Included Media",
   "@downloads.options.includedMedia": {
     "description": "Apple iOS/macOS: Download Options sheet; heading of the section listing the audio and subtitles saved with the download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.includedMediaFooter": "Audio and subtitles are chosen automatically for the selected file. Available subtitles are saved for offline playback.",
   "@downloads.options.includedMediaFooter": {
     "description": "Apple iOS/macOS: Download Options sheet; footer of the Included Media section.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.languagesMore": "{count, plural, one {{languages} +{count_text} more} other {{languages} +{count_text} more}}",
@@ -15179,14 +15424,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.qualityFooter": "This starts from your global Downloads default. Changing it here applies only to this download.",
   "@downloads.options.qualityFooter": {
     "description": "Apple iOS/macOS: Download Options sheet; footer under the quality choices.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.qualityOriginalDetail": "Source quality, with compatibility fallback if needed",
@@ -15228,7 +15475,8 @@
   "@downloads.options.summaryHeader": {
     "description": "Apple iOS/macOS: Download Options sheet; heading of the section that names the item and summarizes the chosen version, quality and size.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.title": "Download Options",
@@ -15251,7 +15499,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.options.versionCount": "{count, plural, one {{count_text} version} other {{count_text} versions}}",
@@ -15266,7 +15515,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.hoursLeft": "{hours} hr left",
@@ -15278,7 +15528,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.hoursMinutesLeft": "{hours} hr {minutes} min left",
@@ -15293,7 +15544,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.inLine": "Waiting to prepare · {position} in line",
@@ -15305,7 +15557,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.minutesLeft": "{minutes} min left",
@@ -15317,21 +15570,24 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.nextInLine": "Waiting to prepare · next in line",
   "@downloads.preparation.nextInLine": {
     "description": "Apple iOS/macOS: Downloads list, status line of a download that is first in the server's preparation queue.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.pausedOnServer": "Preparation paused on the server",
   "@downloads.preparation.pausedOnServer": {
     "description": "Apple iOS/macOS: Downloads list, status line when an administrator paused the server job that prepares this download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.progress": "Preparing · {percent}%",
@@ -15343,7 +15599,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.progressTimeLeft": "Preparing · {percent}% · {time_left}",
@@ -15358,28 +15615,32 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.retrying": "Preparing · trying again soon",
   "@downloads.preparation.retrying": {
     "description": "Apple iOS/macOS: Downloads list, status line while the server retries preparing a download's file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.underAMinuteLeft": "under a minute left",
   "@downloads.preparation.underAMinuteLeft": {
     "description": "Apple iOS/macOS: Downloads list, time left for the server to prepare a download's file, shown after the percent in the status line.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.preparation.waiting": "Waiting to prepare",
   "@downloads.preparation.waiting": {
     "description": "Apple iOS/macOS: Downloads list, status line of a download waiting in the server's preparation queue when its place is unknown.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.progress.done": "{done} of {total} done",
@@ -15463,14 +15724,16 @@
   "@downloads.reclaim.caughtUpBody": {
     "description": "Apple iOS/macOS: Free Up Space sheet, opened from the Downloads tab; empty-state text when no watched downloads remain.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.caughtUpTitle": "All Caught Up",
   "@downloads.reclaim.caughtUpTitle": {
     "description": "Apple iOS/macOS: Free Up Space sheet, opened from the Downloads tab; empty-state title when no watched downloads remain.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.close": "Close",
@@ -15491,7 +15754,8 @@
   "@downloads.reclaim.deselectAll": {
     "description": "Apple iOS/macOS: Free Up Space sheet, opened from the Downloads tab; toolbar button that deselects every watched download.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.finishedCount": "{count, plural, one {{count_text} item you've finished watching} other {{count_text} items you've finished watching}}",
@@ -15506,7 +15770,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.freeUp": "Free up {size}",
@@ -15518,7 +15783,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.message": "{count, plural, one {Delete {count_text} watched download and free {size}?} other {Delete {count_text} watched downloads and free {size}?}}",
@@ -15550,7 +15816,8 @@
   "@downloads.reclaim.notNow": {
     "description": "Apple iOS/macOS: Free Up Space sheet, opened from the Downloads tab; button under the delete button that closes the sheet without deleting.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.reclaiming": "Reclaiming...",
@@ -15564,7 +15831,8 @@
   "@downloads.reclaim.review": {
     "description": "Apple iOS/macOS: Downloads tab; button on the Free up row that opens the Free Up Space sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.reviewHint": "{count, plural, one {Reviews {count_text} item you've finished} other {Reviews {count_text} items you've finished}}",
@@ -15579,14 +15847,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.sheetTitle": "Free Up Space",
   "@downloads.reclaim.sheetTitle": {
     "description": "Apple iOS/macOS: Free Up Space sheet, opened from the Downloads tab; navigation title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.reclaim.watched": "Reclaim Watched",
@@ -15600,14 +15870,16 @@
   "@downloads.row.watched": {
     "description": "Apple iOS/macOS: Downloads tab; status under a download you've finished, in the Free Up Space sheet, and the start of an episode row's size line (\"Watched · 1.2 GB\") in an expanded series and the offline series screen.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.row.watchedLower": "watched",
   "@downloads.row.watchedLower": {
     "description": "Apple iOS/macOS: Downloads tab; lowercase tag at the end of a downloaded movie row's details, after a separator (\"2024 · 1.2 GB · watched\").",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.section.deleteAll": "Delete all in {section}",
@@ -15698,7 +15970,8 @@
   "@downloads.seriesRow.allWatched": {
     "description": "Apple iOS/macOS: Downloads tab, row of a downloaded series; last part of the details line when every downloaded episode is watched.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesRow.collapse": "Collapse episodes",
@@ -15720,7 +15993,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesRow.expand": "Expand episodes",
@@ -15734,7 +16008,8 @@
   "@downloads.seriesRow.monitored": {
     "description": "Apple iOS/macOS: Downloads tab, row of a downloaded series; VoiceOver label of the antenna badge after the title of a series whose new episodes download automatically.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesRow.seasonEpisodes": "{count, plural, one {{count_text} ep · {size}} other {{count_text} eps · {size}}}",
@@ -15764,7 +16039,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesRow.watchedCount": "{count, plural, one {{count_text} watched} other {{count_text} watched}}",
@@ -15779,28 +16055,32 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.allEpisodes": "All Episodes",
   "@downloads.seriesSheet.allEpisodes": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; One Time option that downloads every episode of the series.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.batchOriginal": "This server downloads seasons in original quality.",
   "@downloads.seriesSheet.batchOriginal": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; note under the options for a season or series download when the server offers only original quality for them.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.custom": "Custom",
   "@downloads.seriesSheet.custom": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; Monitor option for a monitor another app set to specific seasons.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.downloadFailed": "Download Failed",
@@ -15814,14 +16094,16 @@
   "@downloads.seriesSheet.everySeason": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; detail of the All Episodes option.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.monitor": "Monitor",
   "@downloads.seriesSheet.monitor": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; segment for keeping a series downloading as new episodes air.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.monitorHint": "Keep new episodes coming to this {device} as they air.",
@@ -15836,11 +16118,19 @@
       "apple"
     ]
   },
+  "downloads.seriesSheet.monitorHintDevice": "Keep new episodes coming to this device as they air.",
+  "@downloads.seriesSheet.monitorHintDevice": {
+    "description": "Android phone and tablet: series Download sheet, opened from a series page; note above the choices when Monitor is chosen.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "downloads.seriesSheet.monitorOriginal": "Monitored episodes download in original quality.",
   "@downloads.seriesSheet.monitorOriginal": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; note under the Monitor options; may follow the next episode's air day and a period.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.monitorQuality": "Monitored episodes download at {quality}.",
@@ -15852,7 +16142,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.ok": "OK",
@@ -15892,21 +16183,24 @@
   "@downloads.seriesSheet.ruleAll": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; detail of the Monitor option that downloads all episodes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.ruleFuture": "Only episodes that air from now on",
   "@downloads.seriesSheet.ruleFuture": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; detail of the Monitor option for future episodes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.ruleLatest": "The latest season and anything newer",
   "@downloads.seriesSheet.ruleLatest": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; detail of the Monitor option for the last season when no season is known.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.ruleLatestFrom": "Season {season} and anything newer",
@@ -15918,14 +16212,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.saveFailed": "Couldn't Save Monitoring",
   "@downloads.seriesSheet.saveFailed": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; title of the error alert when saving a monitor fails; the error follows as the message.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.season": "Season",
@@ -15939,21 +16235,24 @@
   "@downloads.seriesSheet.skipUnconvertible": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; note under the options for a season or series download in a preset quality.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.startMonitoring": "Start Monitoring",
   "@downloads.seriesSheet.startMonitoring": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; primary button that creates a monitor.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.stop": "Stop",
   "@downloads.seriesSheet.stop": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; destructive button of the Stop monitoring alert.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.stopMessage": "Episodes already on this {device} stay until you delete them.",
@@ -15968,11 +16267,19 @@
       "apple"
     ]
   },
+  "downloads.seriesSheet.stopMessageDevice": "Episodes already on this device stay until you delete them.",
+  "@downloads.seriesSheet.stopMessageDevice": {
+    "description": "Android phone and tablet: series Download sheet, opened from a series page; message of the dialog that asks before monitoring stops.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "downloads.seriesSheet.stopMonitoring": "Stop Monitoring",
   "@downloads.seriesSheet.stopMonitoring": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; destructive button that removes an existing monitor.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.stopTitle": "Stop monitoring {title}?",
@@ -15984,21 +16291,24 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.storageLimit": "Storage limit",
   "@downloads.seriesSheet.storageLimit": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; Monitor tab row and menu label for the monitor's storage cap.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.storageLimitNone": "None",
   "@downloads.seriesSheet.storageLimitNone": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; storage limit menu choice for no cap.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.seriesSheet.thisEpisode": "This Episode",
@@ -16012,7 +16322,8 @@
   "@downloads.seriesSheet.thisEpisodeOnly": {
     "description": "Apple iOS/macOS: series Download sheet, opened from a series page; detail of the episode option.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.cleanup": "Cleanup",
@@ -16040,7 +16351,8 @@
   "@downloads.settings.deleteWatched": {
     "description": "Apple iOS/macOS: Downloads settings screen; toggle: monitored episodes are deleted once watched. Also the same toggle in the series Download sheet's Monitor tab (iOS/macOS).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.discardHeld": "Discard held change",
@@ -16097,28 +16409,32 @@
   "@downloads.settings.otherData": {
     "description": "Apple iOS/macOS: Downloads settings screen; section header listing download data saved for other servers, profiles or app versions.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.otherDataFooter": "Saved for other servers, other profiles, or by other versions of Silo. It doesn't appear in Downloads for this profile.",
   "@downloads.settings.otherDataFooter": {
     "description": "Apple iOS/macOS: Downloads settings screen; footer of the Other Download Data section.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.otherProfiles": "Other profiles and accounts on this server",
   "@downloads.settings.otherProfiles": {
     "description": "Apple iOS/macOS: Downloads settings screen; Other Download Data row detail: the data belongs to other profiles on the current server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.otherServer": "Another server you've added",
   "@downloads.settings.otherServer": {
     "description": "Apple iOS/macOS: Downloads settings screen; Other Download Data row detail: the data belongs to another server saved on this device.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.quality": "Quality",
@@ -16188,7 +16504,8 @@
   "@downloads.settings.remove": {
     "description": "Apple iOS/macOS: Downloads settings screen; button on an Other Download Data row, and the confirm button of its alert, that deletes that download data.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.removeAll": "Remove All Downloads",
@@ -16216,14 +16533,16 @@
   "@downloads.settings.removeOtherProfilesMessage": {
     "description": "Apple iOS/macOS: Downloads settings screen; message of the removal alert for data of other profiles on the current server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.removeOtherServerMessage": "Downloads saved for this server will be deleted from this device. Switching to this server may download its items again.",
   "@downloads.settings.removeOtherServerMessage": {
     "description": "Apple iOS/macOS: Downloads settings screen; message of the removal alert for data of another saved server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.removeOtherTitle": "Remove download data for {name}?",
@@ -16235,7 +16554,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.settings.removeUnusedMessage": "No server on this device uses this data.",
@@ -16424,7 +16744,8 @@
   "@downloads.status.preparingOnServer": {
     "description": "Apple iOS/macOS: status of a download while the server prepares its file, before progress is known. Shown in the Downloads list and in the iOS 26 system progress for downloads (Lock Screen). Also: Downloads tab, row of a download in progress; status line while the server prepares the file.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.status.queued": "Queued",
@@ -16532,21 +16853,24 @@
   "@downloads.wait.connection": {
     "description": "Apple iOS/macOS: why a download isn't moving, on its Downloads row and as the reason in the iOS 26 system download progress: the device is offline.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.wait.storageLimit": "Series storage limit reached",
   "@downloads.wait.storageLimit": {
     "description": "Apple iOS/macOS: why a download isn't moving, on its Downloads row and as the reason in the iOS 26 system download progress: the series' storage limit holds it back.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "downloads.wait.wifi": "Waiting for Wi-Fi",
   "@downloads.wait.wifi": {
     "description": "Apple iOS/macOS: why a download isn't moving, on its Downloads row and as the reason in the iOS 26 system download progress: Wi-Fi only is on and the device isn't on Wi-Fi.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "error.account_disabled": "This account is disabled.",
@@ -17974,7 +18298,8 @@
     "description": "Small badge on Roku next to a server that needs a software update before it can be used. Apple (iPhone, iPad, Mac, Apple TV): same badge on the saved-server recovery screen's server card.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "firstRun.help.body": "Select a field, then type with the remote, or with the keyboard in the Roku mobile app on a phone on the same network.",
@@ -18100,42 +18425,48 @@
   "@home.addRow.a11yClearRowName": {
     "description": "Accessibility label for the clear button inside the Row Name text field.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.aCollectionSubtitle": "Show titles from one personal or server collection",
   "@home.addRow.aCollectionSubtitle": {
     "description": "Subtitle explaining the single collection row option.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.aCollectionTitle": "A Collection",
   "@home.addRow.aCollectionTitle": {
     "description": "Row title in Add Row to pin a single personal or server collection.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.actorNamePlaceholder": "Actor name",
   "@home.addRow.actorNamePlaceholder": {
     "description": "Text field placeholder for Spotlight actor filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.allLibraries": "All Libraries",
   "@home.addRow.allLibraries": {
     "description": "Option label meaning include titles from all libraries.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.alreadyOnPageNote": "Already on {page}. Adding creates another row.",
   "@home.addRow.alreadyOnPageNote": {
     "description": "Info banner when configuring a recipe already visible on the page. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18147,7 +18478,8 @@
   "@home.addRow.alreadyPinnedNote": {
     "description": "Info banner when configuring a collection already pinned on the page. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18159,147 +18491,168 @@
   "@home.addRow.anyGenrePlaceholder": {
     "description": "Text field placeholder for optional genre filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.cadenceDaily": "Every Day",
   "@home.addRow.cadenceDaily": {
     "description": "Rotation cadence option: daily.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.cadenceMonthly": "Every Month",
   "@home.addRow.cadenceMonthly": {
     "description": "Rotation cadence option: monthly.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.cadenceWeekly": "Every Week",
   "@home.addRow.cadenceWeekly": {
     "description": "Rotation cadence option: weekly.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.collectionRowTitle": "Collection Row",
   "@home.addRow.collectionRowTitle": {
     "description": "Navigation title when configuring a single collection row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.controlKind": "Kind",
   "@home.addRow.controlKind": {
     "description": "Variant section header for Continue Watching recipe.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.controlMood": "Mood",
   "@home.addRow.controlMood": {
     "description": "Variant section header for Mood Picks recipe.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.controlPeriod": "Period",
   "@home.addRow.controlPeriod": {
     "description": "Variant section header for Most Watched / Trending Worldwide recipes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.controlSpotlightOn": "Spotlight On",
   "@home.addRow.controlSpotlightOn": {
     "description": "Variant section header for Spotlight recipe.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.controlTimeWindow": "Time Window",
   "@home.addRow.controlTimeWindow": {
     "description": "Variant section header for Trending on Server recipe.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.directorNamePlaceholder": "Director name",
   "@home.addRow.directorNamePlaceholder": {
     "description": "Text field placeholder for Spotlight director filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.fromLibraries": "From Libraries",
   "@home.addRow.fromLibraries": {
     "description": "Navigation row label to choose source libraries for a row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.genreFilterFooter": "Optional. Leave blank to match across all genres.",
   "@home.addRow.genreFilterFooter": {
     "description": "Footer explaining the optional genre filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupForYou": "For You",
   "@home.addRow.groupForYou": {
     "description": "Group heading for personalized recommendation rows in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupKeepWatching": "Keep Watching",
   "@home.addRow.groupKeepWatching": {
     "description": "Group heading for playback and personal tracking rows in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupMoodsDiscovery": "Moods & Discovery",
   "@home.addRow.groupMoodsDiscovery": {
     "description": "Group heading for mood, spotlight, and discovery rows in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupMore": "More",
   "@home.addRow.groupMore": {
     "description": "Group heading for miscellaneous rows in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupPopular": "Popular",
   "@home.addRow.groupPopular": {
     "description": "Group heading for trending and popular rows in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.groupWhatsNew": "What's New",
   "@home.addRow.groupWhatsNew": {
     "description": "Group heading for recent additions and releases in the Add Row picker",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.heroBanner": "Hero Banner",
   "@home.addRow.heroBanner": {
     "description": "Toggle label to display a row as a featured hero banner.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.heroBannerCollectionFooter": "Hero Banner highlights this collection as a large featured banner on {page}.",
   "@home.addRow.heroBannerCollectionFooter": {
     "description": "Footer explaining Hero Banner for a collection row. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18311,7 +18664,8 @@
   "@home.addRow.heroBannerRecipeFooter": {
     "description": "Footer explaining Hero Banner for a recipe row. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18323,7 +18677,8 @@
   "@home.addRow.hiddenOnPageNote": {
     "description": "Info banner when configuring a recipe currently hidden on the page. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18335,70 +18690,80 @@
   "@home.addRow.holidayChristmas": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayEaster": "Easter",
   "@home.addRow.holidayEaster": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayHalloween": "Halloween",
   "@home.addRow.holidayHalloween": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayNewYear": "New Year",
   "@home.addRow.holidayNewYear": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidaySaturdayMorning": "Saturday Morning",
   "@home.addRow.holidaySaturdayMorning": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayStPatricks": "St. Patrick’s Day",
   "@home.addRow.holidayStPatricks": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayThanksgiving": "Thanksgiving",
   "@home.addRow.holidayThanksgiving": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidayValentines": "Valentine’s Day",
   "@home.addRow.holidayValentines": {
     "description": "Holiday option in Seasonal Picks.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidays": "Holidays",
   "@home.addRow.holidays": {
     "description": "Row label and navigation title for selecting seasonal holidays.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidaysAllCount": "All ({count})",
   "@home.addRow.holidaysAllCount": {
     "description": "Summary text when all holidays are selected. {count}: number of holidays.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "count": {
@@ -18410,49 +18775,56 @@
   "@home.addRow.holidaysFooter": {
     "description": "Footer explaining automatic seasonal holiday rotation.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.holidaysPickerFooter": "Select at least one holiday for this row to rotate through.",
   "@home.addRow.holidaysPickerFooter": {
     "description": "Footer in the holiday multi-select picker.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.howOften": "How Often",
   "@home.addRow.howOften": {
     "description": "Picker label for automatic rotation cadence.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.itemsToShow": "Items to Show",
   "@home.addRow.itemsToShow": {
     "description": "Stepper label for a row’s maximum item count.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.loadCollectionsFailed": "Couldn’t Load Collections",
   "@home.addRow.loadCollectionsFailed": {
     "description": "Error state title when personal or server collections fail to load.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.lookBack": "Look Back",
   "@home.addRow.lookBack": {
     "description": "Stepper label for the lookback window in days.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.lookBackDays": "{count, plural, one {# day} other {# days}}",
   "@home.addRow.lookBackDays": {
     "description": "Lookback duration value in days.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "count": {
@@ -18464,21 +18836,24 @@
   "@home.addRow.lookBackFooter": {
     "description": "Footer explaining the Returning Shows lookback window.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.maxRuntime": "Max Runtime",
   "@home.addRow.maxRuntime": {
     "description": "Stepper label for maximum movie runtime in minutes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.maxRuntimeMinutes": "{count} min",
   "@home.addRow.maxRuntimeMinutes": {
     "description": "Maximum runtime value in minutes. {count}: formatted minutes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "count": {
@@ -18490,21 +18865,24 @@
   "@home.addRow.mediaShows": {
     "description": "Picker option for TV shows in recipe filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.milestone": "Milestone",
   "@home.addRow.milestone": {
     "description": "Stepper label for anniversary milestone interval.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.milestoneInterval": "{count, plural, one {Every year} other {Every # years}}",
   "@home.addRow.milestoneInterval": {
     "description": "Anniversary milestone interval value.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "count": {
@@ -18516,28 +18894,32 @@
   "@home.addRow.noCollectionsBody": {
     "description": "Empty state description in the single collection picker.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.noCollectionsPostersBody": "Create a personal collection or add library collections first.",
   "@home.addRow.noCollectionsPostersBody": {
     "description": "Empty state description in the Row of Collections builder.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.noCollectionsTitle": "No Collections",
   "@home.addRow.noCollectionsTitle": {
     "description": "Empty state title when no collections exist.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.onPageBadge": "On {page}",
   "@home.addRow.onPageBadge": {
     "description": "Badge indicating a row or collection is already visible on the page. {page}: page label.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "page": {
@@ -18549,14 +18931,16 @@
   "@home.addRow.personalCollection": {
     "description": "Subtitle for a personal collection without an item count.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.personalWithCount": "Personal · {count}",
   "@home.addRow.personalWithCount": {
     "description": "Subtitle for a personal collection with its item count. {count}: formatted item count.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "count": {
@@ -18568,161 +18952,184 @@
   "@home.addRow.recipeFormatShowcase": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.recipeMoodPicks": "Mood Picks",
   "@home.addRow.recipeMoodPicks": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.recipeMostWatched": "Most Watched",
   "@home.addRow.recipeMostWatched": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.recipeNewThisMonth": "New This Month",
   "@home.addRow.recipeNewThisMonth": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.recipeSpotlight": "Spotlight",
   "@home.addRow.recipeSpotlight": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.recipeTrendingWorldwide": "Trending Worldwide",
   "@home.addRow.recipeTrendingWorldwide": {
     "description": "Recipe family title in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.rotateAutomatically": "Rotate Automatically",
   "@home.addRow.rotateAutomatically": {
     "description": "Toggle label to rotate editorial spotlight automatically.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.rowName": "Row Name",
   "@home.addRow.rowName": {
     "description": "Section header for customizing a row’s display title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.rowNameFooter": "Updates automatically when you switch options until you type your own name.",
   "@home.addRow.rowNameFooter": {
     "description": "Footer explaining auto-updating row names.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.rowOfCollectionsSubtitle": "Show several collections as poster cards",
   "@home.addRow.rowOfCollectionsSubtitle": {
     "description": "Subtitle explaining the Row of Collections option.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.rowOfCollectionsTitle": "Row of Collections",
   "@home.addRow.rowOfCollectionsTitle": {
     "description": "Row title in Add Row to create a row displaying multiple collections as poster cards.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.searchCollectionsPrompt": "Search collections",
   "@home.addRow.searchCollectionsPrompt": {
     "description": "Search field placeholder in the collection picker sheets.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.searchPrompt": "Search rows and collections",
   "@home.addRow.searchPrompt": {
     "description": "Search field placeholder in the Add Row catalog sheet.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionDisplay": "Display",
   "@home.addRow.sectionDisplay": {
     "description": "Form section header for item limit and hero banner controls.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionFilterSort": "Filter & Sort",
   "@home.addRow.sectionFilterSort": {
     "description": "Form section header for media type and sort order pickers.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionGenreFilter": "Genre Filter",
   "@home.addRow.sectionGenreFilter": {
     "description": "Form section header for optional genre filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionInclude": "Include",
   "@home.addRow.sectionInclude": {
     "description": "Form section header for media type inclusion picker.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionRows": "Rows",
   "@home.addRow.sectionRows": {
     "description": "Search results section header for matching section recipes.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionSchedule": "Schedule",
   "@home.addRow.sectionSchedule": {
     "description": "Form section header for anniversary milestone schedule.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionServerCollections": "Server Collections",
   "@home.addRow.sectionServerCollections": {
     "description": "Section header for server/library collections.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionSpotlight": "Spotlight",
   "@home.addRow.sectionSpotlight": {
     "description": "Form section header for editorial spotlight controls.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sectionYourCollections": "Your Collections",
   "@home.addRow.sectionYourCollections": {
     "description": "Section header for personal collections.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.selectedCountOfMax": "{selected} of {max}",
   "@home.addRow.selectedCountOfMax": {
     "description": "Header count of selected collections in Row of Collections. {selected}: selected count; {max}: maximum allowed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "selected": {
@@ -18744,252 +19151,288 @@
   "@home.addRow.sortHighestImdb": {
     "description": "Sort order option: highest IMDb rating first.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortNewestRelease": "Newest Release",
   "@home.addRow.sortNewestRelease": {
     "description": "Sort order option: newest release date first.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortOldestAdded": "Oldest Added",
   "@home.addRow.sortOldestAdded": {
     "description": "Sort order option: oldest added first.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortOldestRelease": "Oldest Release",
   "@home.addRow.sortOldestRelease": {
     "description": "Sort order option: oldest release date first.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortOrder": "Sort Order",
   "@home.addRow.sortOrder": {
     "description": "Picker label for sorting items in a row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortTitleAsc": "Title A–Z",
   "@home.addRow.sortTitleAsc": {
     "description": "Sort order option: alphabetical A to Z.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.sortTitleDesc": "Title Z–A",
   "@home.addRow.sortTitleDesc": {
     "description": "Sort order option: reverse alphabetical Z to A.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.specificLibraries": "Specific Libraries",
   "@home.addRow.specificLibraries": {
     "description": "Section header for selecting individual libraries.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.studioNamePlaceholder": "Studio name (e.g. A24)",
   "@home.addRow.studioNamePlaceholder": {
     "description": "Text field placeholder for Spotlight studio filter.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subAnniversaries": "Titles celebrating a milestone release anniversary",
   "@home.addRow.subAnniversaries": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subBecauseYouWatched": "Similar titles based on your most recent watch",
   "@home.addRow.subBecauseYouWatched": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subContinueWatching": "Pick up movies, shows, or audiobooks",
   "@home.addRow.subContinueWatching": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subCriticallyAcclaimed": "Rated 8.0+ on TMDB with 500+ votes",
   "@home.addRow.subCriticallyAcclaimed": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subFavorites": "Movies and shows you’ve favorited",
   "@home.addRow.subFavorites": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subForgottenFavorites": "Great titles not watched in the past year",
   "@home.addRow.subForgottenFavorites": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subFormatShowcase": "4K, New in 4K, Dolby Vision, or HDR",
   "@home.addRow.subFormatShowcase": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subGenreRoulette": "A different top-rated genre every week",
   "@home.addRow.subGenreRoulette": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subHiddenGems": "Highly rated titles watched twice or less",
   "@home.addRow.subHiddenGems": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subMoodPicks": "Feel-good, sci-fi, comfort, thrillers & more",
   "@home.addRow.subMoodPicks": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subMostWatched": "This week or this month",
   "@home.addRow.subMostWatched": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subNewReleases": "Recently released titles in your library",
   "@home.addRow.subNewReleases": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subNewThisMonth": "Added to your library in the last 30 days",
   "@home.addRow.subNewThisMonth": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subNextInSeries": "The next audiobook in series you’ve finished",
   "@home.addRow.subNextInSeries": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subProfilesLikeYou": "What similar profiles are loving",
   "@home.addRow.subProfilesLikeYou": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subRecentlyAdded": "Latest additions across your libraries",
   "@home.addRow.subRecentlyAdded": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subRecommendedForYou": "Personal picks from the recommendation engine",
   "@home.addRow.subRecommendedForYou": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subReturningShows": "Shows you’ve watched with a new season",
   "@home.addRow.subReturningShows": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subSeasonalPicks": "Automatic holidays or Family Movie Night",
   "@home.addRow.subSeasonalPicks": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subShortAndSweet": "Movies 95 minutes or under",
   "@home.addRow.subShortAndSweet": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subSpotlight": "Director, actor, studio, or the 80s",
   "@home.addRow.subSpotlight": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subSurpriseMe": "A random selection from your library",
   "@home.addRow.subSurpriseMe": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subTopPicksToday": "Best matches for your strongest taste",
   "@home.addRow.subTopPicksToday": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subTrendingOnServer": "24 hours, 7 days, or 30 days",
   "@home.addRow.subTrendingOnServer": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subTrendingWorldwide": "Today or this week from TMDB, matched to your library",
   "@home.addRow.subTrendingWorldwide": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subWatchlist": "Titles you saved to watch later",
   "@home.addRow.subWatchlist": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.addRow.subWhatOthersWatched": "Recent watches across other profiles",
   "@home.addRow.subWhatOthersWatched": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.airedOn": "Aired {date}",
@@ -19044,56 +19487,64 @@
   "@home.customize.addRow": {
     "description": "Floating pill button and navigation title to add a new row to Home or a library page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.badgeYours": "Yours",
   "@home.customize.badgeYours": {
     "description": "Pill badge on a user-added row card in Customize Mode.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.contextMenuAction": "Customize Home…",
   "@home.customize.contextMenuAction": {
     "description": "Context menu item on a Home section header to open Home customization.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.deleteRow": "Delete Row",
   "@home.customize.deleteRow": {
     "description": "Destructive context menu action to delete a custom row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.emptyAllHiddenBody": "Tap + Add Row or unhide a row below.",
   "@home.customize.emptyAllHiddenBody": {
     "description": "Empty state subtitle in Customize Mode when all rows are hidden.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.emptyAllHiddenTitle": "All rows are hidden",
   "@home.customize.emptyAllHiddenTitle": {
     "description": "Empty state title in Customize Mode when all rows are hidden.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.emptyNoRowsBody": "Tap + Add Row to add your first row.",
   "@home.customize.emptyNoRowsBody": {
     "description": "Empty state subtitle in Customize Mode when a page has no rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.emptyNoRowsTitle": "No rows on this page yet",
   "@home.customize.emptyNoRowsTitle": {
     "description": "Empty state title in Customize Mode when a page has no rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.hiddenRows": "Hidden Rows ({count})",
@@ -19112,21 +19563,24 @@
   "@home.customize.hideRow": {
     "description": "Context menu action to hide a row from the page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.hideWatchedItems": "Hide Watched Items",
   "@home.customize.hideWatchedItems": {
     "description": "Toggle title to hide watched titles from ordinary Home rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.hideWatchedItemsBody": "Remove watched titles from ordinary Home rows.",
   "@home.customize.hideWatchedItemsBody": {
     "description": "Subtitle for the Hide Watched Items toggle.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.homeScreen": "Home Screen",
@@ -19140,28 +19594,32 @@
   "@home.customize.moveToBottom": {
     "description": "Context menu action to move a row to the bottom of visible rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.moveToTop": "Move to Top",
   "@home.customize.moveToTop": {
     "description": "Context menu action to move a row to the top of the page.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.newReleasesFirst": "New Releases First",
   "@home.customize.newReleasesFirst": {
     "description": "Toggle title to prioritize newly aired episodes in Next Up.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.newReleasesFirstBody": "Put newly aired episodes at the front of Next Up.",
   "@home.customize.newReleasesFirstBody": {
     "description": "Subtitle for the New Releases First toggle.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.nextUpCombinedSubtitle": "Upcoming episodes appear inside Continue Watching.",
@@ -19210,42 +19668,48 @@
   "@home.customize.resetConfirmAction": {
     "description": "Confirmation button to proceed with resetting a page layout.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.resetConfirmBody": "This restores the server’s default rows and order for your profile.",
   "@home.customize.resetConfirmBody": {
     "description": "Confirmation dialog body before resetting a page layout.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.resetConfirmTitle": "Reset to Server Default?",
   "@home.customize.resetConfirmTitle": {
     "description": "Confirmation dialog title before resetting a page layout.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.resetFooter": "Removes your custom order, hidden rows, and pinned rows for this page.",
   "@home.customize.resetFooter": {
     "description": "Footer explaining what Reset to Server Default does.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.resetToDefault": "Reset to Server Default",
   "@home.customize.resetToDefault": {
     "description": "Destructive button to reset the page layout to the server default.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.rowsButton": "Customize Rows",
   "@home.customize.rowsButton": {
     "description": "Footer button at the bottom of a library Recommended tab to customize its rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.sectionDisplay": "Home Display",
@@ -19259,28 +19723,32 @@
   "@home.customize.settingsDescription": {
     "description": "Subtitle on the Home Screen row inside Interface Customization settings",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.showRow": "Show Row",
   "@home.customize.showRow": {
     "description": "Context menu action to unhide a hidden row.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.subtitle": "Drag handles to reorder · Tap eye to hide · Hold for more",
   "@home.customize.subtitle": {
     "description": "Instructional subtitle below the header in iOS Customize Mode.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.titleHome": "Customize Home",
   "@home.customize.titleHome": {
     "description": "Header and menu action to enter Home row customization.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.customize.titleLibrary": "Customize Library",
@@ -20404,14 +20872,16 @@
     },
     "x-platforms": [
       "roku",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.updateFailed.message": "The item could not be updated. Try again.",
   "@home.updateFailed.message": {
     "description": "Apple iOS and tvOS: message of the Home update-failed alert when the server sent no reason.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.updateFailed.ok": "OK",
@@ -21300,7 +21770,8 @@
   "@library.kind.audiobooks": {
     "description": "Apple iOS: kind of the selected library, in small type under its name in the library selector at the top of the Libraries tab.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "library.kind.mixed": "Movies & Series",
@@ -21495,7 +21966,8 @@
   "@library.noLibrariesOfType.audiobooks": {
     "description": "Apple tvOS: empty-state heading, also read by VoiceOver, on the Audiobooks tab when the profile can see no audiobook libraries.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "library.noLibrariesOfType.movies": "No movies libraries",
@@ -22537,7 +23009,8 @@
     "description": "Row label on the Roku new-profile screen, and title of its picker, for choosing the highest content rating a child profile may watch. Apple (iPhone, iPad, Mac, Apple TV): same label and picker on the New Profile form for a child profile.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "newProfile.rating.g": "G / TV-G",
@@ -22545,7 +23018,8 @@
     "description": "Option in the maximum content rating picker on the Roku new-profile screen: the lowest, all-ages level, listing movie and TV rating codes. Apple (iPhone, iPad, Mac, Apple TV): same rating choice on the New Profile form.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "newProfile.rating.pg": "PG / TV-PG / TV-Y7",
@@ -22553,7 +23027,8 @@
     "description": "Option in the maximum content rating picker on the Roku new-profile screen: parental-guidance level, listing the matching movie and TV rating codes. Apple (iPhone, iPad, Mac, Apple TV): same rating choice on the New Profile form.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "newProfile.rating.pg13": "PG-13 / TV-14",
@@ -22561,7 +23036,8 @@
     "description": "Option in the maximum content rating picker on the Roku new-profile screen: teen level, listing the matching movie and TV rating codes. Apple (iPhone, iPad, Mac, Apple TV): same rating choice on the New Profile form.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "newProfile.rating.r": "R / TV-MA / NC-17",
@@ -22569,7 +23045,8 @@
     "description": "Option in the maximum content rating picker on the Roku new-profile screen: the most mature level, listing the matching movie and TV rating codes. Apple (iPhone, iPad, Mac, Apple TV): same rating choice on the New Profile form.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "newProfile.refused.title": "Can't Create Profile",
@@ -22648,7 +23125,8 @@
     "description": "Small badge on Roku marking a server that still needs administrator setup. Apple (iPhone, iPad, Mac, Apple TV): same badge on the server card of the server needs setup and saved-server recovery screens.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "notReady.body": "Ask the server administrator to finish setup. When it is ready, check again.",
@@ -22672,7 +23150,8 @@
     "description": "Button text on Roku while the server's setup state is being rechecked. Apple (iPhone, iPad, Mac, Apple TV): same button text while rechecking on the server needs setup and saved-server recovery screens.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "notReady.headline": "This server\nisn't ready",
@@ -22688,7 +23167,8 @@
     "description": "Message on Roku after rechecking, saying the server still needs administrator setup. Apple (iPhone, iPad, Mac, Apple TV): same message after Check again on the server needs setup screen, and after Try again on the saved-server recovery screen.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "notReady.unreachable": "Couldn't reach the server. Check it's running and try again.",
@@ -22887,9 +23367,23 @@
       "android"
     ]
   },
+  "notifications.push.requestApprovedBody": "Your media request was approved.",
+  "@notifications.push.requestApprovedBody": {
+    "description": "Phone: body of a push notification saying an admin approved the user's request. The title above it names the movie or series.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "notifications.push.requestBody": "Your requested title is ready.",
   "@notifications.push.requestBody": {
     "description": "Phone: body of a request-fulfilled push notification when the title's name is unknown.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "notifications.push.requestDeclinedBody": "Your media request was declined.",
+  "@notifications.push.requestDeclinedBody": {
+    "description": "Phone: body of a push notification saying an admin declined the user's request without giving a reason. The title above it names the movie or series.",
     "x-platforms": [
       "android"
     ]
@@ -22911,6 +23405,30 @@
   "notifications.type.newEpisode": "New episode available",
   "@notifications.type.newEpisode": {
     "description": "Phone and TV: title of an inbox card, and phone: title of a push notification, for a new episode when the series name is unknown.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "notifications.type.requestApproved": "{title} was approved",
+  "@notifications.type.requestApproved": {
+    "description": "Phone: title of an inbox card and of a push notification, saying an admin approved the user's request for a title. {title}: the requested movie or series name, such as Dune.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "notifications.type.requestDeclined": "{title} was declined",
+  "@notifications.type.requestDeclined": {
+    "description": "Phone: title of an inbox card and of a push notification, saying an admin declined the user's request for a title. {title}: the requested movie or series name, such as Dune.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "android"
     ]
@@ -24007,14 +24525,16 @@
   "@person.bioLess": {
     "description": "Apple iOS: button under an expanded biography on a person (actor or crew) page; shortens it again.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "person.bioMore": "More",
   "@person.bioMore": {
     "description": "Apple iOS: button under a cut-off biography on a person (actor or crew) page; shows the whole biography.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "person.born": "Born {date}",
@@ -24377,6 +24897,13 @@
       "apple"
     ]
   },
+  "personal.favorites.emptyAudiobooks": "No favorite audiobooks yet",
+  "@personal.favorites.emptyAudiobooks": {
+    "description": "Android TV: message on the empty Favorites list on the For You page when the Audiobooks chip is selected.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "personal.favorites.emptyAudiobooksTitle": "No Favorite Audiobooks",
   "@personal.favorites.emptyAudiobooksTitle": {
     "description": "Apple iOS: empty-state heading on Favorites when the Audiobooks tab has no titles.",
@@ -24483,7 +25010,8 @@
   "@personal.filter.audiobooks": {
     "description": "Chip or tab on the Favorites and Watchlist lists, and option in the iPhone For You tab's media type menu, that shows only audiobooks (Apple iOS and tvOS). Shown only when audiobooks are turned on.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "personal.filter.movies": "Movies",
@@ -25879,14 +26407,16 @@
   "@player.error.cantPlayTitle": {
     "description": "Apple iOS: heading of the player’s error screen. Apple tvOS: title of the player’s error card, above the error message and the Retry and Go Back buttons.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.error.connectionLost": "Connection lost\nSilo couldn't reconnect to the server. Check your connection, then try again to continue where you left off.",
   "@player.error.connectionLost": {
     "description": "Apple iOS/tvOS/macOS: video player error screen after reconnecting to the server failed; the first line is a heading, the second the explanation, shown above a Try again button.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.error.couldNotStart": "Silo couldn’t start this video. Go back and choose it again.",
@@ -26109,7 +26639,8 @@
   "@player.error.serverNoResponse": {
     "description": "Apple iOS/tvOS/macOS: video player error screen, Up Next panel and notice when starting playback got no answer from the server in time.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.error.serverTimedOut": "The server did not come back online in time.",
@@ -26344,7 +26875,8 @@
     "x-platforms": [
       "web",
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "player.holdHint": "← →  Speed     OK  Play     Back  Cancel",
@@ -27258,14 +27790,16 @@
   "@player.liveSubtitles.interrupted": {
     "description": "Apple iOS/tvOS/macOS: player notice when the live AI subtitle stream is lost and the job can't be finished.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.liveSubtitles.startFailed": "Couldn't start live subtitles. Try again.",
   "@player.liveSubtitles.startFailed": {
     "description": "Apple iOS/tvOS/macOS: player notice when live AI subtitles produce no lines in time after a job starts.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.menu.backToSettings": "Back to settings",
@@ -27318,77 +27852,88 @@
   "@player.notice.adminEnded": {
     "description": "Apple iOS/tvOS/macOS: video player notice text before the player closes because a server administrator ended the session.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminEndedTitle": "Session ended by admin",
   "@player.notice.adminEndedTitle": {
     "description": "Apple iOS/tvOS/macOS: default title of the brief video player notice before the player closes because a server administrator terminated the session.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminMessageTitle": "Message from admin",
   "@player.notice.adminMessageTitle": {
     "description": "Apple iOS/tvOS/macOS: default title of the video player notice showing a message a server administrator sent, when the message has no title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminPaused": "An administrator paused this session.",
   "@player.notice.adminPaused": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Playback paused by admin.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminPausedTitle": "Playback paused by admin",
   "@player.notice.adminPausedTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice when a server administrator paused this playback session.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminResumed": "An administrator resumed this session.",
   "@player.notice.adminResumed": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Playback resumed by admin.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminResumedTitle": "Playback resumed by admin",
   "@player.notice.adminResumedTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice when a server administrator resumed this playback session.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminSeeked": "An administrator changed the playback position.",
   "@player.notice.adminSeeked": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Playback changed by admin.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminSeekedTitle": "Playback changed by admin",
   "@player.notice.adminSeekedTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice when a server administrator moved the playback position.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminStopped": "An administrator stopped this playback session.",
   "@player.notice.adminStopped": {
     "description": "Apple iOS/tvOS/macOS: default video player notice text under Playback stopped by admin.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.adminStoppedTitle": "Playback stopped by admin",
   "@player.notice.adminStoppedTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the brief video player notice before the player closes because a server administrator stopped playback.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.aiSubtitlesFailed": "AI subtitles failed. {message}",
@@ -27435,14 +27980,16 @@
   "@player.notice.connectionLostBeforeEnd": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Connection lost, shown with the Up Next panel.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.connectionLostTitle": "Connection lost",
   "@player.notice.connectionLostTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice when a streamed video stopped before its end because the connection dropped.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.delayedTitle": "Playback delayed",
@@ -27456,14 +28003,16 @@
   "@player.notice.downloadEndsEarly": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Download incomplete, shown with the Up Next panel.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.downloadIncompleteTitle": "Download incomplete",
   "@player.notice.downloadIncompleteTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice when a downloaded video stops before its end.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.liveSubtitlesFailedTitle": "Subtitles unavailable",
@@ -27477,14 +28026,16 @@
   "@player.notice.liveSubtitlesPreparing": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Preparing subtitles while AI subtitles are generated.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.liveSubtitlesPreparingTitle": "Preparing subtitles",
   "@player.notice.liveSubtitlesPreparingTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice while AI subtitles for the current scene are being generated and playback waits.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.pausedTimeout": "Playback stopped because it was paused for too long.",
@@ -27603,14 +28154,16 @@
   "@player.notice.reconnectingBody": {
     "description": "Apple iOS/tvOS/macOS: video player notice text under Reconnecting… while the player reconnects to the server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.reconnectingTitle": "Reconnecting…",
   "@player.notice.reconnectingTitle": {
     "description": "Apple iOS/tvOS/macOS: title of the video player notice while the player reconnects to the server after the connection dropped.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.recoveryFailedTitle": "Playback recovery failed",
@@ -27638,14 +28191,16 @@
   "@player.notice.serverMessage": {
     "description": "Apple iOS/tvOS/macOS: default video player notice text when the server sent a message without text.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.serverMessageTitle": "Playback notice",
   "@player.notice.serverMessageTitle": {
     "description": "Apple iOS/tvOS/macOS: default title of the video player notice showing a message the server sent, when the message has no title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.notice.serverRestarting": "Playback may end shortly while the server restarts.",
@@ -28288,7 +28843,8 @@
   "@player.settings.diagnostics": {
     "description": "Apple iOS: section heading on the Advanced page of the iPhone and iPad player settings sheet, above notes and warnings about how the server chose to deliver the video.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.settings.fillScreen": "Fill the screen",
@@ -28756,7 +29312,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.connectionPathDirect": "Direct",
@@ -28824,28 +29381,32 @@
   "@player.stats.deliveryOriginalHttp": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Delivery row: the original file streamed over HTTP; keep HTTP.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.deliveryServerRemux": "Server Remux",
   "@player.stats.deliveryServerRemux": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Delivery row: the server repackages the file without re-encoding.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.deliveryServerRemuxHls": "Server Remux HLS",
   "@player.stats.deliveryServerRemuxHls": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Delivery row: the server repackages the file as an HLS stream; keep HLS.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.deliveryServerTranscodeHls": "Server Transcode HLS",
   "@player.stats.deliveryServerTranscodeHls": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Delivery row: the server re-encodes the file as an HLS stream; keep HLS.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.demuxerRead": "Demuxer read",
@@ -28893,7 +29454,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.droppedFrames": "Dropped frames",
@@ -28908,7 +29470,8 @@
   "@player.stats.dynamicRange": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); row label for SDR, HDR10, Dolby Vision and any conversion between them.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.dynamicRangeToProfile81": "{source} → Profile 8.1",
@@ -28946,7 +29509,8 @@
   "@player.stats.forwardBuffer": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); row label for how many seconds are buffered ahead of the playhead.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.frameRate": "Frame rate",
@@ -29001,7 +29565,8 @@
   "@player.stats.networkThroughput": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); row label for the measured network speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.networkTransferred": "Network transferred",
@@ -29038,7 +29603,8 @@
   "@player.stats.offlineFile": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Source row when a downloaded file plays.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.offset": "Offset",
@@ -29066,7 +29632,8 @@
   "@player.stats.phaseEnded": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row when playback reached the end.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phaseError": "Error",
@@ -29080,35 +29647,40 @@
   "@player.stats.phasePaused": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while paused.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phasePlaying": "Playing",
   "@player.stats.phasePlaying": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while playing.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phaseRebuffering": "Rebuffering",
   "@player.stats.phaseRebuffering": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while playback waits for more data.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phaseReconnecting": "Reconnecting",
   "@player.stats.phaseReconnecting": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while the engine reconnects to the source.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phaseSeeking": "Seeking",
   "@player.stats.phaseSeeking": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while seeking.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.phaseStalled": "Stalled",
@@ -29130,7 +29702,8 @@
     "description": "Apple iOS/tvOS: stats summary; line under the status naming how the file plays, followed by its container.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "player.stats.playMethodRemuxed": "Remuxed by the server",
@@ -29138,7 +29711,8 @@
     "description": "Apple iOS/tvOS: stats summary; the same line when the server repackages the file.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "player.stats.playMethodTranscoded": "Transcoded by the server",
@@ -29146,21 +29720,24 @@
     "description": "Apple iOS/tvOS: stats summary; the same line when the server transcodes the file.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "player.stats.playbackRate": "Playback rate",
   "@player.stats.playbackRate": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); row label for the playback speed, such as 1.00x.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.playbackStatus": "Playback status",
   "@player.stats.playbackStatus": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); row label for the engine's state, such as Playing or Rebuffering.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.producerRestarts": "Producer restarts",
@@ -29256,7 +29833,8 @@
   "@player.stats.sectionEngine": {
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); section heading (shown in capitals on tvOS) over the engine health rows.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.sectionMedia": "Media",
@@ -29343,7 +29921,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.stats.summaryBuffered": "{seconds} s buffered",
@@ -30509,7 +31088,8 @@
   "@player.subtitles.loadingFonts": {
     "description": "Apple iOS/tvOS/macOS: status over the video while the embedded fonts of a styled (ASS/SSA) subtitle track load.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.subtitles.lowLegibility": "Low legibility — very transparent or dark text without a box or outline can be hard to read.",
@@ -30820,6 +31400,13 @@
       "android"
     ]
   },
+  "player.subtitles.systemCaptionsNote": "Size, colors, background and outline follow this device’s caption settings. To change them here, turn off Use system captions in Settings.",
+  "@player.subtitles.systemCaptionsNote": {
+    "description": "Android phone and TV video player, subtitle style menu: note shown while the size, color, background and outline controls are locked. Use system captions is the name of a switch in Settings > Subtitles (settings.subtitles.useSystemCaptions).",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "player.subtitles.useDeviceSettings": "Use device settings",
   "@player.subtitles.useDeviceSettings": {
     "description": "Apple iOS: switch on the Subtitle Appearance page of the iPhone and iPad player settings sheet that makes subtitles follow the device's Accessibility caption style.",
@@ -30831,7 +31418,8 @@
   "@player.subtitles.usingDevice": {
     "description": "Apple iOS: value of the Appearance row in the iPhone and iPad player settings sheet when subtitles follow the device's own caption style settings.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.trackRefused": "Can't switch to that track.",
@@ -30907,7 +31495,8 @@
   "@player.tracks.secondarySubtitles": {
     "description": "Apple iOS: section heading in the iPhone and iPad Audio & Subtitles sheet for choosing a second subtitle track shown with the first.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.tracks.sourceDownloaded": "Downloaded",
@@ -31628,6 +32217,13 @@
       "android"
     ]
   },
+  "profiles.delete.downloads": "Its downloads on this device are deleted too.",
+  "@profiles.delete.downloads": {
+    "description": "Added to the confirmation for deleting a profile, after the sentence about its watch history and preferences, when that profile has downloads on this phone or tablet.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "profiles.delete.named": "Delete {name}",
   "@profiles.delete.named": {
     "description": "Phone: screen reader label of the delete badge on a profile in manage mode, and of the matching action on the profile tile. 1: the profile's name.",
@@ -31664,21 +32260,24 @@
   "@profiles.edit.age": {
     "description": "Apple profile editor. Age limit on titles this profile can see, from 1 to 21.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.allowancesError": "Silo couldn’t check whether you can allow individual titles.",
   "@profiles.edit.allowancesError": {
     "description": "Profile editor error beside the retry button when the server could not confirm support for exceptions to the profile’s rating or age limit.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.initials": "Use Initials",
   "@profiles.edit.initials": {
     "description": "Apple profile editor. Button that removes the avatar and shows initials instead.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.manage": "Manage Profiles",
@@ -31699,35 +32298,40 @@
   "@profiles.edit.noLimit": {
     "description": "Apple profile editor. Option that clears the age or resolution limit.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.photo": "Choose Photo",
   "@profiles.edit.photo": {
     "description": "Apple profile editor. Opens the system photo picker to choose a profile picture.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.photoError": "Choose another photo. Silo couldn’t read this image.",
   "@profiles.edit.photoError": {
     "description": "Apple profile editor. Error when a selected photo cannot be loaded or resized.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.photoOnly": "The photo was saved. Check the other changes before trying again.",
   "@profiles.edit.photoOnly": {
     "description": "Apple profile editor. Message when the photo upload succeeded but the following update failed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.photoUnconfirmed": "The photo was saved. Silo couldn’t confirm the other changes. Check the profile before trying again.",
   "@profiles.edit.photoUnconfirmed": {
     "description": "Profile editor alert after the photo upload succeeded but the server did not confirm the following changes to the same profile.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.pinHintTv": "New 4-Digit PIN (leave blank to keep)",
@@ -31749,7 +32353,8 @@
   "@profiles.edit.quality": {
     "description": "Apple profile editor. Label for a resolution limit on playback.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.removePin": "Remove PIN",
@@ -31763,7 +32368,8 @@
   "@profiles.edit.requireAge": {
     "description": "Apple profile editor. Switch that hides titles with no age recommendation.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.edit.save": "Save Changes",
@@ -31793,7 +32399,8 @@
   "@profiles.edit.unconfirmed": {
     "description": "Apple profile editor. Message after losing the reply to a profile edit or deletion.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "profiles.empty": "This account has no profiles yet. Add one in Silo on the web, then try again.",
@@ -34430,7 +35037,8 @@
     "description": "Error toast on Roku when the user lacks permission for a request action. Suggests asking the server admin. Apple (iPhone, iPad, Mac, Apple TV): error message under the Not allowed heading on any screen the server refuses (HTTP 403).",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "requests.error.remove": "Couldn't remove the request",
@@ -36027,7 +36635,15 @@
   "@search.initialBodyPeople": {
     "description": "Apple iOS and tvOS: supporting line under Search Silo before anything is typed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "search.initialBodyPeopleVoice": "Find movies, series, and people. Tap the mic to search by voice.",
+  "@search.initialBodyPeopleVoice": {
+    "description": "Android phone: body of the search screen before the user types, when voice search is available and audiobooks are turned off in Settings.",
+    "x-platforms": [
+      "android"
     ]
   },
   "search.initialBodyPhone": "Find movies, shows, books, audio, and people.",
@@ -36062,7 +36678,8 @@
   "@search.mediaTypePicker": {
     "description": "Apple tvOS and macOS: label of the segmented media type filter on the Search screen.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "search.noMatches": "No matches for “{query}”",
@@ -37424,7 +38041,8 @@
   "@settings.appLanguage.saveFailed": {
     "description": "Apple Settings > General: error under the App Language picker when the server answered with another failure.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.appLanguage.saveFailedConnection": "Couldn't save the app language. Check the connection and try again.",
@@ -37493,6 +38111,55 @@
   "settings.audio.directHdAudioFooter": "Pass TrueHD and DTS to your receiver. Turn off if sound stops.",
   "@settings.audio.directHdAudioFooter": {
     "description": "Android TV Settings > Playback > Streaming: help text under the Direct HD Audio Passthrough switch. Dolby TrueHD, DTS, DTS-HD, Dolby Digital Plus, PCM, Fire TV and Surround Sound are product or setting names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundAutomatic": "Automatic",
+  "@settings.audio.surroundAutomatic": {
+    "description": "Android TV Settings > Playback > Advanced: default choice of the Surround Passthrough setting (settings.audio.surroundPassthrough). Silo sends each surround format the sound system reports it can play.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundAutomaticDetail": "Sends every surround format your sound system says it supports.",
+  "@settings.audio.surroundAutomaticDetail": {
+    "description": "Android TV Settings > Playback > Advanced: line under the Automatic choice in the Surround Passthrough picker.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundDtsCore": "DTS Core Only",
+  "@settings.audio.surroundDtsCore": {
+    "description": "Android TV Settings > Playback > Advanced: choice of the Surround Passthrough setting that sends only the standard DTS part (the core) of a DTS-HD soundtrack. DTS is an audio format name.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundDtsCoreDetail": "Plays DTS-HD as standard DTS. Choose this if DTS-HD videos have no sound.",
+  "@settings.audio.surroundDtsCoreDetail": {
+    "description": "Android TV Settings > Playback > Advanced: line under the DTS Core Only choice in the Surround Passthrough picker. DTS and DTS-HD are audio format names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundOffDetail": "Decodes surround sound on this device. Some TVs and soundbars then play it in stereo.",
+  "@settings.audio.surroundOffDetail": {
+    "description": "Android TV Settings > Playback > Advanced: line under the Off choice in the Surround Passthrough picker. With Off, Silo decodes the audio itself instead of sending it to the sound system as it is.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundPassthrough": "Surround Passthrough",
+  "@settings.audio.surroundPassthrough": {
+    "description": "Android TV Settings > Playback > Advanced: row label and picker title for which surround formats Silo sends undecoded to the TV, soundbar or receiver. Choices: Automatic, DTS Core Only, Off.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundPassthroughFooter": "Change this if some videos play without sound on your soundbar or receiver.",
+  "@settings.audio.surroundPassthroughFooter": {
+    "description": "Android TV Settings > Playback > Advanced: help text shown while the Surround Passthrough row has focus.",
     "x-platforms": [
       "android"
     ]
@@ -37628,6 +38295,13 @@
     "description": "Row label for the size of poster cards in Cards & Posters. On Android phone and Apple it is a row on Settings → Interface; on TV (Android and Apple) it is the row label and picker title in Settings > General > Cards & Posters.",
     "x-platforms": [
       "apple",
+      "android"
+    ]
+  },
+  "settings.cards.posterSizeSaveFailed": "Couldn’t save the poster size.",
+  "@settings.cards.posterSizeSaveFailed": {
+    "description": "Android phone and TV Settings: note under Poster Size when saving it failed and the previous size came back.",
+    "x-platforms": [
       "android"
     ]
   },
@@ -38529,14 +39203,16 @@
   "@settings.downloads.autoDeleteNewSubscriptions": {
     "description": "Toggle making new series download monitors delete watched episodes by default.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.downloads.autoDeleteNewSubscriptionsCaption": "Default for newly monitored shows.",
   "@settings.downloads.autoDeleteNewSubscriptionsCaption": {
     "description": "Short caption under Auto-delete for new subscriptions.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.downloads.cleanup": "Cleanup",
@@ -38893,7 +39569,8 @@
   "@settings.general.posterSyncRefusedTv": {
     "description": "Note below Poster Size in Vega TV General settings after the server definitively rejects an edit.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.general.posterSyncUnavailableTv": "Interface settings are read-only until server support can be verified.",
@@ -39081,21 +39758,31 @@
   "@settings.heldChange.body": {
     "description": "Footer under Try Again and Discard Held Change in Vega TV General settings. Automatic retries for the poster preference have run out and the setting remains saved locally.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.heldChange.discard": "Discard Held Change",
   "@settings.heldChange.discard": {
     "description": "Apple Settings (iPhone, iPad, Mac, Apple TV): destructive button that drops a settings change the server didn't save and goes back to the server's value.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
+    ]
+  },
+  "settings.heldChange.discardNeedsServer": "Couldn’t reach the server to discard this change. It stays on this device until the server can be reached.",
+  "@settings.heldChange.discardNeedsServer": {
+    "description": "Android phone and TV Settings: replaces the message under Not Saved after Discard Held Change could not reach the server to read the value to go back to.",
+    "x-platforms": [
+      "android"
     ]
   },
   "settings.heldChange.header": "Not Saved",
   "@settings.heldChange.header": {
     "description": "Apple Settings (iPhone, iPad, Mac): section heading over the actions for a settings change the server didn't save.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.heldChange.headerTv": "NOT SAVED",
@@ -39109,7 +39796,8 @@
   "@settings.heldChange.tryAgain": {
     "description": "Apple Settings (iPhone, iPad, Mac, Apple TV): button that sends a settings change the server didn't save again. Shown under Not Saved.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.homeSections.description": "Choose which Home rows are visible and edit the order in which they appear on this Android TV.",
@@ -40332,7 +41020,8 @@
   "@settings.playback.rejectedChange": {
     "description": "Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: message under Not Saved when the server refused a playback change.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.playback.rejectedOk": "OK",
@@ -40592,7 +41281,8 @@
   "@settings.profilePrefs.chooseProfile": {
     "description": "Apple Settings > Subtitles (iPhone, iPad, Mac, Apple TV): error when a subtitle preference is saved with no profile chosen.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.profilePrefs.overrideDevice": "This device, for this profile, has a more specific subtitle setting. Changes here update the profile default, but the device override still applies.",
@@ -40667,7 +41357,8 @@
   "@settings.profilePrefs.unreachable": {
     "description": "Apple Settings > Subtitles (iPhone, iPad, Mac, Apple TV): error when the change couldn't be sent to the server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.profilePrefs.unsupported": "This server can't store that preference.",
@@ -41052,7 +41743,8 @@
     "description": "Short status shown on the Roku Settings screen while a changed setting is being saved. Apple Settings > Subtitles (iPhone, iPad, Mac) and Apple TV Settings > Subtitles: status under the profile's subtitle options while a change saves.",
     "x-platforms": [
       "roku",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "settings.search.clear": "Clear search",
@@ -42950,6 +43642,13 @@
       "android"
     ]
   },
+  "settings.subtitles.followsDeviceCaptions": "Subtitles follow this device’s caption style. When captions are on in Android’s accessibility settings, subtitles also turn on in the caption language set there.",
+  "@settings.subtitles.followsDeviceCaptions": {
+    "description": "Android phone and TV: Settings > Subtitles > Appearance: help text under the Use system captions switch while it is on. Captions and caption language are the settings in Android’s own Accessibility > Caption preferences.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.subtitles.followsDevicePrefs": "Language, display behavior, forced captions, and CC/SDH preference follow this device's Accessibility settings.",
   "@settings.subtitles.followsDevicePrefs": {
     "description": "Apple Settings > Subtitles (iPhone, iPad, Mac): footer under the profile's subtitle options while Use Device Settings is on. CC/SDH are caption types.",
@@ -43715,9 +44414,23 @@
       "android"
     ]
   },
+  "settings.video.hdrFooter": "When off, your server converts HDR videos to SDR. Videos it can't convert still play in HDR.",
+  "@settings.video.hdrFooter": {
+    "description": "Android Settings > Playback: help text for the HDR switch. Android TV shows it while the HDR row in Advanced has focus. HDR and SDR (standard dynamic range) are video format names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.video.matchFrameRate": "Match Content Frame Rate",
   "@settings.video.matchFrameRate": {
     "description": "Android TV Settings > Playback > Streaming: switch that changes the display refresh rate to match the video.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.video.matchFrameRateFollowsTv": "Follows your TV’s setting until you change it here.",
+  "@settings.video.matchFrameRateFollowsTv": {
+    "description": "Android TV: Settings, Playback, Advanced; help text under the Match Content Frame Rate switch while the viewer has not set it, so it uses the TV system’s own match content setting.",
     "x-platforms": [
       "android"
     ]
@@ -46256,7 +46969,8 @@
     },
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "setup.discovered.privateNetwork": "Private network · {host}",
@@ -46268,7 +46982,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.error.cleartextIdentity": "Could not safely identify this HTTP server.",
@@ -46432,7 +47147,8 @@
   "@setup.notReady.title": {
     "description": "Apple (iPhone, iPad, Mac): headline when the server still needs its administrator to finish setup (server needs setup screen and the saved-server recovery screen; on Apple TV the recovery screen too).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.phone.aside": "No phone nearby?",
@@ -46530,21 +47246,24 @@
   "@setup.recovery.badgeNotRecognized": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: warning badge on the server card when the address no longer answers as the saved Silo server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.error.forgetFailed": "Silo couldn't forget this server. Try again.",
   "@setup.recovery.error.forgetFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error when removing the saved server failed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.forget": "Forget this server",
   "@setup.recovery.forget": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: button that asks to remove this saved server from the device.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.forgetBody": "This removes the saved connection and sign-in credentials for {server} from this device. This can't be undone.",
@@ -46556,42 +47275,48 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.forgetBodyUnnamed": "This removes the saved connection and sign-in credentials for this server from this device. This can't be undone.",
   "@setup.recovery.forgetBodyUnnamed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: message of the confirmation before removing the saved server when its name is unknown.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.forgetConfirm": "Forget Server",
   "@setup.recovery.forgetConfirm": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: destructive confirm button that removes the saved server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.forgetTitle": "Forget this server?",
   "@setup.recovery.forgetTitle": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: title of the confirmation before removing the saved server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.leadNeedsSetup": "Ask the server administrator to finish setup, then try again. Your saved sign-in information has not been removed.",
   "@setup.recovery.leadNeedsSetup": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: text under the headline when the server still needs administrator setup.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.leadNotRecognized": "The server may have moved, been reset, or this address may no longer point to Silo. Your saved sign-in information has not been removed.",
   "@setup.recovery.leadNotRecognized": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: text under the headline when the address no longer answers as the saved Silo server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.leadUpdate": "{message} Your saved sign-in information has not been removed.",
@@ -46603,14 +47328,16 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.manageServers": "Manage servers",
   "@setup.recovery.manageServers": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen (a saved server can't accept the saved sign-in): button that opens the list of saved servers.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.serverAddress": "Server address: {address}",
@@ -46622,63 +47349,72 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.serverChanged": "The server changed while it was being checked. Try again.",
   "@setup.recovery.serverChanged": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the server's state changed during the check.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.serverFallback": "Your server",
   "@setup.recovery.serverFallback": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: server card name when the saved server has no name.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.stillAppUpdate": "This server still requires a newer version of Silo.",
   "@setup.recovery.stillAppUpdate": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the server still needs a newer app.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.stillNotRecognized": "This address still doesn't look like a Silo server.",
   "@setup.recovery.stillNotRecognized": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the address still doesn't answer as Silo.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.stillServerUpdate": "This server still needs to be updated.",
   "@setup.recovery.stillServerUpdate": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the server still needs an update.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.stillUnreachable": "We still can't reach this server. Your saved sign-in information is unchanged.",
   "@setup.recovery.stillUnreachable": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the server couldn't be reached.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.titleAppUpdate": "Update Silo",
   "@setup.recovery.titleAppUpdate": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: headline when the server needs a newer version of this app.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.recovery.titleNotRecognized": "Can't open this server",
   "@setup.recovery.titleNotRecognized": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: headline when the address no longer answers as the saved Silo server.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "setup.scheme.auto": "Auto",
@@ -46853,7 +47589,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "shell.card.yearsToPresent": "{first} – Present",
@@ -46865,7 +47602,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "x-maxLength": 12
   },
@@ -48087,28 +48825,32 @@
   "@shell.sidebar.close": {
     "description": "Apple (iPad): accessibility label of the back-arrow button at the top of the sidebar that closes it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "shell.sidebar.open": "Open sidebar",
   "@shell.sidebar.open": {
     "description": "Apple (iPad): accessibility label of the leading header button that opens the sidebar while it is collapsed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "shell.sidebar.section.discover": "Discover",
   "@shell.sidebar.section.discover": {
     "description": "Apple (Mac): heading of the sidebar group with Search, For You, Requests and Calendar; shown in capitals.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "shell.sidebar.section.libraries": "Libraries",
   "@shell.sidebar.section.libraries": {
     "description": "Apple (Mac): heading of the sidebar group that lists the profile's libraries; shown in capitals.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "shell.sidebar.section.yourStuff": "Your Stuff",
@@ -48784,56 +49526,64 @@
   "@signIn.forgot.error.failed": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: error when the reset request got an unexpected answer.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.error.loginRequired": "Enter your username or email.",
   "@signIn.forgot.error.loginRequired": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: error when the field is empty and the person pressed Send reset link.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.error.rateLimited": "Too many requests from this network. Wait a minute, then try again.",
   "@signIn.forgot.error.rateLimited": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: error when the server limits reset requests from this network.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.lead": "Enter your username or email. If it matches an account, we'll email that account a link to choose a new password.",
   "@signIn.forgot.lead": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: line under the headline explaining what happens after sending.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.link": "Forgot password?",
   "@signIn.forgot.link": {
     "description": "Apple (iPhone, iPad, Mac) sign-in screen: small button under the password field that opens the Reset password screen, shown when the server can email reset links.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.loginPlaceholder": "Username or email",
   "@signIn.forgot.loginPlaceholder": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: placeholder in the field for the account's username or email address.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.send": "Send reset link",
   "@signIn.forgot.send": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: main button that asks the server to email a password reset link.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.sending": "Sending…",
   "@signIn.forgot.sending": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: label of the send button while the request is being sent.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.sentLead": "If {login} matches an account with an email address, we sent that address a link to choose a new password. Once you've chosen it, sign in here.",
@@ -48845,35 +49595,40 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.sentNote": "Nothing after a few minutes? Check your spam folder, then try again.",
   "@signIn.forgot.sentNote": {
     "description": "Apple (iPhone, iPad, Mac): small note under Check your email after a reset link was requested.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.sentTitle": "Check your email",
   "@signIn.forgot.sentTitle": {
     "description": "Apple (iPhone, iPad, Mac): headline after a password reset link was requested.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.title": "Reset password",
   "@signIn.forgot.title": {
     "description": "Apple (iPhone, iPad, Mac): headline of the Reset password screen, opened from Forgot password? on the sign-in screen.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgot.unavailableLead": "This server doesn't offer password resets from the sign-in screen. Ask your server admin to reset your password.",
   "@signIn.forgot.unavailableLead": {
     "description": "Apple (iPhone, iPad, Mac) Reset password screen: line shown when the server stopped offering self-service password resets.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "signIn.forgotPassword": "Forgot your password? Ask the server admin.",
@@ -53374,7 +54129,8 @@
   "@subtitleSearch.allLanguagesHeader": {
     "description": "Apple iOS and tvOS: heading above the full language list in the subtitle search and AI subtitles sheets (iPhone, iPad) and panels (Apple TV), shown when suggested languages are listed above it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "subtitleSearch.backToLanguages": "Back to languages",
@@ -53576,7 +54332,8 @@
   "@subtitleSearch.originalLanguage": {
     "description": "Apple iOS and tvOS: small tag under a suggested language in the AI subtitles list, marking the language spoken in the video's audio.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "subtitleSearch.pickLanguageNote": "Pick a language and Silo searches its subtitle providers for this video.",
@@ -53591,7 +54348,8 @@
     "description": "Small tag on a language row in the Roku subtitle search panel marking the user's preferred language. Apple iOS and tvOS: small tag under the preferred language in the subtitle search and AI subtitles language lists.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "subtitleSearch.preferredHeader": "Preferred language",
@@ -53702,7 +54460,8 @@
   "@subtitleSearch.suggestedHeader": {
     "description": "Apple iOS: heading above the suggested languages (preferred, original or spoken) at the top of the iPhone and iPad subtitle search and AI subtitles sheets.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "subtitleSearch.title": "Search Subtitles",
@@ -57528,7 +58287,8 @@
     "description": "Loading text on the Roku Up Next panel while the app looks up the next episode. Apple iOS/tvOS: loading text on the player's Up Next screen.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "upNext.finishedTitle": "You've finished {title}",
@@ -57540,7 +58300,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.heading": "Up Next",
@@ -57592,7 +58353,8 @@
     "description": "Error message on the Roku Up Next panel when the next episode could not be loaded; the On Deck row below offers alternatives, or the user can go back. Apple tvOS: message on the player's Up Next screen above On Deck.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "upNext.lookupFailedAlone": "Couldn't load the next episode. Go back to choose something else.",
@@ -57600,7 +58362,8 @@
     "description": "Error message on the Roku Up Next panel when the next episode could not be loaded and no alternatives are shown; the user can go back. Apple iOS: message on the player's Up Next screen.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "upNext.nextEpisode": "Next Episode",
@@ -57621,7 +58384,8 @@
   "@upNext.nextPartFailed": {
     "description": "Apple iOS/tvOS/macOS: Up Next panel during shuffle, when the next part of the item that just played could not start.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.nextPartFailedTitle": "Couldn't play the next part",
@@ -57635,7 +58399,8 @@
   "@upNext.nextPickFailed": {
     "description": "Apple iOS/tvOS/macOS: Up Next panel during shuffle, when the next randomly picked item could not start.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.nextPickFailedTitle": "Couldn't start the next pick",
@@ -57659,7 +58424,8 @@
     "description": "Message on the Roku Up Next panel when there is no next episode; the On Deck row below offers other titles to pick from. Apple tvOS: message on the player's Up Next screen above On Deck.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "upNext.onDeck": "On Deck",
@@ -57678,7 +58444,8 @@
   "@upNext.pickFromOnDeck": {
     "description": "Apple tvOS: message on the player's Up Next screen after a movie ends, above the On Deck row of in-progress and next-up titles.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.picking": "Picking at random",
@@ -57686,7 +58453,8 @@
     "description": "Loading text on the Roku Up Next panel while shuffle picks a random item. Apple iOS/tvOS: loading text on the player's Up Next screen during shuffle.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "upNext.playNow": "Play Next Up",
@@ -57744,7 +58512,8 @@
   "@upNext.startFailed": {
     "description": "Apple iOS: Up Next screen when the next episode failed to start.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.startFailedWithError": "Couldn't start the next episode: {error} Try again or go back.",
@@ -57756,7 +58525,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.startFailedWithErrorOnDeck": "Couldn't start the next episode: {error} Try again, pick something from On Deck, or go back.",
@@ -57768,7 +58538,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "upNext.startPickFailed": "Couldn't start the next pick. Try again or go back.",
@@ -57786,7 +58557,8 @@
   "@update.appRequired": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown on sign-in, pairing, playback, settings and other screens when the server no longer accepts this version of the app; the user should update the app.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "update.body": "This server runs an older Silo release that this app no longer supports. Update the server, then try again.",
@@ -57802,7 +58574,8 @@
     "description": "Heading on a Roku full-screen message saying the connected server software is too old for this app. Apple (iPhone, iPad, Mac, Apple TV): headline of the saved-server recovery screen when the server is too old.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "update.mismatchBody": "{server} answered from a different address, so this Roku won't send your sign-in to it. Check the server's address and proxy settings, then try again.",
@@ -57835,7 +58608,8 @@
   "@update.serverRequired": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown on sign-in, pairing, playback, settings and other screens when the connected Silo server is too old for this version of the app.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.action.dismiss": "Dismiss",
@@ -58179,7 +58953,8 @@
     "description": "Roku: lobby button shown when the chosen title is unavailable, to pick a different one. Apple (iPhone, iPad, Apple TV): lobby button shown to the host while the party is playing, to choose a different title for everyone.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "watchParty.button.chooseTitle": "Choose a title",
@@ -58200,7 +58975,8 @@
     "description": "Roku: button that sends every member back to the lobby from playback. Apple (iPhone, iPad, Apple TV): same lobby button shown when this device's player reached the end of the title.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "watchParty.button.returnToPlayback": "Return to playback",
@@ -58649,7 +59425,8 @@
     "description": "Roku: message in the episode picker when the selected season has no episodes. Apple TV: same message in the Watch Party episode picker.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "watchParty.episodes.line": "S{season} · E{episode}",
@@ -58673,21 +59450,24 @@
   "@watchParty.episodes.loading": {
     "description": "Apple TV: Watch Party episode picker, accessibility label of the spinner while a series' seasons and episodes load.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.episodes.noneBody": "Nothing in this season is available to play.",
   "@watchParty.episodes.noneBody": {
     "description": "Apple (iPhone, iPad): Watch Party episode picker, line under No episodes when the season has nothing playable.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.episodes.noneTitle": "No episodes",
   "@watchParty.episodes.noneTitle": {
     "description": "Apple (iPhone, iPad): Watch Party episode picker, heading when the selected season has no episodes to show.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.episodes.numbered": "{number}. {title}",
@@ -58702,7 +59482,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.episodes.reload": "Reload episodes",
@@ -58710,7 +59491,8 @@
     "description": "Roku: button in the episode picker that reloads the list after an error. Apple TV: same button in the Watch Party episode picker.",
     "x-platforms": [
       "apple",
-      "roku"
+      "roku",
+      "android"
     ]
   },
   "watchParty.episodes.suggest": "WATCH PARTY · SUGGEST AN EPISODE",
@@ -59150,7 +59932,8 @@
   "@watchParty.eyebrow.chooseEpisode": {
     "description": "Apple Watch Party media picker: small eyebrow above a series' episode list when the host chooses what to play. Shown in capitals.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.eyebrow.nowWatching": "Now watching · together",
@@ -59173,7 +59956,8 @@
   "@watchParty.eyebrow.suggestEpisode": {
     "description": "Apple Watch Party media picker: small eyebrow above a series' episode list when a member suggests what to play. Shown in capitals.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "watchParty.eyebrow.upNext": "Up next · together",
@@ -161237,7 +162021,8 @@
     "description": "Web: a video or audio track's bit depth, in track details. {depth}: the bit depth, e.g. 10.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "depth": {
@@ -161354,7 +162139,8 @@
     "description": "Web: a video track's frame rate in frames per second, in track details. {rate}: the frame rate, e.g. 23.976.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ],
     "placeholders": {
       "rate": {
@@ -161421,7 +162207,8 @@
     "description": "Web: row label in the Media Info dialog of a detail page (a table of a file's technical details).",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.detail.mediaInfo.row.bitrate": "Bitrate",
@@ -161549,7 +162336,8 @@
     "description": "Web: row label in the Media Info dialog of a detail page (a table of a file's technical details).",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.detail.mediaInfo.row.hearingImpaired": "Hearing Impaired",
@@ -161698,7 +162486,8 @@
     "description": "Web: title of the dialog listing a title's files with their technical details (codecs, tracks, bitrate).",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.detail.mediaInfo.video": "Video",
@@ -174864,7 +175653,8 @@
   "@web.notifications.inbox.requestApproved": {
     "description": "Web Notifications page: body of a notification that an admin approved the profile's request.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.notifications.inbox.requestAvailable": "Request available",
@@ -174885,7 +175675,8 @@
   "@web.notifications.inbox.requestDeclined": {
     "description": "Web Notifications page: body of a notification that an admin declined the profile's request, with no reason given.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.notifications.inbox.requestDeclinedReason": "Your request was declined — {reason}",
@@ -178263,7 +179054,8 @@
   "@web.player.sleepTimer.endOfChapter": {
     "description": "Web player: item in the player's sleep timer menu that stops playback at the end of the current chapter.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.player.sleepTimer.minutes": "{minutes} min",
@@ -178998,14 +179790,16 @@
   "@web.profiles.allowances.setCollectionFailed": {
     "description": "Web title allowances: error toast when allowing or disallowing a collection for a profile failed and the server gave no message.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowances.setTitleFailed": "Failed to change the allowed title",
   "@web.profiles.allowances.setTitleFailed": {
     "description": "Web title allowances: error toast when allowing or disallowing a title for a profile failed and the server gave no message.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.allow": "Allow",
@@ -179013,7 +179807,8 @@
     "description": "Web profile editor dialog: button on a search result that allows it for the profile.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.allowed": "Allowed",
@@ -179021,14 +179816,16 @@
     "description": "Web profile editor dialog: disabled button on a search result that is already allowed.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.collectionsFailed": "Couldn't load the allowed collections.",
   "@web.profiles.allowedTitles.collectionsFailed": {
     "description": "Web profile editor dialog: error when the allowed collections could not load, before a Retry button.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.collectionsHeading": "Allowed collections",
@@ -179036,7 +179833,8 @@
     "description": "Web profile editor dialog: heading and list label of the collections this limited profile may watch.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.collectionsStale": "The allowed collections may be out of date.",
@@ -179051,7 +179849,8 @@
     "description": "Web profile editor dialog: heading and list label of the titles this limited profile may watch above its limit.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.hint": "Titles this profile can watch even though they're above its limit.",
@@ -179059,7 +179858,8 @@
     "description": "Web profile editor dialog: explanation under Allowed titles.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.loading": "Loading…",
@@ -179074,7 +179874,8 @@
     "description": "Web profile editor dialog: empty state of the allowed-title search.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.none": "No titles allowed yet.",
@@ -179082,7 +179883,8 @@
     "description": "Web profile editor dialog: empty state of Allowed titles.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.resultType": "{type, select, movie {movie} series {series} other {{type}}}",
@@ -179102,7 +179904,8 @@
     "description": "Web profile editor dialog: screen-reader label of the allowed-title search results.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.resultsStale": "These results may be out of date.",
@@ -179116,7 +179919,8 @@
   "@web.profiles.allowedTitles.searchFailed": {
     "description": "Web profile editor dialog: error when the allowed-title search failed.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.searchLabel": "Search titles to allow",
@@ -179124,7 +179928,8 @@
     "description": "Web profile editor dialog: screen-reader label of the search box that adds allowed titles.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.searchPlaceholder": "Add a movie or series",
@@ -179153,7 +179958,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.serverTitleCountPaused": "{count, plural, one {Server collection · {count_text} title · Paused: this server collection is hidden} other {Server collection · {count_text} titles · Paused: this server collection is hidden}}",
@@ -179168,7 +179974,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.showMore": "Show more",
@@ -179176,7 +179983,8 @@
     "description": "Web profile editor dialog: button that loads more allowed titles.",
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.stopAllowing": "Stop allowing {name}",
@@ -179189,7 +179997,8 @@
     },
     "x-platforms": [
       "web",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.titleCount": "{count, plural, one {{count_text} title} other {{count_text} titles}}",
@@ -179204,7 +180013,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.titleCountPaused": "{count, plural, one {{count_text} title · Paused: only a manual collection the primary profile made can allow titles} other {{count_text} titles · Paused: only a manual collection the primary profile made can allow titles}}",
@@ -179219,14 +180029,16 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.titlesFailed": "Couldn't load the allowed titles.",
   "@web.profiles.allowedTitles.titlesFailed": {
     "description": "Web profile editor dialog: error when the allowed titles could not load, before a Retry button.",
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.profiles.allowedTitles.titlesStale": "The allowed titles may be out of date.",
@@ -182036,7 +182848,8 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "android"
     ]
   },
   "web.requests.hub.requested": "Requested <createdTime>{created}</createdTime>",
