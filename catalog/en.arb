@@ -86792,9 +86792,51 @@
       "web"
     ]
   },
+  "web.admin.devices.column.account": "Account",
+  "@web.admin.devices.column.account": {
+    "description": "Web: admin Devices page: column heading and sort option for the username of the account the device belongs to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.column.device": "Device",
+  "@web.admin.devices.column.device": {
+    "description": "Web: admin Devices page: column heading and sort option for the device's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.column.lastActive": "Last active",
+  "@web.admin.devices.column.lastActive": {
+    "description": "Web: admin Devices page: column heading and sort option for when the device was last used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.column.overrides": "Overrides",
+  "@web.admin.devices.column.overrides": {
+    "description": "Web: admin Devices page: column heading and sort option for how many playback settings are changed on the device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.description": "Find any device that has used this server and change its playback settings for each profile.",
+  "@web.admin.devices.description": {
+    "description": "Web: admin Devices page: sentence under the page title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.detail.anomalyBadge": "anomaly",
   "@web.admin.devices.detail.anomalyBadge": {
     "description": "Web: admin Devices page: badge (upper case) next to the name of a flagged device in the detail pane.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.detail.back": "Devices",
+  "@web.admin.devices.detail.back": {
+    "description": "Web: admin Devices page: back link on a device's page to the Devices list.",
     "x-platforms": [
       "web"
     ]
@@ -86809,6 +86851,18 @@
   "web.admin.devices.detail.emptyTitle": "Select a device",
   "@web.admin.devices.detail.emptyTitle": {
     "description": "Web: admin Devices page: detail pane heading before a device is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.detail.lastActive": "Last active {time}",
+  "@web.admin.devices.detail.lastActive": {
+    "description": "Web: admin Devices page: when the device was last used, under its name on the device's page. {time}: a relative time such as “2 hours ago”, or a date.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -86862,6 +86916,13 @@
       "web"
     ]
   },
+  "web.admin.devices.detail.settingsTitle": "Device settings",
+  "@web.admin.devices.detail.settingsTitle": {
+    "description": "Web: admin Devices page: heading of the card on a device's page that lists each profile's playback settings on that device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.detail.updated": "updated {time}",
   "@web.admin.devices.detail.updated": {
     "description": "Web: admin Devices page: detail pane header, when the device was last updated. {time}: relative time such as \"3d ago\", or a date.",
@@ -86909,6 +86970,42 @@
       "web"
     ]
   },
+  "web.admin.devices.filters.activityAny": "Any time",
+  "@web.admin.devices.filters.activityAny": {
+    "description": "Web: admin Devices page: option of the Last active menu that shows devices whenever they were last used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.activityDay": "Past 24 hours",
+  "@web.admin.devices.filters.activityDay": {
+    "description": "Web: admin Devices page: option of the Last active menu that shows only devices used in the last 24 hours.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.activityDays": "{days, plural, one {Past {days_text} day} other {Past {days_text} days}}",
+  "@web.admin.devices.filters.activityDays": {
+    "description": "Web: admin Devices page: option of the Last active menu that shows only devices used in the last 7 or 30 days. {days}: the number of days (selects the plural). {days_text}: the same number as printed.",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "days_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.allKinds": "All types",
+  "@web.admin.devices.filters.allKinds": {
+    "description": "Web: admin Devices page: button that shows devices of every type, next to TV, Mobile, Tablet, Desktop and Other.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.filters.anomalies": "Anomalies",
   "@web.admin.devices.filters.anomalies": {
     "description": "Web: admin Devices page: preset filter for devices flagged as anomalies.",
@@ -86944,6 +87041,28 @@
       "web"
     ]
   },
+  "web.admin.devices.filters.inactiveDays": "{days, plural, one {Over {days_text} day ago} other {Over {days_text} days ago}}",
+  "@web.admin.devices.filters.inactiveDays": {
+    "description": "Web: admin Devices page: option of the Last active menu that shows only devices last used more than 30 days ago. {days}: the number of days (selects the plural). {days_text}: the same number as printed.",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "days_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.kindLabel": "Device type",
+  "@web.admin.devices.filters.kindLabel": {
+    "description": "Web: admin Devices page: accessible name of the row of buttons that filter the list by TV, Mobile, Tablet, Desktop or Other.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.filters.lastSeen": "Last seen",
   "@web.admin.devices.filters.lastSeen": {
     "description": "Web: admin Devices page: filter sidebar heading (upper case) for the recency checkboxes.",
@@ -86961,6 +87080,25 @@
   "web.admin.devices.filters.overrideNone": "none",
   "@web.admin.devices.filters.overrideNone": {
     "description": "Web: admin Devices page: override-count filter checkbox for devices with no overrides (the others read 1-2, 3-5, 6+).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.overridesAny": "Any",
+  "@web.admin.devices.filters.overridesAny": {
+    "description": "Web: admin Devices page: option of the Overrides menu that shows devices however many playback settings are changed on them, including none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.filters.overridesAtLeast": "{count} or more",
+  "@web.admin.devices.filters.overridesAtLeast": {
+    "description": "Web: admin Devices page: option of the Overrides menu that shows only devices with at least this many playback settings changed on them. {count}: the number, 1 or 6.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -87133,6 +87271,21 @@
       "web"
     ]
   },
+  "web.admin.devices.list.accounts": "{count, plural, one {{count_text} account} other {{count_text} accounts}}",
+  "@web.admin.devices.list.accounts": {
+    "description": "Web: admin Devices page: how many accounts have a device, shown after the number of devices above the list. {count}: the number (selects the plural). {count_text}: the same number as printed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.list.clearAll": "clear all",
   "@web.admin.devices.list.clearAll": {
     "description": "Web: admin Devices page: device list header button (shown in upper case) that clears every filter.",
@@ -87169,6 +87322,20 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.list.loadFailed": "Couldn’t load devices",
+  "@web.admin.devices.list.loadFailed": {
+    "description": "Web: admin Devices page: heading in place of the list when it can't be read. A Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.list.moreFailed": "Couldn’t load more devices",
+  "@web.admin.devices.list.moreFailed": {
+    "description": "Web: admin Devices page: message at the end of the list when the next devices can't be read. A Try again button follows.",
     "x-platforms": [
       "web"
     ]
@@ -87318,6 +87485,36 @@
   "web.admin.devices.row.anomalyTitle": "Anomaly: override pattern diverges from platform peers, or device is dormant",
   "@web.admin.devices.row.anomalyTitle": {
     "description": "Web: admin Devices page: tooltip of the red dot on a flagged device in the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.row.moreProfiles": "{names} + {count} more",
+  "@web.admin.devices.row.moreProfiles": {
+    "description": "Web: admin Devices page: profiles that use a device, when there are more than fit. {names}: the first profile names as a list. {count}: how many more there are.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.row.overrides": "{count, plural, one {{count_text} override} other {{count_text} overrides}}",
+  "@web.admin.devices.row.overrides": {
+    "description": "Web: admin Devices page: how many playback settings are changed on a device, in its row on a phone. {count}: the number (selects the plural). {count_text}: the same number as printed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
