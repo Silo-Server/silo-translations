@@ -87590,6 +87590,13 @@
       "web"
     ]
   },
+  "web.admin.devices.column.devices": "Devices",
+  "@web.admin.devices.column.devices": {
+    "description": "Web: admin Devices page: column heading and sort option for how many devices a user has.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.column.lastActive": "Last active",
   "@web.admin.devices.column.lastActive": {
     "description": "Web: admin Devices page: column heading and sort option for when the device was last used.",
@@ -87600,6 +87607,13 @@
   "web.admin.devices.column.overrides": "Overrides",
   "@web.admin.devices.column.overrides": {
     "description": "Web: admin Devices page: column heading and sort option for how many playback settings are changed on the device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.column.user": "User",
+  "@web.admin.devices.column.user": {
+    "description": "Web: admin Devices page: column heading and sort option for the username of the person whose device it is.",
     "x-platforms": [
       "web"
     ]
@@ -88124,6 +88138,35 @@
       "web"
     ]
   },
+  "web.admin.devices.list.moreUsersFailed": "Couldn’t load more users",
+  "@web.admin.devices.list.moreUsersFailed": {
+    "description": "Web: admin Devices page: message at the end of the list of users when the next ones can't be read. A Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.list.userDevicesFailed": "Couldn’t load this user’s devices",
+  "@web.admin.devices.list.userDevicesFailed": {
+    "description": "Web: admin Devices page: message under a user's row, opened to show their devices, when the devices can't be read. A Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.list.users": "{count, plural, one {{count_text} user} other {{count_text} users}}",
+  "@web.admin.devices.list.users": {
+    "description": "Web: admin Devices page: how many users have a device, shown beside the number of devices above the list. {count}: the number (selects the plural). {count_text}: the same number as printed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.devices.readout.acrossProfiles": "{count, plural, one {across {count_text} profile} other {across {count_text} profiles}}",
   "@web.admin.devices.readout.acrossProfiles": {
     "description": "Web: admin Devices page: detail pane line under the override count. {count}: the number of profiles that used the device. {count_text}: the same number as shown, without digit grouping.",
@@ -88463,6 +88506,27 @@
   "web.admin.devices.unnamedDevice": "Unnamed device",
   "@web.admin.devices.unnamedDevice": {
     "description": "Web: admin Devices page: shown instead of the device name when the client sent none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.view.devices": "All devices",
+  "@web.admin.devices.view.devices": {
+    "description": "Web: admin Devices page: tab that lists every device on its own row. The other tab is By user.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.view.label": "View",
+  "@web.admin.devices.view.label": {
+    "description": "Web: admin Devices page: accessible name of the two tabs that switch the page between By user and All devices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.devices.view.users": "By user",
+  "@web.admin.devices.view.users": {
+    "description": "Web: admin Devices page: tab that lists the people who use the server, each with their devices. The other tab is All devices.",
     "x-platforms": [
       "web"
     ]
