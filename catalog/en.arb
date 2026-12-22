@@ -182967,6 +182967,20 @@
       "web"
     ]
   },
+  "web.requests.system.action.approve": "Approve",
+  "@web.requests.system.action.approve": {
+    "description": "Web, Requests: button that approves someone's request for a movie or series, when the request plugin gives the button no text of its own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.system.action.decline": "Decline",
+  "@web.requests.system.action.decline": {
+    "description": "Web, Requests: button that declines someone's request for a movie or series, when the request plugin gives the button no text of its own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.requests.system.actionFailed": "That didn’t go through. Try again.",
   "@web.requests.system.actionFailed": {
     "description": "Web, Requests: error after an action on a request (approve, cancel, …) failed without a reason from the server.",
@@ -182976,7 +182990,7 @@
   },
   "web.requests.system.actionFor": "{action}: {title}",
   "@web.requests.system.actionFor": {
-    "description": "Web, Requests: spoken name of a button on a request, so buttons of different requests can be told apart. {action} is the button's own text from the request plugin, such as Approve; {title} is the requested movie or series.",
+    "description": "Web, Requests: spoken name of a button on a request, so buttons of different requests can be told apart. {action} is the button's own text, such as Approve; {title} is the requested movie or series.",
     "x-platforms": [
       "web"
     ],
