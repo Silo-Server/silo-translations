@@ -126212,7 +126212,7 @@
   },
   "web.admin.settings.requests.permissions.added": "{count, plural, one {The plugin added {count_text} permission setting. It’s off until you turn it on.} other {The plugin added {count_text} permission settings. They’re off until you turn them on.}}",
   "@web.admin.settings.requests.permissions.added": {
-    "description": "Web admin, Requests settings page, Permissions: notice after a newer version of the request plugin added permissions. The new rows carry a New badge.",
+    "description": "Web admin, Requests settings page, Permissions: notice after a newer version of the request plugin added permissions. The new rows carry a New badge. {count} is the number of new permissions and selects the plural; {count_text} is the same number as digits.",
     "x-platforms": [
       "web"
     ],
@@ -126263,7 +126263,7 @@
   },
   "web.admin.settings.requests.permissions.levelWithLimit": "{level}, {limit}",
   "@web.admin.settings.requests.permissions.levelWithLimit": {
-    "description": "Web admin, an account's request permissions: value of one permission. {limit} is such as 5 requests per 7 days.",
+    "description": "Web admin, an account's request permissions: value of one permission. {level} is Allowed or Needs approval. {limit} is such as 5 requests per 7 days.",
     "x-platforms": [
       "web"
     ],
@@ -126321,7 +126321,7 @@
   },
   "web.admin.settings.requests.permissions.suggestion": "{permission}, {media}: {level}",
   "@web.admin.settings.requests.permissions.suggestion": {
-    "description": "Web admin, Requests settings page, Permissions: one suggested setting. {level} is Needs approval or Allowed.",
+    "description": "Web admin, Requests settings page, Permissions: one suggested setting. {permission} is the permission's name, such as Request titles. {media} is Movies or Series. {level} is Needs approval or Allowed.",
     "x-platforms": [
       "web"
     ],
@@ -127721,7 +127721,7 @@
   },
   "web.admin.settings.requests.system.notReady": "{name} can’t take requests yet. {problem}",
   "@web.admin.settings.requests.system.notReady": {
-    "description": "Web admin, Requests settings page: warning under the dropdown. {problem} is a sentence from the plugin.",
+    "description": "Web admin, Requests settings page: warning under the dropdown. {name} is the plugin's name. {problem} is a sentence from the plugin.",
     "x-platforms": [
       "web"
     ],
@@ -127738,7 +127738,7 @@
   },
   "web.admin.settings.requests.system.notReadyNoReason": "{name} can’t take requests yet.",
   "@web.admin.settings.requests.system.notReadyNoReason": {
-    "description": "Web admin, Requests settings page: warning under the dropdown when the plugin gives no reason.",
+    "description": "Web admin, Requests settings page: warning under the dropdown when the plugin gives no reason. {name} is the plugin's name.",
     "x-platforms": [
       "web"
     ],
@@ -127779,7 +127779,7 @@
   },
   "web.admin.settings.requests.system.shareEmailDescription": "Send each requester’s account email address to {name} to match people to accounts on another service.",
   "@web.admin.settings.requests.system.shareEmailDescription": {
-    "description": "Web admin, Requests settings page: line under the switch that shares email addresses with the plugin.",
+    "description": "Web admin, Requests settings page: line under the switch that shares email addresses with the plugin. {name} is the plugin's name.",
     "x-platforms": [
       "web"
     ],
@@ -182488,7 +182488,7 @@
   },
   "web.requests.permissions.rowLabel": "{permission}, {media}",
   "@web.requests.permissions.rowLabel": {
-    "description": "Web, request permissions: spoken name of the controls for one permission and one kind of title. {media} is Movies or Series.",
+    "description": "Web, request permissions: spoken name of the controls for one permission and one kind of title. {permission} is the permission's name. {media} is Movies or Series.",
     "x-platforms": [
       "web"
     ],
