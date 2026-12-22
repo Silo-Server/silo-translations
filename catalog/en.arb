@@ -113909,14 +113909,14 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.chatgptConnection.welcomeDescription": "Eligible text AI requests in Silo use your ChatGPT plan. You can manage Silo’s access and usage limits in ChatGPT settings.",
+  "web.admin.settings.ai.chatgptConnection.welcomeDescription": "Silo uses it for eligible text AI requests when ChatGPT plan is the saved Text model provider. You can manage Silo’s access and usage limits in ChatGPT settings.",
   "@web.admin.settings.ai.chatgptConnection.welcomeDescription": {
-    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the dialog after the first account connects.",
+    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the dialog after the first account connects. \"It\" is the ChatGPT plan named in the title. The account can connect while another provider is still saved for the Text model, so this must not say that Silo already uses the plan.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.ai.chatgptConnection.welcomeTitle": "You’re using your ChatGPT plan",
+  "web.admin.settings.ai.chatgptConnection.welcomeTitle": "Your ChatGPT plan is connected",
   "@web.admin.settings.ai.chatgptConnection.welcomeTitle": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: title of the dialog after the first account connects.",
     "x-platforms": [
