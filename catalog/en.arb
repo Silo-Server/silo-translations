@@ -108629,6 +108629,40 @@
       "web"
     ]
   },
+  "web.admin.plugins.configForm.notSetUp": "Not set up",
+  "@web.admin.plugins.configForm.notSetUp": {
+    "description": "Web admin, plugin settings: status beside the name of one of a plugin’s connections that has no settings yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.remove": "Remove",
+  "@web.admin.plugins.configForm.remove": {
+    "description": "Web admin, plugin settings form: button that removes one connection the plugin uses, such as a Radarr server. Opens a confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.removeDescription": "The plugin stops using these settings until you enter them again.",
+  "@web.admin.plugins.configForm.removeDescription": {
+    "description": "Web admin, plugin settings form: text of the dialog that confirms removing one of a plugin’s connections. Nothing is deleted on the connected server itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.removeTitle": "Remove {name}?",
+  "@web.admin.plugins.configForm.removeTitle": {
+    "description": "Web admin, plugin settings form: title of the dialog that confirms removing one of a plugin's connections. {name}: its name from the plugin, such as “4K Radarr”.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Radarr"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.configForm.save": "Save config",
   "@web.admin.plugins.configForm.save": {
     "description": "Web admin, plugin settings form: button that saves the plugin settings, when the plugin gives no label of its own.",
