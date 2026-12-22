@@ -4961,7 +4961,7 @@
   },
   "common.back": "Back",
   "@common.back": {
-    "description": "Back button that returns to the previous screen or panel. Roku: for example in the Up Next panel and on screens that cannot load content. Android phone: screen reader label of the back chevron in a player menu panel, the ebook reader's back arrow, and back buttons in Remote Control and Downloads. Android TV: the Back button of the player's Up Next panel, the server address screen, and the secondary button of the audiobook player's error screen. Apple iOS and tvOS: button in the subtitle search sheet or panel after a search failed, returning to the language list. Web: back buttons in admin pages such as backup restore and AI providers."
+    "description": "Back button that returns to the previous screen or panel. Roku: for example in the Up Next panel and on screens that cannot load content. Android phone: screen reader label of the back chevron in a player menu panel, the ebook reader's back arrow, and back buttons in Remote Control and Downloads. Android TV: the server address screen and the secondary button of the audiobook player's error screen. Apple iOS and tvOS: button in the subtitle search sheet or panel after a search failed, returning to the language list. Web: back buttons in admin pages such as backup restore and AI providers."
   },
   "common.cancel": "Cancel",
   "@common.cancel": {
@@ -25684,6 +25684,14 @@
       "android"
     ]
   },
+  "player.controls.lockTouches": "Lock controls",
+  "@player.controls.lockTouches": {
+    "description": "Action in the mobile video playback menu that disables touch gestures and hides the controls until the viewer unlocks them. Playback continues. This does not lock screen rotation.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "player.controls.nextEpisode": "Next S{season}·E{episode}",
   "@player.controls.nextEpisode": {
     "description": "Android phone: button in the player's tabletop (half-folded) layout that plays the next episode. {season}: its season number. {episode}: its episode number.",
@@ -25829,6 +25837,14 @@
     "description": "Apple iOS: screen reader label of the Picture in Picture button in the iPhone and iPad video player while Picture in Picture is on.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "player.controls.unlockTouches": "Unlock controls",
+  "@player.controls.unlockTouches": {
+    "description": "Button revealed by tapping the video while touch controls are locked. Restores player controls and gestures without changing playback or screen rotation.",
+    "x-platforms": [
+      "apple",
+      "android"
     ]
   },
   "player.controls.volume": "Media volume",
@@ -27731,7 +27747,8 @@
   "@player.orientation.lock": {
     "description": "Apple iOS: screen reader label of the rotation lock button in the iPhone video player while rotation is unlocked; pressing it keeps the current orientation.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.lockHint": "Stops phone movement rotating video. The rotate button still works",
@@ -27766,21 +27783,24 @@
   "@player.orientation.rotateToLandscape": {
     "description": "Apple iOS: screen reader label of the rotate button in the iPhone video player when pressing it turns the screen sideways.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.rotateToPortrait": "Rotate to Portrait",
   "@player.orientation.rotateToPortrait": {
     "description": "Apple iOS: screen reader label of the rotate button in the iPhone video player when pressing it turns the screen upright.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.unlock": "Unlock screen rotation",
   "@player.orientation.unlock": {
     "description": "Apple iOS: screen reader label of the rotation lock button in the iPhone video player while rotation is locked; pressing it lets the video turn with the phone.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.orientation.unlockHint": "Allows video to follow phone orientation",
@@ -27973,14 +27993,16 @@
   "@player.scrubber.fineSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid far up off the seek bar and the playhead moves at the slowest, finest speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.scrubber.halfSpeed": "Half-Speed Scrubbing",
   "@player.scrubber.halfSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid up off the seek bar and the playhead moves at half speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.scrubber.hint": "Select to jump here · Back to cancel",
@@ -27995,7 +28017,8 @@
   "@player.scrubber.quarterSpeed": {
     "description": "Apple iOS: line in the scrub preview bubble of the iPhone and iPad video player when the finger has slid further up off the seek bar and the playhead moves at a quarter of the speed.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "player.seek.holdHint": "← → speed  ·  ◉ play  ·  ↩ cancel",
@@ -33580,6 +33603,169 @@
       "apple"
     ]
   },
+  "remote.devices.accept": "Accept",
+  "@remote.devices.accept": {
+    "description": "Silo Remote. Allow playback to start on this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.add": "Add",
+  "@remote.devices.add": {
+    "description": "Silo Remote. Play the same video on this additional screen in sync.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.all": "Play on all TVs",
+  "@remote.devices.all": {
+    "description": "Silo Remote. Play this video together on all available TVs.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.decline": "Decline",
+  "@remote.devices.decline": {
+    "description": "Silo Remote. Decline a request to play a video on this device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.failed": "Couldn’t change playback. Try again.",
+  "@remote.devices.failed": {
+    "description": "Silo Remote. Shown when changing which screens play a video fails.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.here": "Play here",
+  "@remote.devices.here": {
+    "description": "Silo Remote. Continue the video from another screen on the device in hand.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.invite": "Play on this device?",
+  "@remote.devices.invite": {
+    "description": "Silo Remote. Ask the receiving viewer whether to start a video sent by another device.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.joining": "Joining playback…",
+  "@remote.devices.joining": {
+    "description": "Silo Remote. Status while this screen joins synchronized playback.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.limit": "No streams available. Move playback instead.",
+  "@remote.devices.limit": {
+    "description": "Silo Remote. Adding a screen would exceed the account limit. The viewer can transfer the existing stream.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.move": "Move",
+  "@remote.devices.move": {
+    "description": "Silo Remote. Stop playback on its current screen and continue on the selected device.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.moving": "Moving playback…",
+  "@remote.devices.moving": {
+    "description": "Silo Remote. Status while a video moves between screens.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "remote.devices.name": "Group name",
+  "@remote.devices.name": {
+    "description": "Silo Remote. Label for the name of a saved set of screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.only": "Only here",
+  "@remote.devices.only": {
+    "description": "Silo Remote. Continue playback only on this screen and stop the other screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.remove": "Remove",
+  "@remote.devices.remove": {
+    "description": "Silo Remote. Remove a single screen from synchronized playback.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.save": "Save group",
+  "@remote.devices.save": {
+    "description": "Silo Remote. Save the current set of screens for later.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.skipped": "Couldn’t start playback on {name}.",
+  "@remote.devices.skipped": {
+    "description": "Silo Remote. Shown after the viewer moves a video to another screen, or plays it on several at once, and some screens did not start because they were busy, asleep or refused. {name}: the name of one screen, or a list of screen names already formatted for the language.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.stopAll": "Stop everywhere",
+  "@remote.devices.stopAll": {
+    "description": "Silo Remote. Stop playback on every screen in this group.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.thisDevice": "This device",
+  "@remote.devices.thisDevice": {
+    "description": "Silo Remote. Label for the current phone or tablet in a list of screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.title": "Play on",
+  "@remote.devices.title": {
+    "description": "Silo Remote. Title of the destination list while a video is playing.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.error.chooseTvFirst": "Choose a TV from Home before playing.",
   "@remote.error.chooseTvFirst": {
     "description": "Apple iOS: Remote Control error when playback is sent to a TV but no TV is connected.",
@@ -34714,6 +34900,167 @@
       "web"
     ]
   },
+  "requests.plan.automatic": "Automatic",
+  "@requests.plan.automatic": {
+    "description": "Version choice in request options and fallback label for a request with no version specified. The server chooses which copy to request.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.automaticSeasons": "Automatic",
+  "@requests.plan.automaticSeasons": {
+    "description": "Season choice in request options for a TV series. Leave the season selection to the server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "requests.plan.both": "Standard + 4K",
+  "@requests.plan.both": {
+    "description": "Version choice in request options for requesting both a standard copy and a 4K copy of the same title.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.chooseSeason": "Choose at least one season",
+  "@requests.plan.chooseSeason": {
+    "description": "Season picker hint when upgrading a series requires an explicit season selection.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "requests.plan.continue": "Continue",
+  "@requests.plan.continue": {
+    "description": "Button in the season picker that advances to the remaining request options.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "requests.plan.defaultProfile": "Server default",
+  "@requests.plan.defaultProfile": {
+    "description": "The server decides which quality profile to use. This label follows the copy name, e.g. 4K. Distinguish the server’s default setting from the Standard video version.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.destinationNumber": "Destination {index}",
+  "@requests.plan.destinationNumber": {
+    "description": "Anonymous destination label distinguishing servers in request options. {index} is the positive destination number supplied as text.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
+  "requests.plan.expired": "Review the latest options before confirming your request.",
+  "@requests.plan.expired": {
+    "description": "Request options dialog after the previous offer expired or became invalid. The viewer must check the refreshed choices before submitting.",
+    "x-platforms": [
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.folderNumber": "Folder {index}",
+  "@requests.plan.folderNumber": {
+    "description": "Anonymous folder label in request options. {index} is the positive folder number supplied as text. Never include a path.",
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
+  "requests.plan.libraryFolder": "Library folder",
+  "@requests.plan.libraryFolder": {
+    "description": "Built-in field name for the library folder in current and saved request options. The administrator chooses which folders are available."
+  },
+  "requests.plan.missingSeasons": "Missing aired seasons (automatic)",
+  "@requests.plan.missingSeasons": {
+    "description": "Season picker for a new series request. The server chooses missing seasons that have already aired when the viewer leaves individual seasons unselected.",
+    "x-platforms": [
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.needsApproval": "Requires approval",
+  "@requests.plan.needsApproval": {
+    "description": "Notice in request options when an administrator must approve the selected version before the download can start.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.quality": "Quality",
+  "@requests.plan.quality": {
+    "description": "Quality profile label beside a read-only version in the request options picker.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "requests.plan.qualityProfile": "Quality profile",
+  "@requests.plan.qualityProfile": {
+    "description": "Built-in field name for the quality profile for this copy in current and saved request options. A profile controls which video qualities the media server may obtain.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.selectSeasons": "Select seasons",
+  "@requests.plan.selectSeasons": {
+    "description": "Heading for the season picker when requesting a series.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "requests.plan.selectVersion": "Select version",
+  "@requests.plan.selectVersion": {
+    "description": "Heading above the available versions in the request options dialog.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "requests.plan.settings": "Settings",
+  "@requests.plan.settings": {
+    "description": "Button on an existing media request that opens the settings for that request.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.standard": "Standard",
+  "@requests.plan.standard": {
+    "description": "Version label in request options and request summaries for the regular copy of a title, as distinct from the 4K copy.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.title": "Request options",
+  "@requests.plan.title": {
+    "description": "Button on a movie or series page that opens the version, season and quality choices for a media request.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "requests.plan.uhd": "4K",
+  "@requests.plan.uhd": {
+    "description": "Version label in request options and request summaries for the ultra-high-definition copy of a title.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "requests.reason.already_available": "Already in your library",
   "@requests.reason.already_available": {
     "description": "Reason shown on the Roku request detail screen: the title is already in the user's library, so it cannot be requested. Apple (iPhone, iPad, Mac, Apple TV): same reason on request chips, status lines and error messages. Android phone and TV request screens: same reason on the detail page and in My Requests rows.",
@@ -35260,6 +35607,15 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "requests.target.closed": "Closed",
+  "@requests.target.closed": {
+    "description": "Short status on a media request or one of its versions when the server has closed it and it is no longer active.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "requests.target.done": "{quality} done",
@@ -57117,9 +57473,10 @@
   },
   "upNext.close": "Exit Playback",
   "@upNext.close": {
-    "description": "Apple iOS and tvOS: button on the player's Up Next screen that leaves the player and returns to the screen playback started from. The Keep Watching button beside it returns to the video.",
+    "description": "Button on the player's Up Next screen that leaves the player and returns to the screen playback started from: on Apple iOS and tvOS, and on the Android phone and Android TV Up Next panels. The Keep Watching button beside it returns to the video.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android"
     ],
     "x-maxLength": 24
   },
@@ -57334,7 +57691,7 @@
   },
   "upNext.playNow": "Play Next Up",
   "@upNext.playNow": {
-    "description": "Primary pill button that starts the next episode immediately: on the Up Next panel (Roku, Android phone and TV), on the web player's Playing Next screen, and as the primary button on the Apple iOS and tvOS player's Up Next screen.",
+    "description": "Primary pill button that starts the next item immediately: the next episode, or in a shuffle the next random pick, which can be a film. The label names neither an episode nor a film, and it says that the button plays. On the Up Next panel (Roku, Android phone and TV), on the web player's Playing Next screen, and as the primary button on the Apple iOS and tvOS player's Up Next screen.",
     "x-maxLength": 24
   },
   "upNext.playingNextIn": "{seconds, plural, one {Playing next in # second} other {Playing next in # seconds}}",
@@ -73183,6 +73540,27 @@
   "web.admin.backups.s3.title": "Keep backups in an S3 bucket",
   "@web.admin.backups.s3.title": {
     "description": "Web admin, S3 setup dialog: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.backups.schedule.beforeUpgrade": "Back up before upgrades",
+  "@web.admin.backups.schedule.beforeUpgrade": {
+    "description": "Web admin, Backups page: toggle for the database backup Silo takes when a new version starts, before it changes the database.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.backups.schedule.beforeUpgradeDescription": "Saves the database before a new version changes it. Without this copy, a failed upgrade can only go back to the last nightly or manual backup.",
+  "@web.admin.backups.schedule.beforeUpgradeDescription": {
+    "description": "Web admin, Backups page: description of the Back up before upgrades toggle, warning what turning it off gives up.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.backups.schedule.beforeUpgradeNightlyOff": "Nightly backups is off, so Silo takes no backup before upgrades either.",
+  "@web.admin.backups.schedule.beforeUpgradeNightlyOff": {
+    "description": "Web admin, Backups page: description of the Back up before upgrades toggle while the Nightly backups toggle is off, which also stops this backup.",
     "x-platforms": [
       "web"
     ]
@@ -109883,6 +110261,13 @@
       "web"
     ]
   },
+  "web.admin.requests.action.retryRequired": "Retry failed copies",
+  "@web.admin.requests.action.retryRequired": {
+    "description": "Admin queue action to retry failed copies of a request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.bulk.approve": "{count, plural, one {Approve {count_text}} other {Approve {count_text}}}",
   "@web.admin.requests.bulk.approve": {
     "description": "Web admin, Requests page: Needs approval tab, button that approves the selected requests. {count}: number selected. {count_text}: the same number as digits.",
@@ -110045,6 +110430,54 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.close.copy": "Close copy",
+  "@web.admin.requests.close.copy": {
+    "description": "Admin queue action to stop tracking a single copy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.close.copyDescription": "Silo will stop tracking only this copy of “{title}” ({copy}). It can be requested again. Other copies and the order on the server will stay unchanged.",
+  "@web.admin.requests.close.copyDescription": {
+    "description": "Admin confirmation for one copy. {title} is the movie or series name and {copy} identifies the version, quality and server.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "copy": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.close.copyTitle": "Close this copy?",
+  "@web.admin.requests.close.copyTitle": {
+    "description": "Admin confirmation heading for closing one copy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.close.description": "Silo will stop tracking all outstanding copies of “{title}”. They can be requested again. Available copies and orders on the server will stay unchanged.",
+  "@web.admin.requests.close.description": {
+    "description": "Admin confirmation for all outstanding copies. {title} is the movie or series name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.close.title": "Close this request?",
+  "@web.admin.requests.close.title": {
+    "description": "Admin confirmation heading for closing a whole request.",
     "x-platforms": [
       "web"
     ]
@@ -111001,6 +111434,13 @@
       "web"
     ]
   },
+  "web.admin.requests.event.copyClosed": "Copy closed",
+  "@web.admin.requests.event.copyClosed": {
+    "description": "Admin request history event for closing one copy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.event.created": "Requested",
   "@web.admin.requests.event.created": {
     "description": "Web admin, Requests page, request details dialog: History entry: the request was made.",
@@ -111053,6 +111493,13 @@
   "web.admin.requests.event.queued": "Sent to the server",
   "@web.admin.requests.event.queued": {
     "description": "Web admin, Requests page, request details dialog: History entry: the request was sent to its server (Radarr, Sonarr…).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.event.requestClosed": "Request closed",
+  "@web.admin.requests.event.requestClosed": {
+    "description": "Admin request history event for closing the entire request.",
     "x-platforms": [
       "web"
     ]
@@ -111403,6 +111850,158 @@
       "web"
     ]
   },
+  "web.admin.requests.options.both": "Both",
+  "@web.admin.requests.options.both": {
+    "description": "Server request setting that both requester and approver can change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.options.default": "Default · {value}",
+  "@web.admin.requests.options.default": {
+    "description": "Default option in the request server editor. {value} is the configured choice’s label.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.options.hint": "Choose who can change each setting for a request. Locked settings follow the server and routing rules.",
+  "@web.admin.requests.options.hint": {
+    "description": "Help for assigning who can change each option in the request server editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.options.locked": "Locked",
+  "@web.admin.requests.options.locked": {
+    "description": "Server request setting that neither requester nor approver can change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.options.serverDefault": "Server default",
+  "@web.admin.requests.options.serverDefault": {
+    "description": "Default option in the request server editor when no choice is configured.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.options.title": "Request options",
+  "@web.admin.requests.options.title": {
+    "description": "Heading for editable request settings in the server editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.options.updated": "Request options updated",
+  "@web.admin.requests.options.updated": {
+    "description": "Admin request history event for a change to the request options.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.accepted": "The provider accepted this order. Silo is waiting for a matching library file.",
+  "@web.admin.requests.order.accepted": {
+    "description": "Admin order status while waiting for a file after acceptance.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.check": "Check order",
+  "@web.admin.requests.order.check": {
+    "description": "Admin action to check whether a provider accepted an order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.checked": "Order checked",
+  "@web.admin.requests.order.checked": {
+    "description": "Admin request history event for checking the provider’s order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.confirm": "I checked the provider and confirmed it did not accept this order.",
+  "@web.admin.requests.order.confirm": {
+    "description": "Admin confirmation checkbox for a provider’s rejection of an order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.explain": "This marks the order as failed. It does not send another order.",
+  "@web.admin.requests.order.explain": {
+    "description": "Explanation in the admin dialog for recording a rejected order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.hint": "Check the provider and library without sending another order.",
+  "@web.admin.requests.order.hint": {
+    "description": "Help for the admin action to check an order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.reject": "Mark as rejected",
+  "@web.admin.requests.order.reject": {
+    "description": "Admin action to record a provider’s rejection of an order.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.rejection_confirmed": "Rejection confirmed",
+  "@web.admin.requests.order.rejection_confirmed": {
+    "description": "Admin request history event for confirming a provider’s rejection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.retired": "Order retired",
+  "@web.admin.requests.order.retired": {
+    "description": "Admin request history event when an order was retired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.reused": "Reused existing entry",
+  "@web.admin.requests.order.reused": {
+    "description": "Admin request history event when the provider already had an entry.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.sending": "The order is still being sent. Check again in a moment.",
+  "@web.admin.requests.order.sending": {
+    "description": "Admin order status while sending to the provider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.uncertain": "Check the server directly before marking this order as rejected.",
+  "@web.admin.requests.order.uncertain": {
+    "description": "Admin order warning when acceptance remains uncertain.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.unconfirmed": "Unable to confirm request",
+  "@web.admin.requests.order.unconfirmed": {
+    "description": "Admin request history event when an order could not be confirmed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.order.unconfirmedHint": "Silo couldn’t confirm whether the server accepted this request. Check the order before retrying.",
+  "@web.admin.requests.order.unconfirmedHint": {
+    "description": "Admin queue warning when the provider’s acceptance is unknown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.page.overridesMoved.description": "Open an account to set its request approval and limit. Access groups set them for everyone in the group.",
   "@web.admin.requests.page.overridesMoved.description": {
     "description": "Web admin, Requests page: second line of the toast shown when an old link to the per-account overrides tab sends the admin to the accounts list.",
@@ -111466,12 +112065,149 @@
       "web"
     ]
   },
+  "web.admin.requests.profiles.all": "All compatible profiles",
+  "@web.admin.requests.profiles.all": {
+    "description": "Quality profile policy allowing every compatible profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.allowed": "Available",
+  "@web.admin.requests.profiles.allowed": {
+    "description": "Column heading for profiles allowed in the request quality settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.alternate": "Use the server’s default destination to choose available profiles.",
+  "@web.admin.requests.profiles.alternate": {
+    "description": "Routing rule guidance when the selected destination cannot restrict quality profiles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.choose": "Choose a default profile.",
+  "@web.admin.requests.profiles.choose": {
+    "description": "Admin prompt to select a default request quality profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.clear": "Remove restriction",
+  "@web.admin.requests.profiles.clear": {
+    "description": "Admin action to remove a request destination’s profile restriction.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.default": "Default",
+  "@web.admin.requests.profiles.default": {
+    "description": "Column heading for the default profile in request quality settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.defaultLabel": "Default · {profile}",
+  "@web.admin.requests.profiles.defaultLabel": {
+    "description": "Accessible name of the default profile selector. {profile} is the quality profile’s name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "profile": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.profiles.hint": "Choose which profiles people can use and which one applies by default. New profiles stay hidden when you limit the list.",
+  "@web.admin.requests.profiles.hint": {
+    "description": "Admin guidance on limiting which quality profiles are offered for requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.inherit": "Inherit from server",
+  "@web.admin.requests.profiles.inherit": {
+    "description": "Routing rule option to use the request server’s quality profile policy.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.offline": "Profiles unavailable for {destination}",
+  "@web.admin.requests.profiles.offline": {
+    "description": "Admin warning for an unavailable profile list. {destination} is the media type and variant identifier.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.profiles.paused": "Planning is paused. Resume it to edit these profiles.",
+  "@web.admin.requests.profiles.paused": {
+    "description": "Admin warning for quality profiles on a paused request destination.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.selected": "Selected profiles",
+  "@web.admin.requests.profiles.selected": {
+    "description": "Quality profile policy allowing only the profiles selected by the administrator.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.stale": "The server or its profiles changed. Reset this list and choose the profiles again.",
+  "@web.admin.requests.profiles.stale": {
+    "description": "Admin warning when the list of allowed request profiles is out of date.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.title": "Available quality profiles",
+  "@web.admin.requests.profiles.title": {
+    "description": "Heading for the list of quality profiles allowed for requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.profiles.unavailable": "The profiles for this rule are unavailable. Check the server settings.",
+  "@web.admin.requests.profiles.unavailable": {
+    "description": "Routing rule warning when quality profiles cannot be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.queue.adminViews": "Admin views",
+  "@web.admin.requests.queue.adminViews": {
+    "description": "Label for the admin request queue views.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.queue.allClear": "All clear",
   "@web.admin.requests.queue.allClear": {
     "description": "Web admin, Requests page: title of the empty panel when a tab has no requests.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.requests.queue.availableCount": "{available} of {total} available",
+  "@web.admin.requests.queue.availableCount": {
+    "description": "Admin request queue summary. {available} is the formatted count of available copies and {total} is the formatted count of all copies.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "available": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.requests.queue.byRoute": "by {route}",
   "@web.admin.requests.queue.byRoute": {
@@ -111488,6 +112224,25 @@
   "web.admin.requests.queue.clearUserFilter": "Show requests from every account",
   "@web.admin.requests.queue.clearUserFilter": {
     "description": "Web admin, Requests page: accessible name of the button that removes the one-account filter.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.queue.collapse": "Collapse {title}",
+  "@web.admin.requests.queue.collapse": {
+    "description": "Accessible name of the admin queue button to hide details for the movie or series {title}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.queue.collapseAll": "Collapse all",
+  "@web.admin.requests.queue.collapseAll": {
+    "description": "Admin queue action to hide details for every request.",
     "x-platforms": [
       "web"
     ]
@@ -111528,6 +112283,25 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.queue.expand": "Expand {title}",
+  "@web.admin.requests.queue.expand": {
+    "description": "Accessible name of the admin queue button to show details for the movie or series {title}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.requests.queue.expandAll": "Expand all",
+  "@web.admin.requests.queue.expandAll": {
+    "description": "Admin queue action to show details for every request.",
     "x-platforms": [
       "web"
     ]
@@ -111630,6 +112404,13 @@
       "web"
     ]
   },
+  "web.admin.requests.queue.optional": "Optional",
+  "@web.admin.requests.queue.optional": {
+    "description": "Admin queue badge for a copy that is not required.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.queue.refresh": "Refresh",
   "@web.admin.requests.queue.refresh": {
     "description": "Web admin, Requests page: button that reads the queue again.",
@@ -111645,6 +112426,20 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.queue.requestedVersion": "Requested version",
+  "@web.admin.requests.queue.requestedVersion": {
+    "description": "Admin queue label for the version the requester selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.queue.routingRule": "Routing rule",
+  "@web.admin.requests.queue.routingRule": {
+    "description": "Admin queue label for the rule that routed the copy.",
     "x-platforms": [
       "web"
     ]
@@ -112165,6 +112960,13 @@
   "web.admin.requests.rowDialog.tmdbListLinkHelp": "Paste a public list from themoviedb.org. Silo reads it again about every 12 hours.",
   "@web.admin.requests.rowDialog.tmdbListLinkHelp": {
     "description": "Web admin, Requests > Discover Page, Add row / Edit row dialog: help under the TMDB list link field. themoviedb.org is a website address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.target.closed": "Closed",
+  "@web.admin.requests.target.closed": {
+    "description": "Admin queue status for a copy that Silo no longer tracks.",
     "x-platforms": [
       "web"
     ]
@@ -123864,6 +124666,13 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.list.destination": "Destination",
+  "@web.admin.settings.requests.list.destination": {
+    "description": "Column heading for where a request routing rule sends requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.list.drag": "Drag {rule}",
   "@web.admin.settings.requests.list.drag": {
     "description": "Web admin, Requests settings page, routing rule list: accessible name of a rule's drag handle. {rule}: the rule's name.",
@@ -123973,6 +124782,18 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.list.editRule": "Edit {name}",
+  "@web.admin.settings.requests.list.editRule": {
+    "description": "Accessible name of the edit button for the request routing rule named {name}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.settings.requests.list.enabled": "{rule} enabled",
   "@web.admin.settings.requests.list.enabled": {
     "description": "Web admin, Requests settings page, routing rule list: accessible name of the switch that turns a rule on or off. {rule}: the rule's name.",
@@ -124034,6 +124855,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.list.match": "Match",
+  "@web.admin.settings.requests.list.match": {
+    "description": "Column heading for the criteria of a request routing rule.",
     "x-platforms": [
       "web"
     ]
@@ -124140,6 +124968,20 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.list.unmatchedMovies": "Unmatched movies",
+  "@web.admin.settings.requests.list.unmatchedMovies": {
+    "description": "Fallback row for movies that match no request routing rule.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.list.unmatchedSeries": "Unmatched series",
+  "@web.admin.settings.requests.list.unmatchedSeries": {
+    "description": "Fallback row for series that match no request routing rule.",
     "x-platforms": [
       "web"
     ]
@@ -125988,6 +126830,13 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.routing.priorityHint": "The first matching rule handles each version. Changes save automatically.",
+  "@web.admin.settings.requests.routing.priorityHint": {
+    "description": "Admin request routing guidance above the ordered list of rules.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.routing.series": "Series",
   "@web.admin.settings.requests.routing.series": {
     "description": "Web admin, Requests settings page, Where requests go: tab with the series routing rules.",
@@ -126657,7 +127506,7 @@
       "web"
     ]
   },
-  "web.admin.settings.requests.servers.noPlugin": "Install a plugin in <link>Plugins</link> first to connect Sonarr, Radarr, or another request server.",
+  "web.admin.settings.requests.servers.noPlugin": "To connect a request server, install a request plugin in <link>Plugins</link>.",
   "@web.admin.settings.requests.servers.noPlugin": {
     "description": "Web admin, Requests settings page, Servers: shown when no request-server plugin is installed. <link>…</link>: a link to the admin Plugins page.",
     "x-platforms": [
@@ -128898,7 +129747,7 @@
       "web"
     ]
   },
-  "web.admin.settings.search.requests.description": "Approval, request limits, Sonarr and Radarr servers, and request routing.",
+  "web.admin.settings.search.requests.description": "Approval, request limits, servers, and routing.",
   "@web.admin.settings.search.requests.description": {
     "description": "Web admin, settings search: one-line summary of the Requests settings page, under its name in admin search results and at the top of the page.",
     "x-platforms": [
@@ -181284,6 +182133,187 @@
       "web"
     ]
   },
+  "web.requests.options.approver": "Approver",
+  "@web.requests.options.approver": {
+    "description": "Role in saved request settings and in the server’s list of people allowed to change them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.changed": "The available settings changed. Choose again before continuing.",
+  "@web.requests.options.changed": {
+    "description": "Request dialog warning when the available settings have changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.choose": "Choose an option",
+  "@web.requests.options.choose": {
+    "description": "Request dialog placeholder for an unselected setting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.edit": "Edit options",
+  "@web.requests.options.edit": {
+    "description": "Button to edit a request’s settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.editFor": "Edit options for {title}",
+  "@web.requests.options.editFor": {
+    "description": "Accessible name of the edit button in My Requests. {title} is the movie or series name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.requests.options.editTitle": "Edit options for {title}",
+  "@web.requests.options.editTitle": {
+    "description": "Heading when editing an existing request for the movie or series {title}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.requests.options.failure": "Could not load request options. Try again.",
+  "@web.requests.options.failure": {
+    "description": "Error loading settings in the season request dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.hint": "These settings apply to this request only.",
+  "@web.requests.options.hint": {
+    "description": "Note in the request options dialog about the scope of changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.none": "There are no settings you can change for this request.",
+  "@web.requests.options.none": {
+    "description": "Notice when editing a request with no editable options.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.qualityProfile": "Quality profile",
+  "@web.requests.options.qualityProfile": {
+    "description": "Label for a locked quality profile in the request dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.removed": "These settings are no longer available. Close this dialog and review the request again.",
+  "@web.requests.options.removed": {
+    "description": "Request dialog warning when no settings remain.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.request": "Request {title}",
+  "@web.requests.options.request": {
+    "description": "Heading when requesting the movie or series {title}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.requests.options.requester": "Requester",
+  "@web.requests.options.requester": {
+    "description": "Role in saved request settings and in the server’s list of people allowed to change them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.review": "Review {title}",
+  "@web.requests.options.review": {
+    "description": "Heading when reviewing a request for the movie or series {title} before approval.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.requests.options.reviewChanges": "This request changed. Review the latest settings before approving.",
+  "@web.requests.options.reviewChanges": {
+    "description": "Warning in the approval dialog when someone has modified the request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.reviewDefaults": "Some saved settings are no longer available. Review the current choices before approving. Locked settings will use the configured defaults.",
+  "@web.requests.options.reviewDefaults": {
+    "description": "Warning in the approval dialog when a selection has expired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.reviewHint": "Review the requested settings before approving.",
+  "@web.requests.options.reviewHint": {
+    "description": "Instructions in the request approval dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.saveFailed": "Could not update this request.",
+  "@web.requests.options.saveFailed": {
+    "description": "Error notification when changes to a request could not be saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.saved": "Request options saved.",
+  "@web.requests.options.saved": {
+    "description": "Notification after saving changes to request options.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.selectedByRequester": "Chosen by the requester",
+  "@web.requests.options.selectedByRequester": {
+    "description": "Note identifying who chose a locked request profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.serverDefault": "Server default",
+  "@web.requests.options.serverDefault": {
+    "description": "Locked request profile with no explicit profile name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.setByAdmin": "Set by your administrator",
+  "@web.requests.options.setByAdmin": {
+    "description": "Note identifying who configured a locked request profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.options.waiting": "The requester must choose new settings in My Requests before you can approve.",
+  "@web.requests.options.waiting": {
+    "description": "Warning in the approval dialog when the requester needs to act first.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.requests.pageTitle": "{title} - Requests",
   "@web.requests.pageTitle": {
     "description": "Web Requests pages: browser tab title of a Discover row or a studio, network or genre page. {title}: the row or page name.",
@@ -181717,6 +182747,34 @@
   "web.requests.seasons.upcoming": "Upcoming seasons",
   "@web.requests.seasons.upcoming": {
     "description": "Web season picker dialog: button that picks the seasons not aired yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.selections.add": "Request another version",
+  "@web.requests.selections.add": {
+    "description": "Title details action to request an additional version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.selections.automatic": "Automatic",
+  "@web.requests.selections.automatic": {
+    "description": "Title details label for a request with automatic version selection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.selections.view": "View requests",
+  "@web.requests.selections.view": {
+    "description": "Title details action opening the requests list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.selections.yours": "Your request",
+  "@web.requests.selections.yours": {
+    "description": "Heading for the viewer’s own request on the title details page.",
     "x-platforms": [
       "web"
     ]
@@ -182374,6 +183432,235 @@
   "web.requests.toAdd.suggestions": "Request suggestions",
   "@web.requests.toAdd.suggestions": {
     "description": "Web search dialog: screen-reader label of the request suggestion list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.access": "Allow requests",
+  "@web.requests.versions.access": {
+    "description": "Admin label for permission to request a specific version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.allow": "Allow",
+  "@web.requests.versions.allow": {
+    "description": "Admin option granting permission to request a version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.approval": "This request needs admin approval.",
+  "@web.requests.versions.approval": {
+    "description": "Approval note for a single version in the version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.approvalMode": "Approval",
+  "@web.requests.versions.approvalMode": {
+    "description": "Admin label for the approval policy for a specific version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.approveBoth": "Both copies will wait for admin approval.",
+  "@web.requests.versions.approveBoth": {
+    "description": "Approval note for a combined Standard and 4K request in the version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.auto": "Automatic",
+  "@web.requests.versions.auto": {
+    "description": "Admin option enabling automatic approval for a version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.automatic": "Usually approved automatically.",
+  "@web.requests.versions.automatic": {
+    "description": "Note in the version picker when manual approval is usually unnecessary.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.block": "Block",
+  "@web.requests.versions.block": {
+    "description": "Admin option denying permission to request a version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.both": "Standard + 4K",
+  "@web.requests.versions.both": {
+    "description": "Version label for a request for two copies, one Standard and one 4K.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.changed": "The available versions or settings changed. Choose again to continue.",
+  "@web.requests.versions.changed": {
+    "description": "Version picker warning that the previous choices are out of date.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.choose": "Choose a version",
+  "@web.requests.versions.choose": {
+    "description": "Heading above the request version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.chooseSeasons": "Choose seasons",
+  "@web.requests.versions.chooseSeasons": {
+    "description": "Series request action to open the season picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.copies": "Two separate copies",
+  "@web.requests.versions.copies": {
+    "description": "Description of the combined Standard and 4K choice in the version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.included": "Also included by your server · {names}",
+  "@web.requests.versions.included": {
+    "description": "Request summary listing additional versions. {names} contains version names joined with a plus sign.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "web.requests.versions.inherit": "Inherit",
+  "@web.requests.versions.inherit": {
+    "description": "Admin option to follow the parent policy for a request version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.inheritHelp": "Inherit uses the group or server setting. Manual approval here still applies unless you explicitly choose Automatic for a version. Playback is unchanged.",
+  "@web.requests.versions.inheritHelp": {
+    "description": "Help under the version permissions in group or user request settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.manual": "Required",
+  "@web.requests.versions.manual": {
+    "description": "Admin option requiring manual approval for a version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.off": "Off by default",
+  "@web.requests.versions.off": {
+    "description": "Server policy option leaving requests for a version disabled by default.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.onDemand": "Only when selected",
+  "@web.requests.versions.onDemand": {
+    "description": "Routing option to send a version only when requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.policyHelp": "Set access and approval for each version, including missing copies of titles already in your library. Routing determines which versions appear. Playback limits stay the same.",
+  "@web.requests.versions.policyHelp": {
+    "description": "Help for server-wide request version permissions in admin settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.profile": "Use the server’s standard profile",
+  "@web.requests.versions.profile": {
+    "description": "Description of the Standard choice in the version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.removed": "Version selection is no longer available. Close this dialog and review the request again.",
+  "@web.requests.versions.removed": {
+    "description": "Version picker warning when versions are no longer offered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.requestBoth": "Request both versions",
+  "@web.requests.versions.requestBoth": {
+    "description": "Submit button for a request for both Standard and 4K.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.requestStandard": "Request Standard",
+  "@web.requests.versions.requestStandard": {
+    "description": "Button to request the Standard version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.requestUHD": "Request 4K",
+  "@web.requests.versions.requestUHD": {
+    "description": "Button to request the 4K version.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.requested": "Requested version",
+  "@web.requests.versions.requested": {
+    "description": "Label for the version chosen by the requester in request details.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.standard": "Standard",
+  "@web.requests.versions.standard": {
+    "description": "Version label for the standard copy in requests and admin settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.title": "Request versions",
+  "@web.requests.versions.title": {
+    "description": "Admin access settings heading for per-version request permissions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.uhd": "4K",
+  "@web.requests.versions.uhd": {
+    "description": "Version label for the Ultra HD copy in requests and admin settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.ultra": "One Ultra HD copy",
+  "@web.requests.versions.ultra": {
+    "description": "Description of the 4K choice in the version picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.unavailable": "The usual request is unavailable. Choose a version to continue.",
+  "@web.requests.versions.unavailable": {
+    "description": "Version picker notice when the usual request cannot be made.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.requests.versions.usual": "Usual rules",
+  "@web.requests.versions.usual": {
+    "description": "Server policy option applying normal approval rules to a version.",
     "x-platforms": [
       "web"
     ]
