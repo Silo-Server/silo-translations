@@ -131380,6 +131380,27 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.page.setupLinksDescription": "Lets setup codes travel in links that open the Silo app on a phone or tablet. Silo doesn't receive the server address or code from these links. Google Play does, when Android installs the app through one. Off, people set up a phone or tablet with the QR code in the Silo app instead.",
+  "@web.admin.settings.signIn.page.setupLinksDescription": {
+    "description": "Web admin, Sign-in settings page: description of the Allow setup links switch. \"Silo\" means the Silo project's connect site, which hands the link to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.page.setupLinksGroup": "Phones and tablets",
+  "@web.admin.settings.signIn.page.setupLinksGroup": {
+    "description": "Web admin, Sign-in settings page: heading of the group with the setup links switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.page.setupLinksLabel": "Allow setup links",
+  "@web.admin.settings.signIn.page.setupLinksLabel": {
+    "description": "Web admin, Sign-in settings page: label of the switch that lets setup codes travel in links that open the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.page.ssoDescription": "Let people sign in with your identity provider. A server uses one provider at a time.",
   "@web.admin.settings.signIn.page.ssoDescription": {
     "description": "Web admin, Sign-in settings page: description of the Single sign-on group.",
@@ -158674,6 +158695,27 @@
   "web.common.ui.tagInput.placeholder": "Add...",
   "@web.common.ui.tagInput.placeholder": {
     "description": "Web, a tag field (such as genres in Edit metadata) with no tags yet, when the page gives no hint of its own: placeholder inviting the user to type a tag.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.continueInApp.body": "Continue in the Silo App to sign in on this phone or tablet without a password. If it isn't installed yet, you can get it first.",
+  "@web.continueInApp.body": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.continueInApp.stay": "Stay in the browser",
+  "@web.continueInApp.stay": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: button that dismisses the offer and keeps using the website.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.continueInApp.title": "Watch in the Silo app",
+  "@web.continueInApp.title": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: heading of the offer to continue in the Silo app.",
     "x-platforms": [
       "web"
     ]
@@ -191958,6 +192000,13 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.alreadyOnDevice": "Already on your phone or tablet?",
+  "@web.settings.setupDevice.alreadyOnDevice": {
+    "description": "Web, Set up a phone or tablet panel (account settings): small question before the Continue in the Silo App link, for someone viewing the computer layout on a phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.another": "Set up another device",
   "@web.settings.setupDevice.another": {
     "description": "Web account settings, Your Devices page: button after a setup code was used, which shows a new code.",
@@ -191986,9 +192035,30 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.continueInApp": "Continue in the Silo App",
+  "@web.settings.setupDevice.continueInApp": {
+    "description": "Web, on a phone or tablet: button or link that opens the Silo app (or installs it) and signs it in to this server as you, without a password. \"Silo App\" is the app's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.copyLink": "Copy link",
+  "@web.settings.setupDevice.copyLink": {
+    "description": "Web, Set up a phone or tablet panel (account settings): button that copies the setup link, for sending it to your own phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.description": "Show a code, then scan it with the Silo app on your phone or tablet. It signs in as you, with no password.",
   "@web.settings.setupDevice.description": {
     "description": "Web account settings, Your Devices page: description of the Set up a phone or tablet section before a code is shown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.handheldInstructions": "Open this server in the Silo app on this phone or tablet. It signs in as you, with no password.",
+  "@web.settings.setupDevice.handheldInstructions": {
+    "description": "Web, Set up a phone or tablet panel (account settings), shown on a phone or tablet instead of a QR code: text above the Continue in the Silo App button.",
     "x-platforms": [
       "web"
     ]
@@ -192000,9 +192070,37 @@
       "web"
     ]
   },
+  "web.settings.setupDevice.linkCopied": "Link copied.",
+  "@web.settings.setupDevice.linkCopied": {
+    "description": "Web, Set up a phone or tablet panel (account settings): confirmation after the setup link was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.linkInstructions": "Scan this with the camera on your phone or tablet. It opens the Silo app, or helps you install it. Only scan it with your own device.",
+  "@web.settings.setupDevice.linkInstructions": {
+    "description": "Web, Set up a phone or tablet panel (account settings): instructions above the QR code, which holds a setup link that opens the Silo app on the phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.linkLabel": "Setup link QR code",
+  "@web.settings.setupDevice.linkLabel": {
+    "description": "Web, Set up a phone or tablet panel (account settings): accessible name of the QR code image that holds the setup link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.setupDevice.notYou": "Not you? Remove it",
   "@web.settings.setupDevice.notYou": {
     "description": "Web account settings, Your Devices page: button under a used setup code that signs the device that used it out and removes it from the account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.opening": "Getting a fresh link…",
+  "@web.settings.setupDevice.opening": {
+    "description": "Web, Set up a phone or tablet panel (account settings): shown briefly when the code was about to expire, while a new one is made before the Silo app opens.",
     "x-platforms": [
       "web"
     ]
