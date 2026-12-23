@@ -13848,7 +13848,7 @@
   "web.admin.settings.autoscan.polling.unitSeconds": "sekuntia",
   "web.admin.settings.autoscan.title": "Autoscan",
   "web.admin.settings.compatibilityProxies.advanced.addressStreamGrant": "Toiston salliminen ilman kirjautumista samasta IP-osoitteesta",
-  "web.admin.settings.compatibilityProxies.advanced.addressStreamGrantDescription": "Findroidin kaltaisille sovelluksille, jotka avaavat suoran toiston linkkejä ja latauslinkkejä kirjautumatta sisään. Sallii pääsyn tiedostoon 2 tunnin ajan sen jälkeen, kun samassa IP-osoitteessa oleva kirjautunut sovellus on pyytänyt sen toistoa. Myös kuka tahansa samaa IP-osoitetta käyttävä (sama kotiverkko, mobiilioperaattori tai VPN) voi toistaa sen – ota tämä käyttöön vain, jos käytät jotakin tällaisista sovelluksista.",
+  "web.admin.settings.compatibilityProxies.advanced.addressStreamGrantDescription": "Findroidin kaltaisille sovelluksille, jotka avaavat suoran toiston linkkejä ja latauslinkkejä kirjautumatta sisään, sekä Rivuletin vanhemmille versioille, jotka lataavat tekstitykset samoin kirjautumatta. Sallii pääsyn 2 tunnin ajan sen jälkeen, kun samassa IP-osoitteessa oleva kirjautunut sovellus on pyytänyt kyseisen tiedoston toistoa. Myös kuka tahansa samaa IP-osoitetta käyttävä (sama kotiverkko, mobiilioperaattori tai VPN) voi toistaa sen – ota tämä käyttöön vain, jos käytät jotakin näistä sovelluksista.",
   "web.admin.settings.compatibilityProxies.advanced.playbackTtl": "Toistoistuntojen kesto",
   "web.admin.settings.compatibilityProxies.advanced.playbackTtlDescription": "Lasketaan toiston alkamisesta, oli toisto keskeytetty tai ei. Esimerkiksi 24h.",
   "web.admin.settings.compatibilityProxies.advanced.reportVersion": "Ilmoitettava Jellyfin-versio",
