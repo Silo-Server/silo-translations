@@ -34388,6 +34388,19 @@
       "android"
     ]
   },
+  "remote.devices.unsupported": "{name} can’t play this version. Try another version.",
+  "@remote.devices.unsupported": {
+    "description": "Silo Remote. Shown after the viewer plays a video on another screen that cannot play the file version chosen, for example a 4K version on a 1080p TV. All screens play the same version, so the viewer has to choose another version of the film or episode. {name}: the name of one screen, or a list of screen names already formatted for the language.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.error.chooseTvFirst": "Choose a TV from Home before playing.",
   "@remote.error.chooseTvFirst": {
     "description": "Apple iOS: Remote Control error when playback is sent to a TV but no TV is connected.",
