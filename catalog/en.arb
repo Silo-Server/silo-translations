@@ -128455,6 +128455,18 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.rules.notRequestable": "{plugin} doesn't handle requests of this type right now. These rules won't be used until it does.",
+  "@web.admin.settings.requests.rules.notRequestable": {
+    "description": "Web admin, Requests settings page while a plugin runs requests: note above the rules for one kind of title, such as series, when the plugin takes no requests of that kind, for example because its last server for them was removed. The rules can still be turned off or deleted. {plugin}: the plugin's name.",
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.rules.otherType": "Rules for {type}",
   "@web.admin.settings.requests.rules.otherType": {
     "description": "Web admin, Requests settings page: name of the list of rules for one type of title, read by screen readers. {type}: the plugin's own name for a type other than movies and series, e.g. “Audiobooks”.",
