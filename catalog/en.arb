@@ -2772,25 +2772,26 @@
       "android"
     ]
   },
-  "cast.picker.noneFound": "No Silo TVs Found",
+  "cast.picker.noneFound": "No TVs found",
   "@cast.picker.noneFound": {
-    "description": "Android phone: Remote Control TV picker sheet; heading when the search found no TV running Silo. Apple iOS: Remote Control TV picker sheet; title of the empty state when no TV was found.",
+    "description": "Android phone: Silo Control TV picker sheet; heading when the search found no TV running Silo. Apple iOS: Silo Control TV picker sheet; title of the empty state when no TV was found.",
     "x-platforms": [
       "apple",
       "android"
     ]
   },
-  "cast.picker.noneFoundHint": "Foreground Silo TVs on this network appear here.",
+  "cast.picker.noneFoundHint": "TVs on this network appear here while Silo is open on them.",
   "@cast.picker.noneFoundHint": {
-    "description": "Android phone: Remote Control TV picker sheet; hint under \"No Silo TVs Found\": TVs show up while Silo is open on them.",
+    "description": "Android phone: Silo Control TV picker sheet; hint under \"No Silo TVs Found\": TVs show up while Silo is open on them.",
     "x-platforms": [
       "android"
     ]
   },
-  "cast.picker.playOnSiloTv": "Play on Silo TV",
+  "cast.picker.playOnSiloTv": "Choose a device",
   "@cast.picker.playOnSiloTv": {
-    "description": "Android phone: Remote Control TV picker sheet; title when the sheet opens to send a title to a TV. Silo TV is the name of a TV running Silo.",
+    "description": "Android phone and Apple iOS: title of the sheet that asks where to play a title. It lists TVs, phones and tablets. Also the screen reader label of the button that opens it.",
     "x-platforms": [
+      "apple",
       "android"
     ]
   },
@@ -2821,9 +2822,9 @@
       "android"
     ]
   },
-  "cast.picker.remoteControl": "Remote Control",
+  "cast.picker.remoteControl": "Silo Control",
   "@cast.picker.remoteControl": {
-    "description": "Android phone: Remote Control TV picker sheet; title when the sheet opens from the remote. Remote Control is the feature that controls Silo on a TV from the phone. Apple iOS: Remote Control TV picker sheet title; also the Remote Control button in the top bar (screen reader label) and its menu item that opens the remote.",
+    "description": "Silo Control is the feature that finds TVs running Silo, controls them from the phone and moves playback between devices. Product name. Android phone and Apple iOS: title of its sheet, which shows what plays and the TVs. Apple iOS: also the screen reader label of the button that opens the sheet.",
     "x-platforms": [
       "apple",
       "android"
@@ -3014,9 +3015,9 @@
       "android"
     ]
   },
-  "cast.remote.error.connectionFailed": "SiloCast connection failed.",
+  "cast.remote.error.connectionFailed": "Silo Control connection failed.",
   "@cast.remote.error.connectionFailed": {
-    "description": "Android phone: Remote Control error shown on the remote and the TV picker; opening the connection to the TV failed. SiloCast is the name of the phone-to-TV link.",
+    "description": "Android phone: Silo Control error shown on the remote and the TV picker; opening the connection to the TV failed. SiloCast is the name of the phone-to-TV link.",
     "x-platforms": [
       "android"
     ]
@@ -3078,9 +3079,9 @@
       "android"
     ]
   },
-  "cast.remote.error.notConnected": "SiloCast is not connected.",
+  "cast.remote.error.notConnected": "Silo Control is not connected.",
   "@cast.remote.error.notConnected": {
-    "description": "Android phone: Remote Control error shown on the remote and the TV picker; a message to the TV could not be sent because the link is closed. SiloCast is the name of the phone-to-TV link.",
+    "description": "Android phone: Silo Control error shown on the remote and the TV picker; a message to the TV could not be sent because the link is closed. SiloCast is the name of the phone-to-TV link.",
     "x-platforms": [
       "android"
     ]
@@ -3169,9 +3170,9 @@
       "android"
     ]
   },
-  "cast.remote.error.unavailable": "Remote Control is unavailable.",
+  "cast.remote.error.unavailable": "Silo Control is unavailable.",
   "@cast.remote.error.unavailable": {
-    "description": "Android phone: Remote Control error shown on the remote and the TV picker; a control (play, seek, volume) could not be sent because no TV session is open.",
+    "description": "Android phone: Silo Control error shown on the remote and the TV picker; a control (play, seek, volume) could not be sent because no TV session is open.",
     "x-platforms": [
       "android"
     ]
@@ -3183,9 +3184,9 @@
       "android"
     ]
   },
-  "cast.remote.error.updateBoth": "Update Silo on both devices to use Remote Control.",
+  "cast.remote.error.updateBoth": "Update Silo on both devices to use Silo Control.",
   "@cast.remote.error.updateBoth": {
-    "description": "Android phone: Remote Control error shown on the remote and the TV picker; the phone and the TV speak different versions of the Remote Control protocol.",
+    "description": "Android phone: Silo Control error shown on the remote and the TV picker; the phone and the TV speak different versions of the Silo Control protocol.",
     "x-platforms": [
       "android"
     ]
@@ -3356,17 +3357,17 @@
       "android"
     ]
   },
-  "cast.standby.active": "Remote control active",
+  "cast.standby.active": "Silo Control active",
   "@cast.standby.active": {
-    "description": "Android TV: Remote Control standby screen shown while a phone controls the TV and nothing plays; line under the heading when the server's name is not known. Apple TV: Remote Control standby screen; line under the heading when the server's name is not known.",
+    "description": "Android TV: Silo Control standby screen shown while a phone controls the TV and nothing plays; line under the heading when the server's name is not known. Apple TV: Silo Control standby screen; line under the heading when the server's name is not known.",
     "x-platforms": [
       "apple",
       "android"
     ]
   },
-  "cast.standby.disconnect": "Disconnect Remote",
+  "cast.standby.disconnect": "Disconnect",
   "@cast.standby.disconnect": {
-    "description": "Android TV: Remote Control standby screen shown while a phone controls the TV and nothing plays; button that disconnects the phone. Apple TV: Remote Control standby screen; button that disconnects the phones.",
+    "description": "Android TV: Silo Control standby screen shown while a phone controls the TV and nothing plays; button that disconnects the phone. Apple TV: Silo Control standby screen; button that disconnects the phones.",
     "x-platforms": [
       "apple",
       "android"
@@ -6506,7 +6507,7 @@
       "roku"
     ]
   },
-  "connect.notListening": "Remote control isn't available right now.",
+  "connect.notListening": "Silo Control isn't available right now.",
   "@connect.notListening": {
     "description": "Message on the Roku Connect a Phone screen when the TV app cannot accept phone connections now.",
     "x-platforms": [
@@ -10470,9 +10471,9 @@
       "roku"
     ]
   },
-  "detail.remoteControl": "Remote Control",
+  "detail.remoteControl": "Silo Control",
   "@detail.remoteControl": {
-    "description": "Button on a title page that opens the remote for controlling Silo on a TV (Android phone and Apple iOS). On Android it is also an item in the title page's menu.",
+    "description": "Button on a title page that opens Silo Control, the sheet with what plays and the TVs (Android phone and Apple iOS).",
     "x-platforms": [
       "apple",
       "android"
@@ -11217,9 +11218,9 @@
       "android"
     ]
   },
-  "detail.turnOffControlMode": "Turn Off Control Mode",
+  "detail.turnOffControlMode": "Disconnect from TV",
   "@detail.turnOffControlMode": {
-    "description": "Android phone: item in a title page's remote control menu that disconnects from the TV being controlled.",
+    "description": "Android phone: item in a title page's Silo Control menu that ends the connection to the TV. Playback on the TV goes on.",
     "x-platforms": [
       "android"
     ]
@@ -17422,7 +17423,7 @@
       "apple"
     ]
   },
-  "errors.apple.playback.controlUnavailable": "Remote playback control is not available on this server.",
+  "errors.apple.playback.controlUnavailable": "Silo Control is not available on this server.",
   "@errors.apple.playback.controlUnavailable": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error when using remote playback control (controlling playback on another device) on a server that doesn't support it.",
     "x-platforms": [
@@ -34176,9 +34177,9 @@
       "apple"
     ]
   },
-  "remote.battery.message": "Allow Silo to run without battery restrictions so Remote Control can stay connected after you leave the app. In Battery optimization, choose Silo and set it to Not optimized.",
+  "remote.battery.message": "Allow Silo to run without battery restrictions so Silo Control can stay connected after you leave the app. In Battery optimization, choose Silo and set it to Not optimized.",
   "@remote.battery.message": {
-    "description": "Body of a phone dialog explaining that battery restrictions can disconnect Remote Control (controlling a TV or player from the phone) once the app is in the background. Names the system settings entries to choose.",
+    "description": "Body of a phone dialog explaining that battery restrictions can disconnect Silo Control (controlling a TV or player from the phone) once the app is in the background. Names the system settings entries to choose.",
     "x-platforms": [
       "android"
     ]
@@ -34197,9 +34198,9 @@
       "android"
     ]
   },
-  "remote.battery.title": "Keep Remote Control connected",
+  "remote.battery.title": "Keep Silo Control connected",
   "@remote.battery.title": {
-    "description": "Title of the phone dialog about battery restrictions affecting the Remote Control connection.",
+    "description": "Title of the phone dialog about battery restrictions affecting the Silo Control connection.",
     "x-platforms": [
       "android"
     ]
@@ -34211,9 +34212,9 @@
       "apple"
     ]
   },
-  "remote.controlMode": "TV control mode",
+  "remote.controlMode": "Silo Control",
   "@remote.controlMode": {
-    "description": "Apple iOS: screen reader label of the Remote Control button in the top bar while a TV is controlled. Its value is \"Active\".",
+    "description": "Apple iOS: screen reader label of the Silo Control button in the top bar while a TV is controlled. Its value is \"Active\".",
     "x-platforms": [
       "apple"
     ]
@@ -34287,6 +34288,14 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.chooseHint": "Choose devices",
+  "@remote.devices.chooseHint": {
+    "description": "Screen reader hint of the button that names where a video plays, such as \"Playing on Bedroom TV\". It opens the card with the TVs, phones and tablets to play on.",
     "x-platforms": [
       "apple",
       "android"
@@ -34475,9 +34484,9 @@
       "android"
     ]
   },
-  "remote.devices.title": "Play on",
+  "remote.devices.title": "Devices",
   "@remote.devices.title": {
-    "description": "Silo Remote. Title of the destination list while a video is playing.",
+    "description": "Heading of the card that lists the TVs, phones and tablets the current video can play on, each with a switch. Also the short label of the button in the video player that opens it, beside Audio, Subtitles and Playback. Keep it as short as those.",
     "x-platforms": [
       "apple",
       "android"
@@ -34531,9 +34540,9 @@
       "apple"
     ]
   },
-  "remote.error.reconnectFailed": "Couldn't reconnect to {tv}. Choose a TV to keep playing there, or turn off control mode to play here.",
+  "remote.error.reconnectFailed": "Couldn't reconnect to {tv}. Choose a TV to keep playing there, or disconnect to play here.",
   "@remote.error.reconnectFailed": {
-    "description": "Apple iOS: Remote Control error shown on the remote when playing from the phone could not reconnect to the last TV. 1: the TV's name.",
+    "description": "Apple iOS: Silo Control error shown on the remote when playing from the phone could not reconnect to the last TV. 1: the TV's name.",
     "placeholders": {
       "tv": {
         "type": "String"
@@ -34543,9 +34552,9 @@
       "apple"
     ]
   },
-  "remote.error.reconnectFailedUnnamed": "Couldn't reconnect to the TV. Choose a TV to keep playing there, or turn off control mode to play here.",
+  "remote.error.reconnectFailedUnnamed": "Couldn't reconnect to the TV. Choose a TV to keep playing there, or disconnect to play here.",
   "@remote.error.reconnectFailedUnnamed": {
-    "description": "Apple iOS: Remote Control error shown on the remote when playing from the phone could not reconnect to the last TV and its name is not known.",
+    "description": "Apple iOS: Silo Control error shown on the remote when playing from the phone could not reconnect to the last TV and its name is not known.",
     "x-platforms": [
       "apple"
     ]
@@ -34734,9 +34743,9 @@
       "apple"
     ]
   },
-  "remote.turnOffControlMode": "Turn Off Control Mode",
+  "remote.turnOffControlMode": "Disconnect from TV",
   "@remote.turnOffControlMode": {
-    "description": "Apple iOS: Remote Control button menu in the top bar; item that disconnects from the TV so playback happens on the phone again.",
+    "description": "Apple iOS: button at the bottom of the Silo Control sheet while connected to a TV. It ends the connection, so Play works on the phone again. Playback on the TV goes on.",
     "x-platforms": [
       "apple"
     ]
@@ -56202,16 +56211,16 @@
       "android"
     ]
   },
-  "topBar.remote.title": "Remote Control",
+  "topBar.remote.title": "Silo Control",
   "@topBar.remote.title": {
-    "description": "Android phone: accessibility label of the remote-control button in a tab's top bar, and the row in its menu (shown while controlling a TV) that opens the remote screen.",
+    "description": "Android phone: screen reader label of the button in a tab's top bar that opens Silo Control, the sheet with what plays and the TVs.",
     "x-platforms": [
       "android"
     ]
   },
-  "topBar.remote.turnOff": "Turn Off Control Mode",
+  "topBar.remote.turnOff": "Disconnect from TV",
   "@topBar.remote.turnOff": {
-    "description": "Android phone: destructive row in the top bar's remote-control menu that stops controlling the TV and disconnects.",
+    "description": "Android phone: button at the bottom of the Silo Control sheet while connected to a TV. It ends the connection, so Play works on the phone again. Playback on the TV goes on.",
     "x-platforms": [
       "android"
     ]
