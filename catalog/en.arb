@@ -34384,7 +34384,7 @@
   },
   "remote.devices.never": "Never allow",
   "@remote.devices.never": {
-    "description": "Silo Remote. Button on a phone or tablet when another device of the same profile wants to play something on it. That device cannot play here from now on, and nothing asks again.",
+    "description": "Silo Remote. Button on a phone or tablet when another device of the same profile wants to play something on it. That device cannot play here from now on, and nothing asks again. Holds for every later request of that device as well, so it has to say never or permanently. A separate button, Decline, refuses just this once.",
     "x-platforms": [
       "apple",
       "android"
