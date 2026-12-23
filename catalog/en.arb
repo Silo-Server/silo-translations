@@ -34250,6 +34250,48 @@
       "android"
     ]
   },
+  "remote.devices.always": "Always allow",
+  "@remote.devices.always": {
+    "description": "Silo Remote. Button on a phone or tablet when another device of the same profile wants to play something on it. From now on that device can start playback here without asking, while Silo is open.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.askAgain": "Ask next time",
+  "@remote.devices.askAgain": {
+    "description": "Silo Remote settings. Action on a device that may always or never play here. It forgets that choice, so the phone asks again the next time.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.asking": "Asking {name}…",
+  "@remote.devices.asking": {
+    "description": "Silo Remote. Shown after the viewer picks another phone or tablet to play something on, while that device asks the person holding it. {name}: the name of the device.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.asks": "{name} wants to play something here.",
+  "@remote.devices.asks": {
+    "description": "Silo Remote. On a phone or tablet, above the buttons Always allow, Allow this time and Never allow. {name}: the name of the phone, tablet or TV that asks.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.devices.decline": "Decline",
   "@remote.devices.decline": {
     "description": "Silo Remote. Decline a request to play a video on this device.",
@@ -34340,9 +34382,49 @@
       "android"
     ]
   },
+  "remote.devices.never": "Never allow",
+  "@remote.devices.never": {
+    "description": "Silo Remote. Button on a phone or tablet when another device of the same profile wants to play something on it. That device cannot play here from now on, and nothing asks again.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.once": "Allow this time",
+  "@remote.devices.once": {
+    "description": "Silo Remote. Button on a phone or tablet when another device of the same profile wants to play something on it. It plays now, and the phone asks again the next time.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.devices.only": "Only here",
   "@remote.devices.only": {
     "description": "Silo Remote. Continue playback only on this screen and stop the other screens.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.permissions": "Devices that can play here",
+  "@remote.devices.permissions": {
+    "description": "Silo Remote settings. Title of the list of other devices that may always or never start playback on this phone or tablet.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.permissionsHint": "Your answer when another device wanted to play something on this one.",
+  "@remote.devices.permissionsHint": {
+    "description": "Silo Remote settings. Explains the list under Devices that can play here.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "remote.devices.phones": "Phones and tablets",
+  "@remote.devices.phones": {
+    "description": "Silo Remote. Heading above the other phones and tablets with Silo open, in the list where the viewer picks what to play a movie or episode on. TVs are listed above it.",
     "x-platforms": [
       "apple",
       "android"
