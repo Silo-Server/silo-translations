@@ -34259,6 +34259,19 @@
       "roku"
     ]
   },
+  "remote.devices.declined": "{name} declined playback.",
+  "@remote.devices.declined": {
+    "description": "Silo Remote. Shown after the viewer plays a video on another phone or tablet and the person holding it taps Decline. {name}: the name of one device, or a list of device names already formatted for the language.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "remote.devices.failed": "Couldn’t change playback. Try again.",
   "@remote.devices.failed": {
     "description": "Silo Remote. Shown when changing which screens play a video fails.",
