@@ -179454,6 +179454,20 @@
       "web"
     ]
   },
+  "web.player.routeBadge.siloDirect": "Silo Direct",
+  "@web.player.routeBadge.siloDirect": {
+    "description": "Web: badge on a playback session in the admin Dashboard and Insights live activity, and the button that filters the live list to those sessions. Silo Direct is the product name of the feature that connects a device straight to the server, so keep it as it is. It is not direct play, which means the file plays without conversion.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.routeBadge.siloDirectTitle": "Media travels over a direct connection between the device and this server.",
+  "@web.player.routeBadge.siloDirectTitle": {
+    "description": "Web: tooltip on the Silo Direct badge (web.player.routeBadge.siloDirect) and its filter button in the admin live activity views. A direct connection is the network path between the device and the server, not direct play.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.player.routeBadge.unknownNetwork": "Unknown",
   "@web.player.routeBadge.unknownNetwork": {
     "description": "Web: network name in the Network badge of a playback session in the admin activity views when the session did not report its access network.",
