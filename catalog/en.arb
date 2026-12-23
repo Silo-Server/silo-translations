@@ -108663,6 +108663,25 @@
       "web"
     ]
   },
+  "web.admin.plugins.configForm.addEntry": "Add",
+  "@web.admin.plugins.configForm.addEntry": {
+    "description": "Web admin, plugin settings form: button that adds another entry to a setting there can be several of, such as one more server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.addEntryTo": "Add to {name}",
+  "@web.admin.plugins.configForm.addEntryTo": {
+    "description": "Web admin, plugin settings form: what screen readers say for the Add button. {name}: the setting's name, e.g. “More Radarr servers”.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.configForm.checkFailed": "Connection check failed.",
   "@web.admin.plugins.configForm.checkFailed": {
     "description": "Web admin, plugin settings form: result shown when the connection test fails without an error message.",
@@ -108680,6 +108699,20 @@
   "web.admin.plugins.configForm.keepSecret": "Keep saved secret",
   "@web.admin.plugins.configForm.keepSecret": {
     "description": "Web admin, plugin settings form: button that cancels clearing a saved secret.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.newEntry": "New",
+  "@web.admin.plugins.configForm.newEntry": {
+    "description": "Web admin, plugin settings form: heading of an entry that is being added and not saved yet, such as one more server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.noEntries": "None added",
+  "@web.admin.plugins.configForm.noEntries": {
+    "description": "Web admin, plugin settings form: beside the name of a setting there can be several of, such as “More Radarr servers”, when there are none.",
     "x-platforms": [
       "web"
     ]
@@ -114331,6 +114364,13 @@
   "web.admin.requests.toast.ruleDeleted": "Rule deleted",
   "@web.admin.requests.toast.ruleDeleted": {
     "description": "Web admin, Requests and request settings pages: toast after deleting a routing rule.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.requests.toast.ruleSaveFailed": "Failed to save rule",
+  "@web.admin.requests.toast.ruleSaveFailed": {
+    "description": "Web admin, Requests settings page: message when saving a rule for the plugin that runs requests, or turning one on or off, failed.",
     "x-platforms": [
       "web"
     ]
@@ -126780,6 +126820,18 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.model.ruleSentenceTitle": "When a title {conditions}",
+  "@web.admin.settings.requests.model.ruleSentenceTitle": {
+    "description": "Web admin, Requests settings page: the sentence for a rule's conditions when its titles are neither movies nor series but a type the plugin names, such as audiobooks. {conditions}: the conditions, joined with “and”, e.g. “came out in 1970–1979”.",
+    "placeholders": {
+      "conditions": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.model.ruleSentenceWhen": "{media_type, select, series {When a series {conditions}} other {When a movie {conditions}}}",
   "@web.admin.settings.requests.model.ruleSentenceWhen": {
     "description": "Web admin, Requests settings page: the sentence for a routing rule's conditions, under the rule in the list, e.g. “When a movie is Action or Drama and came out in 1970–1979”. {media_type}: movie or series. {conditions}: the conditions, joined with “and”.",
@@ -128244,6 +128296,137 @@
   "web.admin.settings.requests.ruleEditor.whereHeading": "Where they go",
   "@web.admin.settings.requests.ruleEditor.whereHeading": {
     "description": "Web admin, Requests settings page, rule editor dialog: heading of the section choosing the servers for the HD and 4K versions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.changes": "What it sets",
+  "@web.admin.settings.requests.rules.changes": {
+    "description": "Web admin, Requests settings page, rule dialog: heading above the fields the plugin offers, such as which server a matching request goes to. Follows the section “Which requests”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.deleteDescription": "Requests it matches will follow your other rules and the settings above.",
+  "@web.admin.settings.requests.rules.deleteDescription": {
+    "description": "Web admin, Requests settings page while a plugin runs requests: text of the dialog that confirms deleting a rule. “The settings above” are the plugin's own settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.description": "Rules run from top to bottom. The first matching rule that sets an option decides it, and anything no rule sets follows the settings above. Changes save automatically.",
+  "@web.admin.settings.requests.rules.description": {
+    "description": "Web admin, Requests settings page while a plugin runs requests: caption of the Rules group. “The settings above” are the plugin's own settings, such as its main servers, shown in the group above this one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.editorDescription": "Choose which requests this rule matches and what it sets.",
+  "@web.admin.settings.requests.rules.editorDescription": {
+    "description": "Web admin, Requests settings page: text under the title of the dialog that adds or edits a rule.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.empty": "{media_type, select, movie {Every movie follows the settings above. Add a rule if some movies need different settings, like anime or kids' titles.} series {Every series follows the settings above. Add a rule if some series need different settings, like anime or kids' titles.} other {Every request follows the settings above. Add a rule if some need different settings.}}",
+  "@web.admin.settings.requests.rules.empty": {
+    "description": "Web admin, Requests settings page while a plugin runs requests, rule list: shown when the type of title has no rules yet. {media_type}: movie, series, or another type the plugin names. “The settings above” are the plugin's own settings.",
+    "placeholders": {
+      "media_type": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.fieldUnsupported": "This rule uses an option this version of Silo doesn't support yet, so it can't be saved here.",
+  "@web.admin.settings.requests.rules.fieldUnsupported": {
+    "description": "Web admin, Requests settings page, rule dialog: shown when the plugin requires a kind of field this version of the web app cannot draw. Save is turned off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.formFailed": "{plugin} didn't respond, so what this rule sets can't be shown.",
+  "@web.admin.settings.requests.rules.formFailed": {
+    "description": "Web admin, Requests settings page, rule dialog: shown in place of the plugin's fields when it gave no answer; a Retry button follows. {plugin}: the plugin's name.",
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.label": "Rules",
+  "@web.admin.settings.requests.rules.label": {
+    "description": "Web admin, Requests settings page while a plugin runs requests: heading of the group with the rules that decide what the plugin does with a request, such as which server gets it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.loadFailed": "Rules could not be loaded.",
+  "@web.admin.settings.requests.rules.loadFailed": {
+    "description": "Web admin, Requests settings page while a plugin runs requests: shown in the Rules group when loading the rules failed; a Retry button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.otherType": "Rules for {type}",
+  "@web.admin.settings.requests.rules.otherType": {
+    "description": "Web admin, Requests settings page: name of the list of rules for one type of title, read by screen readers. {type}: the plugin's own name for a type other than movies and series, e.g. “Audiobooks”.",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.outcomeUnknown": "{plugin} didn't respond, so the result for this title can't be shown.",
+  "@web.admin.settings.requests.rules.outcomeUnknown": {
+    "description": "Web admin, Requests settings page, Try a title: shown when the plugin gave no answer. Which rules match is still listed. {plugin}: the plugin's name.",
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.traceMatch": "{number}. {rule} — matches",
+  "@web.admin.settings.requests.rules.traceMatch": {
+    "description": "Web admin, Requests settings page, Try a title: a rule that matches the title, in the list under “How it was decided”. {number}: the rule's place in the list. {rule}: its name.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "rule": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.tryCaption": "Test which saved rules a title matches and how a request for it would be handled.",
+  "@web.admin.settings.requests.rules.tryCaption": {
+    "description": "Web admin, Requests settings page while a plugin runs requests, Try a title: caption under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.rules.undescribed": "{plugin} didn't respond. Only what these rules match is shown.",
+  "@web.admin.settings.requests.rules.undescribed": {
+    "description": "Web admin, Requests settings page, rule list: shown above the rules when the plugin that runs requests gave no answer about them. {plugin}: the plugin's name.",
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
