@@ -116865,9 +116865,9 @@
       "web"
     ]
   },
-  "web.admin.settings.compatibilityProxies.advanced.addressStreamGrantDescription": "For apps like Findroid that open direct-play and download links without signing in. Allows access for 2 hours after a signed-in app at the same IP address requests playback of that file. Anyone sharing that IP (same home network, mobile carrier, or VPN) can play it too — turn this on only if you use one of those apps.",
+  "web.admin.settings.compatibilityProxies.advanced.addressStreamGrantDescription": "For apps like Findroid that open direct-play and download links without signing in, and older Rivulet versions that load subtitles that way. Allows access for 2 hours after a signed-in app at the same IP address requests playback of that file. Anyone sharing that IP (same home network, mobile carrier, or VPN) can play it too — turn this on only if you use one of those apps.",
   "@web.admin.settings.compatibilityProxies.advanced.addressStreamGrantDescription": {
-    "description": "Web admin, Compatibility settings page: description of Play without sign-in from the same address. Findroid is the name of a Jellyfin app for Android. “Network address” means IP address. Direct play means playing the original file without converting it.",
+    "description": "Web admin, Compatibility settings page: description of “Allow playback without sign-in from the same IP address”. Findroid is the name of a Jellyfin app for Android, and Rivulet of one for Apple TV. “That way” means without signing in. “Network address” means IP address. Direct play means playing the original file without converting it.",
     "x-platforms": [
       "web"
     ]
