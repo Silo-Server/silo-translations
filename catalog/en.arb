@@ -35523,6 +35523,20 @@
       "web"
     ]
   },
+  "requests.permission.request.description": "Set a media type here only if it differs from the general request settings. A type with its own limit counts separately.",
+  "@requests.permission.request.description": {
+    "description": "Web, request permissions: line under the basic Request permission. The general request settings are the approval and limit that apply to every media type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "requests.permission.request.name": "Request titles",
+  "@requests.permission.request.name": {
+    "description": "Web, request permissions: name of the basic permission to request a title at all, shown above one row for each media type (movies, series, audiobooks).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "requests.plan.automatic": "Automatic",
   "@requests.plan.automatic": {
     "description": "Version choice in request options and fallback label for a request with no version specified. The server chooses which copy to request.",
@@ -127361,6 +127375,13 @@
   "web.admin.settings.requests.permissions.alwaysApproves": "Administrators can always approve requests.",
   "@web.admin.settings.requests.permissions.alwaysApproves": {
     "description": "Web admin, request permissions of an administrator's account: shown instead of the choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.permissions.asSettings": "Use general settings",
+  "@web.admin.settings.requests.permissions.asSettings": {
+    "description": "Web admin, Requests settings page: option in a menu of access levels or limits for one media type. It follows the general approval and limit set higher up on the same page.",
     "x-platforms": [
       "web"
     ]
