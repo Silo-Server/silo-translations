@@ -104302,6 +104302,69 @@
       "web"
     ]
   },
+  "web.admin.libraries.unsupportedFiles.description": "Scans leave out disc images, DVD and Blu-ray folders, and RealMedia files. To add a title, use another app to save it as a single video file, such as an MKV or MP4, then scan the library. The original stays on this list while it's in the library folder.",
+  "@web.admin.libraries.unsupportedFiles.description": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: description. Silo doesn't convert the files itself, and the original is the disc image, disc folder or RealMedia file the title came from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.empty": "No skipped files recorded. Scan a library to update this list.",
+  "@web.admin.libraries.unsupportedFiles.empty": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: shown when there are no such files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.filterPlaceholder": "Filter by path or library...",
+  "@web.admin.libraries.unsupportedFiles.filterPlaceholder": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: placeholder of the search box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.noMatches": "No files match your filter.",
+  "@web.admin.libraries.unsupportedFiles.noMatches": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: shown when the search matches nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.disc_image": "Disc image (ISO)",
+  "@web.admin.libraries.unsupportedFiles.reason.disc_image": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why a file was skipped, in a badge: a disc image file. ISO is the file type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.disc_stream": "Blu-ray or AVCHD folder",
+  "@web.admin.libraries.unsupportedFiles.reason.disc_stream": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: they belong to a Blu-ray or AVCHD disc folder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.dvd_vob": "DVD files (VOB)",
+  "@web.admin.libraries.unsupportedFiles.reason.dvd_vob": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: they are video files copied from a DVD. VOB is the file type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.realmedia": "RealMedia",
+  "@web.admin.libraries.unsupportedFiles.reason.realmedia": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: RealMedia is the name of an old video format.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.title": "Files Not Cataloged",
+  "@web.admin.libraries.unsupportedFiles.title": {
+    "description": "Web admin, Libraries page: title of the diagnostics section listing video files that scans leave out of the library because of their type; also its Catalog Health tile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.warning.checkMount": "Check Mount",
   "@web.admin.libraries.warning.checkMount": {
     "description": "Web admin, Libraries page: warning row button that checks the library's storage mounts.",
