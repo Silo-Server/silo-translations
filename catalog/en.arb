@@ -102769,6 +102769,13 @@
       "web"
     ]
   },
+  "web.admin.libraries.column.filePath": "File path",
+  "@web.admin.libraries.column.filePath": {
+    "description": "Web admin, Libraries page: table column header for the full path of a file on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.column.files": "Files",
   "@web.admin.libraries.column.files": {
     "description": "Web admin, Libraries page: table column header for the file count, used in the page's tables.",
@@ -104059,6 +104066,63 @@
   "web.admin.libraries.toast.undoFailed": "Failed to undo",
   "@web.admin.libraries.toast.undoFailed": {
     "description": "Web admin, library admin toast: error after undoing an ignore or restore of an unmatched item failed and the server sent no message.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.description": "These files belong to a series but aren't linked to an episode, so they don't appear in any season. Rename a file to include a season and episode number such as <code>S01E02</code>, or <code>S00E05</code> for a special (<code>E00</code> isn't supported), then scan the library. If the file name is already correct, use Refresh Metadata on the series page instead.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.description": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: description. Text inside <code> is an example of a season and episode number in a file name and shows in a monospace font; keep it as is. Refresh Metadata is an action in the series page menu: use the translation of web.item.menu.refreshMetadata.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.empty": "No unlinked episode files.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.empty": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when there are no such files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.filterPlaceholder": "Filter by title, path, or library...",
+  "@web.admin.libraries.unlinkedEpisodeFiles.filterPlaceholder": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: placeholder of the search box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.loadFailed": "Couldn't load unlinked episode files.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.loadFailed": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when the list fails to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.noMatches": "No unlinked episode files match your filter.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.noMatches": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when the search matches nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.showing": "{count, plural, one {Showing {count_text} file} other {Showing {count_text} files}}",
+  "@web.admin.libraries.unlinkedEpisodeFiles.showing": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown next to Load more. {count}: number of files loaded so far (selects the plural). {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.title": "Unlinked Episode Files",
+  "@web.admin.libraries.unlinkedEpisodeFiles.title": {
+    "description": "Web admin, Libraries page: title of the diagnostics section listing files that belong to a series but could not be linked to one of its episodes; also its Catalog Health tile and the accessible label of its table.",
     "x-platforms": [
       "web"
     ]
