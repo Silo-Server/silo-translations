@@ -162613,6 +162613,13 @@
       }
     }
   },
+  "web.detail.ebook.noFiles": "No ebook files found.",
+  "@web.detail.ebook.noFiles": {
+    "description": "Web: explanation in the Files section at the end of a book's page, when the selected ebook has no file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.ebook.pageCount": "{count, plural, one {{count_text} page} other {{count_text} pages}}",
   "@web.detail.ebook.pageCount": {
     "description": "Web: page count in a book file's details line (beta ebook and manga pages). {count}: the number of pages. {count_text}: the same number formatted with digit grouping.",
@@ -164563,6 +164570,13 @@
   "web.detail.sections.castAndCrew": "Cast & Crew",
   "@web.detail.sections.castAndCrew": {
     "description": "Web: heading of the cast and crew row on a movie or series detail page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.sections.files": "Files",
+  "@web.detail.sections.files": {
+    "description": "Web: heading of the section listing the files of the selected audiobook or ebook, at the end of a book's page.",
     "x-platforms": [
       "web"
     ]
