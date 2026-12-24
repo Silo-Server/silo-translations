@@ -89550,6 +89550,13 @@
       "web"
     ]
   },
+  "web.admin.downloads.deviceCopies.emptySignedOut": "No signed-out devices hold downloads.",
+  "@web.admin.downloads.deviceCopies.emptySignedOut": {
+    "description": "Web admin, Downloads page, Device copies tab: empty table with the signed-out filter on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.downloads.deviceCopies.emptyStale": "No stale devices hold downloads.",
   "@web.admin.downloads.deviceCopies.emptyStale": {
     "description": "Web admin, Downloads page, Device copies tab: empty table with the stale filter on.",
@@ -89687,6 +89694,83 @@
   "web.admin.downloads.deviceCopies.qualityOriginal": "Original",
   "@web.admin.downloads.deviceCopies.qualityOriginal": {
     "description": "Web admin, Downloads page, Device copies tab: quality of a download kept at the source quality.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.remove": "Remove…",
+  "@web.admin.downloads.deviceCopies.remove": {
+    "description": "Web admin, Downloads page, Device copies tab: button that removes a signed-out device's downloads from the server. Opens a confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.confirm": "Remove",
+  "@web.admin.downloads.deviceCopies.removeDialog.confirm": {
+    "description": "Web admin, Downloads page, Device copies tab: confirm button for removing a signed-out device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.description": "This device is signed out, so it can't confirm that its downloads were deleted. Silo removes them from the server's list now. Files already on the device stay there.",
+  "@web.admin.downloads.deviceCopies.removeDialog.description": {
+    "description": "Web admin, Downloads page, Device copies tab: confirmation text for removing a signed-out device. \"Silo\" is the product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.failed": "The device could not be removed.",
+  "@web.admin.downloads.deviceCopies.removeDialog.failed": {
+    "description": "Web admin, Downloads page, Device copies tab: message when removing a signed-out device failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.removed": "{count, plural, one {Removed {count_text} download of {device}} other {Removed {count_text} downloads of {device}}}",
+  "@web.admin.downloads.deviceCopies.removeDialog.removed": {
+    "description": "Web admin, Downloads page, Device copies tab: message after a signed-out device was removed. {count}: number of downloads (selects the plural). {count_text}: the same number as digits. {device}: the device's name.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      },
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.removing": "Removing…",
+  "@web.admin.downloads.deviceCopies.removeDialog.removing": {
+    "description": "Web admin, Downloads page, Device copies tab: confirm button while a signed-out device is being removed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.title": "Remove {device}?",
+  "@web.admin.downloads.deviceCopies.removeDialog.title": {
+    "description": "Web admin, Downloads page, Device copies tab: title of the confirmation for removing a signed-out device. {device}: the device's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeLabel": "Remove {device} from the list",
+  "@web.admin.downloads.deviceCopies.removeLabel": {
+    "description": "Web admin, Downloads page, Device copies tab: screen-reader label of the remove button of a signed-out device. {device}: the device's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -90067,6 +90151,13 @@
   "web.admin.downloads.deviceCopies.showMore": "Show more",
   "@web.admin.downloads.deviceCopies.showMore": {
     "description": "Web admin, Downloads page, Device copies tab: button that loads more of a device's downloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.signedOut": "Signed out",
+  "@web.admin.downloads.deviceCopies.signedOut": {
+    "description": "Web admin, Downloads page, Device copies tab: badge on a device with no signed-in session on the account, and the filter button that shows only those devices.",
     "x-platforms": [
       "web"
     ]
