@@ -15125,6 +15125,42 @@
       "android"
     ]
   },
+  "downloads.notification.seasonCompleted": "{count, plural, one {{series} is ready to watch offline ({count_text} episode)} other {{series} is ready to watch offline ({count_text} episodes)}}",
+  "@downloads.notification.seasonCompleted": {
+    "description": "Apple iOS: notification when several episodes of a series have finished downloading. {count}: episodes; {series}: series name; {count_text}: the same number as written by the app.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "series": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.notification.seasonPartial": "{series}: {ready} ready, {failed} couldn't download",
+  "@downloads.notification.seasonPartial": {
+    "description": "Apple iOS: notification when a season's downloads have ended and some episodes failed. {series}: series name; {ready}: episodes that finished; {failed}: episodes that failed.",
+    "placeholders": {
+      "series": {
+        "type": "String"
+      },
+      "ready": {
+        "type": "String"
+      },
+      "failed": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "downloads.notification.starting": "Starting…",
   "@downloads.notification.starting": {
     "description": "Android phone: download progress notification text before progress is known. Apple iOS 26: subtitle of the system download progress (Lock Screen) before sizes are known.",
@@ -16870,6 +16906,188 @@
     },
     "x-platforms": [
       "android"
+    ]
+  },
+  "downloads.unit.cancelTitle": "Cancel {title}?",
+  "@downloads.unit.cancelTitle": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; question before cancelling a download of which nothing has finished. {title}: movie, book or series name.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.episodeFailed": "Episode {episode} couldn't download",
+  "@downloads.unit.episodeFailed": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; line above Retry when one episode of a season failed. {episode}: episode number.",
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.episodesFailed": "{count, plural, one {{count_text} episode couldn't download} other {{count_text} episodes couldn't download}}",
+  "@downloads.unit.episodesFailed": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; line above Retry when episodes of a season failed. {count}: failed episodes; {count_text}: the same number as written by the app.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.gettingReady": "Getting ready",
+  "@downloads.unit.gettingReady": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line while the file is being prepared and nothing has arrived yet. Also under an episode in the opened card.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.hideEpisodes": "Hide episodes",
+  "@downloads.unit.hideEpisodes": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; VoiceOver label of the arrow that closes the list of episodes.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.keepDownloading": "Keep Downloading",
+  "@downloads.unit.keepDownloading": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; button that closes the cancel question without cancelling.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.keepsFinished": "{count, plural, one {{count_text} finished episode stays on this device.} other {{count_text} finished episodes stay on this device.}}",
+  "@downloads.unit.keepsFinished": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; explanation under downloads.unit.stopTitle. {count}: finished episodes; {count_text}: the same number as written by the app.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.pausedCount": "{count, plural, one {Paused · {count_text} of {total} ready} other {Paused · {count_text} of {total} ready}}",
+  "@downloads.unit.pausedCount": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line of a paused season. {count}: finished episodes; {count_text}: the same number as written by the app. {total}: all episodes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.readyCount": "{count, plural, one {{count_text} of {total} ready} other {{count_text} of {total} ready}}",
+  "@downloads.unit.readyCount": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line of a season: how many of its episodes can already be watched. {count}: finished episodes; {count_text}: the same number as written by the app. {total}: all episodes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.readyToListen": "Ready to listen",
+  "@downloads.unit.readyToListen": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line, in green for a moment, when an audiobook has finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.readyToWatch": "Ready to watch",
+  "@downloads.unit.readyToWatch": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line, in green for a moment, when a movie, episode or season has finished.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.seasonStrip": "{count, plural, one {Season {season} · {count_text} of {total} ready} other {Season {season} · {count_text} of {total} ready}}",
+  "@downloads.unit.seasonStrip": {
+    "description": "Apple iOS/macOS: series page, line above the episodes while the season on screen downloads. {count}: finished episodes; {season}: season number; {count_text}: the same number as written by the app. {total}: all episodes on their way or finished.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "season": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.showEpisodes": "Show episodes",
+  "@downloads.unit.showEpisodes": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; VoiceOver label of the arrow that opens the list of episodes.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.stopRemaining": "Stop Remaining",
+  "@downloads.unit.stopRemaining": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; button that confirms downloads.unit.stopTitle.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.stopTitle": "{count, plural, one {Stop downloading {count_text} remaining episode?} other {Stop downloading {count_text} remaining episodes?}}",
+  "@downloads.unit.stopTitle": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; question before cancelling a season of which some episodes have finished. {count}: episodes still on their way; {count_text}: the same number as written by the app.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.unit.waitingTurn": "Waiting its turn",
+  "@downloads.unit.waitingTurn": {
+    "description": "Apple iOS/macOS: Downloads tab, card of a movie, book or season on its way to the device; status line while another download is transferring. One runs at a time.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "downloads.wait.connection": "Waiting for a connection",
