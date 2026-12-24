@@ -119691,16 +119691,72 @@
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.general.localizedTitles.description": "Saves movie and series titles from providers in every language, and descriptions in the languages your profiles use. AI translation only fills in what's missing. Uses about 5 MB of database space per 1,000 items. Existing items update on their next refresh.",
-  "@web.admin.settings.libraryMetadata.general.localizedTitles.description": {
-    "description": "Web admin, Library & Metadata settings page: what the switch does that saves movie and series titles in every language, and their descriptions in the languages the server's profiles use. Both are the ones TMDB and TVDB list, not translations Silo makes; Silo's optional AI translation covers descriptions they lack. \"Items\" are movies and series.",
+  "web.admin.settings.libraryMetadata.general.savedLanguages.all": "All languages",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.all": {
+    "description": "Web admin, Library & Metadata settings page: option of the \"Titles and descriptions in other languages\" menu. Saves the text in every language TMDB and TVDB have.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.general.localizedTitles.label": "Save titles and descriptions in other languages",
-  "@web.admin.settings.libraryMetadata.general.localizedTitles.label": {
-    "description": "Web admin, Library & Metadata settings page: switch that saves movie and series titles and descriptions in languages other than the library's, off by default.",
+  "web.admin.settings.libraryMetadata.general.savedLanguages.allSize": "Uses about 10 MB of database space per 1,000 items.",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.allSize": {
+    "description": "Web admin, Library & Metadata settings page: note under the \"Titles and descriptions in other languages\" menu while \"All languages\" is chosen. \"Items\" are movies and series.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.description": "Saves titles and descriptions from providers in the languages you choose, so profiles can see them and search titles in their own language. AI translation only fills in missing descriptions. Existing items update on their next refresh.",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.description": {
+    "description": "Web admin, Library & Metadata settings page: what the \"Titles and descriptions in other languages\" menu does. The text is what TMDB and TVDB list, not translations Silo makes; Silo's optional AI translation covers descriptions they lack. \"Items\" are movies and series.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.label": "Titles and descriptions in other languages",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.label": {
+    "description": "Web admin, Library & Metadata settings page: menu that chooses which languages movie and series titles and descriptions are saved in, besides the library's own. Its options are Off, Selected languages and All languages.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.list.description": "Each language uses about 0.5 MB of database space per 1,000 items.",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.list.description": {
+    "description": "Web admin, Library & Metadata settings page: note under the \"Languages to save\" picker. \"Items\" are movies and series.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.list.empty": "Choose at least one language. Until you do, the setting stays off.",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.list.empty": {
+    "description": "Web admin, Library & Metadata settings page: warning under the \"Languages to save\" picker while no language is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.list.label": "Languages to save",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.list.label": {
+    "description": "Web admin, Library & Metadata settings page: label of the picker that chooses which languages titles and descriptions are saved in, shown for \"Selected languages\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.list.placeholder": "Choose languages",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.list.placeholder": {
+    "description": "Web admin, Library & Metadata settings page: shown in the \"Languages to save\" picker while no language is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.off": "Off",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.off": {
+    "description": "Web admin, Library & Metadata settings page: option of the \"Titles and descriptions in other languages\" menu. Saves no extra languages.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.general.savedLanguages.selected": "Selected languages",
+  "@web.admin.settings.libraryMetadata.general.savedLanguages.selected": {
+    "description": "Web admin, Library & Metadata settings page: option of the \"Titles and descriptions in other languages\" menu. Shows a picker for the languages.",
     "x-platforms": [
       "web"
     ]
