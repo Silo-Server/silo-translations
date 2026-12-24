@@ -102974,15 +102974,39 @@
       }
     }
   },
-  "web.admin.libraries.combine.change.booksHidden": "{count, plural, one {# book disappears, because “{target}” is disabled} other {# books disappear, because “{target}” is disabled}}",
+  "web.admin.libraries.combine.change.booksHidden": "{count, plural, one {# {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” disappears} other {# {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” disappear}}",
   "@web.admin.libraries.combine.change.booksHidden": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that nobody will see. {count} is how many. {target} is the library that stays.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that nobody will see any more, when the server gives a reason that this version does not know. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "count": {
         "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksHiddenDisabled": "{count, plural, one {# {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” disappears, because “{target}” is disabled} other {# {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” disappear, because “{target}” is disabled}}",
+  "@web.admin.libraries.combine.change.booksHiddenDisabled": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that nobody will see any more, because the library that stays is switched off. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format. {target} is the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
       },
       "target": {
         "type": "String"
@@ -103001,21 +103025,27 @@
       }
     }
   },
-  "web.admin.libraries.combine.change.booksShown": "{count, plural, one {# hidden book appears} other {# hidden books appear}}",
+  "web.admin.libraries.combine.change.booksShown": "{count, plural, one {# hidden {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” appears} other {# hidden {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” appear}}",
   "@web.admin.libraries.combine.change.booksShown": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that people will see, for a reason this version has no words for. {count} is how many.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that people will see, when the server gives a reason that this version does not know. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "count": {
         "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
       }
     }
   },
-  "web.admin.libraries.combine.change.booksShownDisabled": "{count, plural, one {# book appears, because “{source}” is disabled and “{target}” is not} other {# books appear, because “{source}” is disabled and “{target}” is not}}",
+  "web.admin.libraries.combine.change.booksShownDisabled": "{count, plural, one {# book of “{source}” appears, because “{source}” is disabled and “{target}” is not} other {# books of “{source}” appear, because “{source}” is disabled and “{target}” is not}}",
   "@web.admin.libraries.combine.change.booksShownDisabled": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books of a disabled library that people will see. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that people will see because the library they are in is switched off and the library that stays is not. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
     "x-platforms": [
       "web"
     ],
@@ -103031,27 +103061,81 @@
       }
     }
   },
-  "web.admin.libraries.combine.change.booksShownFormat": "{count, plural, one {# hidden book appears, because only one of the libraries hides its format} other {# hidden books appear, because only one of the libraries hides their format}}",
+  "web.admin.libraries.combine.change.booksShownFormat": "{count, plural, one {# hidden {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” appears, because “{other}” shows {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}} other {# hidden {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” appear, because “{other}” shows {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}}}",
   "@web.admin.libraries.combine.change.booksShownFormat": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that people will see. {count} is how many.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books of a format that one library hides and the other one shows. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "count": {
         "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      },
+      "other": {
+        "type": "String"
       }
     }
   },
-  "web.admin.libraries.combine.change.booksStayHidden": "{count, plural, one {# book stays hidden, because both libraries hide its format} other {# books stay hidden, because both libraries hide their format}}",
+  "web.admin.libraries.combine.change.booksStayHidden": "{count, plural, one {# hidden {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” stays hidden} other {# hidden {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” stay hidden}}",
   "@web.admin.libraries.combine.change.booksStayHidden": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that stay hidden. {count} is how many.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that nobody will see, when the server gives a reason that this version does not know. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
       "count": {
         "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksStayHiddenBoth": "{count, plural, one {# hidden {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” stays hidden, because both libraries hide {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}} other {# hidden {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” stay hidden, because both libraries hide {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}}}",
+  "@web.admin.libraries.combine.change.booksStayHiddenBoth": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books of a format that both libraries hide. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksStayHiddenDisabled": "{count, plural, one {# hidden {format, select, audiobook {audiobook} ebook {ebook} other {book}} of “{library}” stays hidden, because “{target}” is disabled} other {# hidden {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} of “{library}” stay hidden, because “{target}” is disabled}}",
+  "@web.admin.libraries.combine.change.booksStayHiddenDisabled": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books of a format that the combined library shows, but which nobody will see, because the library that stays is switched off. {count} is how many. {library} is the name of the library they are in, {other} that of the other one, and {format} the book format. {target} is the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
       }
     }
   },
@@ -103268,16 +103352,13 @@
       }
     }
   },
-  "web.admin.libraries.combine.change.providersMoved": "{count, plural, one {# metadata provider for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} comes from “{source}”} other {# metadata providers for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} come from “{source}”}}",
+  "web.admin.libraries.combine.change.providersMoved": "The metadata providers for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} come from “{source}”",
   "@web.admin.libraries.combine.change.providersMoved": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: metadata providers that the library that stays takes over. {count} is how many. {format} is the book format, {source} the library that goes.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the library that stays takes over the metadata providers of one format, because it did not hold that format. {format} is the book format, {source} the library that goes.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
-      "count": {
-        "type": "int"
-      },
       "format": {
         "type": "String"
       },
@@ -103286,16 +103367,13 @@
       }
     }
   },
-  "web.admin.libraries.combine.change.providersRemoved": "{count, plural, one {# metadata provider of “{source}” for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}. “{target}” keeps its own.} other {# metadata providers of “{source}” for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}. “{target}” keeps its own.}}",
+  "web.admin.libraries.combine.change.providersRemoved": "The metadata providers of “{source}” for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}. “{target}” keeps its own.",
   "@web.admin.libraries.combine.change.providersRemoved": {
-    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: metadata providers that are removed, a line in the group What Goes. {count} is how many. {format} is the book format. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the metadata providers of one format that are removed, a line in the group What Goes. {format} is the book format. {source} is the name of the library that goes, {target} that of the library that stays.",
     "x-platforms": [
       "web"
     ],
     "placeholders": {
-      "count": {
-        "type": "int"
-      },
       "format": {
         "type": "String"
       },
@@ -103618,6 +103696,13 @@
       "web"
     ]
   },
+  "web.admin.libraries.combine.refused.noAnswer": "Silo didn't answer. Check your connection, and then try again.",
+  "@web.admin.libraries.combine.refused.noAnswer": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: text when the preview could not be read because the server did not answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.combine.refused.notBooks": "“{library}” is not a Books library. Only Books libraries can be combined.",
   "@web.admin.libraries.combine.refused.notBooks": {
     "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
@@ -103675,12 +103760,48 @@
       "web"
     ]
   },
+  "web.admin.libraries.combine.refused.startFailed": "Couldn't start combining",
+  "@web.admin.libraries.combine.refused.startFailed": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: title when the server answered the start with an error.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.startUnclear": "Silo didn't confirm the start",
+  "@web.admin.libraries.combine.refused.startUnclear": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: title when no answer came to the start, for example because the admin is offline.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.startUnclearHelp": "Check your connection, and then try again. If combining has started already, it does not start twice.",
+  "@web.admin.libraries.combine.refused.startUnclearHelp": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: text when no answer came to the start.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.combine.refused.title": "These libraries can't be combined now",
   "@web.admin.libraries.combine.refused.title": {
     "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the notice when the server refuses.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.libraries.combine.sameName": "{library} ({folder})",
+  "@web.admin.libraries.combine.sameName": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: a library whose name another library has too, told apart by its first folder. Used wherever the dialog names a library.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "folder": {
+        "type": "String"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.libraries.combine.start": "Combine Into “{target}”",
   "@web.admin.libraries.combine.start": {
@@ -147377,6 +147498,13 @@
       "web"
     ]
   },
+  "web.audiobooks.hero.alsoReading": "Also reading",
+  "@web.audiobooks.hero.alsoReading": {
+    "description": "Web: heading of the panel beside the Now reading panel on a Books library's home tab, listing the other ebooks the profile is partway through.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.audiobooks.hero.ariaLabel": "Now listening",
   "@web.audiobooks.hero.ariaLabel": {
     "description": "Web: accessible label of the resume deck at the top of an audiobook library's home, showing the most recent in-progress book.",
@@ -147436,6 +147564,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.audiobooks.hero.nowReading": "Now reading",
+  "@web.audiobooks.hero.nowReading": {
+    "description": "Web: screen-reader name of the large panel at the top of a Books library's home tab that shows the ebook the profile read last.",
     "x-platforms": [
       "web"
     ]
@@ -176236,6 +176371,13 @@
   "web.library.empty.bodyAdmin": "No media has been added yet. Add files to the library's folders, then scan it.",
   "@web.library.empty.bodyAdmin": {
     "description": "Web: text under “This library is empty”, shown to server admins, who can scan the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.library.empty.combining": "This library is being combined with another one. It can be scanned when that is done.",
+  "@web.library.empty.combining": {
+    "description": "Web: text on the page of an empty library, shown to server admins above the scan button, which is off.",
     "x-platforms": [
       "web"
     ]
