@@ -103999,9 +103999,9 @@
       "web"
     ]
   },
-  "web.admin.libraries.unlinkedEpisodeFiles.description": "These files belong to a series but aren't linked to an episode, so they don't appear in any season. Check that the file name gives the season and episode number the series uses, such as <code>S01E02</code>, or <code>S00E05</code> for a special. After renaming a file, scan the library again.",
+  "web.admin.libraries.unlinkedEpisodeFiles.description": "These files belong to a series but aren't linked to an episode, so they don't appear in any season. Rename a file to include a season and episode number such as <code>S01E02</code>, or <code>S00E05</code> for a special (<code>E00</code> isn't supported), then scan the library. If the file name is already correct, use Refresh Metadata on the series page instead.",
   "@web.admin.libraries.unlinkedEpisodeFiles.description": {
-    "description": "Web admin, Libraries page: Unlinked Episode Files section: description. Text inside <code> is an example of a season and episode number in a file name and shows in a monospace font; keep it as is.",
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: description. Text inside <code> is an example of a season and episode number in a file name and shows in a monospace font; keep it as is. Refresh Metadata is an action in the series page menu: use the translation of web.item.menu.refreshMetadata.",
     "x-platforms": [
       "web"
     ]
