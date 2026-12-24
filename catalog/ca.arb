@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "No s’ha pogut desar la configuració d’emmagatzematge.",
   "web.admin.settings.storage.failure.copy": "No s’han pogut copiar els fitxers al nou emmagatzematge.",
   "web.admin.settings.storage.failure.preparation": "No s’ha pogut preparar la migració d’emmagatzematge.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "L’emmagatzematge S3 ha denegat l’accés. Comprova el nom del bucket, la clau d’accés i la clau secreta. Les claus necessiten permís per llistar el bucket i per llegir, escriure i eliminar-ne els fitxers.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "L’emmagatzematge S3 ha denegat l’accés. Comprova el nom del bucket, la clau d’accés i la clau secreta. Les claus necessiten permís per llistar els fitxers del bucket i per llegir-los, escriure’ls i eliminar-los.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "No s’ha trobat el bucket S3. Comprova el nom del bucket i el punt de connexió.",
   "web.admin.settings.storage.failure.targetCheck": "No s’ha pogut verificar l’emmagatzematge de destinació.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo no pot escriure a la carpeta nova. Dona accés d’escriptura a l’usuari del sistema que executa Silo. A Docker, comprova també que la carpeta estigui muntada al contenidor.",

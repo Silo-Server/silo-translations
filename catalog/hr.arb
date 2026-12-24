@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Postavke pohrane nije moguće spremiti.",
   "web.admin.settings.storage.failure.copy": "Nije moguće kopirati datoteke u novu pohranu.",
   "web.admin.settings.storage.failure.preparation": "Nije moguće pripremiti migraciju pohrane.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "Pohrana S3 odbila je pristup. Provjerite naziv bucketa, pristupni ključ i tajni ključ. Ključevi moraju imati dopuštenje za ispis sadržaja bucketa te za čitanje, pisanje i brisanje njegovih datoteka.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "Pohrana S3 odbila je pristup. Provjerite naziv bucketa, pristupni ključ i tajni ključ. Ključevi moraju imati dopuštenje za ispis datoteka u bucketu te za njihovo čitanje, pisanje i brisanje.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Nije moguće pronaći S3 bucket. Provjerite naziv bucketa i krajnju točku.",
   "web.admin.settings.storage.failure.targetCheck": "Nije moguće provjeriti odredišnu pohranu.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo ne može pisati u novu mapu. Dajte pravo pisanja korisniku sustava pod kojim se pokreće Silo. U Dockeru provjerite i je li mapa montirana u spremnik.",

@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Nu s-au putut salva setările de stocare.",
   "web.admin.settings.storage.failure.copy": "Nu s-au putut copia fișierele în noua stocare.",
   "web.admin.settings.storage.failure.preparation": "Nu s-a putut pregăti migrarea stocării.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "Stocarea S3 a refuzat accesul. Verificați numele bucketului, cheia de acces și cheia secretă. Cheile au nevoie de permisiunea de a lista conținutul bucketului și de a citi, scrie și șterge fișierele din el.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "Stocarea S3 a refuzat accesul. Verificați numele bucketului, cheia de acces și cheia secretă. Cheile au nevoie de permisiunea de a lista fișierele din bucket și de a le citi, scrie și șterge.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Nu s-a putut găsi bucketul S3. Verificați numele bucketului și endpointul.",
   "web.admin.settings.storage.failure.targetCheck": "Nu s-a putut verifica stocarea de destinație.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo nu poate scrie în noul dosar. Acordați acces de scriere utilizatorului de sistem care rulează Silo. În Docker, verificați și dacă dosarul este montat în container.",

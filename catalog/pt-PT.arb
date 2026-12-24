@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Não foi possível guardar as definições de armazenamento.",
   "web.admin.settings.storage.failure.copy": "Não foi possível copiar os ficheiros para o novo armazenamento.",
   "web.admin.settings.storage.failure.preparation": "Não foi possível preparar a migração de armazenamento.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "O armazenamento S3 recusou o acesso. Verifique o nome do bucket, a chave de acesso e a chave secreta. As chaves precisam de permissão para listar o bucket e para ler, escrever e eliminar os respetivos ficheiros.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "O armazenamento S3 recusou o acesso. Verifique o nome do bucket, a chave de acesso e a chave secreta. As chaves precisam de permissão para listar os ficheiros do bucket e para os ler, escrever e eliminar.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Não foi possível encontrar o bucket S3. Verifique o nome do bucket e o endpoint.",
   "web.admin.settings.storage.failure.targetCheck": "Não foi possível verificar o armazenamento de destino.",
   "web.admin.settings.storage.failure.targetNotWritable": "O Silo não consegue escrever na nova pasta. Dê acesso de escrita ao utilizador do sistema que executa o Silo. No Docker, verifique também se a pasta está montada no contentor.",

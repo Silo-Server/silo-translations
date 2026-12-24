@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Die Speichereinstellungen konnten nicht gespeichert werden.",
   "web.admin.settings.storage.failure.copy": "Dateien konnten nicht in den neuen Speicher kopiert werden.",
   "web.admin.settings.storage.failure.preparation": "Die Speichermigration konnte nicht vorbereitet werden.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "Der S3-Speicher hat den Zugriff verweigert. Prüfe den Bucket-Namen, den Zugriffsschlüssel und den geheimen Schlüssel. Die Schlüssel benötigen die Berechtigung, den Bucket aufzulisten und seine Dateien zu lesen, zu schreiben und zu löschen.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "Der S3-Speicher hat den Zugriff verweigert. Prüfe den Bucket-Namen, den Zugriffsschlüssel und den geheimen Schlüssel. Die Schlüssel benötigen die Berechtigung, die Dateien im Bucket aufzulisten sowie sie zu lesen, zu schreiben und zu löschen.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Der S3-Bucket konnte nicht gefunden werden. Prüfe den Bucket-Namen und den Endpunkt.",
   "web.admin.settings.storage.failure.targetCheck": "Der Zielspeicher konnte nicht geprüft werden.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo kann nicht in den neuen Ordner schreiben. Erteile dem Systembenutzer, unter dem Silo läuft, Schreibzugriff. Prüfe in Docker außerdem, ob der Ordner in den Container eingebunden ist.",

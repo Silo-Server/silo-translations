@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Не вдалося зберегти налаштування сховища.",
   "web.admin.settings.storage.failure.copy": "Не вдалося скопіювати файли в нове сховище.",
   "web.admin.settings.storage.failure.preparation": "Не вдалося підготувати перенесення сховища.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "Сховище S3 відмовило в доступі. Перевірте назву бакета, ключ доступу й секретний ключ. Ключі повинні мати дозвіл переглядати вміст бакета, а також читати, записувати й видаляти його файли.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "Сховище S3 відмовило в доступі. Перевірте назву бакета, ключ доступу й секретний ключ. Ключі повинні мати дозвіл переглядати список файлів у бакеті, а також читати, записувати й видаляти їх.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Не вдалося знайти бакет S3. Перевірте назву бакета й кінцеву точку.",
   "web.admin.settings.storage.failure.targetCheck": "Не вдалося перевірити цільове сховище.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo не може записувати в нову папку. Надайте право на запис системному користувачу, від імені якого працює Silo. У Docker також перевірте, чи змонтовано папку в контейнер.",

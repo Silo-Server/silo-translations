@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Nastavení úložiště se nepodařilo uložit.",
   "web.admin.settings.storage.failure.copy": "Soubory se nepodařilo zkopírovat do nového úložiště.",
   "web.admin.settings.storage.failure.preparation": "Migraci úložiště se nepodařilo připravit.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "Úložiště S3 odepřelo přístup. Zkontrolujte název bucketu, přístupový klíč a tajný klíč. Klíče musí mít oprávnění vypsat obsah bucketu a číst, zapisovat a mazat jeho soubory.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "Úložiště S3 odepřelo přístup. Zkontrolujte název bucketu, přístupový klíč a tajný klíč. Klíče musí mít oprávnění vypsat soubory v bucketu a také je číst, zapisovat a mazat.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Bucket S3 se nepodařilo najít. Zkontrolujte název bucketu a koncový bod.",
   "web.admin.settings.storage.failure.targetCheck": "Cílové úložiště se nepodařilo ověřit.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo nemůže zapisovat do nové složky. Udělte oprávnění k zápisu systémovému uživateli, pod kterým Silo běží. V Dockeru také zkontrolujte, že je složka připojena do kontejneru.",

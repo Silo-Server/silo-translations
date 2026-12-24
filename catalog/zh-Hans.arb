@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "无法保存存储设置。",
   "web.admin.settings.storage.failure.copy": "无法将文件复制到新存储。",
   "web.admin.settings.storage.failure.preparation": "无法准备存储迁移。",
-  "web.admin.settings.storage.failure.targetAccessDenied": "S3存储拒绝了访问。请检查存储桶名称、访问密钥和秘密密钥。这些密钥需要拥有列出存储桶以及读取、写入和删除其中文件的权限。",
+  "web.admin.settings.storage.failure.targetAccessDenied": "S3存储拒绝了访问。请检查存储桶名称、访问密钥和秘密密钥。这些密钥需要拥有列出存储桶中文件以及读取、写入和删除这些文件的权限。",
   "web.admin.settings.storage.failure.targetBucketNotFound": "找不到S3存储桶。请检查存储桶名称和端点。",
   "web.admin.settings.storage.failure.targetCheck": "无法验证目标存储。",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo无法写入新文件夹。请为运行Silo的系统用户授予写入权限。如果使用Docker，还请检查该文件夹是否已挂载到容器中。",

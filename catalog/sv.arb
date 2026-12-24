@@ -16155,7 +16155,7 @@
   "web.admin.settings.storage.failure.commit": "Det gick inte att spara lagringsinställningarna.",
   "web.admin.settings.storage.failure.copy": "Det gick inte att kopiera filer till den nya lagringen.",
   "web.admin.settings.storage.failure.preparation": "Det gick inte att förbereda lagringsmigreringen.",
-  "web.admin.settings.storage.failure.targetAccessDenied": "S3-lagringen nekade åtkomst. Kontrollera bucketnamnet, åtkomstnyckeln och den hemliga nyckeln. Nycklarna behöver behörighet att lista bucketen och att läsa, skriva och radera dess filer.",
+  "web.admin.settings.storage.failure.targetAccessDenied": "S3-lagringen nekade åtkomst. Kontrollera bucketnamnet, åtkomstnyckeln och den hemliga nyckeln. Nycklarna behöver behörighet att lista filerna i bucketen och att läsa, skriva och radera dem.",
   "web.admin.settings.storage.failure.targetBucketNotFound": "Det gick inte att hitta S3-bucketen. Kontrollera bucketnamnet och slutpunkten.",
   "web.admin.settings.storage.failure.targetCheck": "Det gick inte att verifiera mållagringen.",
   "web.admin.settings.storage.failure.targetNotWritable": "Silo kan inte skriva till den nya mappen. Ge skrivbehörighet till den systemanvändare som kör Silo. I Docker kontrollerar du också att mappen är monterad i containern.",
