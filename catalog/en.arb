@@ -20144,6 +20144,10 @@
   "@home.recipe.continueListeningDefault.description": {
     "description": "One-line description of the Continue Listening preset in the Add row gallery (shared key `home.recipe.continueListeningDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
   },
+  "home.recipe.continueReadingDefault.description": "Pick up ebooks where you left off.",
+  "@home.recipe.continueReadingDefault.description": {
+    "description": "One-line description of the Continue Reading preset in the Add row gallery (shared key `home.recipe.continueReadingDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
   "home.recipe.continueWatchingDefault.description": "Pick up movies and episodes where you left off.",
   "@home.recipe.continueWatchingDefault.description": {
     "description": "One-line description of the Continue Watching preset in the Add row gallery (shared key `home.recipe.continueWatchingDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
@@ -20328,7 +20332,7 @@
   "@home.recipe.mwWeek.name": {
     "description": "Name of the Most Watched This Week preset in the Add row gallery (shared key `home.recipe.mwWeek.name`, sent as display_name_key). Shown wherever clients list home row presets, and as the default title of a row made from it."
   },
-  "home.recipe.nextInSeriesDefault.description": "The next audiobook in series you've finished.",
+  "home.recipe.nextInSeriesDefault.description": "The next book in series you've finished.",
   "@home.recipe.nextInSeriesDefault.description": {
     "description": "One-line description of the Next in Series preset in the Add row gallery (shared key `home.recipe.nextInSeriesDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
   },
@@ -20624,6 +20628,10 @@
   "@home.section.recentlyAddedAudiobooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedAudiobooks` from section title_key). Shown as a row heading on every client."
   },
+  "home.section.recentlyAddedBooks": "Recently Added Books",
+  "@home.section.recentlyAddedBooks": {
+    "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedBooks` from section title_key): the newest books, whatever formats they have. Shown as a row heading on every client."
+  },
   "home.section.recentlyAddedEbooks": "Recently Added Ebooks",
   "@home.section.recentlyAddedEbooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedEbooks` from section title_key). Shown as a row heading on every client."
@@ -20656,6 +20664,10 @@
   "home.section.recentlyReleasedAudiobooks": "Recently Released Audiobooks",
   "@home.section.recentlyReleasedAudiobooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyReleasedAudiobooks` from section title_key). Shown as a row heading on every client."
+  },
+  "home.section.recentlyReleasedBooks": "Recently Released Books",
+  "@home.section.recentlyReleasedBooks": {
+    "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyReleasedBooks` from section title_key): books by release date, whatever formats they have. Shown as a row heading on every client."
   },
   "home.section.recentlyReleasedEbooks": "Recently Released Ebooks",
   "@home.section.recentlyReleasedEbooks": {
@@ -79056,6 +79068,13 @@
       "web"
     ]
   },
+  "web.admin.common.jobHistory.jobType.combineLibraries": "Library Combine",
+  "@web.admin.common.jobHistory.jobType.combineLibraries": {
+    "description": "Web admin, job history: kind of a job that combined two libraries, in a badge.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.jobHistory.jobType.deleteLibrary": "Library Delete",
   "@web.admin.common.jobHistory.jobType.deleteLibrary": {
     "description": "Web admin, Job History panel: badge naming a job's kind.",
@@ -79183,6 +79202,21 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.common.jobHistory.result.combined": "{count, plural, one {Moved {count_text} audiobook or ebook} other {Moved {count_text} audiobooks and ebooks}}",
+  "@web.admin.common.jobHistory.result.combined": {
+    "description": "Web admin, job history: result of a job that combined two libraries. {count_text} is the formatted number of audiobooks and ebooks it moved.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    }
   },
   "web.admin.common.jobHistory.result.deleted": "Deleted {parts}",
   "@web.admin.common.jobHistory.result.deleted": {
@@ -102925,6 +102959,842 @@
       "web"
     ]
   },
+  "web.admin.libraries.combine.change.accounts": "{count, plural, one {# account that can see only “{library}”} other {# accounts that can see only “{library}”}}",
+  "@web.admin.libraries.combine.change.accounts": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: accounts that lose access, a line in the group Who Loses Access. {count} is how many. {library} is the name of the one library they can see now.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksHidden": "{count, plural, one {# book disappears, because “{target}” is disabled} other {# books disappear, because “{target}” is disabled}}",
+  "@web.admin.libraries.combine.change.booksHidden": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that nobody will see. {count} is how many. {target} is the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksInBoth": "{count, plural, one {# book is in both libraries and will be listed once} other {# books are in both libraries and will be listed once each}}",
+  "@web.admin.libraries.combine.change.booksInBoth": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that both libraries have. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksShown": "{count, plural, one {# hidden book appears} other {# hidden books appear}}",
+  "@web.admin.libraries.combine.change.booksShown": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that people will see, for a reason this version has no words for. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksShownDisabled": "{count, plural, one {# book appears, because “{source}” is disabled and “{target}” is not} other {# books appear, because “{source}” is disabled and “{target}” is not}}",
+  "@web.admin.libraries.combine.change.booksShownDisabled": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books of a disabled library that people will see. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksShownFormat": "{count, plural, one {# hidden book appears, because only one of the libraries hides its format} other {# hidden books appear, because only one of the libraries hides their format}}",
+  "@web.admin.libraries.combine.change.booksShownFormat": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: hidden books that people will see. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.booksStayHidden": "{count, plural, one {# book stays hidden, because both libraries hide its format} other {# books stay hidden, because both libraries hide their format}}",
+  "@web.admin.libraries.combine.change.booksStayHidden": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: books that stay hidden. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.collectionsMoved": "{count, plural, one {# collection moves to “{target}”} other {# collections move to “{target}”}}",
+  "@web.admin.libraries.combine.change.collectionsMoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: collections shown in the library that goes. {count} is how many. {target} is the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.collectionsRemoved": "{count, plural, one {# collection of “{source}” that “{target}” has too} other {# collections of “{source}” that “{target}” has too}}",
+  "@web.admin.libraries.combine.change.collectionsRemoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: collections that are removed, a line in the group What Goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.groups": "{count, plural, one {# access group that allows only “{library}”} other {# access groups that allow only “{library}”}}",
+  "@web.admin.libraries.combine.change.groups": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: access groups that lose access, a line in the group Who Loses Access. {count} is how many. {library} is the name of the one library they can see now.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.homeRowsRemoved": "{count, plural, one {# Home row that Silo made for “{source}”} other {# Home rows that Silo made for “{source}”}}",
+  "@web.admin.libraries.combine.change.homeRowsRemoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: Home rows that are removed, a line in the group What Goes. {count} is how many. {source} is the library that goes.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.homeRowsUpdated": "{count, plural, one {# Home row of “{source}” shows “{target}” instead} other {# Home rows of “{source}” show “{target}” instead}}",
+  "@web.admin.libraries.combine.change.homeRowsUpdated": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: Home rows that name the library that goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.invitations": "{count, plural, one {# invitation that allows only “{library}”} other {# invitations that allow only “{library}”}}",
+  "@web.admin.libraries.combine.change.invitations": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: invitations that lose access, a line in the group Who Loses Access. {count} is how many. {library} is the name of the one library they can see now.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.librarySettings": "{count, plural, one {# setting of “{source}”: {settings}} other {# settings of “{source}”: {settings}}}",
+  "@web.admin.libraries.combine.change.librarySettings": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: settings that are removed, a line in the group What Goes. {count} is how many. {source} is the library that goes, {settings} a list of the names of the settings.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "settings": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.personalCollections": "{count, plural, one {# personal collection uses “{target}” instead of “{source}”} other {# personal collections use “{target}” instead of “{source}”}}",
+  "@web.admin.libraries.combine.change.personalCollections": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: collections of people that name the library that goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.policies": "{count, plural, one {# custom access policy may name one of the libraries. It stays as it is.} other {# custom access policies may name one of the libraries. They stay as they are.}}",
+  "@web.admin.libraries.combine.change.policies": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: custom access policies the admin should check. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.profileSettingsMoved": "{count, plural, one {# choice that people made for “{source}” moves to “{target}”} other {# choices that people made for “{source}” move to “{target}”}}",
+  "@web.admin.libraries.combine.change.profileSettingsMoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: playback languages and page changes that profiles chose for the library that goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.profileSettingsRemoved": "{count, plural, one {# choice that people made for “{source}”, because they made one for “{target}” too} other {# choices that people made for “{source}”, because they made one for “{target}” too}}",
+  "@web.admin.libraries.combine.change.profileSettingsRemoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: choices of profiles that are removed, a line in the group What Goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.profiles": "{count, plural, one {# profile limited to “{library}”} other {# profiles limited to “{library}”}}",
+  "@web.admin.libraries.combine.change.profiles": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: profiles that lose access, a line in the group Who Loses Access. {count} is how many. {library} is the name of the one library they can see now.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.profilesHide": "{count, plural, one {# profile that hid “{library}” will not see “{target}” in its menu} other {# profiles that hid “{library}” will not see “{target}” in their menu}}",
+  "@web.admin.libraries.combine.change.profilesHide": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: profiles that hid one of the two libraries from their own menu. {count} is how many. {library} is the library they hid, {target} the one that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "library": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.providersMoved": "{count, plural, one {# metadata provider for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} comes from “{source}”} other {# metadata providers for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}} come from “{source}”}}",
+  "@web.admin.libraries.combine.change.providersMoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: metadata providers that the library that stays takes over. {count} is how many. {format} is the book format, {source} the library that goes.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.providersRemoved": "{count, plural, one {# metadata provider of “{source}” for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}. “{target}” keeps its own.} other {# metadata providers of “{source}” for {format, select, audiobook {audiobooks} ebook {ebooks} other {books}}. “{target}” keeps its own.}}",
+  "@web.admin.libraries.combine.change.providersRemoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: metadata providers that are removed, a line in the group What Goes. {count} is how many. {format} is the book format. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "format": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.rowsMoved": "{count, plural, one {# row moves to the page of “{target}”} other {# rows move to the page of “{target}”}}",
+  "@web.admin.libraries.combine.change.rowsMoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: rows of the page of the library that goes. {count} is how many. {target} is the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.rowsRemoved": "{count, plural, one {# row on the page of “{source}” that “{target}” has too} other {# rows on the page of “{source}” that “{target}” has too}}",
+  "@web.admin.libraries.combine.change.rowsRemoved": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: rows that are removed, a line in the group What Goes. {count} is how many. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.rulesWidened": "{count, plural, one {# row or smart collection of one library shows books of both} other {# rows and smart collections of one library show books of both}}",
+  "@web.admin.libraries.combine.change.rulesWidened": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: rows and smart collections that were limited to one of the two libraries. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.change.unknown": "{count, plural, one {# other change} other {# other changes}}",
+  "@web.admin.libraries.combine.change.unknown": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: changes this version has no words for. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.choose.busy": "Being combined with another library",
+  "@web.admin.libraries.combine.choose.busy": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: why a Books library in the list cannot be picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.choose.description": "Make one library out of two Books libraries. No media file is changed or moved.",
+  "@web.admin.libraries.combine.choose.description": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: explanation under the title in the first step, where the admin picks the libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.choose.onlyBooks": "Your other libraries are not listed, because only Books libraries can be combined.",
+  "@web.admin.libraries.combine.choose.onlyBooks": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: note under the list of Books libraries when the server also has libraries of other types.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.choose.stays": "Library that stays",
+  "@web.admin.libraries.combine.choose.stays": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: label above the choice of which of the two libraries stays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.choose.staysHelp": "“{target}” keeps its name, settings, and rows. The books in “{source}” are added to it, and then “{source}” is removed.",
+  "@web.admin.libraries.combine.choose.staysHelp": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: explanation under the choice of which library stays. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.choose.with": "Combine “{library}” with",
+  "@web.admin.libraries.combine.choose.with": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: label above the list of other Books libraries. {library} is the name of the library whose menu was opened.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.continue": "Continue Combining",
+  "@web.admin.libraries.combine.continue": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: button that goes on with combining two libraries after it stopped. Also on the notice about it on the Libraries page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.formats.both": "Audiobooks and ebooks",
+  "@web.admin.libraries.combine.formats.both": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: what a Books library holds, in a short line about it. Shown for a library that holds both formats.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.access": "Who Loses Access",
+  "@web.admin.libraries.combine.group.access": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the group of changes to who can see the libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.accessHelp": "They can see only one of the two libraries. To respect that, they will see neither until you allow them the combined one.",
+  "@web.admin.libraries.combine.group.accessHelp": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: explanation in the group Who Loses Access.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.accessNone": "Nobody loses access.",
+  "@web.admin.libraries.combine.group.accessNone": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: shown in the preview when everybody who can see one of the libraries can see both.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.kept": "What Moves or Changes",
+  "@web.admin.libraries.combine.group.kept": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the group of rows, collections and settings that are kept and now belong to the library that stays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.removed": "What Goes",
+  "@web.admin.libraries.combine.group.removed": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the group of rows, collections and settings that are removed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.review": "Check Afterwards",
+  "@web.admin.libraries.combine.group.review": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the group of things that stay as they are and that the admin should look at.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.group.visibility": "What Appears or Disappears",
+  "@web.admin.libraries.combine.group.visibility": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the group about books and libraries that people will see, or see no longer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.menu.description": "Make one library out of two Books libraries.",
+  "@web.admin.libraries.combine.menu.description": {
+    "description": "Web admin, Libraries: explanation under the menu action Combine With Another Library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.menu.label": "Combine With Another Library",
+  "@web.admin.libraries.combine.menu.label": {
+    "description": "Web admin, Libraries: action in the menu of a Books library that opens the dialog to combine it with another Books library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.menu.needsSecond": "Needs a second Books library.",
+  "@web.admin.libraries.combine.menu.needsSecond": {
+    "description": "Web admin, Libraries: shown under the menu action Combine With Another Library while it is off, because this is the only Books library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.preview.adds": "Added",
+  "@web.admin.libraries.combine.preview.adds": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: label of the library that goes, beside its name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.preview.agreed": "Combining stopped before it was done. No book is lost. Continue, and Silo goes on from where it stopped. These are the changes you agreed to.",
+  "@web.admin.libraries.combine.preview.agreed": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: note above the preview when an earlier run stopped partway.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.preview.changes": "{count, plural, one {# change} other {# changes}}",
+  "@web.admin.libraries.combine.preview.changes": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: how many lines a closed group of the preview has. {count} is how many.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.libraries.combine.preview.description": "“{source}” is added to “{target}”, and then “{source}” is removed.",
+  "@web.admin.libraries.combine.preview.description": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: explanation under the title in the second step, the preview. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.preview.loading": "Checking what would change…",
+  "@web.admin.libraries.combine.preview.loading": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: shown while the server works out the preview.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.preview.permanent": "This can't be undone. Until it is done, both libraries can be used, but not edited, scanned, refreshed, or deleted. No media file is changed, moved, or deleted.",
+  "@web.admin.libraries.combine.preview.permanent": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: warning above the button that starts combining.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.preview.result": "“{target}” will hold {formats, select, both {audiobooks and ebooks} audiobook {audiobooks} other {ebooks}}.",
+  "@web.admin.libraries.combine.preview.result": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: what the combined library will hold. {target} is the name of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "formats": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.preview.stays": "Stays",
+  "@web.admin.libraries.combine.preview.stays": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: label of the library that stays, beside its name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.combining": "“{library}” is already being combined.",
+  "@web.admin.libraries.combine.refused.combining": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.refused.deleting": "“{library}” is being deleted.",
+  "@web.admin.libraries.combine.refused.deleting": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.refused.failed": "Couldn't check these libraries",
+  "@web.admin.libraries.combine.refused.failed": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the notice when the preview could not be loaded for another reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.foldersOverlap": "A folder of one library is inside a folder of the other. Change the folders, and then try again.",
+  "@web.admin.libraries.combine.refused.foldersOverlap": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.notBooks": "“{library}” is not a Books library. Only Books libraries can be combined.",
+  "@web.admin.libraries.combine.refused.notBooks": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.refused.outdated": "Something changed since this preview, so nothing was started. Check the new preview, and then combine the libraries.",
+  "@web.admin.libraries.combine.refused.outdated": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: notice above a new preview after the admin tried to start with an old one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.refreshing": "The metadata of “{library}” is being refreshed. Try again when that is finished.",
+  "@web.admin.libraries.combine.refused.refreshing": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.refused.sameLibrary": "Choose two different libraries.",
+  "@web.admin.libraries.combine.refused.sameLibrary": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused: both choices are one library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.scanning": "“{library}” is being scanned. Try again when the scan is finished.",
+  "@web.admin.libraries.combine.refused.scanning": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused. {library} is the name of the library it is about.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "library": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.refused.sqliteUserStore": "This server keeps user data in SQLite files (userdb.backend=sqlite). Libraries can be combined only when user data is in PostgreSQL.",
+  "@web.admin.libraries.combine.refused.sqliteUserStore": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: the server refused, because of a server setting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.refused.title": "These libraries can't be combined now",
+  "@web.admin.libraries.combine.refused.title": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: heading of the notice when the server refuses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.start": "Combine Into “{target}”",
+  "@web.admin.libraries.combine.start": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: button that starts combining. {target} is the name of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.status.actionOff": "Not possible while this library is being combined",
+  "@web.admin.libraries.combine.status.actionOff": {
+    "description": "Web admin, Libraries: tooltip and explanation of Edit, Scan, Refresh and Delete while they are off for a library that is being combined with another one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.badge": "Combining",
+  "@web.admin.libraries.combine.status.badge": {
+    "description": "Web admin, Libraries: status of a library in the list while it is being combined with another one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.badgeStopped": "Combining stopped",
+  "@web.admin.libraries.combine.status.badgeStopped": {
+    "description": "Web admin, Libraries: status of a library in the list when combining it with another one stopped before it was done.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.finishing": "Moving folders, rows, and settings",
+  "@web.admin.libraries.combine.status.finishing": {
+    "description": "Web admin, Libraries: progress of combining two libraries, once all books have moved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.locked": "Both libraries can be used. They cannot be edited, scanned, refreshed, or deleted until this is done.",
+  "@web.admin.libraries.combine.status.locked": {
+    "description": "Web admin, Libraries: in the notice about two libraries that are being combined.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.progress": "{done} of {total} audiobooks and ebooks moved",
+  "@web.admin.libraries.combine.status.progress": {
+    "description": "Web admin, Libraries: progress of combining two libraries. {done} and {total} are formatted numbers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.status.running": "Combining “{source}” into “{target}”",
+  "@web.admin.libraries.combine.status.running": {
+    "description": "Web admin, Libraries: title of the notice about two libraries that are being combined, with progress. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.status.starting": "The first book moves after about a minute. Until then, Silo waits for the new access to apply everywhere.",
+  "@web.admin.libraries.combine.status.starting": {
+    "description": "Web admin, Libraries: shown in place of progress in the first minute of combining two libraries, so that it does not look stuck.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.status.stopped": "Combining “{source}” into “{target}” stopped",
+  "@web.admin.libraries.combine.status.stopped": {
+    "description": "Web admin, Libraries: title of the notice when combining two libraries stopped before it was done. {source} is the name of the library that goes, {target} that of the library that stays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.libraries.combine.status.stoppedHelp": "No book is lost, but some are in one library and some in the other. Neither library is scanned until you continue.",
+  "@web.admin.libraries.combine.status.stoppedHelp": {
+    "description": "Web admin, Libraries: in the notice that combining two libraries stopped.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.combine.title": "Combine Libraries",
+  "@web.admin.libraries.combine.title": {
+    "description": "Web admin, Libraries, the dialog that combines two Books libraries into one: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.deleteDialog.confirm": "Delete",
   "@web.admin.libraries.deleteDialog.confirm": {
     "description": "Web admin, Libraries page: confirm button of the delete library dialog.",
@@ -103768,6 +104638,13 @@
   "web.admin.libraries.toast.cleanupConfirmed": "Deletion confirmed for the next empty-root scan",
   "@web.admin.libraries.toast.cleanupConfirmed": {
     "description": "Web admin, library admin toast: after confirming cleanup of a library's missing or empty roots.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.toast.combineStarted": "Combining started",
+  "@web.admin.libraries.toast.combineStarted": {
+    "description": "Web admin, Libraries: toast after the admin started to combine two libraries.",
     "x-platforms": [
       "web"
     ]
@@ -150042,6 +150919,13 @@
       "web"
     ]
   },
+  "web.catalog.mediaType.books": "Books",
+  "@web.catalog.mediaType.books": {
+    "description": "Web: media type choice for audiobooks and ebooks together, in search and on catalog pages.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.catalog.mediaType.ebooks": "Ebooks",
   "@web.catalog.mediaType.ebooks": {
     "description": "Web: choice in the catalog toolbar's media-type menu that shows only ebooks.",
@@ -156511,6 +157395,13 @@
   "web.collections.rules.mediaAudiobooks": "Audiobooks",
   "@web.collections.rules.mediaAudiobooks": {
     "description": "Web smart collection rules editors: media scope choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.collections.rules.mediaBooks": "Books",
+  "@web.collections.rules.mediaBooks": {
+    "description": "Web, smart collection rules: media type choice for audiobooks and ebooks together.",
     "x-platforms": [
       "web"
     ]
@@ -165722,6 +166613,13 @@
       "web"
     ]
   },
+  "web.home.addRow.params.mediaBooks": "Books",
+  "@web.home.addRow.params.mediaBooks": {
+    "description": "Web, Add row: media type choice for audiobooks and ebooks together.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.addRow.params.mediaEverything": "Everything",
   "@web.home.addRow.params.mediaEverything": {
     "description": "Web: Add/Edit row dialog, 'Media type' menu option for every type of media.",
@@ -166234,6 +167132,13 @@
   "web.home.addRow.rules.scopeAudiobook": "audiobooks",
   "@web.home.addRow.rules.scopeAudiobook": {
     "description": "Web: rule builder (Home row or Smart collection), 'Kind of titles' menu option for audiobooks. Lower case: it reads inside the sentence 'Show [audiobooks] from …'.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.rules.scopeBook": "books",
+  "@web.home.addRow.rules.scopeBook": {
+    "description": "Web, Home row rules: media type inside the sentence “Show books from …”, for audiobooks and ebooks together. Lower case.",
     "x-platforms": [
       "web"
     ]
@@ -167899,7 +168804,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.cwReading": "Books each viewer is partway through",
+  "web.home.rows.describe.cwReading": "Ebooks each viewer is partway through",
   "@web.home.rows.describe.cwReading": {
     "description": "Web: Admin Home rows page, row list: description of a Continue reading row (ebooks). Each viewer sees their own titles in it.",
     "x-platforms": [
@@ -168052,7 +168957,7 @@
       }
     }
   },
-  "web.home.rows.describe.nextInSeries": "The next audiobook in each series a viewer finished",
+  "web.home.rows.describe.nextInSeries": "The next book in each series a viewer finished",
   "@web.home.rows.describe.nextInSeries": {
     "description": "Web: Admin Home rows page, row list: description of a Next in series row (audiobooks). Each viewer sees their own titles in it.",
     "x-platforms": [
@@ -168080,7 +168985,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.ownCwReading": "Books you're partway through",
+  "web.home.rows.describe.ownCwReading": "Ebooks you're partway through",
   "@web.home.rows.describe.ownCwReading": {
     "description": "Web: Settings > Home Screen, row list: description of a Continue reading row (ebooks), speaking to the viewer.",
     "x-platforms": [
@@ -168101,7 +169006,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.ownNextInSeries": "The next audiobook in each series you finished",
+  "web.home.rows.describe.ownNextInSeries": "The next book in each series you finished",
   "@web.home.rows.describe.ownNextInSeries": {
     "description": "Web: Settings > Home Screen, row list: description of a Next in series row (audiobooks), speaking to the viewer.",
     "x-platforms": [
@@ -168188,7 +169093,7 @@
       }
     }
   },
-  "web.home.rows.describe.recentlyAddedLibrary": "{scope, select, movie {Newest movies in this library} series {Newest shows in this library} episode {Newest episodes in this library} audiobook {Newest audiobooks in this library} ebook {Newest books in this library} manga {Newest manga in this library} video {Newest movies and shows in this library} other {Newest additions to this library}}",
+  "web.home.rows.describe.recentlyAddedLibrary": "{scope, select, movie {Newest movies in this library} series {Newest shows in this library} episode {Newest episodes in this library} audiobook {Newest audiobooks in this library} ebook {Newest ebooks in this library} book {Newest books in this library} manga {Newest manga in this library} video {Newest movies and shows in this library} other {Newest additions to this library}}",
   "@web.home.rows.describe.recentlyAddedLibrary": {
     "description": "Web: Home rows editor on a library page: description of a Recently added row. {scope}: the kind of titles the row is limited to (movie, series, episode, audiobook, ebook, manga, video = movies and shows), or other when it isn't limited.",
     "x-platforms": [
@@ -168247,7 +169152,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.rulesAll": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {books} manga {manga} video {movies and shows} other {titles}}",
+  "web.home.rows.describe.rulesAll": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {ebooks} book {books} manga {manga} video {movies and shows} other {titles}}",
   "@web.home.rows.describe.rulesAll": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules, newest added first. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles).",
     "x-platforms": [
@@ -168259,7 +169164,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesAllSorted": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {books} manga {manga} video {movies and shows} other {titles}}, {order, select, rating {highest rated first} released {newest released first} plays {most played first} other {A to Z}}",
+  "web.home.rows.describe.rulesAllSorted": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {ebooks} book {books} manga {manga} video {movies and shows} other {titles}}, {order, select, rating {highest rated first} released {newest released first} plays {most played first} other {A to Z}}",
   "@web.home.rows.describe.rulesAllSorted": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules, in a set order. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles). {order}: rating (highest rated first), released (newest released first), plays (most played first), or other (A to Z).",
     "x-platforms": [
@@ -168274,7 +169179,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesChosenOrder": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Books} manga {Manga} video {Movies and shows} other {Titles}} in a chosen order",
+  "web.home.rows.describe.rulesChosenOrder": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Ebooks} book {Books} manga {Manga} video {Movies and shows} other {Titles}} in a chosen order",
   "@web.home.rows.describe.rulesChosenOrder": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules and a custom order. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles).",
     "x-platforms": [
@@ -168286,7 +169191,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesMatching": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Books} manga {Manga} video {Movies and shows} other {Titles}} matching {count, plural, one {# rule} other {# rules}}",
+  "web.home.rows.describe.rulesMatching": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Ebooks} book {Books} manga {Manga} video {Movies and shows} other {Titles}} matching {count, plural, one {# rule} other {# rules}}",
   "@web.home.rows.describe.rulesMatching": {
     "description": "Web: Home rows editor, row list: description of a smart row that has rules. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles). {count}: how many rules.",
     "x-platforms": [
@@ -168907,7 +169812,7 @@
       "web"
     ]
   },
-  "web.home.rows.kindSentences.nextInSeries": "Audiobooks (beta): the next book in each series a viewer finished.",
+  "web.home.rows.kindSentences.nextInSeries": "Books (beta): the next book in each series a viewer finished.",
   "@web.home.rows.kindSentences.nextInSeries": {
     "description": "Web: Add row dialog: one sentence on the picker card for the “Next in series” kind of row, saying what the row shows.",
     "x-platforms": [
@@ -170088,6 +170993,13 @@
       "web"
     ]
   },
+  "web.home.rows.sections.books": "Books",
+  "@web.home.rows.sections.books": {
+    "description": "Web, Home rows: badge of a row that holds only books, in either format.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.sections.delete": "Delete {section}",
   "@web.home.rows.sections.delete": {
     "description": "Web: screen-reader label of a section's delete button in the section list. {section}: the section's name.",
@@ -170274,13 +171186,6 @@
   "web.home.rows.select.turnOn": "Turn on",
   "@web.home.rows.select.turnOn": {
     "description": "Web: action in the select-mode bar of a Home rows page that turns the selected rows on.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.home.rows.variants.continueReading": "Continue Reading",
-  "@web.home.rows.variants.continueReading": {
-    "description": "Web: Edit row dialog: “Shows” line of a Continue reading row (ebooks, beta), which has no other choices.",
     "x-platforms": [
       "web"
     ]
@@ -170661,6 +171566,13 @@
   "web.home.rows.variants.options.quietSunday": "Quiet Sunday",
   "@web.home.rows.variants.options.quietSunday": {
     "description": "Web: Add/Edit row dialog and row picker chips: a Mood picks row's mood.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.variants.options.readingHint": "Ebooks",
+  "@web.home.rows.variants.options.readingHint": {
+    "description": "Web, Add row: what the choice Reading of a Continue row shows.",
     "x-platforms": [
       "web"
     ]
@@ -175135,9 +176047,9 @@
       "web"
     ]
   },
-  "web.library.browse.axisLabel": "Browse audiobooks by",
+  "web.library.browse.axisLabel": "Browse books by",
   "@web.library.browse.axisLabel": {
-    "description": "Web: screen-reader name of the switch on an audiobook library page (Books, Series, Authors, Narrators).",
+    "description": "Web: screen-reader name of the switch on the page of a Books library (Books, Series, Authors, Narrators).",
     "x-platforms": [
       "web"
     ]
@@ -175222,6 +176134,13 @@
         "type": "String"
       }
     }
+  },
+  "web.library.browse.formatLabel": "Filter by format",
+  "@web.library.browse.formatLabel": {
+    "description": "Web, page of a Books library: accessible name of the filter All, Audiobooks, Ebooks.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.library.browse.lettersRefreshFailed": "Couldn't refresh the letter bar, so a jump may land a little off.",
   "@web.library.browse.lettersRefreshFailed": {
@@ -181673,6 +182592,20 @@
       "web"
     ]
   },
+  "web.profiles.libraryAccess.combining": "Being combined",
+  "@web.profiles.libraryAccess.combining": {
+    "description": "Web admin, library access of an account, access group or invitation: badge beside a library that is being combined with another one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.libraryAccess.combiningHelp": "Libraries that are being combined can be allowed only together. If you allow one of them, neither is saved.",
+  "@web.profiles.libraryAccess.combiningHelp": {
+    "description": "Web admin, library access of an account, access group or invitation: note under the list while two libraries are being combined.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.libraryAccess.disabled": "Disabled",
   "@web.profiles.libraryAccess.disabled": {
     "description": "Web admin library access picker: badge on a library that is turned off.",
@@ -185633,6 +186566,13 @@
   "web.search.typeAudiobook": "Audiobook",
   "@web.search.typeAudiobook": {
     "description": "Web: kind shown under an audiobook's title in the search dialog's results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.search.typeBook": "Book",
+  "@web.search.typeBook": {
+    "description": "Web: kind of a catalog item: a book, whatever formats it has.",
     "x-platforms": [
       "web"
     ]
