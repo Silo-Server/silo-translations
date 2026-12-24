@@ -119642,16 +119642,16 @@
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.general.localizedTitles.description": "Saves movie and series titles from providers in every language so profiles see and search for them in their own language. Uses about 4 MB of database space per 1,000 items. Existing items update on their next refresh.",
+  "web.admin.settings.libraryMetadata.general.localizedTitles.description": "Saves movie and series titles from providers in every language, and descriptions in the languages your profiles use. AI translation only fills in what's missing. Uses about 5 MB of database space per 1,000 items. Existing items update on their next refresh.",
   "@web.admin.settings.libraryMetadata.general.localizedTitles.description": {
-    "description": "Web admin, Library & Metadata settings page: what the switch does that saves movie and series titles in every language. The titles are the ones TMDB and TVDB list, not translations Silo makes. \"Items\" are movies and series.",
+    "description": "Web admin, Library & Metadata settings page: what the switch does that saves movie and series titles in every language, and their descriptions in the languages the server's profiles use. Both are the ones TMDB and TVDB list, not translations Silo makes; Silo's optional AI translation covers descriptions they lack. \"Items\" are movies and series.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.general.localizedTitles.label": "Save titles in all languages",
+  "web.admin.settings.libraryMetadata.general.localizedTitles.label": "Save titles and descriptions in other languages",
   "@web.admin.settings.libraryMetadata.general.localizedTitles.label": {
-    "description": "Web admin, Library & Metadata settings page: switch that saves movie and series titles in every language, off by default.",
+    "description": "Web admin, Library & Metadata settings page: switch that saves movie and series titles and descriptions in languages other than the library's, off by default.",
     "x-platforms": [
       "web"
     ]
