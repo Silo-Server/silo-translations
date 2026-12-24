@@ -46259,6 +46259,16 @@
       "roku"
     ]
   },
+  "settingsManifest.search.media_scope.option.book": "Books",
+  "@settingsManifest.search.media_scope.option.book": {
+    "description": "Choice \"book\" for the search.media_scope setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settingsManifest.search.media_scope.option.video": "Movies and series",
   "@settingsManifest.search.media_scope.option.video": {
     "description": "Choice \"video\" for the search.media_scope setting. From the server's settings manifest.",
@@ -147589,25 +147599,6 @@
       "web"
     ]
   },
-  "web.audiobooks.narrator.narrationCount": "{count, plural, one {# narration} other {# narrations}}",
-  "@web.audiobooks.narrator.narrationCount": {
-    "description": "Web: header of the narrator menu on an audiobook's detail page that switches between narrations of the same book. {count}: the number of narrations.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.audiobooks.narrator.unknown": "Unknown narrator",
-  "@web.audiobooks.narrator.unknown": {
-    "description": "Web: entry in the narrator menu on an audiobook's detail page for a narration with no narrator listed.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.audiobooks.player.backToPlayer": "Back to player",
   "@web.audiobooks.player.backToPlayer": {
     "description": "Web audiobook player: button at the top of the full-screen Now Listening view that returns to the mini player bar.",
@@ -162963,6 +162954,25 @@
       "web"
     ]
   },
+  "web.detail.books.editionActions": "More actions for {edition}",
+  "@web.detail.books.editionActions": {
+    "description": "Web, page of a book: screen-reader name of the button that opens the menu of an edition. {edition} is its name: a narrator or a publisher.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.editions": "Editions",
+  "@web.detail.books.editions": {
+    "description": "Web, page of a book: heading of the list of its audiobooks and ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.books.inSeries": "In {series}",
   "@web.detail.books.inSeries": {
     "description": "Web: heading of the row of other books in the same series on an audiobook or ebook page. {series}: the series name.",
@@ -162982,6 +162992,283 @@
       "web"
     ]
   },
+  "web.detail.books.link.allEditions": "{count, plural, one {# edition} other {All # editions}}",
+  "@web.detail.books.link.allEditions": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: choice to link every edition of the picked book. {count} is how many it has.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.books.link.chosen": "This book now uses the metadata and cover of “{edition}”.",
+  "@web.detail.books.link.chosen": {
+    "description": "Web, page of a book, for curators: message after an edition was chosen to describe the book. {edition} is its name: a narrator or a publisher.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.confirm": "Link Book",
+  "@web.detail.books.link.confirm": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: button that links the picked book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.confirmAnyway": "Link Anyway",
+  "@web.detail.books.link.confirmAnyway": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: button that links although somebody recorded that the two are different books.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.describeBook": "Use for Book Metadata and Cover",
+  "@web.detail.books.link.describeBook": {
+    "description": "Web, page of a book, for curators: action in the menu of an edition: the book takes its text and cover from this edition.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.description": "Link a separate book so its editions appear under this book. Files and each edition's progress do not change. Favorites and ratings become shared by the one book.",
+  "@web.detail.books.link.description": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: explanation under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.linked": "Linked “{title}” to this book.",
+  "@web.detail.books.link.linked": {
+    "description": "Web, page of a book, for curators: message after another book was linked. {title} is its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.moveOut": "Move to Its Own Book",
+  "@web.detail.books.link.moveOut": {
+    "description": "Web, page of a book, for curators: action in the menu of an edition: it stops being an edition of this book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.moved": "Moved “{title}” to its own book.",
+  "@web.detail.books.link.moved": {
+    "description": "Web, page of a book, for curators: message after an edition without a known narrator or publisher was moved out of the book.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.movedNarrated": "Moved “{title} read by {narrator}” to its own book.",
+  "@web.detail.books.link.movedNarrated": {
+    "description": "Web, page of a book, for curators: message after an audiobook was moved out of the book.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "narrator": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.movedPublished": "Moved “{title}” ({publisher}) to its own book.",
+  "@web.detail.books.link.movedPublished": {
+    "description": "Web, page of a book, for curators: message after an ebook was moved out of the book.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.nothingFound": "No other book found.",
+  "@web.detail.books.link.nothingFound": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: shown when the search finds no book besides the one on the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.busy": "Silo is changing this book right now. Try again in a moment.",
+  "@web.detail.books.link.refused.busy": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: another change is running.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.changedSince": "An edition changed since, so this can no longer be undone.",
+  "@web.detail.books.link.refused.changedSince": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo came too late.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.gone": "This book or edition is no longer there.",
+  "@web.detail.books.link.refused.gone": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: it was deleted or got another ID.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.libraries": "You need access to every library that holds one of the editions.",
+  "@web.detail.books.link.refused.libraries": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the curator may edit only some of the libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.noAnswer": "Silo didn't answer, so the book may not have changed. Check your connection, and then try again.",
+  "@web.detail.books.link.refused.noAnswer": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: no answer came.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.notABook": "Only another book, audiobook, or ebook can be linked.",
+  "@web.detail.books.link.refused.notABook": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the picked item is something else.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.notInLibrary": "This edition is in no library now, so it cannot be linked.",
+  "@web.detail.books.link.refused.notInLibrary": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: its files are gone.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.onlyEdition": "This is the book's only edition.",
+  "@web.detail.books.link.refused.onlyEdition": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: it cannot be moved out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.outdated": "The editions of this book changed since you opened it. Check them, and then try again.",
+  "@web.detail.books.link.refused.outdated": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: somebody else or a scan changed them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.separated": "Somebody recorded that these are different books. Link them anyway to replace that.",
+  "@web.detail.books.link.refused.separated": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.separatedChoose": "Somebody recorded that these are different books. To link one anyway, choose the edition.",
+  "@web.detail.books.link.refused.separatedChoose": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before, and the picked book has several editions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.sqliteUserStore": "This linked two books, and this server cannot separate their favorites and ratings again. Move the edition to its own book instead.",
+  "@web.detail.books.link.refused.sqliteUserStore": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo is not possible on a server that keeps user data in SQLite files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.undoGone": "This was undone already, or it is too old to undo.",
+  "@web.detail.books.link.refused.undoGone": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the server no longer offers Undo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.results": "Books found",
+  "@web.detail.books.link.results": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: screen-reader name of the list of results, of which one can be picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.search": "Search for a book to link",
+  "@web.detail.books.link.search": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: name of the search field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.searching": "Searching…",
+  "@web.detail.books.link.searching": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: shown while the search runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.title": "Link Edition",
+  "@web.detail.books.link.title": {
+    "description": "Web, page of a book, for curators: menu action that opens the dialog to link another book, and title of that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.undo": "Undo",
+  "@web.detail.books.link.undo": {
+    "description": "Web, page of a book, for curators: button in the message after editions were linked, moved or chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.undone": "The change was undone.",
+  "@web.detail.books.link.undone": {
+    "description": "Web, page of a book, for curators: message after Undo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.which": "What to link from “{title}”",
+  "@web.detail.books.link.which": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: label above the choice between every edition of the picked book and one of them. {title} is its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.listenLeft": "Listen · {left}",
+  "@web.detail.books.listenLeft": {
+    "description": "Web, page of a book: button that plays the book's audiobook where the person left off, beside the main button for its ebook. {left} is what is left, such as “6 hr 2 min left”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "left": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.books.narratedBy": "<label>Narrated by</label> <name>{narrator}</name>",
   "@web.detail.books.narratedBy": {
     "description": "Web: narrator credit under an audiobook's title. <label> wraps the dimmed words; <name> wraps the narrator, which can be a menu to switch to another narration. {narrator}: the narrator names, comma-separated.",
@@ -162994,12 +163281,65 @@
       }
     }
   },
+  "web.detail.books.pages": "Pages",
+  "@web.detail.books.pages": {
+    "description": "Web, page of a book: label above the number of pages of an ebook.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.publisherYear": "{publisher}, {year}",
+  "@web.detail.books.publisherYear": {
+    "description": "Web, page of a book: publisher and year of an audiobook, in the line under its name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.books.read": "Read",
   "@web.detail.books.read": {
     "description": "Web: main button on an ebook's detail page; opens the reader at the start.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.detail.books.readAt": "Read · {percent}%",
+  "@web.detail.books.readAt": {
+    "description": "Web, page of a book: button that opens the book's ebook where the person left off, beside the main button for its audiobook. {percent} is how much of it is read.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.selected": "Selected",
+  "@web.detail.books.selected": {
+    "description": "Web, page of a book: badge of the edition that the page describes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.switchEdition": "Switch to this edition: {edition}",
+  "@web.detail.books.switchEdition": {
+    "description": "Web, page of a book: screen-reader name of the button that selects an edition. {edition} is its name and what else its row says.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
   },
   "web.detail.books.youMightAlsoLike": "You might also like",
   "@web.detail.books.youMightAlsoLike": {
