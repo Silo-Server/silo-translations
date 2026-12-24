@@ -161999,13 +161999,6 @@
       }
     }
   },
-  "web.detail.books.inThisSeries": "In this series",
-  "@web.detail.books.inThisSeries": {
-    "description": "Web: heading of the row of other books in the same series on an audiobook or ebook page, when the series has no name.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.detail.books.link.allEditions": "{count, plural, one {# edition} other {All # editions}}",
   "@web.detail.books.link.allEditions": {
     "description": "Web, dialog Link Edition on the page of a book, for curators: choice to link every edition of the picked book. {count} is how many it has.",
@@ -162619,13 +162612,6 @@
         "type": "String"
       }
     }
-  },
-  "web.detail.ebook.noFiles": "No ebook files found.",
-  "@web.detail.ebook.noFiles": {
-    "description": "Web: empty state of the Files section on an ebook's detail page.",
-    "x-platforms": [
-      "web"
-    ]
   },
   "web.detail.ebook.pageCount": "{count, plural, one {{count_text} page} other {{count_text} pages}}",
   "@web.detail.ebook.pageCount": {
@@ -164577,13 +164563,6 @@
   "web.detail.sections.castAndCrew": "Cast & Crew",
   "@web.detail.sections.castAndCrew": {
     "description": "Web: heading of the cast and crew row on a movie or series detail page.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.detail.sections.files": "Files",
-  "@web.detail.sections.files": {
-    "description": "Web: heading of the section listing an ebook's files on its detail page.",
     "x-platforms": [
       "web"
     ]
@@ -172578,6 +172557,13 @@
   "web.item.card.addedJustNow": "Added just now",
   "@web.item.card.addedJustNow": {
     "description": "Web: line under a media card sorted by date added, for an item added less than a minute ago.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.card.bothFormats": "Audiobook and ebook",
+  "@web.item.card.bothFormats": {
+    "description": "Web, card of a book: what the two icons for its formats mean, for screen readers.",
     "x-platforms": [
       "web"
     ]
