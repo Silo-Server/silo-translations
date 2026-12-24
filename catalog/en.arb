@@ -162310,6 +162310,30 @@
       }
     }
   },
+  "web.detail.catchMeUp.offerEpisode": "Catch up before {code}",
+  "@web.detail.catchMeUp.offerEpisode": {
+    "description": "Web: quiet link under the buttons of a series page, for a viewer who has not watched the series for a few days; it opens the Catch me up dialog, which recaps earlier events. {code}: the label of the episode Play starts or resumes, such as S01E04 (the air date for shows numbered by date).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.offerMovie": "Recap up to {time}",
+  "@web.detail.catchMeUp.offerMovie": {
+    "description": "Web: quiet link under the buttons of a movie page, for a viewer who stopped partway a few days ago; it opens the Catch me up dialog, which recaps the movie up to that point. {time}: the resume position as formatted text, such as 1:12:40.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.catchMeUp.playEpisode": "Play {code}",
   "@web.detail.catchMeUp.playEpisode": {
     "description": "Web: primary button of the Catch me up dialog for a series whose next episode has not been started; it plays that episode. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller.",
