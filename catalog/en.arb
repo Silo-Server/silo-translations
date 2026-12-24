@@ -22640,6 +22640,13 @@
       "android"
     ]
   },
+  "menu.profileMenu.switchProfileOrAccount": "Switch profile or account",
+  "@menu.profileMenu.switchProfileOrAccount": {
+    "description": "Android phone: what TalkBack says a tap on the profile name at the top of the profile menu does. It opens a sheet for choosing another profile or another signed-in account. Also a row in that menu, shown in the name's place while the profile has not loaded. Sentence case.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "menu.profileMenu.watchParty": "Watch Party",
   "@menu.profileMenu.watchParty": {
     "description": "Android phone: row in the profile menu that opens Watch Party (synchronized playback), shown only while the experimental Watch Party setting is on.",
@@ -33434,6 +33441,13 @@
   "profiles.manage": "Manage",
   "@profiles.manage": {
     "description": "Phone and TV: button on the Who's watching? screen that turns on manage mode, where profiles can be edited or deleted. Turns into Done.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "profiles.manageProfiles": "Manage profiles",
+  "@profiles.manageProfiles": {
+    "description": "Android phone: row below the profiles in the sheet that switches profile or account. Opens the Who's watching? screen ready to edit or delete profiles. Sentence case.",
     "x-platforms": [
       "android"
     ]
