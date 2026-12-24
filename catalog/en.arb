@@ -82664,6 +82664,41 @@
       "web"
     ]
   },
+  "web.admin.common.taskStatus.skipReason.disabled": "Online marker lookup is off. Change Marker source to turn it on.",
+  "@web.admin.common.taskStatus.skipReason.disabled": {
+    "description": "Web admin, why the Sync online markers task did nothing: online lookup is turned off. “Marker source” is the setting’s name. Tooltip of the “skipped” badge, last column of the task’s execution history, and the Sync online markers row in the marker settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.taskStatus.skipReason.no_providers": "No marker provider is enabled to get markers. Change this under Marker providers.",
+  "@web.admin.common.taskStatus.skipReason.no_providers": {
+    "description": "Web admin, why the Sync online markers task did nothing: no provider has getting markers turned on. “Marker providers” is the settings section’s name. Tooltip of the “skipped” badge, last column of the task’s execution history, and the Sync online markers row in the marker settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.taskStatus.skipReason.not_stored": "Save online markers isn’t set to Save to library. Markers are still fetched when needed.",
+  "@web.admin.common.taskStatus.skipReason.not_stored": {
+    "description": "Web admin, why the Sync online markers task did nothing: online markers aren’t saved. “Save online markers” is the setting’s name and “Save to library” one of its options. Tooltip of the “skipped” badge, last column of the task’s execution history, and the Sync online markers row in the marker settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.taskStatus.skipReason.setup_incomplete": "Online marker lookups are paused until you finish setup at /setup.",
+  "@web.admin.common.taskStatus.skipReason.setup_incomplete": {
+    "description": "Web admin, why the Sync online markers task did nothing: the setup wizard was never finished. /setup is the wizard’s address; keep it as is. Tooltip of the “skipped” badge, last column of the task’s execution history, and the Sync online markers row in the marker settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.taskStatus.skipped": "skipped",
+  "@web.admin.common.taskStatus.skipped": {
+    "description": "Web admin, task status badge (Tasks page, task detail, marker tasks): status of a task run that did nothing, for example because a setting rules it out. Not a failure. Lower case.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.title.header.accessGroups": "Access Groups",
   "@web.admin.common.title.header.accessGroups": {
     "description": "Web admin, page name in the phone header bar of the Access Groups page; the tab title is “Admin Access Groups”.",
@@ -137252,6 +137287,13 @@
   "web.admin.tasks.detail.executionHistory": "Execution history",
   "@web.admin.tasks.detail.executionHistory": {
     "description": "Web admin, task detail page: heading of the table of past runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.detail.history.columns.details": "Details",
+  "@web.admin.tasks.detail.history.columns.details": {
+    "description": "Web admin, task detail page: run history column header for a failed run’s error or the reason a run was skipped.",
     "x-platforms": [
       "web"
     ]
