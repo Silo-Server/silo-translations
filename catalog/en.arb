@@ -162298,6 +162298,48 @@
       }
     }
   },
+  "web.detail.catchMeUp.currentEpisode": "Episode {episode}, up to {time}",
+  "@web.detail.catchMeUp.currentEpisode": {
+    "description": "Web: heading of the last stop on the Catch me up timeline, the episode the viewer stopped in; the recap under it covers the episode only up to that point. {episode}: the episode's number. {time}: a position in the video as formatted text, such as 10:30.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.episode": "Episode {episode}",
+  "@web.detail.catchMeUp.episode": {
+    "description": "Web: heading of an earlier episode with no known title on the Catch me up timeline. {episode}: the episode's number.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.episodeTitled": "Episode {episode}: {title}",
+  "@web.detail.catchMeUp.episodeTitled": {
+    "description": "Web: heading of an earlier episode on the Catch me up timeline; choosing it opens a longer recap of that episode. {episode}: the episode's number. {title}: its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.catchMeUp.firstEpisodeOfSeason": "This is the first episode of Season {season}.",
   "@web.detail.catchMeUp.firstEpisodeOfSeason": {
     "description": "Web: note in the Catch me up dialog when the next episode is the first of its season, above the closed Last season group. {season}: the number of the season that starts.",
