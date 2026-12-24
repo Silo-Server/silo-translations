@@ -79660,6 +79660,13 @@
       "web"
     ]
   },
+  "web.admin.common.libraryEditor.errors.booksTypeNotEmpty": "This library holds files, so it can't change to or from Books. Create a new library instead.",
+  "@web.admin.common.libraryEditor.errors.booksTypeNotEmpty": {
+    "description": "Web admin, library editor dialog and setup wizard: error under the type buttons, and next to the save button, when the server refused to change a library to or from the Books type because it holds files. Books is the library type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.libraryEditor.errors.nameRequired": "Give this library a name.",
   "@web.admin.common.libraryEditor.errors.nameRequired": {
     "description": "Web admin, library editor dialog: error when the library is saved without a name.",
@@ -79698,6 +79705,69 @@
   "web.admin.common.libraryEditor.form.saving": "Saving...",
   "@web.admin.common.libraryEditor.form.saving": {
     "description": "Web admin, setup wizard's library form: save button while the library is being saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.audiobooks": "Audiobooks",
+  "@web.admin.common.libraryEditor.formats.audiobooks": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds audiobooks only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.audiobooksHelp": "Scans audiobooks only. Ebook files are skipped.",
+  "@web.admin.common.libraryEditor.formats.audiobooksHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Audiobooks is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.both": "Both",
+  "@web.admin.common.libraryEditor.formats.both": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds both audiobooks and ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.bothHelp": "Scans audiobooks and ebooks. PDFs in an audiobook folder count as extras, not ebooks.",
+  "@web.admin.common.libraryEditor.formats.bothHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Both is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.ebooks": "Ebooks",
+  "@web.admin.common.libraryEditor.formats.ebooks": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds ebooks only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.ebooksHelp": "Scans ebooks only. Audiobook files are skipped.",
+  "@web.admin.common.libraryEditor.formats.ebooksHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Ebooks is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.switchedOff": "Turning a format off hides its editions and stops scanning them. Nothing is deleted. Turn it back on to restore them with everyone's progress.",
+  "@web.admin.common.libraryEditor.formats.switchedOff": {
+    "description": "Web admin, library editor dialog and setup wizard: warning under Formats when the admin switches off a format that the saved library holds. An edition is one audiobook recording or one ebook edition of a book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.title": "Formats",
+  "@web.admin.common.libraryEditor.formats.title": {
+    "description": "Web admin, library editor dialog and setup wizard: label above the choice of which book formats a books library holds: Both, Audiobooks or Ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.general.booksTypeWarning": "Only an empty library can change to or from Books. If this library already holds files, create a new one instead.",
+  "@web.admin.common.libraryEditor.general.booksTypeWarning": {
+    "description": "Web admin, library editor dialog and setup wizard: warning under the type buttons when an existing library is changed to or from the Books type, before saving. Books is the library type.",
     "x-platforms": [
       "web"
     ]
@@ -80567,20 +80637,6 @@
   "web.admin.common.libraryEditor.translate.translate": "Translate",
   "@web.admin.common.libraryEditor.translate.translate": {
     "description": "Web admin, library editor dialog, Translate library descriptions panel: button that starts translating the library into the chosen language.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.common.libraryEditor.type.audiobooks": "Audiobooks",
-  "@web.admin.common.libraryEditor.type.audiobooks": {
-    "description": "Web admin, library editor dialog: name of the audiobooks library type, on its picker button and on the setup wizard's library list.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.common.libraryEditor.type.ebooks": "Ebooks",
-  "@web.admin.common.libraryEditor.type.ebooks": {
-    "description": "Web admin, library editor dialog: name of the ebooks library type, on its picker button and on the setup wizard's library list.",
     "x-platforms": [
       "web"
     ]
@@ -159349,16 +159405,9 @@
       "web"
     ]
   },
-  "web.common.libraryType.audiobooks": "Audiobooks",
-  "@web.common.libraryType.audiobooks": {
-    "description": "Web: name of the audiobooks library type. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.common.libraryType.ebooks": "Ebooks",
-  "@web.common.libraryType.ebooks": {
-    "description": "Web: name of the ebooks library type. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
+  "web.common.libraryType.books": "Books",
+  "@web.common.libraryType.books": {
+    "description": "Web: name of the books library type, which holds audiobooks, ebooks or both. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
     "x-platforms": [
       "web"
     ]
