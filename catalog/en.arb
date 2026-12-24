@@ -14061,6 +14061,14 @@
       "android"
     ]
   },
+  "downloads.failure.tooManyConversions": "The server can’t convert this many episodes at once. Choose Original or fewer episodes.",
+  "@downloads.failure.tooManyConversions": {
+    "description": "Android phone and tablet, later Apple iOS/macOS: series Download sheet, opened from a series page; shown when the server refuses a season or a whole series because more episodes need converting than the account may convert at a time. Nothing was downloaded, and the sheet stays open. Original is the quality choice in the same sheet (downloads.quality.original); use the same word. Fewer episodes means a smaller choice there, such as one episode instead of the season. Waiting may not help, so don't suggest it.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "downloads.failure.unauthorized": "Sign-in expired",
   "@downloads.failure.unauthorized": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
