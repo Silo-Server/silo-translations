@@ -14061,9 +14061,14 @@
       "android"
     ]
   },
-  "downloads.failure.tooManyConversions": "The server can’t convert this many episodes at once. Choose Original or fewer episodes.",
+  "downloads.failure.tooManyConversions": "The server can’t convert this many episodes at once. Choose {original} or fewer episodes.",
   "@downloads.failure.tooManyConversions": {
-    "description": "Android phone and tablet, later Apple iOS/macOS: series Download sheet, opened from a series page; shown when the server refuses a season or a whole series because more episodes need converting than the account may convert at a time. Nothing was downloaded, and the sheet stays open. Original is the quality choice in the same sheet (downloads.quality.original); use the same word. Fewer episodes means a smaller choice there, such as one episode instead of the season. Waiting may not help, so don't suggest it.",
+    "description": "Android phone and tablet, later Apple iOS/macOS: series Download sheet, opened from a series page; shown when the server refuses a season or a whole series because more episodes need converting than the account may convert at a time. Nothing was downloaded, and the sheet stays open. Fewer episodes means a smaller choice in the sheet, such as one episode instead of the season. Waiting may not help, so don't suggest it. {original}: the name of the Original quality exactly as its row in the sheet shows it, already translated. It doesn't change with the sentence, so set it off with quotation marks or a word such as quality where the grammar needs that.",
+    "placeholders": {
+      "original": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "apple",
       "android"
