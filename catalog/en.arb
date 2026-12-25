@@ -46720,7 +46720,7 @@
       "roku"
     ]
   },
-  "settingsManifest.requests.watchlist_auto_request.description": "When you add a title that is not in the library to your watchlist, also request it.",
+  "settingsManifest.requests.watchlist_auto_request.description": "When you add a title that is not in the library to your watchlist, also request it. A title that is there only above your playback quality is requested when you add it from Discover.",
   "@settingsManifest.requests.watchlist_auto_request.description": {
     "description": "Help text under the requests.watchlist_auto_request setting. From the server's settings manifest.",
     "x-platforms": [
@@ -127713,7 +127713,7 @@
       "web"
     ]
   },
-  "web.admin.settings.requests.general.watchlistDescription": "Automatically submit a request when someone adds a missing title to their watchlist. Each profile can turn this off.",
+  "web.admin.settings.requests.general.watchlistDescription": "Automatically submit a request when someone adds a missing title to their watchlist. A title the library has only above their playback quality is requested when they add it from Discover. Each profile can turn this off.",
   "@web.admin.settings.requests.general.watchlistDescription": {
     "description": "Web admin, Requests settings page, General: description of the watchlist request switch. “Request” is the button people press to request a title.",
     "x-platforms": [
@@ -197639,7 +197639,7 @@
       "web"
     ]
   },
-  "web.settings.requests.watchlistDescription": "What happens when you add a title the library doesn't have yet.",
+  "web.settings.requests.watchlistDescription": "What happens when you add a title the library doesn’t have, or has only above your playback quality.",
   "@web.settings.requests.watchlistDescription": {
     "description": "Web Settings → Requests: description of the Watchlist group.",
     "x-platforms": [
