@@ -100743,6 +100743,209 @@
       "web"
     ]
   },
+  "web.admin.insights.downloads.active": "Active",
+  "@web.admin.insights.downloads.active": {
+    "description": "Web admin, Insights page, Downloads tab: small badge on a download that has not ended. One word.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.atPlaybackSpeed": "At playback speed",
+  "@web.admin.insights.downloads.atPlaybackSpeed": {
+    "description": "Web admin, Insights page, Downloads tab: small badge on a download that was sent about as fast as the file plays, as streaming is. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.account": "Account",
+  "@web.admin.insights.downloads.column.account": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for the account that downloaded the file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.app": "App",
+  "@web.admin.insights.downloads.column.app": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for the app that requested the file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.file": "File",
+  "@web.admin.insights.downloads.column.file": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for the film or episode sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.sent": "Sent",
+  "@web.admin.insights.downloads.column.sent": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for how much data the server sent.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.speed": "Speed",
+  "@web.admin.insights.downloads.column.speed": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for how fast the file was sent compared with how fast it plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.column.started": "Started",
+  "@web.admin.insights.downloads.column.started": {
+    "description": "Web admin, Insights page, Downloads tab: table column heading for when the download started.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.empty": "No downloads in this period",
+  "@web.admin.insights.downloads.empty": {
+    "description": "Web admin, Insights page, Downloads tab: shown when nothing was downloaded in the chosen dates.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.emptyFiltered": "No matching downloads in this period",
+  "@web.admin.insights.downloads.emptyFiltered": {
+    "description": "Web admin, Insights page, Downloads tab: shown when no download in the chosen dates matches the chosen view or account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.kind.direct_download": "Direct download",
+  "@web.admin.insights.downloads.kind.direct_download": {
+    "description": "Web admin, Insights page, Downloads tab: small label under the title for a file requested through a direct download link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.kind.jellyfin_download": "Jellyfin download",
+  "@web.admin.insights.downloads.kind.jellyfin_download": {
+    "description": "Web admin, Insights page, Downloads tab: small label under the title for a download requested by a Jellyfin app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.kind.managed_download": "Silo app download",
+  "@web.admin.insights.downloads.kind.managed_download": {
+    "description": "Web admin, Insights page, Downloads tab: small label under the title for a download made in a Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.kind.otherRequest": "Other file request",
+  "@web.admin.insights.downloads.kind.otherRequest": {
+    "description": "Web admin, Insights page, Downloads tab: small label under the title for any other request that carried a library file, such as an audiobook file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.kind.proxy_download": "Served by proxy",
+  "@web.admin.insights.downloads.kind.proxy_download": {
+    "description": "Web admin, Insights page, Downloads tab: small label under the title for a download a proxy server sent, whichever app requested it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.pace": "{pace}× playback speed",
+  "@web.admin.insights.downloads.pace": {
+    "description": "Web admin, Insights page, Downloads tab: how fast the file was sent compared with how fast it plays. {pace}: the multiple, already formatted, such as 1.1 or 20.",
+    "placeholders": {
+      "pace": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.playbackSpeedNote": "Transfers that ran at least 5 minutes at 0.5× to 2× playback speed. Streaming looks like this, and so does a download over a connection near the file’s bitrate. This is a hint, not proof.",
+  "@web.admin.insights.downloads.playbackSpeedNote": {
+    "description": "Web admin, Insights page, Downloads tab: note above the list while only downloads sent at playback speed are shown. It must not accuse the account of anything.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.requests": "{count, plural, one {{count_text} request} other {{count_text} requests}}",
+  "@web.admin.insights.downloads.requests": {
+    "description": "Web admin, Insights page, Downloads tab: line under the amount sent. {count}: number of requests the app made for the file (selects the form); {count_text}: the same number as written digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.sentOfSize": "{sent} ({size} file)",
+  "@web.admin.insights.downloads.sentOfSize": {
+    "description": "Web admin, Insights page, Downloads tab: amount sent and the file’s size. {sent}: data sent, such as 4.1 GB, which can be more than the file’s size; {size}: the file’s size, such as 6 GB. Both already formatted.",
+    "placeholders": {
+      "sent": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.subtitle": "Media files sent outside a playback session. The server measures each transfer and keeps history for 90 days.",
+  "@web.admin.insights.downloads.subtitle": {
+    "description": "Web admin, Insights page, Downloads tab: line under the card heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.title": "Downloads",
+  "@web.admin.insights.downloads.title": {
+    "description": "Web admin, Insights page, Downloads tab: heading of the card that lists files sent outside playback sessions, chiefly downloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.unknownApp": "Unknown app",
+  "@web.admin.insights.downloads.unknownApp": {
+    "description": "Web admin, Insights page, Downloads tab: shown in the App column when the app sent no name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.view.active": "Active",
+  "@web.admin.insights.downloads.view.active": {
+    "description": "Web admin, Insights page, Downloads tab: switch button that shows only downloads that have not ended. Keep it very short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.view.all": "All",
+  "@web.admin.insights.downloads.view.all": {
+    "description": "Web admin, Insights page, Downloads tab: switch button that shows every download. Keep it very short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.view.label": "Filter downloads",
+  "@web.admin.insights.downloads.view.label": {
+    "description": "Web admin, Insights page, Downloads tab: accessible name of the switch between all, active and playback-speed downloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.downloads.view.playbackSpeed": "Playback speed",
+  "@web.admin.insights.downloads.view.playbackSpeed": {
+    "description": "Web admin, Insights page, Downloads tab: switch button that shows only downloads sent about as fast as the file plays. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.insights.episodeCount": "{count, plural, one {{count_text} episode} other {{count_text} episodes}}",
   "@web.admin.insights.episodeCount": {
     "description": "Web admin, Insights page: formatted count of a series' episodes with a play. {count}: numeric count for plural selection; {count_text}: formatted count string.",
@@ -102175,6 +102378,13 @@
   "web.admin.insights.tabs.devices": "Devices & Quality",
   "@web.admin.insights.tabs.devices": {
     "description": "Web admin, Insights page: tab label for client/codec compatibility, adaptation reasons, and transcode metrics.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.tabs.downloads": "Downloads",
+  "@web.admin.insights.tabs.downloads": {
+    "description": "Web admin, Insights page: tab label for the list of files sent outside playback sessions, chiefly downloads.",
     "x-platforms": [
       "web"
     ]
