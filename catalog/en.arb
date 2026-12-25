@@ -1702,7 +1702,8 @@
       }
     },
     "x-platforms": [
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "boxSets.continue": "Continue · {title}",
@@ -1865,7 +1866,8 @@
     },
     "x-platforms": [
       "roku",
-      "android"
+      "android",
+      "apple"
     ]
   },
   "boxSets.watchedFact": "{count, plural, one {{played} of # watched} other {{played} of # watched}}",
@@ -10506,7 +10508,8 @@
   "@detail.resumeDialog.playFromBeginning": {
     "description": "Android phone: button in the Continue Watching dialog that starts playback from the beginning.",
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "detail.resumeDialog.resume": "Resume",
@@ -10525,14 +10528,16 @@
       }
     },
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "detail.resumeDialog.title": "Continue Watching?",
   "@detail.resumeDialog.title": {
     "description": "Android phone: title of the dialog shown when playing a partly watched title, asking whether to resume or start over.",
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "detail.resumeEpisode": "Resume S{season}:E{episode}",
@@ -17683,6 +17688,20 @@
       "apple"
     ]
   },
+  "errors.apple.playback.notAvailableForProfile": "Playback is not available for this profile.",
+  "@errors.apple.playback.notAvailableForProfile": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) video player: error when the server doesn't let this profile play anything.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "errors.apple.playback.notConfigured": "API v2 playback is not configured on this server. Ask the server administrator to finish playback setup.",
+  "@errors.apple.playback.notConfigured": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) video player: error when the server hasn't set up playback. “API v2” is the name of Silo's interface version.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "errors.apple.progress.incompleteRead": "The server returned incomplete watch progress.",
   "@errors.apple.progress.incompleteRead": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error when the watch progress read from the server could not be read in full.",
@@ -20254,6 +20273,57 @@
     "description": "Android phone: header title of the For You tab while it shows the recommendations feed.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "home.hero.featuredPosition": "Featured, {position} of {count}",
+  "@home.hero.featuredPosition": {
+    "description": "Apple Mac Home: VoiceOver label of the small line above the title in the large featured banner, which shows “Featured — No. 03”. {position}: the shown title's place in the banner; {count}: how many titles the banner holds.",
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "home.hero.nextTitle": "Next featured title",
+  "@home.hero.nextTitle": {
+    "description": "Apple Mac Home: tooltip and VoiceOver label of the arrow that shows the next title in the featured banner.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "home.hero.previousTitle": "Previous featured title",
+  "@home.hero.previousTitle": {
+    "description": "Apple Mac Home: tooltip and VoiceOver label of the arrow that shows the previous title in the featured banner.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "home.hero.resumeSlideshow": "Resume slideshow",
+  "@home.hero.resumeSlideshow": {
+    "description": "Apple Mac Home: tooltip and VoiceOver label of the button that lets the featured banner change titles by itself again after it was paused.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "home.hero.titlePosition": "Title {position} of {count}",
+  "@home.hero.titlePosition": {
+    "description": "Apple Mac Home: VoiceOver label of the featured banner's slide counter, which shows “03 — 05”. {position}: the shown title's place in the banner; {count}: how many titles the banner holds.",
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
     ]
   },
   "home.hiddenSections": "Home sections are hidden",
@@ -25518,6 +25588,34 @@
       "roku"
     ]
   },
+  "personalState.failed.message": "Your change wasn't saved. Please try again.",
+  "@personalState.failed.message": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV): message of the “Couldn’t Update Item” alert after adding or removing a favorite or watchlist title, marking something watched, or rating it failed.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "personalState.held.message": "Silo sent this change but the server didn't answer, so it won't be sent again. Discard the held change to reload this item and try again.",
+  "@personalState.held.message": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV): message of the “Change Not Confirmed” alert. “Discard the held change” refers to the alert's Discard Held Change button. Silo is the app name.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "personalState.held.title": "Change Not Confirmed",
+  "@personalState.held.title": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV): title of the alert shown when the server never answered a favorite, watchlist, watched or rating change, so the app can't tell whether it was saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "personalState.updateRequired.title": "Update Required",
+  "@personalState.updateRequired.title": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV): title of the alert shown when a favorite, watchlist, watched or rating change failed because the app or the server is too old. The message below says which one to update.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "picker.add": "Add",
   "@picker.add": {
     "description": "Short button label on the phone's profile and account picker for adding a new entry. Opens a choice of adding a server, account or profile.",
@@ -28268,6 +28366,13 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "player.notice.endedTitle": "Playback stopped",
+  "@player.notice.endedTitle": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV): title of the brief video player notice before the player closes because the server ended the playback session. The message below gives the reason.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "player.notice.liveSubtitlesFailedTitle": "Subtitles unavailable",
@@ -35638,7 +35743,8 @@
     "description": "Label saying a requested title is a movie: on a Roku request card, an Android phone My Requests row and the Android TV preview.",
     "x-platforms": [
       "android",
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "requests.mediaType.series": "Series",
@@ -35646,14 +35752,16 @@
     "description": "Label saying a requested title is a TV series: on a Roku request card, an Android phone My Requests row and the Android TV preview.",
     "x-platforms": [
       "android",
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "requests.mediaType.unknown": "Title",
   "@requests.mediaType.unknown": {
     "description": "Phone and TV: media type label on a request row or the TV preview when the request is neither a movie nor a series.",
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "requests.mine.emptyBody": "Movies and series you request will show up here",
@@ -38397,6 +38505,27 @@
       "android"
     ]
   },
+  "settings.advisoryAge.saveConnection": "Couldn't save Show Advisory Age. Check the connection and try again.",
+  "@settings.advisoryAge.saveConnection": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server couldn't be reached to save the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.advisoryAge.saveRejected": "The server didn't save Show Advisory Age. Try again.",
+  "@settings.advisoryAge.saveRejected": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server answered but refused the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.advisoryAge.saveUnsupported": "This server can't save Show Advisory Age.",
+  "@settings.advisoryAge.saveUnsupported": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server is too old to store it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.appLanguage.footer": "The language of Silo’s menus and buttons on this profile. Audio and subtitle languages are set in Playback.",
   "@settings.appLanguage.footer": {
     "description": "Apple Settings > General: explanation under the App Language picker. Playback is the name of the Playback settings page.",
@@ -40126,6 +40255,20 @@
   "settings.general.useSyncedTvSettings": "Use Synced TV Settings",
   "@settings.general.useSyncedTvSettings": {
     "description": "Apple TV Settings > General: button that drops this Apple TV's older own card settings and uses the ones synced across the profile's TVs.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.watchPartyOffGuestMessage": "You'll leave the party and turn off Watch Party on this device. The party continues for everyone else.",
+  "@settings.general.watchPartyOffGuestMessage": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > General: message of the “Leave party” confirmation shown when a guest turns the Watch Party switch off while in a party. Confirming turns Watch Party off on this device and leaves the party.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.general.watchPartyOffHostMessage": "You're the host. You'll leave the party and turn off Watch Party on this device. The party ends for everyone in two minutes unless you turn on Watch Party and rejoin.",
+  "@settings.general.watchPartyOffHostMessage": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > General: message of the “Leave party” confirmation shown when the host turns the Watch Party switch off while in a party. Confirming turns Watch Party off on this device and leaves the party.",
     "x-platforms": [
       "apple"
     ]
@@ -41960,7 +42103,8 @@
       }
     },
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "settings.quality.presetLow": "{resolution} Low",
@@ -41972,7 +42116,23 @@
       }
     },
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
+    ]
+  },
+  "settings.quality.summaryAt": "{resolution} at {bitrate}",
+  "@settings.quality.summaryAt": {
+    "description": "Apple Settings (iPhone and iPad): value of the Playback row and of Cellular quality for a resolution limit combined with a bitrate limit, such as “1080p at 10 Mbps”. {resolution}: the resolution, such as 1080p or Auto; {bitrate}: the limit, such as 10 Mbps.",
+    "placeholders": {
+      "resolution": {
+        "type": "String"
+      },
+      "bitrate": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
     ]
   },
   "settings.quality.summaryNoLimit": "{resolution}, no limit",
@@ -41984,7 +42144,8 @@
       }
     },
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "settings.quality.summaryUpTo": "{resolution}, up to {bitrate}",
@@ -41999,7 +42160,8 @@
       }
     },
     "x-platforms": [
-      "android"
+      "android",
+      "apple"
     ]
   },
   "settings.rail.diagnostics": "Diagnostics, version, and legal",
@@ -44631,6 +44793,27 @@
       "roku"
     ]
   },
+  "settings.themeMusic.saveConnection": "Couldn't save the theme music setting. Check the connection and try again.",
+  "@settings.themeMusic.saveConnection": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the theme music setting, when the server couldn't be reached to save the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.themeMusic.saveRejected": "The server didn't save the theme music setting. Try again.",
+  "@settings.themeMusic.saveRejected": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the theme music setting, when the server answered but refused the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.themeMusic.saveUnsupported": "This server can't save the theme music setting.",
+  "@settings.themeMusic.saveUnsupported": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the theme music setting, when the server is too old to store it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.themeMusic.title": "Theme music",
   "@settings.themeMusic.title": {
     "description": "Label for the Theme music setting.",
@@ -44729,6 +44912,20 @@
       "android"
     ]
   },
+  "settings.titleArt.readFailed": "Couldn't reach the server. Showing the last saved title art setting.",
+  "@settings.titleArt.readFailed": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: note under the title art setting when its current value couldn't be read, so the value from last time is shown.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.titleArt.saveConnection": "Couldn't save the title art setting. Check the connection and try again.",
+  "@settings.titleArt.saveConnection": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the title art setting, when the server couldn't be reached to save the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.titleArt.saveFailed": "Couldn't save title art.",
   "@settings.titleArt.saveFailed": {
     "description": "Android phone and TV: note under the title art setting when saving it failed and the failure gave no details.",
@@ -44746,6 +44943,20 @@
     },
     "x-platforms": [
       "android"
+    ]
+  },
+  "settings.titleArt.saveRejected": "The server didn't save the title art setting. Try again.",
+  "@settings.titleArt.saveRejected": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the title art setting, when the server answered but refused the change.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.titleArt.saveUnsupported": "This server can't save the title art setting.",
+  "@settings.titleArt.saveUnsupported": {
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the title art setting, when the server is too old to store it.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "settings.titleArt.thisTvOnly": "Off: only affects this TV. Your other devices keep their own setting.",
@@ -47904,6 +48115,20 @@
       "apple"
     ]
   },
+  "shell.cachedPill.offline": "You're offline — showing cached content",
+  "@shell.cachedPill.offline": {
+    "description": "Apple (iPhone, iPad, Mac): short pill at the top of Home and the library pages while the device has no network connection and the app shows the content it loaded earlier.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "shell.cachedPill.serverDown": "Can't reach server — showing cached content",
+  "@shell.cachedPill.serverDown": {
+    "description": "Apple (iPhone, iPad, Mac): short pill at the top of Home and the library pages while the server doesn't answer and the app shows the content it loaded earlier.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "shell.card.boxSet": "Box set",
   "@shell.card.boxSet": {
     "description": "Android phone: pill in the corner of a box set's poster card (a group of related movies), setting it apart from a single movie.",
@@ -50731,7 +50956,8 @@
     },
     "x-platforms": [
       "android",
-      "web"
+      "web",
+      "apple"
     ]
   },
   "signInTv.accountUnconfirmed": "Couldn't confirm the account on {server}.",
@@ -54574,7 +54800,8 @@
   "@subtitleSearch.downloadFailed": {
     "description": "Error message in the Roku subtitle search panel when downloading the chosen subtitle fails.",
     "x-platforms": [
-      "roku"
+      "roku",
+      "apple"
     ]
   },
   "subtitleSearch.downloads": "{count, plural, one {# downloads} other {# downloads}}",
@@ -57653,6 +57880,21 @@
     },
     "x-platforms": [
       "android"
+    ]
+  },
+  "tvPairing.unreachableProviderDevice": "This device can't reach {server} through {provider}. Install or open the {provider} app on this device and make sure it has access to the server's network, then try again.",
+  "@tvPairing.unreachableProviderDevice": {
+    "description": "Apple TV pairing screen: body of the Can't reach screen when the server is only reachable through a network provider's app, such as Tailscale. “This device” is the Apple TV. {server}: the server's name; {provider}: the provider's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      },
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
     ]
   },
   "tvPairing.unreachablePublic": "This TV can't reach {server} at {address}. Check its network connection and try again.",
@@ -167643,7 +167885,8 @@
   "@web.home.hero.eyebrow": {
     "description": "Web: small label above the title in the featured banner carousel, followed by the slide number.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.home.hero.listen": "Listen",
@@ -167664,7 +167907,8 @@
   "@web.home.hero.moreInfo": {
     "description": "Web: button in the featured banner that opens the shown title's detail page.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.home.hero.nextSlide": "Next slide",
@@ -167685,7 +167929,8 @@
   "@web.home.hero.pauseSlideshow": {
     "description": "Web: screen-reader label of the button that stops the featured banner's automatic slide changes.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.home.hero.play": "Play",
@@ -167766,7 +168011,8 @@
   "@web.home.hero.slideNumber": {
     "description": "Web: slide number after “Featured” above the title in the featured banner, such as “No. 03”. {number}: the slide's position, two digits with a leading zero.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ],
     "placeholders": {
       "number": {
@@ -181439,7 +181685,8 @@
   "@web.player.session.endedNoProgress": {
     "description": "Web player notification when the server ends playback after a prolonged stall. The player closes because playback stopped advancing.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.player.session.endedPausedTimeout": "Playback stopped because it was paused for too long.",
