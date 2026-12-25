@@ -82063,6 +82063,20 @@
       "web"
     ]
   },
+  "web.admin.common.libraryEditor.type.audiobooks": "Audiobooks",
+  "@web.admin.common.libraryEditor.type.audiobooks": {
+    "description": "Web admin, library editor dialog: name of the audiobooks library type, on its picker button and on the setup wizard's library list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.type.ebooks": "Ebooks",
+  "@web.admin.common.libraryEditor.type.ebooks": {
+    "description": "Web admin, library editor dialog: name of the ebooks library type, on its picker button and on the setup wizard's library list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.libraryEditor.type.manga": "Manga",
   "@web.admin.common.libraryEditor.type.manga": {
     "description": "Web admin, library editor dialog: name of the manga library type, on its picker button and on the setup wizard's library list.",
@@ -148300,6 +148314,25 @@
       "web"
     ]
   },
+  "web.audiobooks.narrator.narrationCount": "{count, plural, one {# narration} other {# narrations}}",
+  "@web.audiobooks.narrator.narrationCount": {
+    "description": "Web: header of the narrator menu on an audiobook's detail page that switches between narrations of the same book. {count}: the number of narrations.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.audiobooks.narrator.unknown": "Unknown narrator",
+  "@web.audiobooks.narrator.unknown": {
+    "description": "Web: entry in the narrator menu on an audiobook's detail page for a narration with no narrator listed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.audiobooks.player.backToPlayer": "Back to player",
   "@web.audiobooks.player.backToPlayer": {
     "description": "Web audiobook player: button at the top of the full-screen Now Listening view that returns to the mini player bar.",
@@ -161142,9 +161175,23 @@
       "web"
     ]
   },
+  "web.common.libraryType.audiobooks": "Audiobooks",
+  "@web.common.libraryType.audiobooks": {
+    "description": "Web: name of the audiobooks library type. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.common.libraryType.books": "Books",
   "@web.common.libraryType.books": {
     "description": "Web: name of the books library type, which holds audiobooks, ebooks or both. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.common.libraryType.ebooks": "Ebooks",
+  "@web.common.libraryType.ebooks": {
+    "description": "Web: name of the ebooks library type. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
     "x-platforms": [
       "web"
     ]
@@ -163725,6 +163772,13 @@
         "type": "String"
       }
     }
+  },
+  "web.detail.books.inThisSeries": "In this series",
+  "@web.detail.books.inThisSeries": {
+    "description": "Web: heading of the row of other books in the same series on an audiobook or ebook page, when the series has no name.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.detail.books.link.allEditions": "{count, plural, one {# edition} other {All # editions}}",
   "@web.detail.books.link.allEditions": {
@@ -172655,6 +172709,13 @@
   "web.home.rows.select.turnOn": "Turn on",
   "@web.home.rows.select.turnOn": {
     "description": "Web: action in the select-mode bar of a Home rows page that turns the selected rows on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.variants.continueReading": "Continue Reading",
+  "@web.home.rows.variants.continueReading": {
+    "description": "Web: Edit row dialog: “Shows” line of a Continue reading row (ebooks, beta), which has no other choices.",
     "x-platforms": [
       "web"
     ]
