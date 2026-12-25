@@ -13722,6 +13722,18 @@
       "apple"
     ]
   },
+  "downloads.device.storageHelpReserve": "Any limit applies to all Silo downloads on this device, and lowering it keeps existing files. New downloads wait if less than {reserve} would stay free.",
+  "@downloads.device.storageHelpReserve": {
+    "description": "Apple iOS/macOS: Settings, Downloads; text under the Storage limit choice, also when it is Unlimited. {reserve}: space Silo leaves free on the device, for example \"12.8 GB\".",
+    "placeholders": {
+      "reserve": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "downloads.device.storageLimit": "Storage limit",
   "@downloads.device.storageLimit": {
     "description": "Apple iOS/macOS and Android phone, Downloads. Row and picker title for the maximum space all Silo downloads can use on this device.",
@@ -14130,6 +14142,21 @@
       "apple"
     ]
   },
+  "downloads.large.sizeKeepsFree": "This download is {size}. Silo keeps {reserve} free on this device, so it will wait until there is room.",
+  "@downloads.large.sizeKeepsFree": {
+    "description": "Apple iOS/macOS: alert before a download, and the warning in the download options; the file is smaller than the free space, but would leave too little. {size}: file size; {reserve}: space Silo leaves free on the device, for example \"12.8 GB\".",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "reserve": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "downloads.large.sizeNoSpace": "This download is {size}, but only {free} is free on this device.",
   "@downloads.large.sizeNoSpace": {
     "description": "Apple iOS/macOS: size warning in the large download confirmation and the Download Options sheet footer. {size}: file size; {free}: free space on the device.",
@@ -14158,6 +14185,21 @@
     "description": "Apple iOS/macOS: size warning in the large download confirmation and the Download Options sheet footer, when the server may pick one of several files. 1: largest file size.",
     "placeholders": {
       "size": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.large.upToKeepsFree": "This download may be up to {size}. Silo keeps {reserve} free on this device, so it may wait until there is room.",
+  "@downloads.large.upToKeepsFree": {
+    "description": "Apple iOS/macOS: alert before a download, and the warning in the download options; the same as downloads.large.sizeKeepsFree when only the largest possible size is known. {size}: largest size; {reserve}: space Silo leaves free on the device, for example \"12.8 GB\".",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "reserve": {
         "type": "String"
       }
     },
@@ -16829,6 +16871,18 @@
       "apple"
     ]
   },
+  "downloads.storage.freeOnDevice": "{free} free on this device",
+  "@downloads.storage.freeOnDevice": {
+    "description": "Apple iOS/macOS: Downloads tab, storage card; line under the space downloads use. {free}: free space on the device, for example \"38 GB\".",
+    "placeholders": {
+      "free": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "downloads.storage.inProgress": "{count, plural, one {{count_text} download in progress} other {{count_text} downloads in progress}}",
   "@downloads.storage.inProgress": {
     "description": "Apple iOS/macOS: Downloads tab storage card; line under the used space while downloads are transferring. {count}: how many; {count_text}: the same number as written by the app (a count that can pass 999 goes in as text).",
@@ -16863,6 +16917,18 @@
     "description": "Apple iOS/macOS: Downloads tab storage card; text after the large used-space figure (styled separately, so it is its own message), e.g. \"12 GB  of 256 GB on this device\". {total}: the device's capacity, already formatted.",
     "placeholders": {
       "total": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "downloads.storage.ofLimit": "of {limit} limit",
+  "@downloads.storage.ofLimit": {
+    "description": "Apple iOS/macOS: Downloads tab, storage card; grey text right after the space downloads use (\"2.3 GB\"), when the person set a limit. {limit}: the limit, for example \"25 GB\".",
+    "placeholders": {
+      "limit": {
         "type": "String"
       }
     },
