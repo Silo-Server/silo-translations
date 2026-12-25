@@ -172,6 +172,10 @@ table above. Sync refuses any listed path that passes through a symlink in the c
   `[a-z][a-z0-9_]*`. Their order here is the positional order on Android (`%1$s`) and Apple
   (`%1$@`), so never reorder existing placeholders.
 - `x-platforms` limits a key to some of `web`, `apple`, `android`, `roku`; omitted means all.
+- `x-literals` lists identifiers whose exact spelling the user needs, such as a directory or a log
+  filter value. Use `["user.updated"]` for an identifier throughout the message. When the same word
+  also occurs in prose, use `[{"text": "user", "after": "e.g. "}]` to mark only the English example.
+  Translators can move the identifier in their language. A missing or changed identifier raises a warning.
 - `x-maxLength` is a character budget; translations over it get a warning. East Asian wide
   characters (CJK, kana, full-width punctuation) count as two, since they take about twice a
   Latin character's room.
