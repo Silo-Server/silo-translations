@@ -59333,6 +59333,806 @@
       "android"
     ]
   },
+  "watchCompanion.bullet.citedLine": "Subtitle line · E{episode} · {time}",
+  "@watchCompanion.bullet.citedLine": {
+    "description": "Video player on phone, tablet and TV: caption under the subtitle line shown when a Previously on bullet from the current season is expanded, naming where the line comes from. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.bullet.citedLineSeason": "Subtitle line · S{season} · E{episode} · {time}",
+  "@watchCompanion.bullet.citedLineSeason": {
+    "description": "Video player on phone, tablet and TV: caption under the subtitle line shown when a bullet of the Last season group is expanded, naming where the line comes from. {season}: the season number. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.bullet.episodeDescription": "Episode description",
+  "@watchCompanion.bullet.episodeDescription": {
+    "description": "Video player on phone, tablet and TV: small badge on a recap bullet that rests on the episode's description from the metadata provider, not on a subtitle line.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.bullet.episodeTime": "E{episode} · {time}",
+  "@watchCompanion.bullet.episodeTime": {
+    "description": "Video player on phone, tablet and TV: small label above a Previously on bullet from the current season in the Watch Companion panel, naming the episode and the moment in it the bullet is based on. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.bullet.seasonEpisodeTime": "S{season} · E{episode} · {time}",
+  "@watchCompanion.bullet.seasonEpisodeTime": {
+    "description": "Video player on phone, tablet and TV: small label above a bullet of the Last season group in the Watch Companion panel, naming its season, episode and the moment in it. {season}: the season number. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.button": "Catch Up",
+  "@watchCompanion.button": {
+    "description": "Video player on phone, tablet and TV: button in the row with Audio, Subtitles and Playback. It opens recaps of earlier episodes, of the video so far, and the last lines spoken. A short verb phrase, as in catching up on the story; not the broadcast recap that Skip Recap skips.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "x-maxLength": 14
+  },
+  "watchCompanion.catchMeUp.action": "Catch Me Up",
+  "@watchCompanion.catchMeUp.action": {
+    "description": "Row in the More menu of a series, episode or movie page and in an episode card's menu, on phone, tablet and TV, and the heading of the panel it opens: a recap of the story up to where the viewer stopped.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.catchMeUp.citedLine": "Subtitle line · {code} · {time}",
+  "@watchCompanion.catchMeUp.citedLine": {
+    "description": "Title page on phone, tablet and TV: caption under the subtitle line shown when a recap bullet in the Catch Me Up panel is expanded. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.currentEpisode": "Episode {episode}, up to {time}",
+  "@watchCompanion.catchMeUp.currentEpisode": {
+    "description": "Title page on phone, tablet and TV: heading of the last stop on the Catch Me Up timeline, the episode the viewer stopped in; the recap under it covers the episode only up to that point. {episode}: the episode's number. {time}: a position in the video as formatted text, such as 10:30.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.episode": "Episode {episode}",
+  "@watchCompanion.catchMeUp.episode": {
+    "description": "Title page on phone, tablet and TV: heading of an earlier episode with no known title on the Catch Me Up timeline. {episode}: the episode's number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.episodeTitled": "Episode {episode}: {title}",
+  "@watchCompanion.catchMeUp.episodeTitled": {
+    "description": "Title page on phone, tablet and TV: heading of an earlier episode on the Catch Me Up timeline; choosing it opens a longer recap of that episode. {episode}: the episode's number. {title}: its title.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.soFarMovie": "So far · Up to {time}",
+  "@watchCompanion.catchMeUp.soFarMovie": {
+    "description": "Title page on phone, tablet and TV: heading of the So far section of the Catch Me Up panel for a movie in progress. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.soFarPart": "So far in this part · Up to {time}",
+  "@watchCompanion.catchMeUp.soFarPart": {
+    "description": "Title page on phone, tablet and TV: heading of the So far section of the Catch Me Up panel for a part of a movie split across several files. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.subtitleEpisode": "Before {code}",
+  "@watchCompanion.catchMeUp.subtitleEpisode": {
+    "description": "Title page on phone, tablet and TV: subtitle of the Catch Me Up panel for a series whose next episode has not been started, when it has no title or the screen is a narrow phone. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.subtitleEpisodeWithTitle": "Before {code} · {title}",
+  "@watchCompanion.catchMeUp.subtitleEpisodeWithTitle": {
+    "description": "Title page on phone, tablet and TV: subtitle of the Catch Me Up panel for a series whose next episode has not been started and has a title. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {title}: the episode's title.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.subtitleResumeEpisode": "Before you resume {code} at {time}",
+  "@watchCompanion.catchMeUp.subtitleResumeEpisode": {
+    "description": "Title page on phone, tablet and TV: subtitle of the Catch Me Up panel for a series with an episode in progress. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.catchMeUp.subtitleResumeMovie": "Before you resume at {time}",
+  "@watchCompanion.catchMeUp.subtitleResumeMovie": {
+    "description": "Title page on phone, tablet and TV: subtitle of the Catch Me Up panel for a movie in progress. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.footer.checkLine": "AI summary of subtitles. Select a line to check it.",
+  "@watchCompanion.footer.checkLine": {
+    "description": "Video player on TV: footer of the Previously on and So far sections, saying the recap is AI-written and that a bullet can be selected to check the subtitle line it rests on.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.footer.plain": "AI summary of subtitles.",
+  "@watchCompanion.footer.plain": {
+    "description": "Video player on phone, tablet and TV: footer saying a recap is AI-written, shown in the Catch Me Up panel and, for a guest in a Watch Party who cannot jump or check lines, in the Watch Companion panel.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.empty": "Nothing said in the last 30 seconds.",
+  "@watchCompanion.justSaid.empty": {
+    "description": "Video player on phone, tablet and TV: shown in the Just said tab when the subtitles hold no line in the 30 seconds before the current point.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.failed": "Couldn’t read subtitles for this video. Try again later.",
+  "@watchCompanion.justSaid.failed": {
+    "description": "Video player on phone, tablet and TV: shown in the Just said tab when Silo could not read the video's subtitles.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.guestNote": "Only the host can seek in a Watch Party.",
+  "@watchCompanion.justSaid.guestNote": {
+    "description": "Video player on phone, tablet and TV: footer of the Just said and So far tabs for a guest in a Watch Party, who cannot jump the video.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.hint": "Select a line to replay.",
+  "@watchCompanion.justSaid.hint": {
+    "description": "Video player on phone, tablet and TV: footer of the Just said tab, shown when a viewer can replay from a line.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.noSubtitles": "No text subtitles for this video.",
+  "@watchCompanion.justSaid.noSubtitles": {
+    "description": "Video player on phone, tablet and TV: shown in the Just said tab when the video has no text subtitles, for example only image-based tracks.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.preparing": "Reading subtitles…",
+  "@watchCompanion.justSaid.preparing": {
+    "description": "Video player on phone, tablet and TV: shown in the Just said tab while Silo reads the video's subtitles for the first time.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.justSaid.replayAria": "Replay from {time}: “{line}”",
+  "@watchCompanion.justSaid.replayAria": {
+    "description": "Video player on phone, tablet and TV: accessible name (not shown) of a Just said line that replays the video from that line when selected. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, where the replay starts. {line}: the subtitle line.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.justSaid.scope": "Before {time}",
+  "@watchCompanion.justSaid.scope": {
+    "description": "Video player on phone, tablet and TV: line under the Just said heading in the Watch Companion panel, naming the point the lines come before. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the current point.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.justSaid.scopeFallback": "Before {time} · From {language} subtitles",
+  "@watchCompanion.justSaid.scopeFallback": {
+    "description": "Video player on phone, tablet and TV: line under the Just said heading when the lines come from subtitles in the profile's language because the playing subtitle track is not text. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the current point. {language}: the name of the subtitle language, such as English, in the interface language.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.lastSeason.collapsedMeta": "{count, plural, one {Last episode · Show} other {Last # episodes · Show}}",
+  "@watchCompanion.lastSeason.collapsedMeta": {
+    "description": "Video player on phone, tablet and TV: second line of the closed Last season group's toggle in the Watch Companion panel and the Catch Me Up panel; selecting it opens the group. {count}: the number of episodes the group covers, from 1 to 3 (selects the form).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "watchCompanion.lastSeason.expandedMeta": "{count, plural, one {Last episode · Hide} other {Last # episodes · Hide}}",
+  "@watchCompanion.lastSeason.expandedMeta": {
+    "description": "Video player on phone, tablet and TV: second line of the open Last season group's toggle in the Watch Companion panel and the Catch Me Up panel; selecting it closes the group. {count}: the number of episodes the group covers, from 1 to 3 (selects the form).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "watchCompanion.lastSeason.title": "Last season",
+  "@watchCompanion.lastSeason.title": {
+    "description": "Video player on phone, tablet and TV: fallback title and accessible name of the closed Last season group in the Watch Companion panel and the Catch Me Up panel, used when the group has no season name.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.backToRecap": "Back to recap",
+  "@watchCompanion.previously.backToRecap": {
+    "description": "Video player on phone, tablet and TV: button on an older recap page of the Watch Companion panel that returns to the main Previously on recap.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.earlierButton": "Earlier episodes",
+  "@watchCompanion.previously.earlierButton": {
+    "description": "Video player on phone, tablet and TV: button at the end of the Previously on tab that loads older episodes' recap pages, which are shown one page at a time.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.earlierEmpty": "No earlier episodes available.",
+  "@watchCompanion.previously.earlierEmpty": {
+    "description": "Video player on phone, tablet and TV: shown in the Watch Companion panel when an older recap page loads and holds no episodes.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.earlierFailed": "Couldn’t load earlier episodes.",
+  "@watchCompanion.previously.earlierFailed": {
+    "description": "Video player on phone, tablet and TV: shown in the Watch Companion panel when an older recap page could not be loaded.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.earlierLoading": "Loading earlier episodes…",
+  "@watchCompanion.previously.earlierLoading": {
+    "description": "Video player on phone, tablet and TV: shown in the Watch Companion panel while an older recap page loads.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.previously.earlierScopeEpisode": "Earlier episodes · E{episode}",
+  "@watchCompanion.previously.earlierScopeEpisode": {
+    "description": "Video player on phone, tablet and TV: line naming the episode of an older recap page in the Watch Companion panel, when the page holds one. {episode}: the episode number.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.previously.earlierScopeRange": "Earlier episodes · E{first}–E{last}",
+  "@watchCompanion.previously.earlierScopeRange": {
+    "description": "Video player on phone, tablet and TV: line naming the episodes of an older recap page in the Watch Companion panel, when the page holds two or more. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.previously.scopeEpisode": "Season {season} · Episode {episode}",
+  "@watchCompanion.previously.scopeEpisode": {
+    "description": "Video player on phone, tablet and TV: line under the Previously on heading in the Watch Companion panel, naming the one earlier episode the recap reads. {season}: the season number. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.previously.scopeRange": "Season {season} · Episodes {first}–{last}",
+  "@watchCompanion.previously.scopeRange": {
+    "description": "Video player on phone, tablet and TV: line under the Previously on heading in the Watch Companion panel, naming the earlier episodes the recap reads, when there are two or more. {season}: the season number. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.soFar.jump": "Jump to {time}",
+  "@watchCompanion.soFar.jump": {
+    "description": "Video player on phone, tablet and TV: button under an opened So far event; it moves the video to that moment and plays. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.soFar.scopeEpisode": "This episode · Up to {time}",
+  "@watchCompanion.soFar.scopeEpisode": {
+    "description": "Video player on phone, tablet and TV: line under the So far heading in the Watch Companion panel when the recap of the current episode is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.soFar.scopeMovie": "This movie · Up to {time}",
+  "@watchCompanion.soFar.scopeMovie": {
+    "description": "Video player on phone, tablet and TV: line under the So far heading in the Watch Companion panel when the recap of the current movie is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.soFar.scopePart": "This part · Up to {time}",
+  "@watchCompanion.soFar.scopePart": {
+    "description": "Video player on phone, tablet and TV: line under the So far heading in the Watch Companion panel when the recap of the current part of a movie split across several files is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.soFar.tooEarly": "Available after 2:00.",
+  "@watchCompanion.soFar.tooEarly": {
+    "description": "Video player on phone, tablet and TV: shown in the So far tab when the video is before the 2:00 mark, where there is too little dialogue to recap.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.soFar.writingUpTo": "Writing up to {time}…",
+  "@watchCompanion.soFar.writingUpTo": {
+    "description": "Video player on phone, tablet and TV: line under the So far heading in the Watch Companion panel while a newer recap is being written, when an older one for an earlier point is still shown. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the new recap will cover.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.state.failed": "Couldn’t write a recap. Try again later.",
+  "@watchCompanion.state.failed": {
+    "description": "Video player on phone, tablet and TV: shown in any recap section of the Watch Companion panel and the Catch Me Up panel when the recap could not be written.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.noEarlierSeason": "No earlier season to recap.",
+  "@watchCompanion.state.noEarlierSeason": {
+    "description": "Video player on phone, tablet and TV: shown in the Last season section of the Watch Companion panel and the Catch Me Up panel when there is no earlier season, or none with files Silo can recap.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.notAPremiere": "Available on the first episode of a season.",
+  "@watchCompanion.state.notAPremiere": {
+    "description": "Video player on phone, tablet and TV: shown in the Last season section of the Watch Companion panel when the playing episode is not the first of its season.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.nothingEarlier": "Nothing earlier in this season.",
+  "@watchCompanion.state.nothingEarlier": {
+    "description": "Video player on phone, tablet and TV: shown in the Previously on tab when the current season has no earlier episode to recap.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.nothingSoFar": "Nothing to recap yet.",
+  "@watchCompanion.state.nothingSoFar": {
+    "description": "Video player on phone, tablet and TV: shown in the So far section of the Watch Companion panel and the Catch Me Up panel when no dialogue comes before the point.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.off": "Recaps aren’t available for this library.",
+  "@watchCompanion.state.off": {
+    "description": "Video player on phone, tablet and TV: shown in any recap section of the Watch Companion panel and the Catch Me Up panel when recaps are off for the library or no text provider is set up.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.preparingHelp": "This can take up to a minute. You can close this and come back.",
+  "@watchCompanion.state.preparingHelp": {
+    "description": "Phone, tablet and TV: second line under a heading such as Writing recap…, in the player's Watch Companion panel and the Catch Me Up panel, while a recap is being written.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.preparingLastSeason": "Writing last season’s recap…",
+  "@watchCompanion.state.preparingLastSeason": {
+    "description": "Video player on phone, tablet and TV: shown in the Last season section of the Watch Companion panel and the Catch Me Up panel while the last season's recap is being written.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.preparingPreviously": "Getting earlier episodes ready…",
+  "@watchCompanion.state.preparingPreviously": {
+    "description": "Video player on phone, tablet and TV: shown in the Previously on section of the Watch Companion panel and the Catch Me Up panel while the earlier episodes' recap is being made.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.state.preparingSoFar": "Writing recap…",
+  "@watchCompanion.state.preparingSoFar": {
+    "description": "Video player on phone, tablet and TV: shown in the So far section of the Watch Companion panel and the Catch Me Up panel while the recap is being written.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.tabs.justSaid": "Just said",
+  "@watchCompanion.tabs.justSaid": {
+    "description": "Video player on phone, tablet and TV: name of the Just said tab in the Watch Companion panel, the last few subtitle lines before the current point. Also the player button and the panel heading when the server writes no recaps.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.tabs.label": "Watch Companion sections",
+  "@watchCompanion.tabs.label": {
+    "description": "Video player on phone, tablet and TV: accessible name (not shown) of the tab bar in the Watch Companion panel, which holds the Previously on, So far and Just said tabs.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.tabs.previously": "Previously on",
+  "@watchCompanion.tabs.previously": {
+    "description": "Video player on phone, tablet and TV: label of the Previously on tab in the Watch Companion panel, and the heading of that recap in the title page's Catch Me Up panel.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.tabs.soFar": "So far",
+  "@watchCompanion.tabs.soFar": {
+    "description": "Video player on phone, tablet and TV: label and heading of the So far tab in the Watch Companion panel, the recap of what happened in this video up to the pause.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.title": "Watch Companion",
+  "@watchCompanion.title": {
+    "description": "Video player on phone, tablet and TV: accessible name (not shown) of the Watch Companion, the panel of recaps the Catch Up button opens.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.translation.failed": "Couldn’t translate recap. Showing original.",
+  "@watchCompanion.translation.failed": {
+    "description": "Video player on phone, tablet and TV: shown above the original-language recap when its translation into the viewer's language failed.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.translation.from": "Translated from {language}",
+  "@watchCompanion.translation.from": {
+    "description": "Video player on phone, tablet and TV: label above a recap that was translated into the viewer's language. {language}: the name of the language the recap was written in, such as English, in the interface language.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ],
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "watchCompanion.translation.originalFailed": "Couldn’t load the original. Try again.",
+  "@watchCompanion.translation.originalFailed": {
+    "description": "Video player on phone, tablet and TV: error line shown under the translation row in the Watch Companion panel and Catch Me Up panel when loading the original recap after selecting Show original fails.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.translation.showOriginal": "Show original",
+  "@watchCompanion.translation.showOriginal": {
+    "description": "Video player on phone, tablet and TV: button beside the translated-recap label that shows the recap in the language it was written in.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.translation.showTranslation": "Show translation",
+  "@watchCompanion.translation.showTranslation": {
+    "description": "Video player on phone, tablet and TV: button shown while the original-language recap is on screen that returns to the translated recap.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "watchCompanion.translation.translating": "Translating recap…",
+  "@watchCompanion.translation.translating": {
+    "description": "Video player on phone, tablet and TV: shown in place of a recap while it is being translated into the viewer's language.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "watchParty.action.dismiss": "Dismiss",
   "@watchParty.action.dismiss": {
     "description": "Phone and TV Watch Party: close (X) button or button that dismisses a notice banner, such as why the last party ended or a suggestion that could not be confirmed.",
