@@ -14061,6 +14061,19 @@
       "android"
     ]
   },
+  "downloads.failure.tooManyConversions": "The server can’t convert this many episodes at once. Choose {original} or fewer episodes.",
+  "@downloads.failure.tooManyConversions": {
+    "description": "Android phone and tablet, later Apple iOS/macOS: series Download sheet, opened from a series page; shown when the server refuses a season or a whole series because more episodes need converting than the account may convert at a time. Nothing was downloaded, and the sheet stays open. Fewer episodes means a smaller choice in the sheet, such as one episode instead of the season. Waiting may not help, so don't suggest it. {original}: the name of the Original quality exactly as its row in the sheet shows it, already translated. It doesn't change with the sentence, so set it off with quotation marks or a word such as quality where the grammar needs that.",
+    "placeholders": {
+      "original": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
   "downloads.failure.unauthorized": "Sign-in expired",
   "@downloads.failure.unauthorized": {
     "description": "Apple iOS/macOS: why a download failed, shown on its Downloads row and in the failure notification ({title} didn't download: …).",
@@ -40692,6 +40705,13 @@
     "description": "Apple and Android Settings → Not Interested list: shown when removing a title's mark failed.",
     "x-platforms": [
       "android",
+      "apple"
+    ]
+  },
+  "settings.notInterested.restored": "Can be recommended again",
+  "@settings.notInterested.restored": {
+    "description": "Apple (iPhone, iPad, Mac) Settings → Not Interested list: short message shown for a few seconds, beside an Undo button, after the viewer cleared a title's Not Interested mark. The subject is the movie or series that just left the list. It says recommendations may include it again, not that they will.",
+    "x-platforms": [
       "apple"
     ]
   },
@@ -79453,6 +79473,46 @@
       "web"
     ]
   },
+  "web.admin.common.libraryEditor.advanced.dialogueProcessing": "Process dialogue",
+  "@web.admin.common.libraryEditor.advanced.dialogueProcessing": {
+    "description": "Web admin: label of the switch in a library's Advanced settings that lets Silo send subtitle text to the AI text provider to write recaps. The switch is shown only when the server's dialogue feature is on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services (now {provider}). It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
+  "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": {
+    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when an AI text provider is set up. {provider}: the name of the configured text provider.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services. It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
+  "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": {
+    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when no provider name is shown: none is set up, or its name is not available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": "No text provider is set, so nothing is sent. Set one up in AI Services.",
+  "@web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": {
+    "description": "Web admin: warning under the Process dialogue switch when it is on but the AI text provider has been removed, so nothing is sent; the switch can still be turned off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": "Set up a text provider in AI Services first.",
+  "@web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": {
+    "description": "Web admin: warning under the Process dialogue switch when it is off and no AI text provider is set up, so it cannot be turned on yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.libraryEditor.advanced.introCreditsDescription": "Runs background audio analysis for episodes in this library. Embedded intro and credits chapters are used when available. Detect intros and Detect credits in server settings choose which markers it finds.",
   "@web.admin.common.libraryEditor.advanced.introCreditsDescription": {
     "description": "Web admin, library editor dialog: explanation under the marker detection switch in a series library. Detect intros and Detect credits name server settings.",
@@ -82739,6 +82799,18 @@
   "web.admin.common.taskStatus.failedDetails": "Task failed. Inspect administrator diagnostics for details.",
   "@web.admin.common.taskStatus.failedDetails": {
     "description": "Web admin, a scheduled task run that failed: tooltip of its status badge (Tasks page, task detail, marker tasks) and the Error column of the task's execution history. The error itself stays in the server's diagnostics.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.taskStatus.maxRuntimeReached": "Stopped after reaching the max runtime of {limit}",
+  "@web.admin.common.taskStatus.maxRuntimeReached": {
+    "description": "Web admin, a scheduled task run the server stopped because it ran as long as its trigger's Max runtime setting allows: tooltip of its status badge (Tasks page, task detail, marker tasks) and the Error column of the task's execution history. limit: that maximum, already formatted with short unit names, such as 2 hr or 1 min, 30 sec.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -89603,6 +89675,13 @@
       "web"
     ]
   },
+  "web.admin.downloads.deviceCopies.emptySignedOut": "No signed-out devices hold downloads.",
+  "@web.admin.downloads.deviceCopies.emptySignedOut": {
+    "description": "Web admin, Downloads page, Device copies tab: empty table with the signed-out filter on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.downloads.deviceCopies.emptyStale": "No stale devices hold downloads.",
   "@web.admin.downloads.deviceCopies.emptyStale": {
     "description": "Web admin, Downloads page, Device copies tab: empty table with the stale filter on.",
@@ -89740,6 +89819,77 @@
   "web.admin.downloads.deviceCopies.qualityOriginal": "Original",
   "@web.admin.downloads.deviceCopies.qualityOriginal": {
     "description": "Web admin, Downloads page, Device copies tab: quality of a download kept at the source quality.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.remove": "Remove…",
+  "@web.admin.downloads.deviceCopies.remove": {
+    "description": "Web admin, Downloads page, Device copies tab: button that removes a signed-out device's downloads from the server. Opens a confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.confirm": "Remove",
+  "@web.admin.downloads.deviceCopies.removeDialog.confirm": {
+    "description": "Web admin, Downloads page, Device copies tab: confirm button for removing a signed-out device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.description": "Removing this signed-out device deletes only the server's records of its downloads. Any files still on the device stay there, even after someone signs in again. That includes downloads you revoked.",
+  "@web.admin.downloads.deviceCopies.removeDialog.description": {
+    "description": "Web admin, Downloads page, Device copies tab: confirmation text for removing a signed-out device. \"Silo\" is the product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.failed": "The device could not be removed.",
+  "@web.admin.downloads.deviceCopies.removeDialog.failed": {
+    "description": "Web admin, Downloads page, Device copies tab: message when removing a signed-out device failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.removed": "Removed {device}",
+  "@web.admin.downloads.deviceCopies.removeDialog.removed": {
+    "description": "Web admin, Downloads page, Device copies tab: message after a signed-out device was removed from the list. {device}: the device's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.removing": "Removing…",
+  "@web.admin.downloads.deviceCopies.removeDialog.removing": {
+    "description": "Web admin, Downloads page, Device copies tab: confirm button while a signed-out device is being removed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeDialog.title": "Remove {device}?",
+  "@web.admin.downloads.deviceCopies.removeDialog.title": {
+    "description": "Web admin, Downloads page, Device copies tab: title of the confirmation for removing a signed-out device. {device}: the device's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.removeLabel": "Remove {device} from the list",
+  "@web.admin.downloads.deviceCopies.removeLabel": {
+    "description": "Web admin, Downloads page, Device copies tab: screen-reader label of the remove button of a signed-out device. {device}: the device's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -90120,6 +90270,13 @@
   "web.admin.downloads.deviceCopies.showMore": "Show more",
   "@web.admin.downloads.deviceCopies.showMore": {
     "description": "Web admin, Downloads page, Device copies tab: button that loads more of a device's downloads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.downloads.deviceCopies.signedOut": "Signed out",
+  "@web.admin.downloads.deviceCopies.signedOut": {
+    "description": "Web admin, Downloads page, Device copies tab: badge on a device with no signed-in session on the account, and the filter button that shows only those devices.",
     "x-platforms": [
       "web"
     ]
@@ -97998,28 +98155,35 @@
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.embeddings": "Recommendations & search",
+  "web.admin.insights.ai.feature.dialogueRecap": "Watch Companion Recaps",
+  "@web.admin.insights.ai.feature.dialogueRecap": {
+    "description": "Web admin: label of the Watch Companion recaps row and chart series in the AI usage tab of Insights, for AI calls that write or translate recaps.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.ai.feature.embeddings": "Recommendations & Search",
   "@web.admin.insights.ai.feature.embeddings": {
     "description": "Web admin, Insights page, AI usage tab: feature name for embedding requests that power recommendations and search.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.metadataTranslation": "Metadata translation",
+  "web.admin.insights.ai.feature.metadataTranslation": "Metadata Translation",
   "@web.admin.insights.ai.feature.metadataTranslation": {
     "description": "Web admin, Insights page, AI usage tab: feature name for AI translation of titles and descriptions.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.subtitleTranslation": "Subtitle translation",
+  "web.admin.insights.ai.feature.subtitleTranslation": "Subtitle Translation",
   "@web.admin.insights.ai.feature.subtitleTranslation": {
     "description": "Web admin, Insights page, AI usage tab: feature name for AI translation of subtitles.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.transcription": "Subtitle transcription",
+  "web.admin.insights.ai.feature.transcription": "Subtitle Transcription",
   "@web.admin.insights.ai.feature.transcription": {
     "description": "Web admin, Insights page, AI usage tab: feature name for speech-to-text requests that create subtitles from audio.",
     "x-platforms": [
@@ -102835,6 +102999,13 @@
       "web"
     ]
   },
+  "web.admin.libraries.column.filePath": "File path",
+  "@web.admin.libraries.column.filePath": {
+    "description": "Web admin, Libraries page: table column header for the full path of a file on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.column.files": "Files",
   "@web.admin.libraries.column.files": {
     "description": "Web admin, Libraries page: table column header for the file count, used in the page's tables.",
@@ -104129,6 +104300,63 @@
       "web"
     ]
   },
+  "web.admin.libraries.unlinkedEpisodeFiles.description": "These files belong to a series but aren't linked to an episode, so they don't appear in any season. Rename a file to include a season and episode number such as <code>S01E02</code>, or <code>S00E05</code> for a special (<code>E00</code> isn't supported), then scan the library. If the file name is already correct, use Refresh Metadata on the series page instead.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.description": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: description. Text inside <code> is an example of a season and episode number in a file name and shows in a monospace font; keep it as is. Refresh Metadata is an action in the series page menu: use the translation of web.item.menu.refreshMetadata.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.empty": "No unlinked episode files.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.empty": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when there are no such files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.filterPlaceholder": "Filter by title, path, or library...",
+  "@web.admin.libraries.unlinkedEpisodeFiles.filterPlaceholder": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: placeholder of the search box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.loadFailed": "Couldn't load unlinked episode files.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.loadFailed": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when the list fails to load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.noMatches": "No unlinked episode files match your filter.",
+  "@web.admin.libraries.unlinkedEpisodeFiles.noMatches": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown when the search matches nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.showing": "{count, plural, one {Showing {count_text} file} other {Showing {count_text} files}}",
+  "@web.admin.libraries.unlinkedEpisodeFiles.showing": {
+    "description": "Web admin, Libraries page: Unlinked Episode Files section: shown next to Load more. {count}: number of files loaded so far (selects the plural). {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unlinkedEpisodeFiles.title": "Unlinked Episode Files",
+  "@web.admin.libraries.unlinkedEpisodeFiles.title": {
+    "description": "Web admin, Libraries page: title of the diagnostics section listing files that belong to a series but could not be linked to one of its episodes; also its Catalog Health tile and the accessible label of its table.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.libraries.unmatched.description": "Items that could not be matched to any metadata provider.",
   "@web.admin.libraries.unmatched.description": {
     "description": "Web admin, Libraries page: description of the Unmatched Items section.",
@@ -104287,6 +104515,69 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.description": "Scans leave out disc images, DVD and Blu-ray folders, and RealMedia files. To add a title, use another app to save it as a single video file, such as an MKV or MP4, then scan the library. The original stays on this list while it's in the library folder.",
+  "@web.admin.libraries.unsupportedFiles.description": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: description. Silo doesn't convert the files itself, and the original is the disc image, disc folder or RealMedia file the title came from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.empty": "No skipped files recorded. Scan a library to update this list.",
+  "@web.admin.libraries.unsupportedFiles.empty": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: shown when there are no such files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.filterPlaceholder": "Filter by path or library...",
+  "@web.admin.libraries.unsupportedFiles.filterPlaceholder": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: placeholder of the search box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.noMatches": "No files match your filter.",
+  "@web.admin.libraries.unsupportedFiles.noMatches": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: shown when the search matches nothing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.disc_image": "Disc image (ISO)",
+  "@web.admin.libraries.unsupportedFiles.reason.disc_image": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why a file was skipped, in a badge: a disc image file. ISO is the file type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.disc_stream": "Blu-ray or AVCHD folder",
+  "@web.admin.libraries.unsupportedFiles.reason.disc_stream": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: they belong to a Blu-ray or AVCHD disc folder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.dvd_vob": "DVD files (VOB)",
+  "@web.admin.libraries.unsupportedFiles.reason.dvd_vob": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: they are video files copied from a DVD. VOB is the file type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.reason.realmedia": "RealMedia",
+  "@web.admin.libraries.unsupportedFiles.reason.realmedia": {
+    "description": "Web admin, Libraries page: Files Not Cataloged section: why files were skipped, in a badge: RealMedia is the name of an old video format.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.libraries.unsupportedFiles.title": "Files Not Cataloged",
+  "@web.admin.libraries.unsupportedFiles.title": {
+    "description": "Web admin, Libraries page: title of the diagnostics section listing video files that scans leave out of the library because of their type; also its Catalog Health tile.",
     "x-platforms": [
       "web"
     ]
@@ -105137,6 +105428,13 @@
   "web.admin.markers.history.actionCleared": "Cleared",
   "@web.admin.markers.history.actionCleared": {
     "description": "Web admin, Marker History page: badge on an edit that removed a marker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.markers.history.actionReset": "Reset",
+  "@web.admin.markers.history.actionReset": {
+    "description": "Web admin, Marker History page: badge on an edit that handed a marker back to automatic detection.",
     "x-platforms": [
       "web"
     ]
@@ -116300,6 +116598,13 @@
   "web.admin.settings.ai.text.tagline": "Translates subtitles, descriptions, and taglines",
   "@web.admin.settings.ai.text.tagline": {
     "description": "Web admin, AI Services page: tagline of the text model tile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.text.taglineWithRecaps": "Translates subtitles and descriptions, and writes recaps",
+  "@web.admin.settings.ai.text.taglineWithRecaps": {
+    "description": "Web: one-line tagline under the Text model tile in Admin AI Services when Watch Companion is available, summarizing what the text model does.",
     "x-platforms": [
       "web"
     ]
@@ -135190,9 +135495,51 @@
       "web"
     ]
   },
+  "web.admin.settings.storage.failure.targetAccessDenied": "The S3 storage refused access. Check the bucket name, access key, and secret key. The keys need permission to list the files in the bucket, and to read, write, and delete them.",
+  "@web.admin.settings.storage.failure.targetAccessDenied": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the new S3 storage rejected the credentials or they lack permission. Bucket, access key and secret key are fields on the same page. Shown alone as the text of the failure panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.failure.targetBucketNotFound": "Couldn’t find the S3 bucket. Check the bucket name and the endpoint.",
+  "@web.admin.settings.storage.failure.targetBucketNotFound": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the S3 bucket chosen as the new location doesn't exist. Bucket and endpoint are S3 settings on the same page. Shown alone as the text of the failure panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.storage.failure.targetCheck": "Couldn’t verify the destination storage.",
   "@web.admin.settings.storage.failure.targetCheck": {
     "description": "Web admin, Storage settings page: reason a storage transition failed; the new storage location could not be checked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.failure.targetNotWritable": "Silo can’t write to the new folder. Give write access to the system user that runs Silo. In Docker, also check that the folder is mounted into the container.",
+  "@web.admin.settings.storage.failure.targetNotWritable": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the server has no permission to create or write to the new local folder. “System user” is the operating system account the server process runs under, not a Silo user. Shown alone as the text of the failure panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.failure.targetReadOnly": "The new folder is read-only. Mount it with write access, then try again.",
+  "@web.admin.settings.storage.failure.targetReadOnly": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the disk or mount holding the new local folder doesn't allow writes. Shown alone as the text of the failure panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.failure.targetStorageFull": "There isn’t enough free space for the new folder. Free up space, raise any storage quota, or choose another disk, then try again.",
+  "@web.admin.settings.storage.failure.targetStorageFull": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the disk holding the new local folder has too little free space, or the storage quota for it is used up. Shown alone as the text of the failure panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.failure.targetUnreachable": "Couldn’t reach the S3 storage. Check the endpoint and that this server can connect to it.",
+  "@web.admin.settings.storage.failure.targetUnreachable": {
+    "description": "Web admin, Storage settings page: reason a storage migration failed; the server got no answer from the S3 endpoint chosen as the new location. Shown alone as the text of the failure panel.",
     "x-platforms": [
       "web"
     ]
@@ -150716,6 +151063,18 @@
       "web"
     ]
   },
+  "web.catalog.sort.defaultNamed": "Default ({sort})",
+  "@web.catalog.sort.defaultNamed": {
+    "description": "Web: sort menu choice on a collection's page that drops the viewer's saved sort, so the collection follows the default its creator set. Shown only when there is one. {sort}: that default as the same menu names it, e.g. \"Release Date\".",
+    "placeholders": {
+      "sort": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.catalog.sort.descShort": "Desc",
   "@web.catalog.sort.descShort": {
     "description": "Web: short sort-direction menu choice in a compact filter bar: descending (highest or newest first).",
@@ -158132,6 +158491,13 @@
       "web"
     ]
   },
+  "web.collections.toast.resetSortFailed": "Couldn't switch to the default sort",
+  "@web.collections.toast.resetSortFailed": {
+    "description": "Web collections: error toast when choosing Default in a collection page's sort menu failed. The collection stays in the sort the viewer saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.toast.sharedWithProfiles": "Shown to other profiles",
   "@web.collections.toast.sharedWithProfiles": {
     "description": "Web collections: toast after the viewer turned on sharing for a collection of theirs.",
@@ -160443,6 +160809,20 @@
       "web"
     ]
   },
+  "web.common.toast.markers.reset": "Manual markers removed. Detection and marker providers can place them again.",
+  "@web.common.toast.markers.reset": {
+    "description": "Web, Edit markers dialog: toast after the markers a person set or removed are handed back to automatic detection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.common.toast.markers.resetFailed": "Failed to reset markers",
+  "@web.common.toast.markers.resetFailed": {
+    "description": "Web, Edit markers dialog: toast when handing manual markers back to automatic detection fails and the server gave no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.common.toast.markers.saveFailed": "Failed to save markers",
   "@web.common.toast.markers.saveFailed": {
     "description": "Web, Edit markers editor: toast when saving skip markers fails and the server gave no reason.",
@@ -161306,6 +161686,13 @@
   "web.detail.actions.browseSeries": "Browse Series",
   "@web.detail.actions.browseSeries": {
     "description": "Web: primary button on a series page when no episode can be played; scrolls to the episode list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.actions.catchMeUp": "Catch Me Up",
+  "@web.detail.actions.catchMeUp": {
+    "description": "Web: button on a series or movie page, beside Play, that opens the Catch me up dialog with recaps for where the viewer is in the title.",
     "x-platforms": [
       "web"
     ]
@@ -162594,6 +162981,262 @@
   "web.detail.castCrew.writers": "Writers",
   "@web.detail.castCrew.writers": {
     "description": "Web: label of the writers' group: the divider before writers in a title's Cast & Crew row, and the row label in an episode or season's Crew list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.catchMeUp.bulletTime": "{code} · {time}",
+  "@web.detail.catchMeUp.bulletTime": {
+    "description": "Web: small label above a recap bullet in the Catch me up dialog, naming the episode and the moment in it. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.citedLine": "Subtitle line · {code} · {time}",
+  "@web.detail.catchMeUp.citedLine": {
+    "description": "Web: caption under the subtitle line shown when a recap bullet in the Catch me up dialog is expanded. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.currentEpisode": "Episode {episode}, up to {time}",
+  "@web.detail.catchMeUp.currentEpisode": {
+    "description": "Web: heading of the last stop on the Catch me up timeline, the episode the viewer stopped in; the recap under it covers the episode only up to that point. {episode}: the episode's number. {time}: a position in the video as formatted text, such as 10:30.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.episode": "Episode {episode}",
+  "@web.detail.catchMeUp.episode": {
+    "description": "Web: heading of an earlier episode with no known title on the Catch me up timeline. {episode}: the episode's number.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.episodeTitled": "Episode {episode}: {title}",
+  "@web.detail.catchMeUp.episodeTitled": {
+    "description": "Web: heading of an earlier episode on the Catch me up timeline; choosing it opens a longer recap of that episode. {episode}: the episode's number. {title}: its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.firstEpisodeOfSeason": "This is the first episode of Season {season}.",
+  "@web.detail.catchMeUp.firstEpisodeOfSeason": {
+    "description": "Web: note in the Catch me up dialog when the next episode is the first of its season, above the closed Last season group. {season}: the number of the season that starts.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.offerEpisode": "Catch up before {code}",
+  "@web.detail.catchMeUp.offerEpisode": {
+    "description": "Web: quiet link under the buttons of a series page, for a viewer who has not watched the series for a few days; it opens the Catch me up dialog, which recaps earlier events. {code}: the label of the episode Play starts or resumes, such as S01E04 (the air date for shows numbered by date).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.offerMovie": "Recap up to {time}",
+  "@web.detail.catchMeUp.offerMovie": {
+    "description": "Web: quiet link under the buttons of a movie page, for a viewer who stopped partway a few days ago; it opens the Catch me up dialog, which recaps the movie up to that point. {time}: the resume position as formatted text, such as 1:12:40.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.playEpisode": "Play {code}",
+  "@web.detail.catchMeUp.playEpisode": {
+    "description": "Web: primary button of the Catch me up dialog for a series whose next episode has not been started; it plays that episode. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.previouslyEpisode": "Previously on · Episode {episode}",
+  "@web.detail.catchMeUp.previouslyEpisode": {
+    "description": "Web: heading of the Previously on section of the Catch me up dialog when one earlier episode is recapped. {episode}: the number of that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.previouslyRange": "Previously on · Episodes {first}–{last}",
+  "@web.detail.catchMeUp.previouslyRange": {
+    "description": "Web: heading of the Previously on section of the Catch me up dialog when two or more earlier episodes are recapped. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.resumeEpisode": "Resume {code}",
+  "@web.detail.catchMeUp.resumeEpisode": {
+    "description": "Web: primary button of the Catch me up dialog for a series with an episode in progress; it resumes that episode. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.soFarEpisode": "So far in this episode · Up to {time}",
+  "@web.detail.catchMeUp.soFarEpisode": {
+    "description": "Web: heading of the So far section of the Catch me up dialog for an episode in progress. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.soFarMovie": "So far · Up to {time}",
+  "@web.detail.catchMeUp.soFarMovie": {
+    "description": "Web: heading of the So far section of the Catch me up dialog for a movie in progress. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.soFarPart": "So far in this part · Up to {time}",
+  "@web.detail.catchMeUp.soFarPart": {
+    "description": "Web: heading of the So far section of the Catch me up dialog for a part of a movie split across several files. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.subtitleEpisode": "Before {code}",
+  "@web.detail.catchMeUp.subtitleEpisode": {
+    "description": "Web: subtitle of the Catch me up dialog for a series whose next episode has not been started, when it has no title or the screen is a narrow phone. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.subtitleEpisodeWithTitle": "Before {code} · {title}",
+  "@web.detail.catchMeUp.subtitleEpisodeWithTitle": {
+    "description": "Web: subtitle of the Catch me up dialog for a series whose next episode has not been started and has a title. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {title}: the episode's title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.subtitleResumeEpisode": "Before you resume {code} at {time}",
+  "@web.detail.catchMeUp.subtitleResumeEpisode": {
+    "description": "Web: subtitle of the Catch me up dialog for a series with an episode in progress. {code}: the episode label, such as S02E05 (the air date for shows numbered by date), formatted by the caller. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.subtitleResumeMovie": "Before you resume at {time}",
+  "@web.detail.catchMeUp.subtitleResumeMovie": {
+    "description": "Web: subtitle of the Catch me up dialog for a movie in progress. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the resume position.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.catchMeUp.title": "Catch me up",
+  "@web.detail.catchMeUp.title": {
+    "description": "Web: heading and accessible name of the Catch me up dialog on a series or movie page.",
     "x-platforms": [
       "web"
     ]
@@ -176233,6 +176876,27 @@
       "web"
     ]
   },
+  "web.markers.dialog.useAutomatic": "Use automatic markers",
+  "@web.markers.dialog.useAutomatic": {
+    "description": "Web, Edit markers dialog: button that removes the markers a person set or removed on this file, so marker detection and marker providers place them again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.dialog.useAutomaticDescription": "This discards every marker change made by hand on this version. Those markers stay missing until detection or a marker provider finds them, which may not happen.",
+  "@web.markers.dialog.useAutomaticDescription": {
+    "description": "Web, Edit markers dialog: confirmation text before removing manual markers. It covers manual changes made by anyone, not only the reader. Detection is the server's own marker analysis; marker providers are online sources such as IntroDB.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.dialog.useAutomaticTitle": "Use automatic markers?",
+  "@web.markers.dialog.useAutomaticTitle": {
+    "description": "Web, Edit markers dialog: title of the confirmation shown before removing the markers a person set or removed on this file.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.markers.editTitle": "Edit markers",
   "@web.markers.editTitle": {
     "description": "Web: title of the marker editor, in the player's floating panel and in the dialog on a title's page.",
@@ -176277,6 +176941,18 @@
   "web.markers.history.none": "none",
   "@web.markers.history.none": {
     "description": "Web: shown for an empty marker range in the Edit markers dialog's history.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.markers.history.reset": "Reset {kind} to automatic",
+  "@web.markers.history.reset": {
+    "description": "Web: marker edit history entry in the Edit markers dialog. A person discarded the manual {kind} marker, so automatic detection places it from now on. The person did the reset; it did not happen automatically. {kind}: marker name, such as Intro.",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -178464,6 +179140,754 @@
   "web.player.chaptersMenu.trigger": "Chapters",
   "@web.player.chaptersMenu.trigger": {
     "description": "Web player: button in the video player controls (and item in the overflow menu) that opens the chapter list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.bullet.citedLine": "Subtitle line · E{episode} · {time}",
+  "@web.player.companion.bullet.citedLine": {
+    "description": "Web player: caption under the subtitle line shown when a Previously on bullet from the current season is expanded, naming where the line comes from. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.bullet.citedLineSeason": "Subtitle line · S{season} · E{episode} · {time}",
+  "@web.player.companion.bullet.citedLineSeason": {
+    "description": "Web player: caption under the subtitle line shown when a bullet of the Last season group is expanded, naming where the line comes from. {season}: the season number. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.bullet.episodeDescription": "Episode description",
+  "@web.player.companion.bullet.episodeDescription": {
+    "description": "Web player: small badge on a recap bullet that rests on the episode's description from the metadata provider, not on a subtitle line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.bullet.episodeTime": "E{episode} · {time}",
+  "@web.player.companion.bullet.episodeTime": {
+    "description": "Web player: small label above a Previously on bullet from the current season in the Watch Companion panel, naming the episode and the moment in it the bullet is based on. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.bullet.seasonEpisodeTime": "S{season} · E{episode} · {time}",
+  "@web.player.companion.bullet.seasonEpisodeTime": {
+    "description": "Web player: small label above a bullet of the Last season group in the Watch Companion panel, naming its season, episode and the moment in it. {season}: the season number. {episode}: the episode number. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the moment in that episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.footer.plain": "AI summary of subtitles.",
+  "@web.player.companion.footer.plain": {
+    "description": "Web player: footer saying a recap is AI-written, shown in the Catch me up dialog and, for a guest in a Watch Party who cannot jump or check lines, in the Watch Companion panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.footer.previously": "AI summary of subtitles. Select a line to check it.",
+  "@web.player.companion.footer.previously": {
+    "description": "Web player: footer of the Previously on tab in the Watch Companion panel, saying the recap is AI-written and that a bullet can be selected to check the subtitle line it rests on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.footer.soFar": "AI summary of subtitles. Select a moment to jump there.",
+  "@web.player.companion.footer.soFar": {
+    "description": "Web player: footer of the So far tab in the Watch Companion panel, saying the recap is AI-written and that a moment can be selected to jump to it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.empty": "Nothing said in the last 30 seconds.",
+  "@web.player.companion.justSaid.empty": {
+    "description": "Web player: shown in the Just said tab when the subtitles hold no line in the 30 seconds before the current point.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.failed": "Couldn’t read subtitles for this video. Try again later.",
+  "@web.player.companion.justSaid.failed": {
+    "description": "Web player: shown in the Just said tab when Silo could not read the video's subtitles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.guestNote": "Only the host can seek in a Watch Party.",
+  "@web.player.companion.justSaid.guestNote": {
+    "description": "Web player: footer of the Just said and So far tabs for a guest in a Watch Party, who cannot jump the video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.hint": "Select a line to replay.",
+  "@web.player.companion.justSaid.hint": {
+    "description": "Web player: footer of the Just said tab, shown when a viewer can replay from a line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.noSubtitles": "No text subtitles for this video.",
+  "@web.player.companion.justSaid.noSubtitles": {
+    "description": "Web player: shown in the Just said tab when the video has no text subtitles, for example only image-based tracks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.preparing": "Reading subtitles…",
+  "@web.player.companion.justSaid.preparing": {
+    "description": "Web player: shown in the Just said tab while Silo reads the video's subtitles for the first time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.justSaid.replayAria": "Replay from {time}: “{line}”",
+  "@web.player.companion.justSaid.replayAria": {
+    "description": "Web player: accessible name (not shown) of a Just said line that replays the video from that line when selected. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, where the replay starts. {line}: the subtitle line.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.justSaid.scope": "Before {time}",
+  "@web.player.companion.justSaid.scope": {
+    "description": "Web player: line under the Just said heading in the Watch Companion panel, naming the point the lines come before. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the current point.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.justSaid.scopeFallback": "Before {time} · From {language} subtitles",
+  "@web.player.companion.justSaid.scopeFallback": {
+    "description": "Web player: line under the Just said heading when the lines come from subtitles in the profile's language because the playing subtitle track is not text. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the current point. {language}: the name of the subtitle language, such as English, in the interface language.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.lastSeason.collapsedMeta": "{count, plural, one {Last episode · Show} other {Last # episodes · Show}}",
+  "@web.player.companion.lastSeason.collapsedMeta": {
+    "description": "Web player: second line of the closed Last season group's toggle in the Watch Companion panel and the Catch me up dialog; selecting it opens the group. {count}: the number of episodes the group covers, from 1 to 3 (selects the form).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.player.companion.lastSeason.expandedMeta": "{count, plural, one {Last episode · Hide} other {Last # episodes · Hide}}",
+  "@web.player.companion.lastSeason.expandedMeta": {
+    "description": "Web player: second line of the open Last season group's toggle in the Watch Companion panel and the Catch me up dialog; selecting it closes the group. {count}: the number of episodes the group covers, from 1 to 3 (selects the form).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.player.companion.lastSeason.title": "Last season",
+  "@web.player.companion.lastSeason.title": {
+    "description": "Web player: fallback title and accessible name of the closed Last season group in the Watch Companion panel and the Catch me up dialog, used when the group has no season name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.lastSeasonRecap": "Season {season} recap",
+  "@web.player.companion.lastSeasonRecap": {
+    "description": "Web player: label of the closed Last season group on the first episode of a season, on the start chip and as a row of the pause card. Selecting it opens the group. {season}: the number of the earlier season the recap covers, not the season now starting.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.openButton": "Open Watch Companion",
+  "@web.player.companion.openButton": {
+    "description": "Web player: accessible name (not shown) of the icon-only control-bar button that opens the Watch Companion panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.pauseCard.justSaidCount": "{count, plural, one {Just said <sub>· # line</sub>} other {Just said <sub>· # lines</sub>}}",
+  "@web.player.companion.pauseCard.justSaidCount": {
+    "description": "Web player: row of the pause card that opens the Just said tab, with the number of subtitle lines spoken just before the pause. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {count}: the number of lines, at least 1 (selects the form).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.player.companion.pauseCard.lastSeasonMeta": "{count, plural, one {Last episode · Open to view} other {Last # episodes · Open to view}}",
+  "@web.player.companion.pauseCard.lastSeasonMeta": {
+    "description": "Web player: second line of the pause card's Season recap row on the first episode of a season; the row opens a closed group of the last episodes of the earlier season. {count}: the number of episodes in the group, from 1 to 3 (selects the form).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.player.companion.pauseCard.previouslyEpisode": "Previously on <sub>· E{episode}</sub>",
+  "@web.player.companion.pauseCard.previouslyEpisode": {
+    "description": "Web player: row of the pause card that opens the Previously on recap when one earlier episode has one. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.pauseCard.previouslyRange": "Previously on <sub>· E{first}–E{last}</sub>",
+  "@web.player.companion.pauseCard.previouslyRange": {
+    "description": "Web player: row of the pause card that opens the Previously on recap when two or more earlier episodes have one. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.pauseCard.soFarUpTo": "So far <sub>· Up to {time}</sub>",
+  "@web.player.companion.pauseCard.soFarUpTo": {
+    "description": "Web player: row of the pause card that opens the So far recap when a recap is ready. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.pauseCard.soFarWriting": "So far <sub>· Writing…</sub>",
+  "@web.player.companion.pauseCard.soFarWriting": {
+    "description": "Web player: row of the pause card that opens the So far recap while Silo is still writing it for the first time on this video. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.pauseCard.title": "Catch me up",
+  "@web.player.companion.pauseCard.title": {
+    "description": "Web player: heading and accessible name of the card that appears over the video after the viewer pauses for a moment, with rows that open the So far, Previously on and Just said recaps.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.backToRecap": "Back to recap",
+  "@web.player.companion.previously.backToRecap": {
+    "description": "Web player: button on an older recap page of the Watch Companion panel that returns to the main Previously on recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.earlierButton": "Earlier episodes",
+  "@web.player.companion.previously.earlierButton": {
+    "description": "Web player: button at the end of the Previously on tab that loads older episodes' recap pages, which are shown one page at a time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.earlierEmpty": "No earlier episodes available.",
+  "@web.player.companion.previously.earlierEmpty": {
+    "description": "Web player: shown in the Watch Companion panel when an older recap page loads and holds no episodes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.earlierFailed": "Couldn’t load earlier episodes.",
+  "@web.player.companion.previously.earlierFailed": {
+    "description": "Web player: shown in the Watch Companion panel when an older recap page could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.earlierLoading": "Loading earlier episodes…",
+  "@web.player.companion.previously.earlierLoading": {
+    "description": "Web player: shown in the Watch Companion panel while an older recap page loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.previously.earlierScopeEpisode": "Earlier episodes · E{episode}",
+  "@web.player.companion.previously.earlierScopeEpisode": {
+    "description": "Web player: line naming the episode of an older recap page in the Watch Companion panel, when the page holds one. {episode}: the episode number.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.previously.earlierScopeRange": "Earlier episodes · E{first}–E{last}",
+  "@web.player.companion.previously.earlierScopeRange": {
+    "description": "Web player: line naming the episodes of an older recap page in the Watch Companion panel, when the page holds two or more. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.previously.scopeEpisode": "Season {season} · Episode {episode}",
+  "@web.player.companion.previously.scopeEpisode": {
+    "description": "Web player: line under the Previously on heading in the Watch Companion panel, naming the one earlier episode the recap reads. {season}: the season number. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.previously.scopeRange": "Season {season} · Episodes {first}–{last}",
+  "@web.player.companion.previously.scopeRange": {
+    "description": "Web player: line under the Previously on heading in the Watch Companion panel, naming the earlier episodes the recap reads, when there are two or more. {season}: the season number. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.soFar.notStarted": "Pause for a moment to summarize what’s happened so far.",
+  "@web.player.companion.soFar.notStarted": {
+    "description": "Web player: shown in the So far tab when the panel is opened at 2:00 or later while the video is playing and no recap has been asked for; pausing asks for one.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.soFar.scopeEpisode": "This episode · Up to {time}",
+  "@web.player.companion.soFar.scopeEpisode": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel when the recap of the current episode is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.soFar.scopeMovie": "This movie · Up to {time}",
+  "@web.player.companion.soFar.scopeMovie": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel when the recap of the current movie is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.soFar.scopePart": "This part · Up to {time}",
+  "@web.player.companion.soFar.scopePart": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel when the recap of the current part of a movie split across several files is ready. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the recap covers.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.soFar.seekAria": "Jump to {time}: {text}",
+  "@web.player.companion.soFar.seekAria": {
+    "description": "Web player: accessible name (not shown) of a So far moment that jumps the video to that point when selected. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point to jump to. {text}: the moment's recap text.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.soFar.tooEarly": "Available after 2:00.",
+  "@web.player.companion.soFar.tooEarly": {
+    "description": "Web player: shown in the So far tab when the video is before the 2:00 mark, where there is too little dialogue to recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.soFar.writingEpisode": "This episode · Writing…",
+  "@web.player.companion.soFar.writingEpisode": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel while the recap of the current episode is being written for the first time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.soFar.writingMovie": "This movie · Writing…",
+  "@web.player.companion.soFar.writingMovie": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel while the recap of the current movie is being written for the first time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.soFar.writingPart": "This part · Writing…",
+  "@web.player.companion.soFar.writingPart": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel while the recap of the current part of a movie split across several files is being written for the first time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.soFar.writingUpTo": "Writing up to {time}…",
+  "@web.player.companion.soFar.writingUpTo": {
+    "description": "Web player: line under the So far heading in the Watch Companion panel while a newer recap is being written, when an older one for an earlier point is still shown. {time}: a position in the video as formatted text, such as 18:30 or 1:05:00, the point the new recap will cover.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.lastSeasonAria": "Season {season} recap. Opens last season’s recap.",
+  "@web.player.companion.startChip.lastSeasonAria": {
+    "description": "Web player: accessible name (not shown) of the start chip on the first episode of a season. {season}: the number of the earlier season the recap covers, not the season now starting.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyEpisode": "Previously on <sub>· S{season} · E{episode}</sub>",
+  "@web.player.companion.startChip.previouslyEpisode": {
+    "description": "Web player: chip over the video in the first minutes of the second episode of a season, when the one earlier episode has a recap; selecting it opens the Previously on tab. Wide screens. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {season}: the season number. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyEpisodeAria": "Previously on: Season {season}, Episode {episode}. Opens the recap.",
+  "@web.player.companion.startChip.previouslyEpisodeAria": {
+    "description": "Web player: accessible name (not shown) of the start chip when one earlier episode has a recap. {season}: the season number. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyEpisodeCompact": "Previously on <sub>· E{episode}</sub>",
+  "@web.player.companion.startChip.previouslyEpisodeCompact": {
+    "description": "Web player: the start chip on narrow phone screens, where the season is left out, when one earlier episode has a recap; selecting it opens the Previously on tab. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {episode}: the number of the one earlier episode.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyRange": "Previously on <sub>· S{season} · E{first}–E{last}</sub>",
+  "@web.player.companion.startChip.previouslyRange": {
+    "description": "Web player: chip over the video in the first minutes of an episode that is not a season premiere, when earlier episodes of the season have a recap; selecting it opens the Previously on tab. Wide screens, two or more earlier episodes. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {season}: the season number. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyRangeAria": "Previously on: Season {season}, Episodes {first} to {last}. Opens the recap.",
+  "@web.player.companion.startChip.previouslyRangeAria": {
+    "description": "Web player: accessible name (not shown) of the start chip when two or more earlier episodes have a recap. {season}: the season number. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.startChip.previouslyRangeCompact": "Previously on <sub>· E{first}–E{last}</sub>",
+  "@web.player.companion.startChip.previouslyRangeCompact": {
+    "description": "Web player: the start chip on narrow phone screens, where the season is left out, when two or more earlier episodes have a recap; selecting it opens the Previously on tab. The <sub> tag wraps the secondary text; the caller renders it as smaller, dimmer text, not as an HTML subscript. {first}: the number of the first earlier episode. {last}: the number of the last earlier episode, always greater than {first}.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.state.failed": "Couldn’t write a recap. Try again later.",
+  "@web.player.companion.state.failed": {
+    "description": "Web player: shown in any recap section of the Watch Companion panel and the Catch me up dialog when the recap could not be written.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.noEarlierSeason": "No earlier season to recap.",
+  "@web.player.companion.state.noEarlierSeason": {
+    "description": "Web player: shown in the Last season section of the Watch Companion panel and the Catch me up dialog when there is no earlier season, or none with files Silo can recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.notAPremiere": "Available on the first episode of a season.",
+  "@web.player.companion.state.notAPremiere": {
+    "description": "Web player: shown in the Last season section of the Watch Companion panel when the playing episode is not the first of its season.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.nothingEarlier": "Nothing earlier in this season.",
+  "@web.player.companion.state.nothingEarlier": {
+    "description": "Web player: shown in the Previously on tab when the current season has no earlier episode to recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.nothingSoFar": "Nothing to recap yet.",
+  "@web.player.companion.state.nothingSoFar": {
+    "description": "Web player: shown in the So far section of the Watch Companion panel and the Catch me up dialog when no dialogue comes before the point.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.off": "Recaps aren’t available for this library.",
+  "@web.player.companion.state.off": {
+    "description": "Web player: shown in any recap section of the Watch Companion panel and the Catch me up dialog when recaps are off for the library or no text provider is set up.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.preparingLastSeason": "Writing last season’s recap…",
+  "@web.player.companion.state.preparingLastSeason": {
+    "description": "Web player: shown in the Last season section of the Watch Companion panel and the Catch me up dialog while the last season's recap is being written.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.preparingPreviously": "Getting earlier episodes ready…",
+  "@web.player.companion.state.preparingPreviously": {
+    "description": "Web player: shown in the Previously on section of the Watch Companion panel and the Catch me up dialog while the earlier episodes' recap is being made.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.state.preparingSoFar": "Writing recap…",
+  "@web.player.companion.state.preparingSoFar": {
+    "description": "Web player: shown in the So far section of the Watch Companion panel and the Catch me up dialog while the recap is being written.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.tabs.justSaid": "Just said",
+  "@web.player.companion.tabs.justSaid": {
+    "description": "Web player: label and heading of the Just said tab in the Watch Companion panel, the last few subtitle lines before the current point.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.tabs.label": "Watch Companion sections",
+  "@web.player.companion.tabs.label": {
+    "description": "Web player: accessible name (not shown) of the tab bar in the Watch Companion panel, which holds the Previously on, So far and Just said tabs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.tabs.previously": "Previously on",
+  "@web.player.companion.tabs.previously": {
+    "description": "Web player: label of the Previously on tab in the Watch Companion panel, and the heading of that recap in the title page's Catch me up dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.tabs.soFar": "So far",
+  "@web.player.companion.tabs.soFar": {
+    "description": "Web player: label and heading of the So far tab in the Watch Companion panel, the recap of what happened in this video up to the pause.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.title": "Watch Companion",
+  "@web.player.companion.title": {
+    "description": "Web player: name of the Watch Companion, the panel of recaps opened from the player. Used as the tooltip and overflow-menu text of the control-bar button and as the accessible name of the panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.translation.failed": "Couldn’t translate recap. Showing original.",
+  "@web.player.companion.translation.failed": {
+    "description": "Web player: shown above the original-language recap when its translation into the viewer's language failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.translation.from": "Translated from {language}",
+  "@web.player.companion.translation.from": {
+    "description": "Web player: label above a recap that was translated into the viewer's language. {language}: the name of the language the recap was written in, such as English, in the interface language.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "web.player.companion.translation.originalFailed": "Couldn’t load the original. Try again.",
+  "@web.player.companion.translation.originalFailed": {
+    "description": "Web player: error line shown under the translation row in the Watch Companion panel and Catch me up dialog when loading the original recap after selecting Show original fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.translation.showOriginal": "Show original",
+  "@web.player.companion.translation.showOriginal": {
+    "description": "Web player: button beside the translated-recap label that shows the recap in the language it was written in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.translation.showTranslation": "Show translation",
+  "@web.player.companion.translation.showTranslation": {
+    "description": "Web player: button shown while the original-language recap is on screen that returns to the translated recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.companion.translation.translating": "Translating recap…",
+  "@web.player.companion.translation.translating": {
+    "description": "Web player: shown in place of a recap while it is being translated into the viewer's language.",
     "x-platforms": [
       "web"
     ]
