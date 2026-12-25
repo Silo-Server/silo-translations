@@ -163886,7 +163886,7 @@
   },
   "web.detail.books.link.allEditions": "{count, plural, one {# edition} other {All # editions}}",
   "@web.detail.books.link.allEditions": {
-    "description": "Web, dialog Link Edition on the page of a book, for curators: choice to link every edition of the picked book. {count} is how many it has.",
+    "description": "Web, dialog Link Edition on the page of a book, for curators: choice to link every edition of the picked book, beside a choice for each single one. {count} is how many it has, always 2 or more. Every plural form must say that all are meant, also the form that a language uses for 21 or 31.",
     "x-platforms": [
       "web"
     ],
