@@ -8447,6 +8447,89 @@
       "android"
     ]
   },
+  "detail.book.editionWithoutFile": "This edition has no file to play.",
+  "@detail.book.editionWithoutFile": {
+    "description": "Apple: note on the page of a book, shown for a selected recording whose file is missing. Play is off.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.book.noAudiobookBody": "{title} has no audiobook to play here.",
+  "@detail.book.noAudiobookBody": {
+    "description": "Apple: text under the heading \"No Audiobook\" on the page of a book without one. {title}: the book's title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.book.noAudiobookTitle": "No Audiobook",
+  "@detail.book.noAudiobookTitle": {
+    "description": "Apple: heading of the page of a book that has no audiobook, reached through a link. The Apple apps play audiobooks and read no ebooks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.books.bothFormats": "Audiobook and ebook",
+  "@detail.books.bothFormats": {
+    "description": "Android phone, card of a book: what the two icons for its formats mean, for screen readers.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.editionGone": "This edition is no longer available.",
+  "@detail.books.editionGone": {
+    "description": "Android phone and TV: message when someone plays, reads, downloads or marks an edition of a book that has been removed since the page was opened.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.listen": "Listen",
+  "@detail.books.listen": {
+    "description": "Android phone, page of a book: button that plays the book's audiobook, beside the main button for its ebook.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.listenLeft": "Listen · {time} left",
+  "@detail.books.listenLeft": {
+    "description": "Android phone, page of a book: button that plays the book's audiobook where the person left off, beside the main button for its ebook. {time}: the listening time left, such as 5h 28m.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.percentRead": "{percent}% read",
+  "@detail.books.percentRead": {
+    "description": "Android phone: how much of an ebook is read, on a book's card and beside an edition on the book's page. {percent}: a whole number from 1 to 99.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.readAt": "Read · {percent}%",
+  "@detail.books.readAt": {
+    "description": "Android phone, page of a book: button that opens the book's ebook where the person left off. {percent}: how much of it is read, a whole number from 1 to 99.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
   "detail.cancelDownload.body": "The partially downloaded data will be discarded.",
   "@detail.cancelDownload.body": {
     "description": "Android phone: message of the dialog that confirms cancelling a download in progress.",
@@ -11235,6 +11318,13 @@
     "description": "Android TV: type label at the start of the metadata line under an audiobook's title, followed by its publisher and narrators. Apple iOS: small label above an audiobook's title on its page.",
     "x-platforms": [
       "apple",
+      "android"
+    ]
+  },
+  "detail.type.ebook": "Ebook",
+  "@detail.type.ebook": {
+    "description": "Android phone: what the icon for a book's format means, for screen readers, and the name of an ebook edition whose publisher is unknown.",
+    "x-platforms": [
       "android"
     ]
   },
@@ -22162,6 +22252,13 @@
       "android"
     ]
   },
+  "library.kind.ebooks": "Ebooks",
+  "@library.kind.ebooks": {
+    "description": "Android phone: narrows a library that holds audiobooks and ebooks to its ebooks, beside All and Audiobooks; also the heading over the ebooks in the list of a book's editions.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "library.kind.mixed": "Movies & Series",
   "@library.kind.mixed": {
     "description": "Apple iOS: kind of the selected library when it holds both movies and series, in small type under its name in the library selector at the top of the Libraries tab.",
@@ -22554,6 +22651,13 @@
     "description": "Apple tvOS: subtitle under the library name on the Browse grid when the # entry of the A-Z jump rail is chosen.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "library.switcher.books": "Books",
+  "@library.switcher.books": {
+    "description": "Android phone: heading over the libraries that hold both audiobooks and ebooks in the menu the Libraries dock's library button opens. Shown only when the menu lists more than one group (Watch, Listen, Books, Read).",
+    "x-platforms": [
+      "android"
     ]
   },
   "library.switcher.listen": "Listen",
