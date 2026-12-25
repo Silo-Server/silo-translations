@@ -1702,8 +1702,7 @@
       }
     },
     "x-platforms": [
-      "roku",
-      "apple"
+      "roku"
     ]
   },
   "boxSets.continue": "Continue · {title}",
@@ -38571,23 +38570,38 @@
       "android"
     ]
   },
-  "settings.advisoryAge.saveConnection": "Couldn't save Show Advisory Age. Check the connection and try again.",
+  "settings.advisoryAge.saveConnection": "Couldn't save {setting}. Check the connection and try again.",
   "@settings.advisoryAge.saveConnection": {
-    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server couldn't be reached to save the change.",
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch, shown when the server couldn't be reached to save the change. {setting}: the switch's own label in the app's language, such as Show Advisory Age. Set it off as the name of a setting, the way the language does.",
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.advisoryAge.saveRejected": "The server didn't save Show Advisory Age. Try again.",
+  "settings.advisoryAge.saveRejected": "The server didn't save {setting}. Try again.",
   "@settings.advisoryAge.saveRejected": {
-    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server answered but refused the change.",
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch, shown when the server answered but refused the change. {setting}: the switch's own label in the app's language, such as Show Advisory Age. Set it off as the name of a setting, the way the language does.",
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.advisoryAge.saveUnsupported": "This server can't save Show Advisory Age.",
+  "settings.advisoryAge.saveUnsupported": "This server can't save {setting}.",
   "@settings.advisoryAge.saveUnsupported": {
-    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch. “Show Advisory Age” is that switch's label; shown when the server is too old to store it.",
+    "description": "Apple (iPhone, iPad, Mac, Apple TV) Settings > Appearance: error under the Show Advisory Age switch, shown when the server is too old to store it. {setting}: the switch's own label in the app's language, such as Show Advisory Age. Set it off as the name of a setting, the way the language does.",
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "apple"
     ]
