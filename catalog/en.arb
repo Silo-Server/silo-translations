@@ -140779,6 +140779,34 @@
       "web"
     ]
   },
+  "web.admin.tasks.task.recommendations.cache.description": "Rebuilds the recommendation rows each profile sees",
+  "@web.admin.tasks.task.recommendations.cache.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `recommendations.cache`, named Recommendations. Rows are the recommendation rows on Home. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.recommendations.cowatch.description": "Finds titles that the same people watch",
+  "@web.admin.tasks.task.recommendations.cowatch.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `recommendations.cowatch`, named Co-Watch Matrix. Titles are movies and series; the job records which ones are watched by the same people. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.recommendations.embeddings.description": "Creates the item embeddings that recommendations and similar titles compare",
+  "@web.admin.tasks.task.recommendations.embeddings.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `recommendations.embeddings`, named Embeddings. Embeddings are the vectors an AI model makes for each library item; recommendations and the similar titles list compare them. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tasks.task.recommendations.taste_profiles.description": "Rebuilds each profile's taste from its ratings, favorites, watchlist and watch history",
+  "@web.admin.tasks.task.recommendations.taste_profiles.description": {
+    "description": "Web admin, task detail page: description of the scheduled task with id `recommendations.taste_profiles`, named Taste Profiles. Each profile is a household member's viewing profile; its taste is what recommendations are based on. Shown only when the interface language has it; otherwise the server's English description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.task.reconcile_artwork_cache.description": "Manually verifies cached artwork against object storage; missing records may be reset across the full library and require an explicit metadata image backfill",
   "@web.admin.tasks.task.reconcile_artwork_cache.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `reconcile_artwork_cache`. Shown only when the interface language has it; otherwise the server's English description.",
