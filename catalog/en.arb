@@ -163853,7 +163853,7 @@
   },
   "web.detail.books.link.moved": "Moved “{title}” to its own book.",
   "@web.detail.books.link.moved": {
-    "description": "Web, page of a book, for curators: message after an edition without a known narrator or publisher was moved out of the book.",
+    "description": "Web, page of a book, for curators: message after an edition without a known narrator or publisher was moved out of the book. {title} is the title of the edition that was moved.",
     "x-platforms": [
       "web"
     ],
@@ -163865,7 +163865,7 @@
   },
   "web.detail.books.link.movedNarrated": "Moved “{title} read by {narrator}” to its own book.",
   "@web.detail.books.link.movedNarrated": {
-    "description": "Web, page of a book, for curators: message after an audiobook was moved out of the book.",
+    "description": "Web, page of a book, for curators: message after an audiobook was moved out of the book. {title} is the title of the audiobook, {narrator} the name of the person who reads it.",
     "x-platforms": [
       "web"
     ],
@@ -163880,7 +163880,7 @@
   },
   "web.detail.books.link.movedPublished": "Moved “{title}” ({publisher}) to its own book.",
   "@web.detail.books.link.movedPublished": {
-    "description": "Web, page of a book, for curators: message after an ebook was moved out of the book.",
+    "description": "Web, page of a book, for curators: message after an ebook was moved out of the book. {title} is the title of the ebook, {publisher} the name of its publisher.",
     "x-platforms": [
       "web"
     ],
@@ -164078,7 +164078,7 @@
   },
   "web.detail.books.publisherYear": "{publisher}, {year}",
   "@web.detail.books.publisherYear": {
-    "description": "Web, page of a book: publisher and year of an audiobook, in the line under its name.",
+    "description": "Web, page of a book: publisher and year of an audiobook, in the line under its name. {publisher} is the publisher's name, {year} the year it came out.",
     "x-platforms": [
       "web"
     ],
@@ -170482,7 +170482,7 @@
   },
   "web.home.rows.describe.nextInSeries": "The next book in each series a viewer finished",
   "@web.home.rows.describe.nextInSeries": {
-    "description": "Web: Admin Home rows page, row list: description of a Next in series row (audiobooks). Each viewer sees their own titles in it.",
+    "description": "Web: Admin Home rows page, row list: description of a Next in series row (books). Each viewer sees their own titles in it.",
     "x-platforms": [
       "web"
     ]
@@ -170531,7 +170531,7 @@
   },
   "web.home.rows.describe.ownNextInSeries": "The next book in each series you finished",
   "@web.home.rows.describe.ownNextInSeries": {
-    "description": "Web: Settings > Home Screen, row list: description of a Next in series row (audiobooks), speaking to the viewer.",
+    "description": "Web: Settings > Home Screen, row list: description of a Next in series row (books), speaking to the viewer.",
     "x-platforms": [
       "web"
     ]
