@@ -19258,7 +19258,7 @@
       "android"
     ]
   },
-  "home.addRow.subContinueWatching": "Pick up movies, shows, or audiobooks",
+  "home.addRow.subContinueWatching": "Pick up movies, shows, or books",
   "@home.addRow.subContinueWatching": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
@@ -19346,7 +19346,7 @@
       "android"
     ]
   },
-  "home.addRow.subNextInSeries": "The next audiobook in series you’ve finished",
+  "home.addRow.subNextInSeries": "The next book in series you’ve finished",
   "@home.addRow.subNextInSeries": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
@@ -39558,7 +39558,7 @@
       "android"
     ]
   },
-  "settings.experimental.showAudiobooksSubtitle": "Show audiobook libraries in Libraries and Search",
+  "settings.experimental.showAudiobooksSubtitle": "Show audiobooks in Libraries and Search",
   "@settings.experimental.showAudiobooksSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Show Audiobooks switch, read by VoiceOver as its hint. Libraries and Search are names of app sections.",
     "x-platforms": [
@@ -39626,7 +39626,7 @@
       "apple"
     ]
   },
-  "settings.general.audiobooksSubtitle": "Show audiobook libraries in navigation.",
+  "settings.general.audiobooksSubtitle": "Show audiobooks in navigation.",
   "@settings.general.audiobooksSubtitle": {
     "description": "Short caption under the Audiobooks toggle.",
     "x-platforms": [
@@ -39903,7 +39903,7 @@
       "apple"
     ]
   },
-  "settings.general.topMenuFooterTv": "Adds an Audiobooks tab when an audiobook library is available.",
+  "settings.general.topMenuFooterTv": "Adds an Audiobooks tab when audiobooks are available.",
   "@settings.general.topMenuFooterTv": {
     "description": "Apple TV Settings > General > Top Menu: explanation under the Show Audiobooks switch. Audiobooks is the tab's name.",
     "x-platforms": [
@@ -44557,7 +44557,7 @@
       "android"
     ]
   },
-  "settings.topMenu.footer": "Adds an Audiobooks tab to the top menu when your server has an audiobook library. Hidden by default.",
+  "settings.topMenu.footer": "Adds an Audiobooks tab to the top menu when your server has audiobooks. Hidden by default.",
   "@settings.topMenu.footer": {
     "description": "Android TV Settings > General > Top Menu: help text under the Show Audiobooks switch.",
     "x-platforms": [
@@ -44915,7 +44915,7 @@
       "android"
     ]
   },
-  "settingsManifest.nav.show_audiobooks.description": "Show audiobook libraries in navigation.",
+  "settingsManifest.nav.show_audiobooks.description": "Show audiobooks in navigation.",
   "@settingsManifest.nav.show_audiobooks.description": {
     "description": "Help text under the nav.show_audiobooks setting. From the server's settings manifest.",
     "x-platforms": [
@@ -79742,7 +79742,7 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.errors.booksTypeNotEmpty": "This library holds files, so it can't change to or from Books. Create a new library instead.",
+  "web.admin.common.libraryEditor.errors.booksTypeNotEmpty": "This library has files, so it can't be changed to or from Books. Create a new library instead.",
   "@web.admin.common.libraryEditor.errors.booksTypeNotEmpty": {
     "description": "Web admin, library editor dialog and setup wizard: error under the type buttons, and next to the save button, when the server refused to change a library to or from the Books type because it holds files. Books is the library type.",
     "x-platforms": [
@@ -79847,7 +79847,7 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.general.booksTypeWarning": "Only an empty library can change to or from Books. If this library already holds files, create a new one instead.",
+  "web.admin.common.libraryEditor.general.booksTypeWarning": "Only an empty library can be changed to or from Books. If this library already has files, create a new one instead.",
   "@web.admin.common.libraryEditor.general.booksTypeWarning": {
     "description": "Web admin, library editor dialog and setup wizard: warning under the type buttons when an existing library is changed to or from the Books type, before saving. Books is the library type.",
     "x-platforms": [
@@ -162398,7 +162398,7 @@
       }
     }
   },
-  "web.detail.books.link.chosen": "This book now uses the metadata and cover of “{edition}”.",
+  "web.detail.books.link.chosen": "This book now uses “{edition}” for its metadata and cover.",
   "@web.detail.books.link.chosen": {
     "description": "Web, page of a book, for curators: message after an edition was chosen to describe the book. {edition} is its name: a narrator or a publisher.",
     "x-platforms": [
@@ -162499,42 +162499,42 @@
       }
     }
   },
-  "web.detail.books.link.nothingFound": "No other book found.",
+  "web.detail.books.link.nothingFound": "No other books found.",
   "@web.detail.books.link.nothingFound": {
     "description": "Web, dialog Link Edition on the page of a book, for curators: shown when the search finds no book besides the one on the page.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.busy": "Silo is changing this book right now. Try again in a moment.",
+  "web.detail.books.link.refused.busy": "This book is being updated right now. Try again in a moment.",
   "@web.detail.books.link.refused.busy": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: another change is running.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.changedSince": "An edition changed since, so this can no longer be undone.",
+  "web.detail.books.link.refused.changedSince": "An edition has changed since then, so this can no longer be undone.",
   "@web.detail.books.link.refused.changedSince": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo came too late.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.gone": "This book or edition is no longer there.",
+  "web.detail.books.link.refused.gone": "This book or edition is no longer available.",
   "@web.detail.books.link.refused.gone": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: it was deleted or got another ID.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.libraries": "You need access to every library that holds one of the editions.",
+  "web.detail.books.link.refused.libraries": "You need access to all libraries that hold these editions.",
   "@web.detail.books.link.refused.libraries": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the curator may edit only some of the libraries.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.noAnswer": "Silo didn't answer, so the book may not have changed. Check your connection, and then try again.",
+  "web.detail.books.link.refused.noAnswer": "The server didn't respond, so the book may not have changed. Check your connection and try again.",
   "@web.detail.books.link.refused.noAnswer": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: no answer came.",
     "x-platforms": [
@@ -162548,7 +162548,7 @@
       "web"
     ]
   },
-  "web.detail.books.link.refused.notInLibrary": "This edition is in no library now, so it cannot be linked.",
+  "web.detail.books.link.refused.notInLibrary": "This edition is no longer in a library, so it can't be linked.",
   "@web.detail.books.link.refused.notInLibrary": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: its files are gone.",
     "x-platforms": [
@@ -162562,35 +162562,35 @@
       "web"
     ]
   },
-  "web.detail.books.link.refused.outdated": "The editions of this book changed since you opened it. Check them, and then try again.",
+  "web.detail.books.link.refused.outdated": "This book's editions changed since you opened it. Check them and try again.",
   "@web.detail.books.link.refused.outdated": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: somebody else or a scan changed them.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.separated": "Somebody recorded that these are different books. Link them anyway to replace that.",
+  "web.detail.books.link.refused.separated": "These were previously separated as different books. Link them anyway to override this.",
   "@web.detail.books.link.refused.separated": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.separatedChoose": "Somebody recorded that these are different books. To link one anyway, choose the edition.",
+  "web.detail.books.link.refused.separatedChoose": "These were previously separated as different books. Choose an edition to link it anyway.",
   "@web.detail.books.link.refused.separatedChoose": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before, and the picked book has several editions.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.sqliteUserStore": "This linked two books, and this server cannot separate their favorites and ratings again. Move the edition to its own book instead.",
+  "web.detail.books.link.refused.sqliteUserStore": "This server can't separate favorites and ratings after linking two books. Move the edition to its own book instead.",
   "@web.detail.books.link.refused.sqliteUserStore": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo is not possible on a server that keeps user data in SQLite files.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.detail.books.link.refused.undoGone": "This was undone already, or it is too old to undo.",
+  "web.detail.books.link.refused.undoGone": "This change was already undone, or it is too old to undo.",
   "@web.detail.books.link.refused.undoGone": {
     "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the server no longer offers Undo.",
     "x-platforms": [
@@ -184202,14 +184202,14 @@
       "web"
     ]
   },
-  "web.reader.error.unsupportedFormat": "Unsupported book format",
+  "web.reader.error.unsupportedFormat": "Unsupported ebook format",
   "@web.reader.error.unsupportedFormat": {
     "description": "Error shown in the ebook reader when the file is not in a format the reader can open.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.reader.error.unsupportedOrCorrupted": "Unsupported or corrupted book file",
+  "web.reader.error.unsupportedOrCorrupted": "Unsupported or corrupted ebook file",
   "@web.reader.error.unsupportedOrCorrupted": {
     "description": "Error shown in the ebook reader when the book file is not a valid archive.",
     "x-platforms": [
