@@ -96639,6 +96639,34 @@
       "web"
     ]
   },
+  "web.admin.history.endCause.adminCommandUnconfirmed": "Unanswered admin command",
+  "@web.admin.history.endCause.adminCommandUnconfirmed": {
+    "description": "Web admin, Playback History detail drawer and the small line under a row's Status badge: why playback ended when an administrator pressed Pause or Resume, the player never confirmed it, and the server ended the session.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.history.endCause.adminCommandUnconfirmedDetail": "The player didn’t confirm Pause or Resume, so Silo ended the session.",
+  "@web.admin.history.endCause.adminCommandUnconfirmedDetail": {
+    "description": "Web admin, Playback History detail drawer: explanation under web.admin.history.endCause.adminCommandUnconfirmed. Pause and Resume are the menu items web.admin.sessions.playback.action.pause and .resume.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.history.endCause.noProgress": "Playback stopped progressing",
+  "@web.admin.history.endCause.noProgress": {
+    "description": "Web admin, Playback History detail drawer and the small line under a row's Status badge: why playback ended when the player stayed connected but its position stopped moving, so the server ended the session.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.history.endCause.pausedTimeout": "Paused too long",
+  "@web.admin.history.endCause.pausedTimeout": {
+    "description": "Web admin, Playback History detail drawer and the small line under a row's Status badge: why playback ended when it stayed paused longer than the server allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.history.endReason.aborted": "Ended by server",
   "@web.admin.history.endReason.aborted": {
     "description": "Web admin, Playback History detail drawer: end reason when playback ended abnormally or was aborted by the server.",
@@ -116777,6 +116805,13 @@
       "web"
     ]
   },
+  "web.admin.sessions.playback.action.terminateWithReason": "Terminate with reason…",
+  "@web.admin.sessions.playback.action.terminateWithReason": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): menu item that opens the dialog for ending the session with a typed reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.sessions.playback.failure.conflictReason": "the session state changed",
   "@web.admin.sessions.playback.failure.conflictReason": {
     "description": "Web: the reason at the end of web.admin.sessions.playback.failure.notApplied (after a colon, so lowercase in English) when the server gave no explanation of its own.",
@@ -116896,6 +116931,47 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.terminateDialog.count": "{used} / {max}",
+  "@web.admin.sessions.playback.terminateDialog.count": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): character counter under the reason field of the terminate dialog. {used}: characters typed. {max}: characters allowed.",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.terminateDialog.description": "Ends {name}’s playback now. The viewer may see this reason, and it is kept in Playback History.",
+  "@web.admin.sessions.playback.terminateDialog.description": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): text under the terminate dialog title. {name}: the account's username, or a \"User #<id>\" fallback. Playback History is the admin page web.admin.history.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.terminateDialog.reason": "Reason",
+  "@web.admin.sessions.playback.terminateDialog.reason": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): accessible name of the text field in the terminate dialog, where the administrator types why playback is being ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.terminateDialog.title": "Terminate playback",
+  "@web.admin.sessions.playback.terminateDialog.title": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): title of the dialog for ending the session with a typed reason.",
     "x-platforms": [
       "web"
     ]
