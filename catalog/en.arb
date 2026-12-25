@@ -100923,7 +100923,7 @@
       "web"
     ]
   },
-  "web.admin.insights.downloads.subtitle": "Media files sent outside a playback session. The server measures each transfer and keeps history for 90 days.",
+  "web.admin.insights.downloads.subtitle": "Media files sent outside a playback session. The server measures each transfer and keeps history for up to 90 days.",
   "@web.admin.insights.downloads.subtitle": {
     "description": "Web admin, Insights page, Downloads tab: line under the card heading.",
     "x-platforms": [
@@ -160758,6 +160758,13 @@
   "web.common.errors.collectionVersionUnavailable": "Reload this collection before editing; its version is unavailable.",
   "@web.common.errors.collectionVersionUnavailable": {
     "description": "Error shown when a collection cannot be edited because its version tag is missing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.common.errors.downloadLimit": "This account has reached its download limit. Wait for another download to finish or try again later.",
+  "@web.common.errors.downloadLimit": {
+    "description": "Web: error message when the server refuses a download because the account already has as many downloads running, or as many files in the current period, as an administrator allows. The app cannot tell which of the two it was.",
     "x-platforms": [
       "web"
     ]
