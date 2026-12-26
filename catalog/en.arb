@@ -206104,6 +206104,20 @@
       "web"
     ]
   },
+  "web.settings.apiKeys.scope.tvChannelsRead": "View the profile’s personal TV channels, scheduling rules and available channel options.",
+  "@web.settings.apiKeys.scope.tvChannelsRead": {
+    "description": "Settings, profile API key permission (tvChannelsRead).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.apiKeys.scope.tvChannelsWrite": "Preview, create, edit and delete the profile’s personal TV channels. Requires tv:channels:read.",
+  "@web.settings.apiKeys.scope.tvChannelsWrite": {
+    "description": "Settings, profile API key permission (tvChannelsWrite).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.apiKeys.scope.watchRead": "Read the profile's watch history, progress, ratings, favorites, watchlist and hidden titles, and export its data.",
   "@web.settings.apiKeys.scope.watchRead": {
     "description": "Web Settings → API Keys, create dialog: what a key with the “watch:read” access may do, shown under that access's name.",
@@ -222883,6 +222897,289 @@
   "web.tv.onNow.upNext": "Up next",
   "@web.tv.onNow.upNext": {
     "description": "Web: Live TV: On Now card: label before the start time and title of the program that follows the one on air.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.bulkDescription": "Choose which genres to turn into channels. Existing channels start unchecked.",
+  "@web.tv.personal.bulkDescription": {
+    "description": "Live TV, one channel per genre (bulkDescription).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.bulkLimit": "You can create up to {limit} channels at a time.",
+  "@web.tv.personal.bulkLimit": {
+    "description": "Live TV, one channel per genre (bulkLimit). {limit} is the number of channels this profile can still create in one batch.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "web.tv.personal.conflict": "This channel changed elsewhere. Your edits are still here. Reloading will discard them.",
+  "@web.tv.personal.conflict": {
+    "description": "Live TV, personal channel editor (conflict).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.deleteConflict": "This channel changed elsewhere. Check the updated version before deleting it.",
+  "@web.tv.personal.deleteConflict": {
+    "description": "Live TV, delete a personal channel (deleteConflict).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.deleteHelp": "This removes the channel from your guide and favorites. Your movies, shows and collections stay as they are.",
+  "@web.tv.personal.deleteHelp": {
+    "description": "Live TV, delete a personal channel (deleteHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.deleteTitle": "Delete {name}?",
+  "@web.tv.personal.deleteTitle": {
+    "description": "Live TV, delete a personal channel (deleteTitle). {name} is the channel name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.tv.personal.editorTitle": "Edit channel",
+  "@web.tv.personal.editorTitle": {
+    "description": "Live TV, personal channel editor (editorTitle).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.empty": "No channels in your guide",
+  "@web.tv.personal.empty": {
+    "description": "Live TV, channel guide and profile visibility controls (empty).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.emptyHelp": "Check Manage channels to see which server channels and collections are hidden.",
+  "@web.tv.personal.emptyHelp": {
+    "description": "Live TV, channel guide and profile visibility controls (emptyHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.emptyMine": "No personal channels on air",
+  "@web.tv.personal.emptyMine": {
+    "description": "Live TV, channel guide and profile visibility controls (emptyMine).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.emptyMineHelp": "Create a channel, or check schedules in Manage channels.",
+  "@web.tv.personal.emptyMineHelp": {
+    "description": "Live TV, channel guide and profile visibility controls (emptyMineHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.enable": "Allow personal channels",
+  "@web.tv.personal.enable": {
+    "description": "Web admin, TV channel access settings (enable).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.enableHelp": "Profiles with access to all channels can create private channels from movies and shows they can watch. Child profiles can’t create them. Turning this off makes personal channels unavailable without deleting them.",
+  "@web.tv.personal.enableHelp": {
+    "description": "Web admin, TV channel access settings (enableHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.estimatedTimes": "Start times are estimates until the channel goes on air.",
+  "@web.tv.personal.estimatedTimes": {
+    "description": "Live TV, personal channel editor (estimatedTimes).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.failed": "Couldn’t build the schedule. Edit this channel to try again.",
+  "@web.tv.personal.failed": {
+    "description": "Live TV, channel guide and profile visibility controls (failed).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.hiddenHint": "Show it again in Manage channels.",
+  "@web.tv.personal.hiddenHint": {
+    "description": "Live TV, channel guide and profile visibility controls (hiddenHint).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.hide": "Hide channel",
+  "@web.tv.personal.hide": {
+    "description": "Live TV, channel guide and profile visibility controls (hide).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.loadFailed": "Couldn’t load your channels.",
+  "@web.tv.personal.loadFailed": {
+    "description": "Live TV, channel guide and profile visibility controls (loadFailed).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.make": "Make a channel",
+  "@web.tv.personal.make": {
+    "description": "Collections action to seed a new personal TV channel (make).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.manage": "Manage channels",
+  "@web.tv.personal.manage": {
+    "description": "Live TV, channel guide and profile visibility controls (manage).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.manageHelp": "Changes to your guide apply to this profile on all devices.",
+  "@web.tv.personal.manageHelp": {
+    "description": "Live TV, channel guide and profile visibility controls (manageHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.mine": "My channels",
+  "@web.tv.personal.mine": {
+    "description": "Live TV, channel guide and profile visibility controls (mine).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.moreOptions": "Show more results",
+  "@web.tv.personal.moreOptions": {
+    "description": "Live TV, personal channel editor (moreOptions).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.needsAttention": "No playable titles. Edit this channel to choose what to play.",
+  "@web.tv.personal.needsAttention": {
+    "description": "Live TV, channel guide and profile visibility controls (needsAttention).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.new": "New channel",
+  "@web.tv.personal.new": {
+    "description": "Live TV, channel guide and profile visibility controls (new).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.noHidden": "You haven’t hidden any channels.",
+  "@web.tv.personal.noHidden": {
+    "description": "Live TV, channel guide and profile visibility controls (noHidden).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.noServer": "No server channels to show.",
+  "@web.tv.personal.noServer": {
+    "description": "Live TV, channel guide and profile visibility controls (noServer).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.optionsFailed": "Couldn’t load options. Try again.",
+  "@web.tv.personal.optionsFailed": {
+    "description": "Live TV, personal channel editor (optionsFailed).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.pending": "Building schedule…",
+  "@web.tv.personal.pending": {
+    "description": "Live TV, channel guide and profile visibility controls (pending).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.saveFailed": "Couldn’t update your channels.",
+  "@web.tv.personal.saveFailed": {
+    "description": "Live TV, channel guide and profile visibility controls (saveFailed).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.saved": "Channel saved. Check its schedule in Manage channels.",
+  "@web.tv.personal.saved": {
+    "description": "Live TV, channel guide and profile visibility controls (saved).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.scheduleHint": "Only this profile can see the channel. It keeps playing while you’re away.",
+  "@web.tv.personal.scheduleHint": {
+    "description": "Live TV, personal channel editor (scheduleHint).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.search": "Search server channels",
+  "@web.tv.personal.search": {
+    "description": "Live TV, channel guide and profile visibility controls (search).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.server": "Server channels",
+  "@web.tv.personal.server": {
+    "description": "Live TV, channel guide and profile visibility controls (server).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.serverOff": "Some apps may show an empty guide. Turn server channels back on here to see them again.",
+  "@web.tv.personal.serverOff": {
+    "description": "Live TV, channel guide and profile visibility controls (serverOff).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.showHelp": "Turning this off hides all server channels, including favorites and new additions. Your individual choices are saved.",
+  "@web.tv.personal.showHelp": {
+    "description": "Live TV, channel guide and profile visibility controls (showHelp).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.showServer": "Show server channels",
+  "@web.tv.personal.showServer": {
+    "description": "Live TV, channel guide and profile visibility controls (showServer).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.shown": "If the channel is still missing, check your hidden collections.",
+  "@web.tv.personal.shown": {
+    "description": "Live TV, channel guide and profile visibility controls (shown).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.personal.sourceUnavailable": "Unavailable source",
+  "@web.tv.personal.sourceUnavailable": {
+    "description": "Live TV, personal channel editor (sourceUnavailable).",
     "x-platforms": [
       "web"
     ]
