@@ -17534,6 +17534,10 @@
   "@error.permission_denied": {
     "description": "Error message shown when the server answers with the v2 problem type `permission_denied` (server title: \"Permission denied\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.personal_import_not_allowed": "Your server admin doesn’t allow this import.",
+  "@error.personal_import_not_allowed": {
+    "description": "Error message shown when the server answers with the v2 problem type `personal_import_not_allowed` (server title: \"Personal import not allowed\"): the server's personal import policy refuses a watch history import the person started from their own settings, because an admin turned personal imports off or allows only servers the admin set up. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "error.playback_session_ended": "This playback session ended. Start playing again.",
   "@error.playback_session_ended": {
     "description": "Error message shown when the server answers with the v2 problem type `playback_session_ended` (server title: \"Playback session ended\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -18794,7 +18798,7 @@
   },
   "firstRun.tour.next": "Next",
   "@firstRun.tour.next": {
-    "description": "Android phone first-run feature tour: main button on the middle steps, which goes to the next step. Apple: same button on the first-run tour.",
+    "description": "Android phone first-run feature tour: main button on the middle steps, which goes to the next step. Apple: same button on the first-run tour, and on the onboarding introduction's playback step, where it saves the choices and shows the next step.",
     "x-platforms": [
       "apple",
       "android"
@@ -18861,6 +18865,414 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "historyImport.adminSources": "Servers set up for you",
+  "@historyImport.adminSources": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Section heading: servers the administrator added to import from.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.apiKey": "API key",
+  "@historyImport.apiKey": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Field for a watch service's API key.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.apiKeyLead": "Paste your {provider} API key.",
+  "@historyImport.apiKeyLead": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Text above the field for a watch service's API key. {provider}: the service's name, such as MDBList.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.chooseServer": "Choose a server",
+  "@historyImport.chooseServer": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Heading above the servers on the signed-in Plex or Emby account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.completed": "Import finished",
+  "@historyImport.completed": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Status of a finished import.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.connect": "Connect",
+  "@historyImport.connect": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that connects the watch service with the API key.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.continue": "Continue",
+  "@historyImport.continue": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that leaves the screen when there is nothing to import from.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.deviceCodeLead": "Open {provider}, sign in, and enter this code:",
+  "@historyImport.deviceCodeLead": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Text above a short code the person types on the watch service's website. {provider}: the service's name, such as Trakt.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.didNotFinish": "The import didn’t finish",
+  "@historyImport.didNotFinish": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Status of an import that failed or was stopped.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.done": "Done",
+  "@historyImport.done": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that closes the screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.emailOrUsername": "Email or username",
+  "@historyImport.emailOrUsername": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Field for the Emby Connect account's email or username.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.embyConnect": "Emby Connect",
+  "@historyImport.embyConnect": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Option and heading: sign in with an Emby Connect account (a product name; keep it).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.embyConnectCaption": "Sign in, then pick a server",
+  "@historyImport.embyConnectCaption": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under the Emby Connect option.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.embyServer": "Emby server",
+  "@historyImport.embyServer": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Option and heading: import from an Emby server by its address.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.failed": "Something went wrong. Try again.",
+  "@historyImport.failed": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Shown when an action failed and the server gave no reason.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.findServers": "Find servers",
+  "@historyImport.findServers": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button after signing in with Emby Connect, which lists that account's servers.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.jellyfinServer": "Jellyfin server",
+  "@historyImport.jellyfinServer": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Option and heading: import from a Jellyfin server by its address.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.keepsGoing": "The import keeps going on the server if you leave this screen.",
+  "@historyImport.keepsGoing": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Note under an import in progress.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.lead": "Choose where you’ve been watching. Silo imports your plays, progress, watchlist and favorites into this profile.",
+  "@historyImport.lead": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Text above the list of places to import from.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.loadFailed": "Where you can import from couldn’t be loaded.",
+  "@historyImport.loadFailed": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Shown when the screen's first read failed; a Retry button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricFavorites": "Favorites",
+  "@historyImport.metricFavorites": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: titles added to favorites.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricHistory": "Plays",
+  "@historyImport.metricHistory": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: plays added to watch history.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricMatched": "Matched",
+  "@historyImport.metricMatched": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: titles found in this Silo library.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricProgress": "In progress",
+  "@historyImport.metricProgress": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: titles whose resume position was imported.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricRatings": "Ratings",
+  "@historyImport.metricRatings": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: ratings imported.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricUnmatched": "Not in this library",
+  "@historyImport.metricUnmatched": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: titles that aren't in this Silo server's library.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.metricWatchlist": "Watchlist",
+  "@historyImport.metricWatchlist": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Count label: titles added to the watchlist.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.needsWeb": "{provider} needs a few settings this app doesn’t ask for. Connect it in Silo on the web, under Settings → Watch providers.",
+  "@historyImport.needsWeb": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Shown for a watch service this app can't connect by itself. {provider}: the service's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.noServers": "No servers were found on this account.",
+  "@historyImport.noServers": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Shown when the signed-in Plex or Emby account has no servers.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.openProvider": "Open {provider}",
+  "@historyImport.openProvider": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that opens the watch service's website. {provider}: the service's name, such as Trakt.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.otherSource": "Choose another source",
+  "@historyImport.otherSource": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that goes back to the list of places to import from.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.ownServers": "Your own server",
+  "@historyImport.ownServers": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Section heading: the person's own Plex, Emby or Jellyfin server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.password": "Password",
+  "@historyImport.password": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Field for the password on the other media server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.passwordOptional": "Password (leave blank if none)",
+  "@historyImport.passwordOptional": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Password field for an Emby account, which may have no password.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.plexAccount": "Plex account",
+  "@historyImport.plexAccount": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Option and heading: sign in to Plex to import from a server on that account.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.plexAccountCaption": "Sign in to Plex, then pick a server",
+  "@historyImport.plexAccountCaption": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under the Plex account option.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.plexContinue": "Sign in to Plex in your browser, then come back here.",
+  "@historyImport.plexContinue": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Text while the person signs in to Plex in the browser.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.queued": "Waiting to start…",
+  "@historyImport.queued": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Status of an import the server queued.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.running": "Importing…",
+  "@historyImport.running": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Status of an import in progress.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.serverCaption": "Its address and your sign-in",
+  "@historyImport.serverCaption": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under the Emby server and Jellyfin server options: what the person will enter.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.serverUrl": "Server address",
+  "@historyImport.serverUrl": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Field for the media server's address, such as https://media.example.com.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.serviceKeepsSyncing": "Silo imports your history from {provider} now and keeps it in sync.",
+  "@historyImport.serviceKeepsSyncing": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Note under a connected watch service. {provider}: the service's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.serviceOn": "{provider} is connected",
+  "@historyImport.serviceOn": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Heading once a watch service is connected and importing. {provider}: the service's name.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.signInWithPlex": "Sign in with Plex",
+  "@historyImport.signInWithPlex": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that opens Plex's sign-in page in the browser.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.sourceEmby": "Emby server",
+  "@historyImport.sourceEmby": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under a server the administrator set up, when it is an Emby server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.sourcePlex": "Plex server",
+  "@historyImport.sourcePlex": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under a server the administrator set up, when it is a Plex server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.start": "Start import",
+  "@historyImport.start": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Button that starts importing.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.title": "Bring your watch history",
+  "@historyImport.title": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Screen title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.unavailable": "Importing watch history isn’t available for this profile.",
+  "@historyImport.unavailable": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Shown when the server allows no imports for this profile.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.username": "Username",
+  "@historyImport.username": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Field for the username on the other media server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.waitingForApproval": "Waiting for you to approve…",
+  "@historyImport.waitingForApproval": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Line next to a spinner while the app waits for the code to be approved on the watch service.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.waitingForPlex": "Waiting for Plex…",
+  "@historyImport.waitingForPlex": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Line next to a spinner while the app waits for the Plex sign-in.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.watchServiceCaption": "Connect it, and Silo imports from it",
+  "@historyImport.watchServiceCaption": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Caption under a watch service option.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "historyImport.watchServices": "Watch services",
+  "@historyImport.watchServices": {
+    "description": "Apple Bring your watch history screen (iPhone, iPad, Mac): imports what the person watched on another media server or watch service into this Silo profile, within what the server's administrator allows. Opened from the introduction's watch history step or Settings → Getting Started. Section heading: services such as Trakt or Simkl that track what you watch.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "home.addRow.a11yClearRowName": "Clear row name",
@@ -24005,6 +24417,402 @@
     "description": "Phone and TV: title of an inbox card saying the server turned off a webhook after repeated failures.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "onboarding.finishSetup.action": "Continue",
+  "@onboarding.finishSetup.action": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Button that reopens the introduction.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.body": "Choose your languages and subtitles once, and they follow you to every screen.",
+  "@onboarding.finishSetup.body": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left how you watch (audio, subtitles) for this device to ask. Card text. Onboarding never mentions quality, so people stay on Auto.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.dismiss": "Dismiss",
+  "@onboarding.finishSetup.dismiss": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Accessibility label of the ✕ button that hides the card for good.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.finishSetup.title": "Finish setting up",
+  "@onboarding.finishSetup.title": {
+    "description": "Apple Home (iPhone, iPad, Mac): the Finish setting up card, shown once when the introduction was left unanswered or a TV left quality and subtitles for this device to ask. Card heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.favorites": "Favorites",
+  "@onboarding.gettingStarted.favorites": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens For You, where suggestions start from the titles you pick.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.favoritesCaption": "Pick a few titles you love so suggestions start from your taste.",
+  "@onboarding.gettingStarted.favoritesCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Favorites row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.introCaption": "The welcome and its quick setup steps.",
+  "@onboarding.gettingStarted.introCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Caption under the introduction row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.playback": "Playback Preferences",
+  "@onboarding.gettingStarted.playback": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that opens the Playback settings.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.playbackCaption": "Audio, subtitles, and the rest of how Silo plays things.",
+  "@onboarding.gettingStarted.playbackCaption": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Playback Preferences row. Onboarding never mentions quality, so people stay on Auto.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.replay": "Show Introduction Again",
+  "@onboarding.gettingStarted.replay": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Row that reopens the introduction with the current values.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.resume": "Finish the Introduction",
+  "@onboarding.gettingStarted.resume": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). The same row when the introduction was left unanswered.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.searchTerms": "getting started, introduction, welcome, favorites, watch history, import, setup",
+  "@onboarding.gettingStarted.searchTerms": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Comma-separated search keywords that make Settings search show the Getting Started row. Keep the commas between terms; matching ignores case and finds any term containing the typed text. Translate each term as people would search for it in your language. These add to the English keywords, which always match too; never shown on screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.subtitle": "Introduction, playback, watch history, and favorites",
+  "@onboarding.gettingStarted.subtitle": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Second line of the Getting Started row in the Settings list.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.title": "Getting Started",
+  "@onboarding.gettingStarted.title": {
+    "description": "Apple Settings → Getting started (iPhone, iPad, Mac). Settings category and page title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.watchHistory": "Watch history",
+  "@onboarding.gettingStarted.watchHistory": {
+    "description": "Apple Settings → Getting Started (iPhone, iPad, Mac). Row that opens Bring your watch history.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.gettingStarted.watchHistoryCaption": "Import what you’ve watched on other servers and services.",
+  "@onboarding.gettingStarted.watchHistoryCaption": {
+    "description": "Apple Settings → Getting Started (iPhone, iPad, Mac). Caption under the Watch history row.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.audioLanguageLabel": "Audio language",
+  "@onboarding.intro.audioLanguageLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the audio language menu in step 1, How you watch.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.deviceOverride": "This device keeps its own playback settings, so your choice here applies on your other devices.",
+  "@onboarding.intro.deviceOverride": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Note under the choices when this device has its own value for quality or subtitles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.favorites": "Favorites shape what Silo suggests.",
+  "@onboarding.intro.favorites": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Text on the Pick favorites step, under its heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.favoritesTitle": "Pick a few favorites",
+  "@onboarding.intro.favoritesTitle": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Heading of the Pick favorites step.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.howYouWatch": "How you watch",
+  "@onboarding.intro.howYouWatch": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading of step 1, How you watch: audio language, subtitles and skipping intros and recaps.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.importHistory": "Import my history",
+  "@onboarding.intro.importHistory": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, Bring your watch history, Pick favorites). Main button on the Bring your watch history step, which opens the import screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.lead": "Choose how Silo plays things for you. You can change this anytime in Settings.",
+  "@onboarding.intro.lead": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Line under the heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.loadFailed": "The introduction couldn't be loaded.",
+  "@onboarding.intro.loadFailed": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Shown instead of the sheet when it couldn't be loaded; a Retry button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.notNow": "Not now",
+  "@onboarding.intro.notNow": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that skips that step without saving it and shows the next step (or ends the introduction on the last step).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.pickFavorites": "Pick favorites",
+  "@onboarding.intro.pickFavorites": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Main button on the Pick favorites step, which opens the screen for choosing favorite titles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.saveFailed": "Your choices couldn't be saved. Try again.",
+  "@onboarding.intro.saveFailed": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Error under the choices when saving failed.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.skip": "Skip",
+  "@onboarding.intro.skip": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Accessibility label of the close (✕) button, which closes the introduction without saving anything.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.skipIntros": "Skip intros automatically",
+  "@onboarding.intro.skipIntros": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Switch in step 1, How you watch: skip a title's intro without asking.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.skipLabel": "Skip intros and recaps",
+  "@onboarding.intro.skipLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the skip switches in step 1, How you watch, shown only when the server has intro or recap markers.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.skipRecaps": "Skip recaps automatically",
+  "@onboarding.intro.skipRecaps": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Switch in step 1, How you watch: skip a title's recap (\"Previously on\") without asking.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.start": "Start watching",
+  "@onboarding.intro.start": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Button on every step that ends the introduction now, saving the playback choices if they are on screen and keeping what earlier steps saved.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.stepCount": "Step {step} of {total}",
+  "@onboarding.intro.stepCount": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, then Pick favorites; each step can be skipped). Small progress line above each step. {step}: this step's number. {total}: how many steps there are (2 or 3).",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitleLanguageLabel": "Subtitle language",
+  "@onboarding.intro.subtitleLanguageLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the subtitle language menu in step 1, How you watch. Hidden while subtitles are off.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.always": "Always on",
+  "@onboarding.intro.subtitles.always": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles always on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.auto": "Only for foreign audio",
+  "@onboarding.intro.subtitles.auto": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles turn on when the audio isn't in the profile's language.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitles.off": "Off unless I turn them on",
+  "@onboarding.intro.subtitles.off": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Subtitle mode: subtitles stay off until the viewer turns them on.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.subtitlesLabel": "Subtitles",
+  "@onboarding.intro.subtitlesLabel": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Label above the subtitle mode menu.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.title": "Welcome to {server}, {name}",
+  "@onboarding.intro.title": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading. {server}: the server's name, such as \"Sam's Cinema\". {name}: the profile's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.titleNoName": "Welcome to {server}",
+  "@onboarding.intro.titleNoName": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the one-screen sheet a profile sees the first time it signs in on a server with the compact introduction. Heading when the profile has no name. {server}: the server's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.watchHistory": "Import what you’ve already watched elsewhere, so Continue Watching and your suggestions pick up where you left off.",
+  "@onboarding.intro.watchHistory": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, Bring your watch history, Pick favorites). Text on the Bring your watch history step.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.watchHistoryOwnServers": "Your own Plex, Emby or Jellyfin server",
+  "@onboarding.intro.watchHistoryOwnServers": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, Bring your watch history, Pick favorites). One line in the list of places to import from: the person's own media server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.watchHistorySources": "You can import from",
+  "@onboarding.intro.watchHistorySources": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, Bring your watch history, Pick favorites). Label above the list of places this profile may import from.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.intro.watchHistoryTitle": "Bring your watch history",
+  "@onboarding.intro.watchHistoryTitle": {
+    "description": "Apple onboarding introduction (iPhone, iPad, Mac): the steps a profile sees the first time it signs in on a server with the compact introduction (playback settings, Bring your watch history, Pick favorites). Heading of the Bring your watch history step.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "onboarding.tvWelcome.body": "Change subtitles in Settings, or on your phone.",
+  "@onboarding.tvWelcome.body": {
+    "description": "TV apps: body of the TV welcome when recommendations are off, so favorites aren't mentioned (onboarding.tvWelcome.bodyFavorites otherwise).",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "onboarding.tvWelcome.bodyFavorites": "Favorites shape what Silo suggests. Change subtitles in Settings, or on your phone.",
+  "@onboarding.tvWelcome.bodyFavorites": {
+    "description": "TV apps: body of the TV welcome when recommendations are on. Subtitles and other playback choices are asked once on the person's next phone or web visit. Onboarding never mentions quality, so people stay on Auto.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "onboarding.tvWelcome.phone": "To pick favorites, bring your watch history, or set subtitles everywhere, open Silo on your phone and go to Settings → Getting started.",
+  "@onboarding.tvWelcome.phone": {
+    "description": "TV apps: extra line on the TV welcome when it is opened again from the TV's Settings, saying what to finish on a phone. \"Getting started\" is the name of the phone and web Settings page.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "onboarding.tvWelcome.start": "Start watching",
+  "@onboarding.tvWelcome.start": {
+    "description": "TV apps: the TV welcome's only button. It closes the welcome and opens Home.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "onboarding.tvWelcome.title": "Welcome to {server}, {name}",
+  "@onboarding.tvWelcome.title": {
+    "description": "TV apps (Apple TV, Android TV, Roku): headline of the one-screen welcome a profile sees the first time it opens on a TV, before it has finished the introduction anywhere. {server}: the server's name; {name}: the profile's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "onboarding.tvWelcome.titleNoName": "Welcome to {server}",
+  "@onboarding.tvWelcome.titleNoName": {
+    "description": "TV apps: headline of the TV welcome when the profile has no name to show (onboarding.tvWelcome.title otherwise). {server}: the server's name.",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "options.auto": "Auto",
@@ -40521,6 +41329,24 @@
       "android"
     ]
   },
+  "settings.gettingStarted.caption": "See the welcome again, and what you can finish setting up on your phone.",
+  "@settings.gettingStarted.caption": {
+    "description": "Roku Settings: help shown under the list while Show Welcome Again (settings.gettingStarted.replay) is focused. Android TV Settings → General: line under the Show Welcome Again row. Apple TV: the explainer shown under the list while that row is focused.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.gettingStarted.replay": "Show Welcome Again",
+  "@settings.gettingStarted.replay": {
+    "description": "Roku Settings → General → Getting Started: row that opens the TV welcome again, with what to finish setting up on a phone. Android TV Settings → General → Getting Started: same row, opening the Android TV welcome again. Apple TV: row in Settings → General → Getting Started that opens the TV welcome again, with what to finish on a phone.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.heldChange.body": "A change couldn’t be saved to the server. It stays on this device until you try again or discard it.",
   "@settings.heldChange.body": {
     "description": "Footer under Try Again and Discard Held Change in Vega TV General settings. Automatic retries for the poster preference have run out and the setting remains saved locally.",
@@ -42907,6 +43733,15 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "settings.section.gettingStarted": "Getting Started",
+  "@settings.section.gettingStarted": {
+    "description": "Roku Settings → General: section header above the row that shows the TV welcome again. Android TV Settings → General: same section header. Apple TV: section header in Settings → General.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settings.section.home": "Home",
@@ -56981,6 +57816,170 @@
     "description": "Phone bottom navigation tab label for Settings.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "tasteSeed.back": "Back",
+  "@tasteSeed.back": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button in a refinement round that goes back to the previous round or the grid.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.continue": "Continue",
+  "@tasteSeed.continue": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button under the empty message that leaves the screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.deselect": "Deselect {title}",
+  "@tasteSeed.deselect": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility label of a picked title's thumbnail at the top, which removes the pick. {title}: the movie or show's title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.done": "Done",
+  "@tasteSeed.done": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button that saves the picks and closes the screen.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.emptyBody": "Once your library has matched content, you'll see popular titles here.",
+  "@tasteSeed.emptyBody": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Text under the empty heading.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.emptyTitle": "No items to show yet",
+  "@tasteSeed.emptyTitle": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Heading when the server has no titles to offer.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.end": "That's everything popular on this server.",
+  "@tasteSeed.end": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Line at the end of the grid when there are no more titles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.gridLabel": "Popular titles to choose from",
+  "@tasteSeed.gridLabel": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility label of the grid of titles.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.loadFailed": "Popular titles couldn't be loaded.",
+  "@tasteSeed.loadFailed": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Message when the titles can't be read; a Try again button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.loadingMore": "Loading more",
+  "@tasteSeed.loadingMore": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Line at the end of the grid while more titles load.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.moreLikeThis": "More like this",
+  "@tasteSeed.moreLikeThis": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Heading of a refinement round of titles ranked from the picks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.picked": "Picked",
+  "@tasteSeed.picked": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Accessibility value of a title card that is picked.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.prompt": "{count, plural, one {Select at least # title to personalize your recommendations} other {Select at least # titles to personalize your recommendations}}",
+  "@tasteSeed.prompt": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line under the title before anything is picked. {count}: how many picks are needed (3).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.refine": "Refine your taste profile",
+  "@tasteSeed.refine": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Button shown once enough titles are picked, which offers rounds of titles ranked from the picks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.roundCount": "Step {step} of {total}",
+  "@tasteSeed.roundCount": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Progress line in a refinement round. {step}: this round's number. {total}: how many rounds there are (up to 3).",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.saveFailed": "Some of your picks couldn't be saved. Try again.",
+  "@tasteSeed.saveFailed": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Message when saving the picks fails; Done tries again.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.selectedCount": "{count, plural, one {# selected} other {# selected}}",
+  "@tasteSeed.selectedCount": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line once enough titles are picked. {count}: how many are picked.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.selectedCountMore": "{remaining, plural, one {{count} selected — # more to continue} other {{count} selected — # more to continue}}",
+  "@tasteSeed.selectedCountMore": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Status line while too few titles are picked. {remaining}: how many more are needed (selects the form). {count}: how many are picked, as digits.",
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "count": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "tasteSeed.title": "Pick what you love",
+  "@tasteSeed.title": {
+    "description": "Apple Pick favorites screen (iPhone, iPad, Mac): a grid of popular titles where the viewer picks at least three they love, opened from the onboarding introduction or Settings → Getting started; it mirrors the web's picker. Screen title.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "topBar.accountMenu": "Account and menu",
@@ -99488,6 +100487,118 @@
   "web.admin.historyImport.plexLimits.watchlists": "Watchlists",
   "@web.admin.historyImport.plexLimits.watchlists": {
     "description": "Web admin, History Import page and add server dialog: list item, something an admin Plex import leaves out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.description": "Choose what people can import watch history from in their own settings. Imports you run on this page aren’t affected.",
+  "@web.admin.historyImport.policy.description": {
+    "description": "Web admin, History Import page, Personal imports card: text under the card title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.loadFailed": "Couldn’t load personal import settings.",
+  "@web.admin.historyImport.policy.loadFailed": {
+    "description": "Web admin, History Import page, Personal imports card: shown in the card when the settings could not be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.adminSources": "Only servers I set up",
+  "@web.admin.historyImport.policy.mode.adminSources": {
+    "description": "Web admin, History Import page, Personal imports card: radio option: people can import only from the Plex, Emby and Jellyfin servers the admin added on this page. 'I' is the admin reading the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.adminSourcesHint": "The servers listed on this page.",
+  "@web.admin.historyImport.policy.mode.adminSourcesHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Only servers I set up' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.label": "People can import from",
+  "@web.admin.historyImport.policy.mode.label": {
+    "description": "Web admin, History Import page, Personal imports card: accessible name of the radio group that sets what people may import from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.off": "Nothing",
+  "@web.admin.historyImport.policy.mode.off": {
+    "description": "Web admin, History Import page, Personal imports card: radio option: people can't import watch history from Plex, Emby or Jellyfin themselves.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.offHint": "Personal imports are off.",
+  "@web.admin.historyImport.policy.mode.offHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Nothing' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.ownServers": "Also their own servers",
+  "@web.admin.historyImport.policy.mode.ownServers": {
+    "description": "Web admin, History Import page, Personal imports card: radio option (the default): people can also sign in to their own Plex, Emby or Jellyfin server to import from it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.mode.ownServersHint": "People can also sign in to their own Plex, Emby or Jellyfin server.",
+  "@web.admin.historyImport.policy.mode.ownServersHint": {
+    "description": "Web admin, History Import page, Personal imports card: description under the 'Also their own servers' radio option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.description": "Choose which services people can import watch history from. Sending history to them isn’t affected.",
+  "@web.admin.historyImport.policy.providers.description": {
+    "description": "Web admin, History Import page, Personal imports card: text under 'Connected services'. Turning a service off stops importing from it; exports and scrobbles to it continue.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.none": "No installed service can import watch history.",
+  "@web.admin.historyImport.policy.providers.none": {
+    "description": "Web admin, History Import page, Personal imports card: shown under 'Connected services' when no installed watch-provider plugin can import.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.providers.title": "Connected services",
+  "@web.admin.historyImport.policy.providers.title": {
+    "description": "Web admin, History Import page, Personal imports card: heading above one switch per installed watch-provider plugin (such as Simkl or MDBList).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.save": "Save",
+  "@web.admin.historyImport.policy.save": {
+    "description": "Web admin, History Import page, Personal imports card: button that saves the personal import settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.saveFailed": "Couldn’t save personal import settings.",
+  "@web.admin.historyImport.policy.saveFailed": {
+    "description": "Web admin, History Import page, Personal imports card: toast when saving failed without a server message.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.saved": "Personal import settings saved.",
+  "@web.admin.historyImport.policy.saved": {
+    "description": "Web admin, History Import page, Personal imports card: toast after saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.policy.title": "Personal imports",
+  "@web.admin.historyImport.policy.title": {
+    "description": "Web admin, History Import page, Personal imports card: card title. Covers the watch history imports people start themselves in Settings, as opposed to the imports the admin runs on this page.",
     "x-platforms": [
       "web"
     ]
@@ -195547,6 +196658,34 @@
       "web"
     ]
   },
+  "web.onboarding.finishSetup.action": "Continue",
+  "@web.onboarding.finishSetup.action": {
+    "description": "Web Home card shown once after an introduction was left unfinished: button that opens the introduction again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.finishSetup.body": "Choose your languages and subtitles once, and they follow you to every screen.",
+  "@web.onboarding.finishSetup.body": {
+    "description": "Web Home card shown once after an introduction was left unfinished: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.finishSetup.dismiss": "Dismiss",
+  "@web.onboarding.finishSetup.dismiss": {
+    "description": "Web Home card shown once after an introduction was left unfinished: name of the close button. Not visible text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.finishSetup.title": "Finish setting up",
+  "@web.onboarding.finishSetup.title": {
+    "description": "Web Home card shown once after an introduction was left unfinished: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.onboarding.gate.progressFailed": "Progress could not be saved. Reload to continue.",
   "@web.onboarding.gate.progressFailed": {
     "description": "Web home screen: alert when saving that the first-run tour was skipped failed.",
@@ -195599,6 +196738,236 @@
   "web.onboarding.householdSetup.title": "Who's watching?",
   "@web.onboarding.householdSetup.title": {
     "description": "Web household setup page (shown once after accepting an invitation): heading and browser tab title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.audioLanguageLabel": "Audio language",
+  "@web.onboarding.sheet.audioLanguageLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the spoken-language picker. Its first choice is Original language, the language each title was made in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.deviceOverride": "This device keeps its own setting. Change it in <link>Your Devices</link>.",
+  "@web.onboarding.sheet.deviceOverride": {
+    "description": "Web introduction sheet: line under a choice (quality or subtitles) when this device has its own value for it, so the profile-wide choice made here does not change what plays on this device. <link> wraps the name of the Settings > Your Devices page and opens it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.favorites": "Favorites shape what Silo suggests.",
+  "@web.onboarding.sheet.favorites": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): sentence on the favorites step, shown with the Pick favorites button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.favoritesTitle": "Pick a few favorites",
+  "@web.onboarding.sheet.favoritesTitle": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading of the favorites step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.howYouWatch": "How you watch",
+  "@web.onboarding.sheet.howYouWatch": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading of the first step's choices: which languages to hear and read, and whether to skip intros and recaps. Quality is deliberately not part of it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.intro": "Choose how Silo plays things for you. You can change this anytime in Settings.",
+  "@web.onboarding.sheet.intro": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): line under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.loadFailed": "The introduction could not be loaded.",
+  "@web.onboarding.sheet.loadFailed": {
+    "description": "Web introduction sheet: error shown where the sheet would open (the Finish setting up card, Settings > Getting started) when it could not be loaded; a Try again button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.notNow": "Not now",
+  "@web.onboarding.sheet.notNow": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button on every step that leaves that step for now and goes to the next one, or ends the introduction on the last step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.pickFavorites": "Pick favorites",
+  "@web.onboarding.sheet.pickFavorites": {
+    "description": "Web: button that saves the introduction choices and opens the page for picking favorite titles. Also on Settings > Getting started.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.reload": "Reload",
+  "@web.onboarding.sheet.reload": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button shown with the save error; reloads the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.saveFailed": "Your choices could not be saved.",
+  "@web.onboarding.sheet.saveFailed": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): error shown when saving failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skip": "Skip",
+  "@web.onboarding.sheet.skip": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): accessible name of the close control in the corner, read aloud by screen readers. Closing skips the whole introduction without saving anything.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipIntros": "Skip intros automatically",
+  "@web.onboarding.sheet.skipIntros": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): switch: jump past a show's opening titles without asking. Off means Silo offers a Skip Intro button instead.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipLabel": "Skip intros and recaps",
+  "@web.onboarding.sheet.skipLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the group of two switches. Shown only when the server has intro or recap markers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.skipRecaps": "Skip recaps automatically",
+  "@web.onboarding.sheet.skipRecaps": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): switch: jump past \"previously on\" recaps without asking.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.start": "Start watching",
+  "@web.onboarding.sheet.start": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): button on every step that ends the introduction now. On the playback settings step it also saves the choices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.subtitleLanguageLabel": "Subtitle language",
+  "@web.onboarding.sheet.subtitleLanguageLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the subtitle-language picker, under the choice of when subtitles show.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.subtitles.always": "Always on",
+  "@web.onboarding.sheet.subtitles.always": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: always show subtitles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.subtitles.auto": "Only for foreign audio",
+  "@web.onboarding.sheet.subtitles.auto": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: show subtitles only when the audio is in another language.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.subtitles.off": "Off unless I turn them on",
+  "@web.onboarding.sheet.subtitles.off": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): subtitle choice: never show subtitles automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.subtitlesLabel": "Subtitles",
+  "@web.onboarding.sheet.subtitlesLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): label of the subtitle choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.title": "Welcome to {server}, {name}",
+  "@web.onboarding.sheet.title": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading. {server}: the server name. {name}: the profile name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "server": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.onboarding.sheet.titleNoName": "Welcome to {server}",
+  "@web.onboarding.sheet.titleNoName": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites): heading when the profile has no name. {server}: the server name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "web.onboarding.sheet.watchHistory.description": "Import what you’ve already watched elsewhere, so Continue Watching and your suggestions pick up where you left off.",
+  "@web.onboarding.sheet.watchHistory.description": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites), watch history step: one line under the heading saying what importing does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.import": "Import my history",
+  "@web.onboarding.sheet.watchHistory.import": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites), watch history step: button that closes the introduction and opens the Import History settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.ownServers": "Your own Plex, Emby or Jellyfin server",
+  "@web.onboarding.sheet.watchHistory.ownServers": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites), watch history step: list item shown when the person may sign in to their own media server to import from it. Plex, Emby and Jellyfin are product names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.sourcesLabel": "You can import from",
+  "@web.onboarding.sheet.watchHistory.sourcesLabel": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites), watch history step: label above the list of places this profile may import watch history from (servers an admin set up, the person's own server, watch services).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.sheet.watchHistory.title": "Bring your watch history",
+  "@web.onboarding.sheet.watchHistory.title": {
+    "description": "Web introduction (up to three steps shown on Home the first time a profile uses Silo: how you watch, watch history, favorites), watch history step: heading of the step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.tips.dismiss": "Dismiss tip",
+  "@web.onboarding.tips.dismiss": {
+    "description": "Web onboarding tips: name of the close button on a tip. Not visible text.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.tips.requestsAfterEmptySearch.action": "Show what I can request",
+  "@web.onboarding.tips.requestsAfterEmptySearch.action": {
+    "description": "Web search results tip, shown once when nothing in the library matches but titles can be requested: button that opens the list of titles that can be requested.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.onboarding.tips.requestsAfterEmptySearch.body": "Not on this server yet? Request it, and you will hear when it is added.",
+  "@web.onboarding.tips.requestsAfterEmptySearch.body": {
+    "description": "Web search results tip, shown once when nothing in the library matches but titles can be requested: text.",
     "x-platforms": [
       "web"
     ]
@@ -208398,6 +209767,104 @@
       "web"
     ]
   },
+  "web.settings.gettingStarted.device.description": "Sign in on a phone, tablet or TV, and see where you are signed in.",
+  "@web.settings.gettingStarted.device.description": {
+    "description": "Web Settings > Getting started page: text of the other devices section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.device.open": "Open signed-in sessions",
+  "@web.settings.gettingStarted.device.open": {
+    "description": "Web Settings > Getting started page: button that opens Settings > Signed-in sessions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.device.title": "Set up another device",
+  "@web.settings.gettingStarted.device.title": {
+    "description": "Web Settings > Getting started page: heading of the section about signing in on another device.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.favorites.description": "Pick a few titles you love so suggestions start from your taste.",
+  "@web.settings.gettingStarted.favorites.description": {
+    "description": "Web Settings > Getting started page: text of the favorites section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.favorites.title": "Favorites",
+  "@web.settings.gettingStarted.favorites.title": {
+    "description": "Web Settings > Getting started page: heading of the favorites section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.intro.description": "A few quick steps: how you watch, your watch history and favorites.",
+  "@web.settings.gettingStarted.intro.description": {
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: text of the introduction section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.intro.replay": "Show introduction again",
+  "@web.settings.gettingStarted.intro.replay": {
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: button shown after the introduction was finished or skipped.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.intro.resume": "Resume introduction",
+  "@web.settings.gettingStarted.intro.resume": {
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: button shown while the introduction is unfinished.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.intro.title": "Introduction",
+  "@web.settings.gettingStarted.intro.title": {
+    "description": "Web Settings > Getting started page, and the introduction section of Settings > Personalize on servers with the stepped introduction: heading of the introduction section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.playback.description": "Languages, subtitles and the rest of how Silo plays things.",
+  "@web.settings.gettingStarted.playback.description": {
+    "description": "Web Settings > Getting started page: text of the playback section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.playback.open": "Open playback settings",
+  "@web.settings.gettingStarted.playback.open": {
+    "description": "Web Settings > Getting started page: button that opens Settings > Playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.playback.title": "Playback preferences",
+  "@web.settings.gettingStarted.playback.title": {
+    "description": "Web Settings > Getting started page: heading of the playback section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.subtitle": "Finish the introduction, or change what you chose.",
+  "@web.settings.gettingStarted.subtitle": {
+    "description": "Web Settings > Getting started page: line under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.gettingStarted.title": "Getting started",
+  "@web.settings.gettingStarted.title": {
+    "description": "Web Settings > Getting started page: heading, browser tab title and name in the settings list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.historyImport.chooseProfile": "Choose a profile",
   "@web.settings.historyImport.chooseProfile": {
     "description": "Web Settings → History Import: placeholder of the profile picker.",
@@ -208859,6 +210326,34 @@
   "web.settings.historyImport.plexTokenPlaceholder": "Your Plex authentication token",
   "@web.settings.historyImport.plexTokenPlaceholder": {
     "description": "Web Settings → History Import: placeholder of the Plex token field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.adminSourcesOnly": "Your server admin allows imports only from servers they set up.",
+  "@web.settings.historyImport.policy.adminSourcesOnly": {
+    "description": "Web Settings → History Import: shown above the new import form when only servers the admin set up may be used, so signing in to your own server is hidden.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.childProfile": "Child profiles can’t import watch history.",
+  "@web.settings.historyImport.policy.childProfile": {
+    "description": "Web Settings → History Import: shown instead of the new import form on a child profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.noAdminSources": "Your server admin allows imports only from servers they set up, and none are set up yet.",
+  "@web.settings.historyImport.policy.noAdminSources": {
+    "description": "Web Settings → History Import: shown instead of the new import form when only servers the admin set up may be used and there are none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.historyImport.policy.off": "Your server admin has turned off importing watch history.",
+  "@web.settings.historyImport.policy.off": {
+    "description": "Web Settings → History Import: shown instead of the new import form when the admin turned personal imports off.",
     "x-platforms": [
       "web"
     ]
@@ -210187,6 +211682,13 @@
   "web.settings.nav.devices.description": "Override playback, subtitles, and episode behavior on one device, and choose the profile this browser opens.",
   "@web.settings.nav.devices.description": {
     "description": "Web settings index (the phone settings list): one-line summary under the \"Your Devices\" page's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.nav.gettingStarted.description": "Introduction, playback preferences, favorites and other devices.",
+  "@web.settings.nav.gettingStarted.description": {
+    "description": "Web settings index (the phone settings list): one-line summary under the \"Getting started\" page's name.",
     "x-platforms": [
       "web"
     ]
@@ -216196,6 +217698,18 @@
     "description": "Web Settings → Watch Providers: hint under a failed sync's error. {time}: when it failed, already formatted (for example '5m ago').",
     "placeholders": {
       "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.watchProviders.importBlocked": "Your server admin turned off importing from {provider}. Sending your history to it still works.",
+  "@web.settings.watchProviders.importBlocked": {
+    "description": "Web Settings → Watch Providers: shown on a provider's card when the admin blocked importing from it. {provider}: the provider's name (for example Simkl).",
+    "placeholders": {
+      "provider": {
         "type": "String"
       }
     },
