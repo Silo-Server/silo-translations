@@ -104787,6 +104787,60 @@
       }
     }
   },
+  "web.admin.insights.wrapped.audience": "Top profiles by plays, showing watch time",
+  "@web.admin.insights.wrapped.audience": {
+    "description": "Web, Silo Wrapped. Admin heading above watch durations for the profiles with the most plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.people": "View all profiles in Insights",
+  "@web.admin.insights.wrapped.people": {
+    "description": "Web, Silo Wrapped. Admin link to the full profile breakdown for the year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.profiles": "{count, plural, one {# active profile} other {# active profiles}}",
+  "@web.admin.insights.wrapped.profiles": {
+    "description": "Web, Silo Wrapped. Active profiles in the year. {count} is how many profiles.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.serverCoverage": "Server totals count all recorded sessions, including items no longer in personal History.",
+  "@web.admin.insights.wrapped.serverCoverage": {
+    "description": "Web, Silo Wrapped. Explanation below server streaming time in Admin Insights.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.serverRhythm": "Watch time by month",
+  "@web.admin.insights.wrapped.serverRhythm": {
+    "description": "Web, Silo Wrapped. Admin heading for the monthly chart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.serverTime": "Watch time across all profiles",
+  "@web.admin.insights.wrapped.serverTime": {
+    "description": "Web, Silo Wrapped. Heading over total streaming time on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.serverTitle": "Server Wrapped",
+  "@web.admin.insights.wrapped.serverTitle": {
+    "description": "Web, Silo Wrapped. Launch button in Admin Insights and heading of the server recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.activity.reporter": "Reporter",
   "@web.admin.issues.activity.reporter": {
     "description": "Web admin, issue detail panel (opened from the queue), timeline: stands in for a reporter whose name isn't known.",
@@ -226811,6 +226865,211 @@
   "web.watchTogether.voting.theHost": "the host",
   "@web.watchTogether.voting.theHost": {
     "description": "Web Watch Party room, voting: lowercase stand-in for the host's name inside a sentence when the room lists no host.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.coverage": "Totals count visible, recorded movie and episode streaming only, with imports and offline viewing excluded.",
+  "@web.wrapped.coverage": {
+    "description": "Web, Silo Wrapped. Explanation below personal streaming time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.days": "{count, plural, one {# viewing day} other {# viewing days}}",
+  "@web.wrapped.days": {
+    "description": "Web, Silo Wrapped. Viewing days in the year. {count} is the number of days.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.empty": "No recorded viewing for this year.",
+  "@web.wrapped.empty": {
+    "description": "Web, Silo Wrapped. No streams were recorded in the selected year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.episodes": "{count, plural, one {# episode} other {# episodes}}",
+  "@web.wrapped.episodes": {
+    "description": "Web, Silo Wrapped. Distinct episodes streamed. {count} is how many episodes.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.error": "Couldn’t load Wrapped.",
+  "@web.wrapped.error": {
+    "description": "Web, Silo Wrapped. Error when the recap could not load. A separate button retries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.estimated": "Some older watch time is estimated.",
+  "@web.wrapped.estimated": {
+    "description": "Web, Silo Wrapped. Note below totals when some time is an estimate.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.finale": "Year in review",
+  "@web.wrapped.finale": {
+    "description": "Web, Silo Wrapped. Heading on the closing movie ticket.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.first": "First recorded stream on Silo",
+  "@web.wrapped.first": {
+    "description": "Web, Silo Wrapped. Label for the date of the first visible stream on this server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.imported": "First recorded history imported from {provider}",
+  "@web.wrapped.imported": {
+    "description": "Web, Silo Wrapped. Label for the first recorded completed history import that added watches. {provider} is Plex, Jellyfin or Emby.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.mix": "Unique movies and episodes streamed",
+  "@web.wrapped.mix": {
+    "description": "Web, Silo Wrapped. Heading for the movie and episode counts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.mixNote": "Each item counts once when completed or streamed for at least 30 seconds this year.",
+  "@web.wrapped.mixNote": {
+    "description": "Web, Silo Wrapped. How distinct movies and episodes qualify.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.movies": "{count, plural, one {# movie} other {# movies}}",
+  "@web.wrapped.movies": {
+    "description": "Web, Silo Wrapped. Distinct movies streamed. {count} is how many movies.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.next": "Next scene",
+  "@web.wrapped.next": {
+    "description": "Web, Silo Wrapped. Accessible name of the button that advances to the next scene.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.origins": "Where it started",
+  "@web.wrapped.origins": {
+    "description": "Web, Silo Wrapped. Heading for milestones across all years.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.peakDay": "The busiest day was {date}, with {duration} watched.",
+  "@web.wrapped.peakDay": {
+    "description": "Web, Silo Wrapped. Insight below the chart. {date} is the formatted date with most watch time and {duration} is that time.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.peakMonth": "The busiest month was {month}, with {duration} watched.",
+  "@web.wrapped.peakMonth": {
+    "description": "Web, Silo Wrapped. Insight below the chart. {month} is the name of the month with most viewing and {duration} is the time watched.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.previous": "Previous scene",
+  "@web.wrapped.previous": {
+    "description": "Web, Silo Wrapped. Accessible name of the button that returns to the preceding scene.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.replay": "Replay",
+  "@web.wrapped.replay": {
+    "description": "Web, Silo Wrapped. Button that restarts the story.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.rhythm": "Your year, month by month",
+  "@web.wrapped.rhythm": {
+    "description": "Web, Silo Wrapped. Personal chart heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.step": "Scene {current} of {total}",
+  "@web.wrapped.step": {
+    "description": "Web, Silo Wrapped. Accessible progress through the story. {current} is the current scene number and {total} is the number of scenes.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.time": "Time you spent watching",
+  "@web.wrapped.time": {
+    "description": "Web, Silo Wrapped. Heading over the active profile’s total streaming time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.title": "Silo Wrapped",
+  "@web.wrapped.title": {
+    "description": "Web, Silo Wrapped. Button in personal History and heading of the recap. Silo Wrapped is the feature name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.year": "Wrapped year",
+  "@web.wrapped.year": {
+    "description": "Web, Silo Wrapped. Accessible label for the calendar year picker.",
     "x-platforms": [
       "web"
     ]
