@@ -123468,6 +123468,72 @@
       "web"
     ]
   },
+  "web.admin.settings.inviteCodes.group.change": "Change group",
+  "@web.admin.settings.inviteCodes.group.change": {
+    "description": "Web admin, Users page, Invite codes tab: button on a code's card that opens the dialog to change the access group of later signups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.changeDescription": "People who sign up with {code} from now on join this group. Existing accounts stay in their current group.",
+  "@web.admin.settings.inviteCodes.group.changeDescription": {
+    "description": "Web admin, Users page, Invite codes tab: text of the dialog that changes a code's access group. \"This group\" is the one selected in the list below it. {code}: the code.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.changeLabel": "Change access group of invite code {code}",
+  "@web.admin.settings.inviteCodes.group.changeLabel": {
+    "description": "Web admin, Users page, Invite codes tab: screen-reader label of the button that opens the access group dialog. {code}: the code.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.changeTitle": "Change access group",
+  "@web.admin.settings.inviteCodes.group.changeTitle": {
+    "description": "Web admin, Users page, Invite codes tab: title of the dialog that changes the access group of later signups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.changed": "Access group changed",
+  "@web.admin.settings.inviteCodes.group.changed": {
+    "description": "Web admin, Users page, Invite codes tab: message after a code's access group was changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.defaultOnly": "Couldn’t load access groups, so this code will use the default group. <retry>Retry</retry>",
+  "@web.admin.settings.inviteCodes.group.defaultOnly": {
+    "description": "Web admin, Users page, Invite codes tab, create dialog: shown in place of the access group list when it could not be loaded. <retry> is a button that loads the list again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.hint": "People who sign up with this code join this group.",
+  "@web.admin.settings.inviteCodes.group.hint": {
+    "description": "Web admin, Users page, Invite codes tab, create dialog: line under the access group list. \"This group\" is the one selected in the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.group.nameUnavailable": "Group name unavailable",
+  "@web.admin.settings.inviteCodes.group.nameUnavailable": {
+    "description": "Web admin, Users page, Invite codes tab: shown in place of a code's access group, and as an option in the access group list, when the group's name is unknown: the list did not load, or the group is not in it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.inviteCodes.loadFailed": "Unable to load invite codes. <button>Retry</button>",
   "@web.admin.settings.inviteCodes.loadFailed": {
     "description": "Web admin, Users page, Invite codes tab: error when invite codes could not be loaded. <button> wraps the button that tries again.",
