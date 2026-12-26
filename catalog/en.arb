@@ -117342,6 +117342,13 @@
       "web"
     ]
   },
+  "web.admin.requests.notInLibrary": "Downloaded, but no library item matches it yet. If the file is already in the library, match it in <link>Unmatched Items</link>.",
+  "@web.admin.requests.notInLibrary": {
+    "description": "Web admin, Requests page: note under the state of a request whose download finished while no library item carries its TMDB, TVDB or IMDb ID, in the queue row and the request details dialog. “It” is the requested movie or series. <link>…</link> wraps the name of the Unmatched Items section on Libraries > Catalog Health (web.admin.libraries.unmatched.title) and links there.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.options.both": "Both",
   "@web.admin.requests.options.both": {
     "description": "Server request setting that both requester and approver can change.",
