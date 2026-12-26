@@ -58438,6 +58438,13 @@
       "roku"
     ]
   },
+  "tv.player.startFailed.only4K": "This program is only available in 4K and needs to be transcoded for this device, but 4K transcoding is turned off on this server.",
+  "@tv.player.startFailed.only4K": {
+    "description": "Live TV player: text under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "tv.player.startFailed.retrying": "Trying again shortly.",
   "@tv.player.startFailed.retrying": {
     "description": "Live TV player: text under “This program can’t be played right now” while the player waits to try the same program again.",
