@@ -122123,6 +122123,20 @@
       "web"
     ]
   },
+  "web.admin.settings.general.network.localNetworks.description": "Comma-separated CIDR ranges that count as local, besides private networks. Clients in them get the local bitrate limit. Some internet providers change your IPv6 prefix, so update the list if home devices start showing as remote.",
+  "@web.admin.settings.general.network.localNetworks.description": {
+    "description": "Web admin, General settings page: help text of the Local networks field. Local and remote are the labels admin activity shows for a playing client, each with its own bitrate limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.general.network.localNetworks.label": "Local networks",
+  "@web.admin.settings.general.network.localNetworks.label": {
+    "description": "Web admin, General settings page: label of the list of network address ranges whose clients count as local. Not the server's own address, which is Local network address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.general.network.localUrl.description": "Direct local address (host IP and port, or Docker’s published port). Signed-in apps switch to it automatically over an encrypted connection when reachable. Leave blank if local discovery already works.",
   "@web.admin.settings.general.network.localUrl.description": {
     "description": "Web admin, General settings page: what the local network address is and when to leave it empty.",
@@ -134451,6 +134465,13 @@
   },
   "web.admin.settings.search.general.setting.localNetworkAddress": "Local network address",
   "@web.admin.settings.search.general.setting.localNetworkAddress": {
+    "description": "Web admin, settings search: a group heading or setting on the General settings page, as the admin search indexes it and lists it under a matching result. Use the wording the page itself shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.search.general.setting.localNetworks": "Local networks",
+  "@web.admin.settings.search.general.setting.localNetworks": {
     "description": "Web admin, settings search: a group heading or setting on the General settings page, as the admin search indexes it and lists it under a matching result. Use the wording the page itself shows.",
     "x-platforms": [
       "web"
