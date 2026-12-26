@@ -924,6 +924,107 @@
       "android"
     ]
   },
+  "appClip.checking.slowBody": "This can take a little longer on a slow connection.",
+  "@appClip.checking.slowBody": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Line under the spinner when checking the server is slow.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.checking.slowTitle": "Still checking…",
+  "@appClip.checking.slowTitle": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Title when checking the server takes more than a few seconds (a slow connection, or the Local Network prompt), replacing \"Checking your server\" so it doesn't look stuck. The server's address shows under it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.checking.title": "Checking your server",
+  "@appClip.checking.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading while it checks the server the link names. The server's address shows under it.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.getSilo": "Get Silo",
+  "@appClip.getSilo": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Button that shows the App Store card for the full Silo app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.invalid.body": "Open the setup link on your Silo server again, or get Silo and enter its address.",
+  "@appClip.invalid.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.invalid.title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.invalid.title": "This isn't a Silo setup link",
+  "@appClip.invalid.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the link isn't a Silo setup link, or its address isn't a Silo server.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.opening.title": "Getting Silo ready",
+  "@appClip.opening.title": {
+    "description": "Apple App Clip: the screen a setup link opens before the Silo app is installed. Title while the Clip has just opened and the setup link is on its way, with a spinner. Shown for a moment only.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.pending.body": "Silo couldn't reach {host} from here. Get Silo, and it tries again when it opens.",
+  "@appClip.pending.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.pending.title. {host}: the server's address, such as media.example.com.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.pending.title": "Almost ready",
+  "@appClip.pending.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the server couldn't be reached from the App Clip (a home server seen from mobile data, say). The address is still saved for the app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.ready.body": "Get Silo to start watching. It opens ready for this server.",
+  "@appClip.ready.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.ready.title. The App Store card for the full app shows below.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.ready.title": "{server} is ready",
+  "@appClip.ready.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading once the server checked out. {server}: the server's name, such as \"Sam's Cinema\".",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.waiting.body": "Open the setup link from your Silo server to continue.",
+  "@appClip.waiting.body": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Line under appClip.waiting.title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "appClip.waiting.title": "Set up Silo",
+  "@appClip.waiting.title": {
+    "description": "Apple App Clip (iPhone, iPad), opened from a setup link on a Silo server's web page. Heading when the App Clip opens without a setup link.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "apple.infoPlist.ios.nsCameraUsageDescription": "Silo uses your camera to scan a server invitation or pair a TV.",
   "@apple.infoPlist.ios.nsCameraUsageDescription": {
     "description": "iOS camera permission prompt when scanning a Silo invitation or TV code.",
@@ -48173,6 +48274,20 @@
       "android"
     ]
   },
+  "setup.paste.empty": "Copy your server’s address, then paste it here.",
+  "@setup.paste.empty": {
+    "description": "Android phone and tablet: shown under the Scan setup code and Paste buttons when Paste finds nothing usable on the clipboard (empty, or several lines of text).",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "setup.paste.label": "Paste",
+  "@setup.paste.label": {
+    "description": "Android phone and tablet: button beside Scan setup code on the first server setup screen. It pastes a server address, setup link or setup code from the clipboard and connects.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "setup.phone.aside": "No phone nearby?",
   "@setup.phone.aside": {
     "description": "Roku and Android TV: small lead-in text above the option to type the server address manually instead of using a phone. Apple TV: same text.",
@@ -48434,6 +48549,66 @@
   "setup.recovery.titleNotRecognized": "Can't open this server",
   "@setup.recovery.titleNotRecognized": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: headline when the address no longer answers as the saved Silo server.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "setup.scan.button": "Scan setup code",
+  "@setup.scan.button": {
+    "description": "Apple (iPhone, iPad): button on the first server setup screen that opens the camera to scan the setup code a Silo web page shows on a computer (Settings → Your Devices or Open in Silo). Android phone and tablet: same button on the first server setup screen.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "setup.scan.cameraDenied": "Silo needs camera access to scan the code. Turn it on in Settings, or paste the address instead.",
+  "@setup.scan.cameraDenied": {
+    "description": "Apple (iPhone, iPad): shown in the scan sheet when camera access is off for Silo. An Open Settings button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.hint": "Point your camera at the code on your computer.",
+  "@setup.scan.hint": {
+    "description": "Apple (iPhone, iPad): instruction shown over the live camera view while scanning a Silo setup code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.notSilo": "That isn't a Silo code. Scan the code on your computer.",
+  "@setup.scan.notSilo": {
+    "description": "Apple (iPhone, iPad): shown over the live camera view when the camera read a QR code that isn't a Silo setup code. The camera keeps scanning. Android phone and tablet: shown under the Scan setup code and Paste buttons after the scanner closed on a QR code that isn't a Silo setup code, server address or setup link.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "setup.scan.openSettings": "Open Settings",
+  "@setup.scan.openSettings": {
+    "description": "Apple (iPhone, iPad): button in the scan sheet, under the camera-access message, that opens Silo's page in the system Settings app.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.title": "Scan setup code",
+  "@setup.scan.title": {
+    "description": "Apple (iPhone, iPad): navigation title of the camera sheet that scans a Silo setup code.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "setup.scan.unavailable": "This device can't scan codes. Paste or type the address instead.",
+  "@setup.scan.unavailable": {
+    "description": "Apple (iPhone, iPad): shown in the scan sheet when this device's camera can't scan codes. Android phone and tablet: shown under the Scan setup code and Paste buttons when the scanner can't start, for example on a device without Google Play services.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "setup.scanOrPasteBody": "Scan the code on your computer, or paste the address.",
+  "@setup.scanOrPasteBody": {
+    "description": "Apple (iPhone, iPad): helper line under \"Connect to your server\" on the first server setup screen, on devices that can scan. It points to the Scan setup code and Paste buttons just below. Devices without a camera show setup.body instead. Android phone and tablet: same line on the first server setup screen, above the Scan setup code and Paste buttons.",
     "x-platforms": [
       "apple",
       "android"
@@ -51202,6 +51377,122 @@
     "x-platforms": [
       "apple",
       "android"
+    ]
+  },
+  "signIn.setupCode.alreadySignedIn": "You’re already signed in as {name}",
+  "@signIn.setupCode.alreadySignedIn": {
+    "description": "Apple sign-in (iPhone, iPad, Mac): a short note that disappears by itself, shown after a setup code was scanned, pasted or opened for an account already signed in on this device. The app switches to that account instead of signing in again. {name}: the account's username.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "alex"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.cantApprove": "This phone's sign-in can't approve other devices. Approve the TV from another device, or sign out and sign in again on this phone.",
+  "@signIn.setupCode.cantApprove": {
+    "description": "Apple (iPhone, iPad, Mac): a phone signed in with a setup code (one tap from the web) has a narrower session; the server refuses some actions for it but doesn't say how the session was opened, so this explains the refusal. Shown when approving a TV's sign-in from this phone is refused.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.cantHandOff": "This phone's sign-in can't hand playback to a TV. Sign in on the TV, or sign out and sign in again on this phone.",
+  "@signIn.setupCode.cantHandOff": {
+    "description": "Apple (iPhone, iPad, Mac): a phone signed in with a setup code (one tap from the web) has a narrower session; the server refuses some actions for it but doesn't say how the session was opened, so this explains the refusal. Shown when sending playback from this phone to a TV is refused.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.continueAs": "Continue as {name}",
+  "@signIn.setupCode.continueAs": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Primary button that signs in with the code. {name}: the account name. Android phone and tablet: the main button on that one-tap sign-in screen.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "signIn.setupCode.differentAccount": "Use a different account",
+  "@signIn.setupCode.differentAccount": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Button that drops the code and keeps the normal sign-in. Android phone and tablet: the second button on that screen; drops the code and opens the normal sign-in with the server filled in.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "signIn.setupCode.expired": "That code expired or was already used. Show a new one on your computer and scan it, or sign in below.",
+  "@signIn.setupCode.expired": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the code can't sign in; the normal sign-in follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.failed": "Silo couldn't sign in with that code. Try again, or sign in below.",
+  "@signIn.setupCode.failed": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when checking or using the code failed for another reason, such as no connection.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.onServer": "on {server}",
+  "@signIn.setupCode.onServer": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code. Line under \"Signed in on the web as {name}\", naming the server's address, so the person can check where they're signing in (the server name above is whatever the admin typed). {server}: the server's host, with the port when it isn't the default, such as media.example.com or silo.example.net:9106. Never translate or change it.",
+    "placeholders": {
+      "server": {
+        "type": "String",
+        "example": "media.example.com"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.rateLimited": "Too many tries. Wait a moment, then try again.",
+  "@signIn.setupCode.rateLimited": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the server asks the app to slow down; a Try again button follows.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.scan": "Scan the code on your computer",
+  "@signIn.setupCode.scan": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Button that opens the camera to scan the setup code shown on the computer (Settings → Your Devices → Set up a phone or tablet).",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.signedInOnWeb": "Signed in on the web as {name}",
+  "@signIn.setupCode.signedInOnWeb": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Line above the Continue button. {name}: the account name the code belongs to. Android phone and tablet: the card on the one-tap sign-in screen that opens after the server connects with a setup code (Play install referrer, or a scanned or pasted code).",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "signIn.setupCode.unavailable": "Silo can't check this code right now. Try again in a moment.",
+  "@signIn.setupCode.unavailable": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the server couldn't run its checks for the code just now; a Try again button follows. Not a refusal.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "signIn.setupCode.wrongServer": "That code is for a different server. Sign in below.",
+  "@signIn.setupCode.wrongServer": {
+    "description": "Apple sign-in (iPhone, iPad, Mac), one-tap sign-in with a setup code the person brought from their computer (a scanned code, or the App Clip's setup link). Shown when the scanned code belongs to another Silo server.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "signIn.show": "Show",
@@ -138113,6 +138404,27 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.page.setupLinksDescription": "Lets setup codes travel in links that open the Silo app on a phone or tablet. Silo doesn't receive the server address or code from these links. Google Play does, when Android installs the app through one. Off, people set up a phone or tablet with the QR code in the Silo app instead.",
+  "@web.admin.settings.signIn.page.setupLinksDescription": {
+    "description": "Web admin, Sign-in settings page: description of the Allow setup links switch. \"Silo\" means the Silo project's connect site, which hands the link to the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.page.setupLinksGroup": "Phones and tablets",
+  "@web.admin.settings.signIn.page.setupLinksGroup": {
+    "description": "Web admin, Sign-in settings page: heading of the group with the setup links switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.page.setupLinksLabel": "Allow setup links",
+  "@web.admin.settings.signIn.page.setupLinksLabel": {
+    "description": "Web admin, Sign-in settings page: label of the switch that lets setup codes travel in links that open the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.page.ssoDescription": "Let people sign in with your identity provider. A server uses one provider at a time.",
   "@web.admin.settings.signIn.page.ssoDescription": {
     "description": "Web admin, Sign-in settings page: description of the Single sign-on group.",
@@ -178497,6 +178809,27 @@
       "web"
     ]
   },
+  "web.continueInApp.body": "Continue in the Silo App to sign in on this phone or tablet without a password. If it isn't installed yet, you can get it first.",
+  "@web.continueInApp.body": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.continueInApp.stay": "Stay in the browser",
+  "@web.continueInApp.stay": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: button that dismisses the offer and keeps using the website.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.continueInApp.title": "Watch in the Silo app",
+  "@web.continueInApp.title": {
+    "description": "Web, on a phone or tablet, right after creating an account or accepting an invitation: heading of the offer to continue in the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.actions.addToCollection": "Add to Collection",
   "@web.detail.actions.addToCollection": {
     "description": "Web: item in the More menu of a detail page's action bar, and a button on an audiobook's detail page; opens a dialog to add the title to one of the profile's collections.",
@@ -214812,6 +215145,226 @@
   "web.settings.sessions.title": "Signed-in sessions",
   "@web.settings.sessions.title": {
     "description": "Web Settings → Signed-in sessions (also a section of an admin's user page): page or section heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.action": "Show a setup code",
+  "@web.settings.setupDevice.action": {
+    "description": "Web account settings, Your Devices page: button that makes a one-time setup code and shows it as a scannable code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.adminSignIn": "Setup codes can’t sign in an administrator’s account. Sign in to the Silo app on your phone or tablet instead.",
+  "@web.settings.setupDevice.adminSignIn": {
+    "description": "Web account settings, Your Devices page: shown to an administrator in place of the Show a setup code button, on a server where a setup code is the only code the Silo app can use. A code that can travel in a link never signs in an administrator, so they sign in on the device itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.alreadyOnDevice": "Already on your phone or tablet?",
+  "@web.settings.setupDevice.alreadyOnDevice": {
+    "description": "Web, Set up a phone or tablet panel (account settings): small question before the Continue in the Silo App link, for someone viewing the computer layout on a phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.another": "Set up another device",
+  "@web.settings.setupDevice.another": {
+    "description": "Web account settings, Your Devices page: button after a setup code was used, which shows a new code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.checkAgain": "Already scanned it? Check again",
+  "@web.settings.setupDevice.checkAgain": {
+    "description": "Web account settings, Your Devices page: button under an expired setup code that asks the server once more whether a phone or tablet used the code, in case it did so just as the code expired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.codeInstructions": "Scan this code with the Silo app on your phone or tablet. Only scan it with your own device.",
+  "@web.settings.setupDevice.codeInstructions": {
+    "description": "Web account settings, Your Devices page: instructions under the setup code, which the Silo app's own scanner reads (a phone's camera app can't open it).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.codeTitle": "Scan this with your phone or tablet",
+  "@web.settings.setupDevice.codeTitle": {
+    "description": "Web account settings, Your Devices page: heading above the one-time setup code while it is valid.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.continueInApp": "Continue in the Silo App",
+  "@web.settings.setupDevice.continueInApp": {
+    "description": "Web, on a phone or tablet: button or link that opens the Silo app (or installs it) and signs it in to this server as you, without a password. \"Silo App\" is the app's name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.copyLink": "Copy link",
+  "@web.settings.setupDevice.copyLink": {
+    "description": "Web, Set up a phone or tablet panel (account settings): button that copies the setup link, for sending it to your own phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.description": "Show a code, then scan it with the Silo app on your phone or tablet. It signs in as you, with no password.",
+  "@web.settings.setupDevice.description": {
+    "description": "Web account settings, Your Devices page: description of the Set up a phone or tablet section before a code is shown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.handheldInstructions": "Open this server in the Silo app on this phone or tablet. It signs in as you, with no password.",
+  "@web.settings.setupDevice.handheldInstructions": {
+    "description": "Web, Set up a phone or tablet panel (account settings), shown on a phone or tablet instead of a QR code: text above the Continue in the Silo App button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.handheldTitle": "Sign in on this phone or tablet",
+  "@web.settings.setupDevice.handheldTitle": {
+    "description": "Web, Set up a phone or tablet panel (account settings), heading shown on a phone or tablet instead of the scan instructions' heading, above the Continue in the Silo App button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.keyReplaced": "Your account key changed after that device signed in. Remove any devices you don't recognize below, and ask your server's administrator to reset your account key.",
+  "@web.settings.setupDevice.keyReplaced": {
+    "description": "Web account settings, Your Devices page: warning after removing the device that used the setup code, when the account's app key (the key the Silo app uses to add new devices) was replaced after that device signed in, so removing the device alone may not be enough.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.linkCopied": "Link copied.",
+  "@web.settings.setupDevice.linkCopied": {
+    "description": "Web, Set up a phone or tablet panel (account settings): confirmation after the setup link was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.linkInstructions": "Scan this with the camera on your phone or tablet. It opens the Silo app, or helps you install it. Only scan it with your own device.",
+  "@web.settings.setupDevice.linkInstructions": {
+    "description": "Web, Set up a phone or tablet panel (account settings): instructions above the QR code, which holds a setup link that opens the Silo app on the phone or tablet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.linkLabel": "Setup link QR code",
+  "@web.settings.setupDevice.linkLabel": {
+    "description": "Web, Set up a phone or tablet panel (account settings): accessible name of the QR code image that holds the setup link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.notYou": "Not you? Remove it",
+  "@web.settings.setupDevice.notYou": {
+    "description": "Web account settings, Your Devices page: button under a used setup code that signs the device that used it out and removes it from the account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.opening": "Getting a new code…",
+  "@web.settings.setupDevice.opening": {
+    "description": "Web, Set up a phone or tablet panel and the Continue in the Silo App offer: status announced after the person taps Continue in the Silo App while the code was about to expire, while a new code is made. The tap doesn't open the app; the next one does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.removeFailed": "Couldn't remove it. Try again.",
+  "@web.settings.setupDevice.removeFailed": {
+    "description": "Web account settings, Your Devices page: error when removing the device that used the setup code fails; the remove button stays so the person can try again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.removed": "{device} was removed and signed out.",
+  "@web.settings.setupDevice.removed": {
+    "description": "Web account settings, Your Devices page: confirmation after removing the device that used the setup code.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.removedLeftover": "Anything {device} set up while it was signed in, such as other devices or API keys, wasn’t removed. Check <devices>Your Devices</devices> and <sessions>Signed-in sessions</sessions>.",
+  "@web.settings.setupDevice.removedLeftover": {
+    "description": "Web account settings, Your Devices page: shown under 'X was removed and signed out.' after the person removed a phone or tablet that used their setup code. Removing it doesn't undo what that device did while signed in. {device} is the device's name. <devices> links to the device list; <sessions> links to the list of signed-in sessions.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.tapAgain": "Tap again to open Silo",
+  "@web.settings.setupDevice.tapAgain": {
+    "description": "Web, Set up a phone or tablet panel and the Continue in the Silo App offer: status announced once a new code replaced one that was about to expire. The person taps Continue in the Silo App again to open the Silo app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.title": "Set up a phone or tablet",
+  "@web.settings.setupDevice.title": {
+    "description": "Web account settings, Your Devices page: heading of the section that signs the Silo app on a phone or tablet in to this account with a one-time setup code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.undoUnavailable": "This setup can't be undone here anymore. Remove the device from your device list below. If you don't recognize it, check your other devices and ask your server's administrator to check your account key.",
+  "@web.settings.setupDevice.undoUnavailable": {
+    "description": "Web account settings, Your Devices page: error when the setup a device used can no longer be undone from the panel (the one-time code was cleaned up). The panel can't tell whether that setup also added the account key, so it asks the person to check rather than reset it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.unknownDevice": "Your phone or tablet",
+  "@web.settings.setupDevice.unknownDevice": {
+    "description": "Web account settings, Your Devices page: stands in for the device name when the device that used the setup code has since been removed or sent no name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.useCodeInstead": "Use a code instead",
+  "@web.settings.setupDevice.useCodeInstead": {
+    "description": "Web, Set up a phone or tablet panel on a phone or tablet: small secondary link under the Continue in the Silo App button. It shows the server address and the code to paste into the Silo app, for when the button doesn't open the app.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.usedBy": "Used by {device}.",
+  "@web.settings.setupDevice.usedBy": {
+    "description": "Web account settings, Your Devices page: line under the heading once the setup code was used. {device} is the device name the app reported.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.setupDevice.usedTitle": "{device} is set up",
+  "@web.settings.setupDevice.usedTitle": {
+    "description": "Web account settings, Your Devices page: heading shown once the setup code was used. {device} is the name the app reported, such as 'Alex's iPhone'.",
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Alex's iPhone"
+      }
+    },
     "x-platforms": [
       "web"
     ]
