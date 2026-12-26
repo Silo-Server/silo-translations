@@ -104825,6 +104825,32 @@
       }
     }
   },
+  "web.admin.insights.wrapped.inviteDescription": "Revisit the year’s viewing activity across all profiles on this server.",
+  "@web.admin.insights.wrapped.inviteDescription": {
+    "description": "Web admin Server Wrapped seasonal invitation subtitle in Admin Insights describing the server-wide activity recap with no spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.inviteTitle": "{year} Server Wrapped is here",
+  "@web.admin.insights.wrapped.inviteTitle": {
+    "description": "Web admin Server Wrapped seasonal invitation heading and reminder title in Admin Insights, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.inviteWatch": "Watch Server Wrapped",
+  "@web.admin.insights.wrapped.inviteWatch": {
+    "description": "Web admin Server Wrapped primary button label that opens the seasonal server recap in Admin Insights.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.insights.wrapped.mix": "Movie and episode plays",
   "@web.admin.insights.wrapped.mix": {
     "description": "Web admin Server Wrapped heading for total movie and episode plays across the server.",
@@ -227105,6 +227131,46 @@
         "type": "String"
       }
     }
+  },
+  "web.wrapped.inviteDescription": "Revisit the movies, series, and moments that made your year.",
+  "@web.wrapped.inviteDescription": {
+    "description": "Web personal Silo Wrapped seasonal invitation subtitle on Home with no viewing spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteDismiss": "Hide Wrapped reminder until next year",
+  "@web.wrapped.inviteDismiss": {
+    "description": "Web Silo Wrapped accessible label for the button that hides the seasonal reminder until next year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteLater": "Maybe later",
+  "@web.wrapped.inviteLater": {
+    "description": "Web Silo Wrapped secondary button label that closes the seasonal invitation and keeps a small reminder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteTitle": "Your {year} Silo Wrapped is here",
+  "@web.wrapped.inviteTitle": {
+    "description": "Web personal Silo Wrapped seasonal invitation heading and reminder title on Home, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.inviteWatch": "Watch my Wrapped",
+  "@web.wrapped.inviteWatch": {
+    "description": "Web personal Silo Wrapped primary button label that opens the seasonal recap.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.wrapped.latestTitle": "Latest title of the year",
   "@web.wrapped.latestTitle": {
