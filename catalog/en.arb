@@ -147652,6 +147652,55 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.versions.any": "Any version",
+  "@web.admin.tv.builder.versions.any": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\", the default: movies and episodes play whatever versions they have. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.anyHelp": "Schedules every movie and episode that matches, including those only in 4K.",
+  "@web.admin.tv.builder.versions.anyHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Any version\" is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.has4k": "Has 4K",
+  "@web.admin.tv.builder.versions.has4k": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\": plays only movies and episodes that have a 4K version. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.has4kHelp": "Schedules only movies and episodes with a 4K version. Viewers can still get a smaller version when there is one.",
+  "@web.admin.tv.builder.versions.has4kHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Has 4K\" is chosen. \"Smaller\" means a lower resolution.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.skip4k": "Skip 4K-only",
+  "@web.admin.tv.builder.versions.skip4k": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\": leaves out movies and episodes that exist only in 4K. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.skip4kHelp": "Leaves out movies and episodes that exist only in 4K. Viewers can still watch in 4K when there’s a 4K version.",
+  "@web.admin.tv.builder.versions.skip4kHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Skip 4K-only\" is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.title": "Available versions",
+  "@web.admin.tv.builder.versions.title": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Heading over three side-by-side buttons that choose which movies and episodes are scheduled by the versions (4K, 1080p…) the library has of each.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.what.filters": "Rules",
   "@web.admin.tv.builder.what.filters": {
     "description": "Web admin: Live TV channel builder, heading of the rules that narrow what plays.",
