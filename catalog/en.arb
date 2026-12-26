@@ -41976,6 +41976,34 @@
       "roku"
     ]
   },
+  "settings.playback.virtualChannels.help": "Applies to virtual channels only. Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
+  "@settings.playback.virtualChannels.help": {
+    "description": "Apple TV Settings > Playback: help shown when either virtual channel switch has focus. Match Content is the name of the Apple TV system setting.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
+  "@settings.playback.virtualChannels.matchDynamicRange": {
+    "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to the program on a virtual channel.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.playback.virtualChannels.matchFrameRate": "Match Frame Rate",
+  "@settings.playback.virtualChannels.matchFrameRate": {
+    "description": "Apple TV Settings > Playback: switch to match the TV refresh rate to the program on a virtual channel.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.playback.virtualChannels.section": "Virtual Channels",
+  "@settings.playback.virtualChannels.section": {
+    "description": "Apple TV Settings > Playback: section heading for matching the picture format on scheduled library channels.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.privacyPolicy.scanPrompt": "Scan this code with your phone or tablet to read Silo's privacy policy.",
   "@settings.privacyPolicy.scanPrompt": {
     "description": "Apple TV Settings: text beside the QR code that opens Silo's privacy policy (Apple TV has no web browser).",
