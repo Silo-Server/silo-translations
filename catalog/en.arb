@@ -119436,6 +119436,44 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.chatgptConnection.removeEmail": "Remove {email}",
+  "@web.admin.settings.ai.chatgptConnection.removeEmail": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: button that deletes a signed-out account from the saved list. {email}: the account's email.",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.removeFailed": "Couldn’t remove the ChatGPT account. Reload the page and try again.",
+  "@web.admin.settings.ai.chatgptConnection.removeFailed": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: error toast when deleting a signed-out account from the saved list failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.removeNumbered": "Remove account {number}",
+  "@web.admin.settings.ai.chatgptConnection.removeNumbered": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: button that deletes a signed-out account without a known email from the saved list. {number}: the account's position in the list.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.removed": "ChatGPT account removed.",
+  "@web.admin.settings.ai.chatgptConnection.removed": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: toast after a signed-out account is deleted from the saved list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.chatgptConnection.retryModels": "Reload models",
   "@web.admin.settings.ai.chatgptConnection.retryModels": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: button that loads the model list again.",
