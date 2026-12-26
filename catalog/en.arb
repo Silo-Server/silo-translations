@@ -183212,6 +183212,134 @@
       "web"
     ]
   },
+  "web.home.addRow.libraryChoice.allHint": "Everything you can watch",
+  "@web.home.addRow.libraryChoice.allHint": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, line under the 'All libraries' radio card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.allLeftOut": "This leaves out every library, so the row would be empty. Untick at least one.",
+  "@web.home.addRow.libraryChoice.allLeftOut": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, error when 'All except' leaves no library; the row can't be saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.except": "All except",
+  "@web.home.addRow.libraryChoice.except": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, radio card for a row that uses every library but the ones ticked below it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.exceptHelp": "Titles that are also in another library still show.",
+  "@web.home.addRow.libraryChoice.exceptHelp": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help under 'All except' once a library is ticked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.exceptHelpEmpty": "Tick the libraries to leave out of this row.",
+  "@web.home.addRow.libraryChoice.exceptHelpEmpty": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help under 'All except' before a library is ticked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.exceptHint": "Leave some libraries out",
+  "@web.home.addRow.libraryChoice.exceptHint": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, line under the 'All except' radio card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.homeNote": "{amount, select, exactlyOne {{libraries} is already left out of Home in your Home Screen settings.} exactlyTwo {{libraries} are already left out of Home in your Home Screen settings.} other {{libraries} are already left out of Home in your Home Screen settings.}}",
+  "@web.home.addRow.libraryChoice.homeNote": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help naming the libraries the profile's 'Libraries on Home' setting leaves out. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.addRow.libraryChoice.leaveOutLabel": "Libraries to leave out",
+  "@web.home.addRow.libraryChoice.leaveOutLabel": {
+    "description": "Web: name screen readers give the group of library checkboxes where a tick leaves the library out (Home row with 'All except', and the Libraries on Home dialog).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.leftOut": "Left out of Home",
+  "@web.home.addRow.libraryChoice.leftOut": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note after a library's name on a checkbox that is off because the profile's 'Libraries on Home' setting leaves that library out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.nextUp": "Also applies to Next Up.",
+  "@web.home.addRow.libraryChoice.nextUp": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, help on a Continue Watching row: the separate Next Up row uses the same libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.notForNow": "{amount, select, exactlyOne {This row won’t show for now, because {libraries} is left out of Home.} exactlyTwo {This row won’t show for now, because {libraries} are left out of Home.} other {This row won’t show for now, because {libraries} are left out of Home.}}",
+  "@web.home.addRow.libraryChoice.notForNow": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when every library the row uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.addRow.libraryChoice.only": "Only these",
+  "@web.home.addRow.libraryChoice.only": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, radio card for a row that uses just the libraries ticked below it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.onlyHint": "Show just the ones you pick",
+  "@web.home.addRow.libraryChoice.onlyHint": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, line under the 'Only these' radio card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.pickOne": "Pick at least one library to show.",
+  "@web.home.addRow.libraryChoice.pickOne": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, error when 'Only these' is picked and no library is ticked; the row can't be saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.showLabel": "Libraries to show",
+  "@web.home.addRow.libraryChoice.showLabel": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, name screen readers give the group of library checkboxes under 'Only these'.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.libraryChoice.unavailable": "This row won’t show for now, because none of its libraries have titles for it.",
+  "@web.home.addRow.libraryChoice.unavailable": {
+    "description": "Web: Add/Edit row dialog on Home, Libraries choice, note when no library is left that can fill the row: its libraries were deleted, the profile can't open them, or they hold another kind of title (a movies row that uses only a TV library).",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.addRow.livePreview": "Live preview",
   "@web.home.addRow.livePreview": {
     "description": "Web: Edit row dialog, small label in the preview strip's corner saying the titles shown are live.",
@@ -184140,6 +184268,18 @@
       }
     }
   },
+  "web.home.addRow.rules.sentenceScope": "<w>Show</w> <scope></scope>{rules, select, yes {<break></break><w>that match</w> <match></match> <w>of these:</w>} other {}}",
+  "@web.home.addRow.rules.sentenceScope": {
+    "description": "Web: rule builder on a Home row, sentence of controls when the form has a Libraries choice of its own, e.g. 'Show movies'. Every word sits in a <w> tag; <scope> is the kind-of-titles menu, <break> a line break, <match> the all/any menu; keep <scope>, <break> and <match> once each and empty. {rules}: yes when the row has rules (adds 'that match … of these:'), otherwise no.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "rules": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.addRow.rules.whatCollectionShows": "What the collection shows",
   "@web.home.addRow.rules.whatCollectionShows": {
     "description": "Web: rule builder for a Smart collection, accessible name of the sentence of controls 'Show … from … that match …'.",
@@ -184464,6 +184604,20 @@
   "web.home.addRow.shows.serverNote": "Managed by this server. What it shows can’t be changed here; add a row of your own to choose what it shows.",
   "@web.home.addRow.shows.serverNote": {
     "description": "Web: Edit row dialog in Settings > Home Screen, note under the 'Shows' line on a server-managed row explaining why its contents cannot be edited here.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.shows.serverNoteKindLibraries": "Managed by this server. You can change its kind, libraries and name here.",
+  "@web.home.addRow.shows.serverNoteKindLibraries": {
+    "description": "Web: Edit row dialog in Settings > Home Screen, note under the 'Shows' line on the server-managed Continue Watching row. 'Kind' is the choice between Watching and Listening.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.shows.serverNoteLibraries": "Managed by this server. You can change its libraries and name here.",
+  "@web.home.addRow.shows.serverNoteLibraries": {
+    "description": "Web: Edit row dialog in Settings > Home Screen, note under the 'Shows' line on a server-managed row whose libraries the profile can choose.",
     "x-platforms": [
       "web"
     ]
@@ -185186,6 +185340,13 @@
       "web"
     ]
   },
+  "web.home.layout.transfer.skip.libraryChoice": "Its library choice needs a newer version of Silo on this server",
+  "@web.home.layout.transfer.skip.libraryChoice": {
+    "description": "Web: Settings > Home Screen, import home layout dialog: reason a section in the file is skipped, after the section's name in the list of skipped sections. The section says which libraries it uses in a way an older server can't read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.layout.transfer.skip.profile": "Follows a profile outside this account",
   "@web.home.layout.transfer.skip.profile": {
     "description": "Web: Settings > Home Screen, import home layout dialog: reason a section in the file is skipped, after the section's name in the list of skipped sections.",
@@ -185323,6 +185484,104 @@
         "type": "String"
       }
     }
+  },
+  "web.home.preferences.librariesChange": "Change",
+  "@web.home.preferences.librariesChange": {
+    "description": "Web: Settings > Home Screen: button beside 'Libraries on Home' that opens its dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesChangeLabel": "Change libraries on Home",
+  "@web.home.preferences.librariesChangeLabel": {
+    "description": "Web: Settings > Home Screen: what screen readers call the Change button beside 'Libraries on Home'.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesDialogHelp": "Tick the libraries to leave out of every Home row. Changes apply only to this profile.",
+  "@web.home.preferences.librariesDialogHelp": {
+    "description": "Web: Settings > Home Screen: line under the title of the 'Libraries on Home' dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesDialogNote": "You can still open these libraries from the menu and find their titles in search. Titles that are also in another library still show.",
+  "@web.home.preferences.librariesDialogNote": {
+    "description": "Web: Settings > Home Screen: help under the library checkboxes in the 'Libraries on Home' dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesEmpty": "This leaves out every library, so Home would be empty. Untick at least one.",
+  "@web.home.preferences.librariesEmpty": {
+    "description": "Web: Settings > Home Screen: error in the 'Libraries on Home' dialog when every library is ticked; it can't be saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesLabel": "Libraries on Home",
+  "@web.home.preferences.librariesLabel": {
+    "description": "Web: Settings > Home Screen: name of the setting for which libraries Home's rows use, and the title of its dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesRowsGone": "{count, plural, one {# row won’t show} other {# rows won’t show}}",
+  "@web.home.preferences.librariesRowsGone": {
+    "description": "Web: Settings > Home Screen: heading of a note in the 'Libraries on Home' dialog about the Home rows that would have no library left. {count}: how many rows.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.home.preferences.librariesRowsGoneHelp": "{amount, select, exactlyOne {{rows}. It has nothing else to show.} exactlyTwo {{rows}. They have nothing else to show.} other {{rows}. They have nothing else to show.}}",
+  "@web.home.preferences.librariesRowsGoneHelp": {
+    "description": "Web: Settings > Home Screen: text under 'N rows won’t show' in the 'Libraries on Home' dialog. {rows}: the rows' names as a list. {amount}: \"exactlyOne\" when there is exactly one row, \"exactlyTwo\" when exactly two, otherwise \"other\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "rows": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.preferences.librariesSaved": "{amount, select, exactlyOne {{libraries} left out of Home.} exactlyTwo {{libraries} left out of Home.} other {{libraries} left out of Home.}}",
+  "@web.home.preferences.librariesSaved": {
+    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home'. {libraries}: the left-out libraries' names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.preferences.librariesSavedAll": "All libraries are back on Home.",
+  "@web.home.preferences.librariesSavedAll": {
+    "description": "Web: Settings > Home Screen: message after saving 'Libraries on Home' with no library left out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.preferences.librariesUndo": "Undo",
+  "@web.home.preferences.librariesUndo": {
+    "description": "Web: Settings > Home Screen: button on the message after saving 'Libraries on Home' that puts the earlier choice back.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.home.preferences.newReleasesFirstHelp": "Move a show you're caught up on to the front of Continue Watching and Next Up when a new episode or season arrives.",
   "@web.home.preferences.newReleasesFirstHelp": {
@@ -185858,6 +186117,30 @@
       }
     }
   },
+  "web.home.rows.describe.librariesExcept": "All except {libraries}",
+  "@web.home.rows.describe.librariesExcept": {
+    "description": "Web: in the Home rows list and beside 'Libraries on Home': every library is used but these. {libraries}: their names as a list ('Movies and Kids').",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rows.describe.librariesOnly": "Only {libraries}",
+  "@web.home.rows.describe.librariesOnly": {
+    "description": "Web: in the Home rows list, after a row's description: the row uses just these libraries. {libraries}: their names as a list ('Movies and Kids').",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      }
+    }
+  },
   "web.home.rows.describe.moodPick": "Mood pick",
   "@web.home.rows.describe.moodPick": {
     "description": "Web: Home rows editor, row list: description of a Mood picks row.",
@@ -185902,6 +186185,28 @@
   "web.home.rows.describe.nextUp": "The next episode of every show each viewer follows",
   "@web.home.rows.describe.nextUp": {
     "description": "Web: Admin Home rows page, row list: description of a Next up row. Each viewer sees their own titles in it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.describe.notShowingLeftOut": "{amount, select, exactlyOne {Not showing · {libraries} left out of Home} exactlyTwo {Not showing · {libraries} left out of Home} other {Not showing · {libraries} left out of Home}}",
+  "@web.home.rows.describe.notShowingLeftOut": {
+    "description": "Web: in the Home rows list, in place of a row's description: every library it uses is left out by the profile's 'Libraries on Home' setting. {libraries}: their names as a list ('Movies and Kids'). {amount}: \"exactlyOne\" when there is exactly one library, \"exactlyTwo\" when exactly two, otherwise \"other\".",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "libraries": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "web.home.rows.describe.notShowingUnavailable": "Not showing · None of its libraries have titles for it",
+  "@web.home.rows.describe.notShowingUnavailable": {
+    "description": "Web: in the Home rows list, in place of a row's description: no library is left that can fill the row. Its libraries were deleted, the viewer can't open them, or they hold another kind of title (a movies row that uses only a TV library).",
     "x-platforms": [
       "web"
     ]
@@ -186005,6 +186310,13 @@
   "web.home.rows.describe.randomMix": "A random mix",
   "@web.home.rows.describe.randomMix": {
     "description": "Web: Home rows editor, row list: description of a Surprise me row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.describe.recentlyAdded": "Newest additions",
+  "@web.home.rows.describe.recentlyAdded": {
+    "description": "Web: description of a Recently added Home row in the list. The libraries it uses may follow ('Newest additions · Only Movies'), or it stands alone.",
     "x-platforms": [
       "web"
     ]
