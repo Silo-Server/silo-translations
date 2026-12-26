@@ -142981,6 +142981,13 @@
       "web"
     ]
   },
+  "web.admin.tasks.task.cleanup_scan_runs.name": "Cleanup Scan Runs",
+  "@web.admin.tasks.task.cleanup_scan_runs.name": {
+    "description": "Web admin Database Maintenance task history lists this name for step id `cleanup_scan_runs` when it fails. The step deletes records of old finished library scans. Shown when the interface language has it, falling back to the server's English name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.task.cleanup_task_history.description": "Prunes old background task execution history",
   "@web.admin.tasks.task.cleanup_task_history.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `cleanup_task_history`. Shown only when the interface language has it; otherwise the server's English description.",
@@ -143009,7 +143016,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, login sessions, device sign-in requests, OAuth sign-in flows, search index events, and notifications, and prepares upcoming log partitions",
+  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, scan runs, login sessions, device sign-in requests, OAuth sign-in flows, search index events, and notifications, and prepares upcoming log partitions",
   "@web.admin.tasks.task.database_maintenance.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `database_maintenance`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
