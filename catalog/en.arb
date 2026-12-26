@@ -104794,6 +104794,94 @@
       "web"
     ]
   },
+  "web.admin.insights.wrapped.busiest": "Busiest weekday and hour by watch time",
+  "@web.admin.insights.wrapped.busiest": {
+    "description": "Web admin Server Wrapped heading for the weekday and hour slot with the most watch time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.busiestNote": "{duration} watched in sessions that started in this time slot.",
+  "@web.admin.insights.wrapped.busiestNote": {
+    "description": "Web admin Server Wrapped note on the busiest weekday and hour, where {duration} is the preformatted watch time of sessions that started in that time slot.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.episodePlays": "{count, plural, one {# episode play} other {# episode plays}}",
+  "@web.admin.insights.wrapped.episodePlays": {
+    "description": "Web admin Server Wrapped count of recorded episode plays, with {count} as the number of plays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.mix": "Movie and episode plays",
+  "@web.admin.insights.wrapped.mix": {
+    "description": "Web admin Server Wrapped heading for total movie and episode plays across the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.mixNote": "Includes repeated plays, with resumes grouped into one play.",
+  "@web.admin.insights.wrapped.mixNote": {
+    "description": "Web admin Server Wrapped note explaining that movie and episode play counts include repeat plays and group resumed playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.moviePlays": "{count, plural, one {# movie play} other {# movie plays}}",
+  "@web.admin.insights.wrapped.moviePlays": {
+    "description": "Web admin Server Wrapped count of recorded movie plays, with {count} as the number of plays.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.peak": "Peak simultaneous streams",
+  "@web.admin.insights.wrapped.peak": {
+    "description": "Web admin Server Wrapped heading for the highest sampled number of simultaneous streams.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.peakCoverage": "{count, plural, one {# UTC day with server samples. Sampling can miss brief peaks.} other {# UTC days with server samples. Sampling can miss brief peaks.}}",
+  "@web.admin.insights.wrapped.peakCoverage": {
+    "description": "Web admin Server Wrapped note on peak stream sample coverage, with {count} as the number of UTC days that have server samples.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.peakStreams": "{count, plural, one {# simultaneous stream} other {# simultaneous streams}}",
+  "@web.admin.insights.wrapped.peakStreams": {
+    "description": "Web admin Server Wrapped count for the highest sampled number of simultaneous streams, with {count} as the stream count.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "web.admin.insights.wrapped.people": "View all profiles in Insights",
   "@web.admin.insights.wrapped.people": {
     "description": "Web, Silo Wrapped. Admin link to the full profile breakdown for the year.",
@@ -104837,6 +104925,20 @@
   "web.admin.insights.wrapped.serverTitle": "Server Wrapped",
   "@web.admin.insights.wrapped.serverTitle": {
     "description": "Web, Silo Wrapped. Launch button in Admin Insights and heading of the server recap.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.topMovies": "Top catalog movies by watch time",
+  "@web.admin.insights.wrapped.topMovies": {
+    "description": "Web admin Server Wrapped heading for movies still in the server catalog with the most watch time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.topShows": "Top catalog series by watch time",
+  "@web.admin.insights.wrapped.topShows": {
+    "description": "Web admin Server Wrapped heading for series still in the server catalog with the most watch time.",
     "x-platforms": [
       "web"
     ]
@@ -226869,6 +226971,37 @@
       "web"
     ]
   },
+  "web.wrapped.actor": "Recurring actor",
+  "@web.wrapped.actor": {
+    "description": "Web personal Silo Wrapped heading for the actor who appeared across the most distinct titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.actorTitles": "{count, plural, one {# distinct title} other {# distinct titles}}",
+  "@web.wrapped.actorTitles": {
+    "description": "Web personal Silo Wrapped count of distinct movies and series featuring the highlighted actor, with {count} as the number of titles.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.consecutive": "{count, plural, one {# consecutive day} other {# consecutive days}}",
+  "@web.wrapped.consecutive": {
+    "description": "Web personal Silo Wrapped count of consecutive viewing days in the longest streak, with {count} as the number of days.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "web.wrapped.coverage": "Totals count visible, recorded movie and episode streaming only, with imports and offline viewing excluded.",
   "@web.wrapped.coverage": {
     "description": "Web, Silo Wrapped. Explanation below personal streaming time.",
@@ -226888,9 +227021,28 @@
       }
     }
   },
+  "web.wrapped.decade": "{year}s",
+  "@web.wrapped.decade": {
+    "description": "Web personal Silo Wrapped label for a release decade, where {year} is the preformatted first year of the decade such as 1990.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "web.wrapped.empty": "No recorded viewing for this year.",
   "@web.wrapped.empty": {
     "description": "Web, Silo Wrapped. No streams were recorded in the selected year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.episodeRun": "Most distinct episodes of one series in a day",
+  "@web.wrapped.episodeRun": {
+    "description": "Web personal Silo Wrapped heading for the largest number of distinct episodes of a single series watched in one day.",
     "x-platforms": [
       "web"
     ]
@@ -226935,6 +227087,13 @@
       "web"
     ]
   },
+  "web.wrapped.firstTitle": "First title of the year",
+  "@web.wrapped.firstTitle": {
+    "description": "Web personal Silo Wrapped heading for the first title watched in the selected calendar year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.imported": "First recorded history imported from {provider}",
   "@web.wrapped.imported": {
     "description": "Web, Silo Wrapped. Label for the first recorded completed history import that added watches. {provider} is Plex, Jellyfin or Emby.",
@@ -226947,6 +227106,13 @@
       }
     }
   },
+  "web.wrapped.latestTitle": "Latest title of the year",
+  "@web.wrapped.latestTitle": {
+    "description": "Web personal Silo Wrapped heading for the latest title watched in the selected calendar year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.mix": "Unique movies and episodes streamed",
   "@web.wrapped.mix": {
     "description": "Web, Silo Wrapped. Heading for the movie and episode counts.",
@@ -226957,6 +227123,40 @@
   "web.wrapped.mixNote": "Each item counts once when completed or streamed for at least 30 seconds this year.",
   "@web.wrapped.mixNote": {
     "description": "Web, Silo Wrapped. How distinct movies and episodes qualify.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.monthTotal": "{duration} total in {month}",
+  "@web.wrapped.monthTotal": {
+    "description": "Web personal Silo Wrapped total watch time for a selected month, where {duration} is the preformatted monthly total and {month} is the preformatted month name such as April.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.monthWinner": "{duration} spent on this title",
+  "@web.wrapped.monthWinner": {
+    "description": "Web personal Silo Wrapped watch time for the selected month’s leading title alone, where {duration} is the preformatted duration and the title is shown separately.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.months": "Most watched each month",
+  "@web.wrapped.months": {
+    "description": "Web personal Silo Wrapped heading for the monthly breakdown of top titles by watch time.",
     "x-platforms": [
       "web"
     ]
@@ -227031,6 +227231,13 @@
       "web"
     ]
   },
+  "web.wrapped.rewatch": "Most rewatched movie",
+  "@web.wrapped.rewatch": {
+    "description": "Web personal Silo Wrapped heading for the movie with the most verified separate viewings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.rhythm": "Your year, month by month",
   "@web.wrapped.rhythm": {
     "description": "Web, Silo Wrapped. Personal chart heading.",
@@ -227053,6 +227260,20 @@
       }
     }
   },
+  "web.wrapped.streak": "Longest viewing streak",
+  "@web.wrapped.streak": {
+    "description": "Web personal Silo Wrapped heading for the longest run of consecutive viewing days.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.taste": "Your taste by watch time",
+  "@web.wrapped.taste": {
+    "description": "Web personal Silo Wrapped heading for the top genre, release decade or both ranked by watch time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.time": "Time you spent watching",
   "@web.wrapped.time": {
     "description": "Web, Silo Wrapped. Heading over the active profile’s total streaming time.",
@@ -227066,6 +227287,44 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.wrapped.topMovies": "Top movies by watch time",
+  "@web.wrapped.topMovies": {
+    "description": "Web personal Silo Wrapped heading for the movies with the most watch time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.topShows": "Top series by watch time",
+  "@web.wrapped.topShows": {
+    "description": "Web personal Silo Wrapped heading for the series with the most watch time.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.usualHour": "Your most common start hour was {hour}.",
+  "@web.wrapped.usualHour": {
+    "description": "Web personal Silo Wrapped note on the most common local start hour, where {hour} is the preformatted local hour with the most session starts.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "hour": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.watches": "{count, plural, one {# separate watch} other {# separate watches}}",
+  "@web.wrapped.watches": {
+    "description": "Web personal Silo Wrapped count of verified separate viewings for the most rewatched movie, including the initial watch, with {count} as the viewing count.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "web.wrapped.year": "Wrapped year",
   "@web.wrapped.year": {
