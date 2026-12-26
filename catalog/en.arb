@@ -227016,6 +227016,20 @@
       }
     }
   },
+  "web.wrapped.cardError": "Couldn’t create the summary image.",
+  "@web.wrapped.cardError": {
+    "description": "Web Silo Wrapped and Server Wrapped error shown when generating the shareable summary PNG fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.cardPrivacy": "Includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+  "@web.wrapped.cardPrivacy": {
+    "description": "Web Silo Wrapped and Server Wrapped privacy note on the closing scene confirming that the exported PNG includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.consecutive": "{count, plural, one {# consecutive day} other {# consecutive days}}",
   "@web.wrapped.consecutive": {
     "description": "Web personal Silo Wrapped count of consecutive viewing days in the longest streak, with {count} as the number of days.",
@@ -227307,6 +227321,20 @@
   "web.wrapped.rhythm": "Your year, month by month",
   "@web.wrapped.rhythm": {
     "description": "Web, Silo Wrapped. Personal chart heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.saveCard": "Save PNG",
+  "@web.wrapped.saveCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that saves the generated summary card as a PNG image.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.shareCard": "Share image",
+  "@web.wrapped.shareCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that generates a summary PNG on the device and opens the system share sheet.",
     "x-platforms": [
       "web"
     ]
