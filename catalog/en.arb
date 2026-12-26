@@ -223558,6 +223558,13 @@
       "web"
     ]
   },
+  "web.tv.player.startFailed.only4K": "This program is only available in 4K and needs to be transcoded for this device, but 4K transcoding is turned off on this server.",
+  "@web.tv.player.startFailed.only4K": {
+    "description": "Web: Live TV player: line under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.tv.player.startFailed.retrying": "Trying again shortly.",
   "@web.tv.player.startFailed.retrying": {
     "description": "Web: Live TV player: line under “This program can’t be played right now” when the failure may pass and the player tries the same program again by itself.",
