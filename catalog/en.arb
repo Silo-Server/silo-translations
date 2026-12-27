@@ -133668,6 +133668,20 @@
       "web"
     ]
   },
+  "web.admin.settings.requests.system.importExisting": "Import existing settings",
+  "@web.admin.settings.requests.system.importExisting": {
+    "description": "Web admin, Requests settings page. Optional checkbox label in the confirmation dialog before switching to an unconfigured request plugin, offering to import existing built-in settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.importExistingHelp": "Copies Silo’s enabled servers for this plugin, including their API keys, and compatible routing rules in use without changing the originals.",
+  "@web.admin.settings.requests.system.importExistingHelp": {
+    "description": "Web admin, Requests settings page. Helper sentence under the optional import checkbox in the confirmation dialog before switching to an unconfigured request plugin. Explains that Silo copies enabled built-in servers for that plugin, including their API keys, and compatible routing rules in use without changing the originals.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.requests.system.label": "Request system",
   "@web.admin.settings.requests.system.label": {
     "description": "Web admin, Requests settings page: heading of the section that chooses what runs media requests.",
