@@ -143231,7 +143231,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.reconcile_requests.description": "Checks approved and active media requests against Radarr, Sonarr, and the Silo catalog",
+  "web.admin.tasks.task.reconcile_requests.description": "Checks approved and active media requests against request plugins and the Silo catalog",
   "@web.admin.tasks.task.reconcile_requests.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `reconcile_requests`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
@@ -143315,7 +143315,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.refresh_request_downloads.description": "Refreshes the download progress of media requests that Radarr, Sonarr, or another request plugin is downloading",
+  "web.admin.tasks.task.refresh_request_downloads.description": "Refreshes download progress for media requests that a request plugin is downloading",
   "@web.admin.tasks.task.refresh_request_downloads.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `refresh_request_downloads`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
