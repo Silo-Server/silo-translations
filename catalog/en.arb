@@ -41990,6 +41990,20 @@
       "apple"
     ]
   },
+  "settings.playback.virtualChannels.logoHdrBrightness": "Logo brightness in HDR",
+  "@settings.playback.virtualChannels.logoHdrBrightness": {
+    "description": "Settings > Playback > Virtual Channels: picker for how bright a channel's logo is drawn over HDR and Dolby Vision video. The choices are Off and percentages. Also the picker's title.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "settings.playback.virtualChannels.logoHdrBrightnessHelp": "For HDR and Dolby Vision titles. Off hides the logo on them. Applies to this device only.",
+  "@settings.playback.virtualChannels.logoHdrBrightnessHelp": {
+    "description": "Settings > Playback > Virtual Channels: help text for the Logo brightness in HDR picker. 'Off' is the picker's Off choice. The logo is a TV channel's, shown in a corner of the picture.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
   "@settings.playback.virtualChannels.matchDynamicRange": {
     "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to the program on a virtual channel.",
@@ -133706,6 +133720,20 @@
   "web.admin.settings.requests.system.conflict": "Someone else changed this. Check the settings and try again.",
   "@web.admin.settings.requests.system.conflict": {
     "description": "Web admin, Requests settings page: error when another administrator changed the request system in the meantime.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.importExisting": "Import existing settings",
+  "@web.admin.settings.requests.system.importExisting": {
+    "description": "Web admin, Requests settings page. Optional checkbox label in the confirmation dialog before switching to an unconfigured request plugin, offering to import existing built-in settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.requests.system.importExistingHelp": "Copies Silo’s enabled servers for this plugin, including their API keys, and compatible routing rules in use without changing the originals.",
+  "@web.admin.settings.requests.system.importExistingHelp": {
+    "description": "Web admin, Requests settings page. Helper sentence under the optional import checkbox in the confirmation dialog before switching to an unconfigured request plugin. Explains that Silo copies enabled built-in servers for that plugin, including their API keys, and compatible routing rules in use without changing the originals.",
     "x-platforms": [
       "web"
     ]
