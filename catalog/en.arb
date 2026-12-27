@@ -41976,9 +41976,9 @@
       "roku"
     ]
   },
-  "settings.playback.virtualChannels.help": "Applies to virtual channels only. Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
+  "settings.playback.virtualChannels.help": "Live TV matches dynamic range only. Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
   "@settings.playback.virtualChannels.help": {
-    "description": "Apple TV Settings > Playback: help shown when either virtual channel switch has focus. Match Content is the name of the Apple TV system setting.",
+    "description": "Apple TV Settings > Playback: help shown when the Match Frame Rate or Match Dynamic Range switch for channels has focus. Live TV follows Match Dynamic Range but never Match Frame Rate; virtual channels follow both. Match Content is the name of the Apple TV system setting.",
     "x-platforms": [
       "apple"
     ]
@@ -41999,7 +41999,7 @@
   },
   "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
   "@settings.playback.virtualChannels.matchDynamicRange": {
-    "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to the program on a virtual channel.",
+    "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to a live channel or to the program on a virtual channel.",
     "x-platforms": [
       "apple"
     ]
@@ -42011,9 +42011,9 @@
       "apple"
     ]
   },
-  "settings.playback.virtualChannels.section": "Virtual Channels",
+  "settings.playback.virtualChannels.section": "Live TV and Virtual Channels",
   "@settings.playback.virtualChannels.section": {
-    "description": "Apple TV Settings > Playback: section heading for matching the picture format on scheduled library channels.",
+    "description": "Apple TV Settings > Playback: section heading for matching the TV's picture format to live channels and to virtual channels (scheduled channels made from the library).",
     "x-platforms": [
       "apple"
     ]
@@ -151439,6 +151439,20 @@
         "example": "Open groups of pictures"
       }
     }
+  },
+  "web.admin.tv.live.activity.startBuffer": "Buffer at start",
+  "@web.admin.tv.live.activity.startBuffer": {
+    "description": "Web admin, Insights, Activity: a live TV session's details panel: label of how many seconds of the channel the player was given ahead when it began.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.activity.startup": "Time to start",
+  "@web.admin.tv.live.activity.startup": {
+    "description": "Web admin, Insights, Activity: a live TV session's details panel: label of how long the server took to have the channel ready, such as 0.9 s.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.admin.tv.live.activity.title": "Live",
   "@web.admin.tv.live.activity.title": {
