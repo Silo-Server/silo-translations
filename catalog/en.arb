@@ -227081,16 +227081,16 @@
       "web"
     ]
   },
-  "web.wrapped.actor": "Recurring actor",
+  "web.wrapped.actor": "Most often on your screen",
   "@web.wrapped.actor": {
-    "description": "Web personal Silo Wrapped heading for the actor who appeared across the most distinct titles.",
+    "description": "Web personal Silo Wrapped. Friendly sentence-case heading above the name, photo, and posters of the actor who appeared in the most titles the viewer watched this year. Neutral and non-gendered; expresses frequency only, not preference.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.wrapped.actorTitles": "{count, plural, one {# distinct title} other {# distinct titles}}",
+  "web.wrapped.actorTitles": "{count, plural, one {Appeared in # title you watched} other {Appeared in # titles you watched}}",
   "@web.wrapped.actorTitles": {
-    "description": "Web personal Silo Wrapped count of distinct movies and series featuring the highlighted actor, with {count} as the number of titles.",
+    "description": "Web personal Silo Wrapped. Subtitle under the actor's name showing how many distinct watched titles they appeared in ({count}). Keep conversational.",
     "x-platforms": [
       "web"
     ],
@@ -227225,6 +227225,107 @@
       "web"
     ]
   },
+  "web.wrapped.habits.heading": "Your habits this year",
+  "@web.wrapped.habits.heading": {
+    "description": "Web personal Silo Wrapped. Heading for a scene showing up to four viewing-habit cards before the watching-style reveal. Sentence case, plain and warm.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.habits.premiere.label": "Watched on air day",
+  "@web.wrapped.habits.premiere.label": {
+    "description": "Web personal Silo Wrapped. Small card label for episodes watched on their original air date. Refers to the day only, not the hour or night.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.habits.premiere.line": "{count, plural, one {You watched # episode of {title} on the day it aired.} other {You watched # episodes of {title} on the day they aired.}}",
+  "@web.wrapped.habits.premiere.line": {
+    "description": "Web personal Silo Wrapped. Factual card line citing a series title ({title}) and how many episodes ({count}) were watched on the day they aired. Do not mention night.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.habits.sampler.label": "One episode each",
+  "@web.wrapped.habits.sampler.label": {
+    "description": "Web personal Silo Wrapped. Small card label for series where the viewer watched exactly one episode this year. Keep neutral; do not imply the viewer quit those shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.habits.sampler.line": "{count, plural, one {You watched just one episode of # series out of {total} this year.} other {You watched just one episode each of # series out of {total} this year.}}",
+  "@web.wrapped.habits.sampler.line": {
+    "description": "Web personal Silo Wrapped. Factual card line citing how many series ({count}) out of all series watched ({total}) had exactly one episode watched this year. Do not imply the viewer abandoned them.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.habits.season.label": "Full season run",
+  "@web.wrapped.habits.season.label": {
+    "description": "Web personal Silo Wrapped. Small card label for finishing an entire season of a series in a short span.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.habits.season.line": "{count, plural, one {You finished {title} Season {season} (# episode) in {days}.} other {You finished {title} Season {season} (# episodes) in {days}.}}",
+  "@web.wrapped.habits.season.line": {
+    "description": "Web personal Silo Wrapped. Factual card line citing a series title ({title}), season number ({season}), episode count ({count}), and preformatted span ({days}, e.g. '6 days').",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      },
+      "season": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.habits.weekday.label": "Most-watched day",
+  "@web.wrapped.habits.weekday.label": {
+    "description": "Web personal Silo Wrapped. Small card label for the day of the week with the most watch time across the year. Must work for all seven days, including weekends.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.habits.weekday.line": "{day} was your biggest day, with {duration} across the year.",
+  "@web.wrapped.habits.weekday.line": {
+    "description": "Web personal Silo Wrapped. Factual card line naming the localized day of the week ({day}, e.g. 'Sunday') and total preformatted watch time ({duration}) on that day across the year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
   "web.wrapped.imported": "First recorded history imported from {provider}",
   "@web.wrapped.imported": {
     "description": "Web, Silo Wrapped. Label for the first recorded completed history import that added watches. {provider} is Plex, Jellyfin or Emby.",
@@ -227240,13 +227341,6 @@
   "web.wrapped.inviteDescription": "Revisit the stories that filled your year and see what they say about you.",
   "@web.wrapped.inviteDescription": {
     "description": "Web personal Silo Wrapped seasonal invitation subtitle on Home with no viewing spoilers. Warm and intriguing, hinting the recap reveals something personal about the viewer's taste.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.inviteDismiss": "Hide Wrapped reminder until next year",
-  "@web.wrapped.inviteDismiss": {
-    "description": "Web Silo Wrapped accessible label for the button that hides the seasonal reminder until next year.",
     "x-platforms": [
       "web"
     ]
@@ -227437,165 +227531,6 @@
       "web"
     ]
   },
-  "web.wrapped.signs.binger.name": "The Comet",
-  "@web.wrapped.signs.binger.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for someone who watches many episodes of a series in one day. Non-gendered celestial object; energetic, not negative.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.binger.reading": "Once a series pulls you in, you fly straight through the story. Stopping at the credits is purely optional for you.",
-  "@web.wrapped.signs.binger.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a fast series watcher. Celebrates momentum and curiosity; playfully teases skipping past the end credits without implying exhaustion or laziness.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.card": "My sign this year: {sign}",
-  "@web.wrapped.signs.card": {
-    "description": "Web personal Silo Wrapped. Single line on a shareable year-end recap image seen by the viewer's friends. Written in first person ('My') so it reads naturally when shared. Keep {sign} after the colon in nominative form; 'sign' means an astrological sign.",
-    "x-platforms": [
-      "web"
-    ],
-    "placeholders": {
-      "sign": {
-        "type": "String"
-      }
-    }
-  },
-  "web.wrapped.signs.cardPrivacy": "Includes only the year, summary counts, a monthly chart, and your sign. Excludes profile names, titles, and viewing dates.",
-  "@web.wrapped.signs.cardPrivacy": {
-    "description": "Web personal Silo Wrapped. Plain privacy note next to the Save button for the shareable recap image when it includes a watching sign. Keep factual, calm, and exact about what is shown and what is omitted.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.cinephile.name": "The Velvet Curtain",
-  "@web.wrapped.signs.cinephile.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for a movie lover. Evokes a classic cinema curtain; theatrical, warm, and non-gendered.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.cinephile.reading": "A complete story suits you best. You love a film that builds a whole world and still knows when to close the curtain.",
-  "@web.wrapped.signs.cinephile.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a movie viewer. Praises their taste for self-contained films and gently winks at stories that know when to end.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.explorer.name": "The Open Map",
-  "@web.wrapped.signs.explorer.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for a viewer with wide, varied taste. Non-gendered emblem suggesting curiosity and open choices.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.explorer.reading": "Curiosity steers you in every direction. You roam across the entire library and keep everyone guessing what comes next.",
-  "@web.wrapped.signs.explorer.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a varied viewer. Upbeat and playful; celebrates wide curiosity across the media library and friendly unpredictability.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.footnote": "Based on your watch history. No planets were consulted.",
-  "@web.wrapped.signs.footnote": {
-    "description": "Web personal Silo Wrapped. Small playful disclaimer at the bottom of the scene winking at astrology. Dry, affectionate humor; keep both sentences crisp.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.heading": "Your sign this year",
-  "@web.wrapped.signs.heading": {
-    "description": "Web personal Silo Wrapped. Scene heading for a playful horoscope-style personality card in the year-end recap. 'Sign' means an astrological sign. Sentence case, warm and light.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.loyalist.name": "The Anchor",
-  "@web.wrapped.signs.loyalist.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for someone who spends much of their year on one series. Non-gendered emblem symbolizing staying rooted in a favorite world, not heaviness.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.loyalist.reading": "Other shows wait politely for their turn. You drop anchor in a favorite series and stay until every corner feels familiar.",
-  "@web.wrapped.signs.loyalist.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for someone devoted to one series. 'Drop anchor' means settling into a favorite fictional world; keep the tone playful about other shows waiting.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.moon.dawn": "Morning moon: you like to start the day with a story already in motion.",
-  "@web.wrapped.signs.moon.dawn": {
-    "description": "Web personal Silo Wrapped. Playful astrology 'moon placement' for users who usually start watching between 5:00 and 11:59. Keep 'Morning moon:' as a short label followed by a warm observation.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.moon.day": "Daylight moon: you never wait for evening to enjoy a good story.",
-  "@web.wrapped.signs.moon.day": {
-    "description": "Web personal Silo Wrapped. Playful astrology 'moon placement' for users who usually start watching between 12:00 and 16:59. Light and positive; do not imply skipping work or laziness.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.moon.evening": "Evening moon: you favor the classic hour as the day slows and the screen glows.",
-  "@web.wrapped.signs.moon.evening": {
-    "description": "Web personal Silo Wrapped. Playful astrology 'moon placement' for users who usually start watching between 17:00 and 21:59. Cozy prime-time warmth as the day winds down.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.moon.night": "Night moon: your favorite stories shine brightest once the world grows quiet.",
-  "@web.wrapped.signs.moon.night": {
-    "description": "Web personal Silo Wrapped. Playful astrology 'moon placement' for users who usually start watching between 22:00 and 4:59. Calm, starry atmosphere; do not imply loneliness or sleep trouble.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.oldSoul.name": "The Amber Lantern",
-  "@web.wrapped.signs.oldSoul.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for someone who mostly watches older classic titles. Amber suggests preserved warmth and a lantern suggests light; do not imply the viewer's own age.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.oldSoul.reading": "Everyone else chases the newest release while you calmly pick the classics. Great stories never fade, and you know it.",
-  "@web.wrapped.signs.oldSoul.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a viewer of classic movies and series. Flatters calm, independent taste without implying the viewer is old.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.rewatcher.name": "The Returning Star",
-  "@web.wrapped.signs.rewatcher.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for someone who rewatches a favorite movie. Use a non-gendered celestial emblem in Title Case (or your language's title convention).",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.rewatcher.reading": "You already know how it ends, yet you press play anyway. You notice fresh details where others think the story is finished.",
-  "@web.wrapped.signs.rewatcher.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a rewatcher. Warm and flattering with a gentle tease about pressing play even when they know the ending.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.ritual.name": "The Steady Tide",
-  "@web.wrapped.signs.ritual.name": {
-    "description": "Web personal Silo Wrapped. Constellation-style sign title for someone who watches many days in a row. Uses ocean tide imagery for a reliable daily cadence; no religious connotation.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.wrapped.signs.ritual.reading": "Like the tide, you keep a natural rhythm. You make room for a story day after day, and your calendar almost expects it.",
-  "@web.wrapped.signs.ritual.reading": {
-    "description": "Web personal Silo Wrapped. Horoscope-style reading for a daily viewer. Warm and grounded; gently teases how predictable their daily story time is.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.wrapped.step": "Scene {current} of {total}",
   "@web.wrapped.step": {
     "description": "Web, Silo Wrapped. Accessible progress through the story. {current} is the current scene number and {total} is the number of scenes.",
@@ -227614,6 +227549,322 @@
   "web.wrapped.streak": "Longest viewing streak",
   "@web.wrapped.streak": {
     "description": "Web personal Silo Wrapped heading for the longest run of consecutive viewing days.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.streakTitle": "Most watched during those days: {title}",
+  "@web.wrapped.streakTitle": {
+    "description": "Web personal Silo Wrapped. Short caption under the longest viewing-streak dates, naming the movie or series ({title}) the viewer watched most during that span. Keep {title} after the colon in nominative form.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.binger.name": "Just One More Episode",
+  "@web.wrapped.style.binger.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone who watches many episodes of a series in one day. Echoes the universal excuse of watching 'just one more episode'; keep non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.binger.proof": "{count, plural, one {You watched # episode of {title} in one day.} other {You watched # episodes of {title} in one day.}}",
+  "@web.wrapped.style.binger.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the series title ({title}) and episode count ({count}) watched in a single day.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.binger.tease": "Nobody believes you when you say you are only watching one episode.",
+  "@web.wrapped.style.binger.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about never stopping at one episode. Keep light; do not imply laziness or staying up too late.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.card": "My watching style: {style}",
+  "@web.wrapped.style.card": {
+    "description": "Web personal Silo Wrapped. Single line on a shareable year-end recap image seen by the viewer's friends. First person ('My'). Keep {style} after the colon in nominative form.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "style": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.cardPrivacy": "Includes only the year, summary counts, a monthly chart, and your watching style. Excludes profile names, titles, and viewing dates.",
+  "@web.wrapped.style.cardPrivacy": {
+    "description": "Web personal Silo Wrapped. Plain privacy note beside the Save button for a shareable recap image that includes the viewer's watching style. Keep factual and exact about what is shown and omitted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.cinephile.name": "Movies First",
+  "@web.wrapped.style.cinephile.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone who watched many movies and prefers movies over series. Keep concise and non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.cinephile.proof": "{count, plural, one {You watched # movie this year.} other {You watched # movies this year.}}",
+  "@web.wrapped.style.cinephile.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the number of movies watched this year ({count}).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.style.cinephile.tease": "When a show asks for several seasons, you politely pick a movie instead.",
+  "@web.wrapped.style.cinephile.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about choosing self-contained movies over multi-season TV shows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.explorer.name": "A Little of Everything",
+  "@web.wrapped.style.explorer.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone with wide, varied viewing habits and no single dominant pattern. Everyday speech, non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.explorer.proof": "{count, plural, one {You watched # movie or episode, and no pattern won.} other {You watched # different movies and episodes, and no pattern won.}}",
+  "@web.wrapped.style.explorer.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the total number of distinct movies and episodes watched ({count}) when no single habit dominated.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.style.explorer.tease": "Nobody who looks at your history can guess what you play next.",
+  "@web.wrapped.style.explorer.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about having varied, unpredictable taste across the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.heading": "Your watching style",
+  "@web.wrapped.style.heading": {
+    "description": "Web personal Silo Wrapped. Small heading above the viewer's watching-style scene. Sentence case, plain and friendly.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.loyalist.name": "One Show All Year",
+  "@web.wrapped.style.loyalist.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone who spent a large share of the year watching one TV series. Keep non-gendered and avoid relationship metaphors.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.loyalist.proof": "You spent {duration} watching {title} this year.",
+  "@web.wrapped.style.loyalist.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the preformatted total watch time ({duration}, e.g. '42h 10m') spent on one series ({title}).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.loyalist.tease": "You probably hum the theme song without even noticing.",
+  "@web.wrapped.style.loyalist.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about hearing a favorite show's theme song so often that you hum it automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.oldSoul.name": "New Releases Can Wait",
+  "@web.wrapped.style.oldSoul.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone whose watch time favors older releases. Must not imply the viewer's own age; keep non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.oldSoul.proof": "You spent more time with titles from the {decade} than any other decade.",
+  "@web.wrapped.style.oldSoul.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the viewer's most-watched release decade ({decade}, preformatted e.g. '1980s').",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "decade": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.oldSoul.tease": "You let everyone else test the new releases while you go straight to the classics.",
+  "@web.wrapped.style.oldSoul.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease praising patient taste for classics over brand-new releases. Do not imply the viewer is old.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.premiere.name": "First to Press Play",
+  "@web.wrapped.style.premiere.name": {
+    "description": "Web personal Silo Wrapped. Title Case watching-style name for someone who watches new episodes on the day they air. Standalone on the shareable image; non-gendered and everyday.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.premiere.proof": "{count, plural, one {You watched # episode on the day it aired.} other {You watched # episodes on the day they aired.}}",
+  "@web.wrapped.style.premiere.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing total episodes across all shows ({count}) watched on the day they aired. Do not mention night.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.style.premiere.tease": "Nobody gets the chance to spoil a new episode for you.",
+  "@web.wrapped.style.premiere.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about watching new episodes so quickly that nobody can give away plot spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.rewatcher.name": "Favorite on Repeat",
+  "@web.wrapped.style.rewatcher.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone who rewatches the same movie multiple times. Appears in large type and standalone on the shareable image; keep non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.rewatcher.proof": "{count, plural, one {You watched {title} from start to finish # time.} other {You watched {title} from start to finish # times.}}",
+  "@web.wrapped.style.rewatcher.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the viewer's most-rewatched movie ({title}) and full-watch count ({count}).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.rewatcher.tease": "You have a whole library of movies you have never seen, and you still picked this one.",
+  "@web.wrapped.style.rewatcher.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about rewatching one movie despite having many unwatched movies in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.ritual.name": "Right on Schedule",
+  "@web.wrapped.style.ritual.name": {
+    "description": "Web personal Silo Wrapped. Title Case display name for someone who watches on many consecutive days. Suggests reliable daily rhythm without religious connotations; keep non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.ritual.proof": "{count, plural, one {Your longest streak was # day.} other {Your longest streak was # days in a row.}}",
+  "@web.wrapped.style.ritual.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing the viewer's longest consecutive-day watching streak ({count}).",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.wrapped.style.ritual.tease": "You press play every day more reliably than most trains arrive.",
+  "@web.wrapped.style.ritual.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease comparing the viewer's daily consistency to train schedules.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.sampler.name": "Trying Every Show",
+  "@web.wrapped.style.sampler.name": {
+    "description": "Web personal Silo Wrapped. Title Case watching-style name for someone who watched one episode each of many different series. Standalone and non-gendered; do not imply quitting.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.sampler.proof": "{count, plural, one {You watched one episode of # series out of {total} this year.} other {You watched one episode each of # series out of {total} this year.}}",
+  "@web.wrapped.style.sampler.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing how many series ({count}) out of all series watched ({total}) had one episode watched this year. Do not imply abandoning shows.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.sampler.tease": "You give plenty of shows a chance before deciding which ones earn a second visit.",
+  "@web.wrapped.style.sampler.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about trying out many shows before deciding which ones to keep watching. Neutral and friendly; do not imply quitting or impatience.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.season.name": "Full Season in One Run",
+  "@web.wrapped.style.season.name": {
+    "description": "Web personal Silo Wrapped. Title Case watching-style name for someone who finishes an entire season in a compact span. Distinct from a single-day sprint; standalone and non-gendered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.style.season.proof": "{count, plural, one {You finished a whole season of {title} (# episode) in {days}.} other {You finished a whole season of {title} (# episodes) in {days}.}}",
+  "@web.wrapped.style.season.proof": {
+    "description": "Web personal Silo Wrapped. Factual proof line citing a series title ({title}), episode count ({count}), and preformatted span ({days}, e.g. '6 days') to finish a full season.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.style.season.tease": "When a whole season is ready, you see no reason to spread it out over months.",
+  "@web.wrapped.style.season.tease": {
+    "description": "Web personal Silo Wrapped. Dry, affectionate one-line tease about finishing an available season quickly rather than pacing it over months. Do not imply laziness or staying up late.",
     "x-platforms": [
       "web"
     ]
