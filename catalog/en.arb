@@ -104820,6 +104820,20 @@
       }
     }
   },
+  "web.admin.insights.wrapped.cardEpisodePlays": "Episode plays",
+  "@web.admin.insights.wrapped.cardEpisodePlays": {
+    "description": "Web admin Server Wrapped stat tile label under the total count of episode plays, including repeats, on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.cardMoviePlays": "Movie plays",
+  "@web.admin.insights.wrapped.cardMoviePlays": {
+    "description": "Web admin Server Wrapped stat tile label under the total count of movie plays, including repeats, on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.insights.wrapped.episodePlays": "{count, plural, one {# episode play} other {# episode plays}}",
   "@web.admin.insights.wrapped.episodePlays": {
     "description": "Web admin Server Wrapped count of recorded episode plays, with {count} as the number of plays.",
@@ -104831,6 +104845,32 @@
         "type": "int"
       }
     }
+  },
+  "web.admin.insights.wrapped.inviteDescription": "Revisit the year’s viewing activity across all profiles on this server.",
+  "@web.admin.insights.wrapped.inviteDescription": {
+    "description": "Web admin Server Wrapped seasonal invitation subtitle in Admin Insights describing the server-wide activity recap with no spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.insights.wrapped.inviteTitle": "{year} Server Wrapped is here",
+  "@web.admin.insights.wrapped.inviteTitle": {
+    "description": "Web admin Server Wrapped seasonal invitation heading and reminder title in Admin Insights, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.insights.wrapped.inviteWatch": "Watch Server Wrapped",
+  "@web.admin.insights.wrapped.inviteWatch": {
+    "description": "Web admin Server Wrapped primary button label that opens the seasonal server recap in Admin Insights.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.admin.insights.wrapped.mix": "Movie and episode plays",
   "@web.admin.insights.wrapped.mix": {
@@ -142988,6 +143028,13 @@
       "web"
     ]
   },
+  "web.admin.tasks.task.cleanup_scan_runs.name": "Cleanup Scan Runs",
+  "@web.admin.tasks.task.cleanup_scan_runs.name": {
+    "description": "Web admin Database Maintenance task history lists this name for step id `cleanup_scan_runs` when it fails. The step deletes records of old finished library scans. Shown when the interface language has it, falling back to the server's English name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tasks.task.cleanup_task_history.description": "Prunes old background task execution history",
   "@web.admin.tasks.task.cleanup_task_history.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `cleanup_task_history`. Shown only when the interface language has it; otherwise the server's English description.",
@@ -143016,7 +143063,7 @@
       "web"
     ]
   },
-  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, login sessions, device sign-in requests, OAuth sign-in flows, search index events, and notifications, and prepares upcoming log partitions",
+  "web.admin.tasks.task.database_maintenance.description": "Prunes expired activity and policy logs, task history, autoscan events, scan runs, login sessions, device sign-in requests, OAuth sign-in flows, search index events, and notifications, and prepares upcoming log partitions",
   "@web.admin.tasks.task.database_maintenance.description": {
     "description": "Web admin, task detail page: description of the scheduled task with id `database_maintenance`. Shown only when the interface language has it; otherwise the server's English description.",
     "x-platforms": [
@@ -147608,6 +147655,55 @@
   "web.admin.tv.builder.sources.unusable": "Differs by viewer or holds single episodes",
   "@web.admin.tv.builder.sources.unusable": {
     "description": "Web admin: Live TV channel builder, why a Smart collection cannot be picked for a channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.any": "Any version",
+  "@web.admin.tv.builder.versions.any": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\", the default: movies and episodes play whatever versions they have. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.anyHelp": "Schedules every movie and episode that matches, including those only in 4K.",
+  "@web.admin.tv.builder.versions.anyHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Any version\" is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.has4k": "Has 4K",
+  "@web.admin.tv.builder.versions.has4k": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\": plays only movies and episodes that have a 4K version. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.has4kHelp": "Schedules only movies and episodes with a 4K version. Viewers can still get a smaller version when there is one.",
+  "@web.admin.tv.builder.versions.has4kHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Has 4K\" is chosen. \"Smaller\" means a lower resolution.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.skip4k": "Skip 4K-only",
+  "@web.admin.tv.builder.versions.skip4k": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Button under \"Available versions\": leaves out movies and episodes that exist only in 4K. Keep it short: three buttons share a row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.skip4kHelp": "Leaves out movies and episodes that exist only in 4K. Viewers can still watch in 4K when there’s a 4K version.",
+  "@web.admin.tv.builder.versions.skip4kHelp": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Line under the buttons while \"Skip 4K-only\" is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.versions.title": "Available versions",
+  "@web.admin.tv.builder.versions.title": {
+    "description": "Web admin: Live TV channel builder, under \"What plays\". Heading over three side-by-side buttons that choose which movies and episodes are scheduled by the versions (4K, 1080p…) the library has of each.",
     "x-platforms": [
       "web"
     ]
@@ -223565,6 +223661,13 @@
       "web"
     ]
   },
+  "web.tv.player.startFailed.only4K": "This program is only available in 4K and needs to be transcoded for this device, but 4K transcoding is turned off on this server.",
+  "@web.tv.player.startFailed.only4K": {
+    "description": "Web: Live TV player: line under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.tv.player.startFailed.retrying": "Trying again shortly.",
   "@web.tv.player.startFailed.retrying": {
     "description": "Web: Live TV player: line under “This program can’t be played right now” when the failure may pass and the player tries the same program again by itself.",
@@ -226997,6 +227100,27 @@
       }
     }
   },
+  "web.wrapped.cardDays": "Viewing days",
+  "@web.wrapped.cardDays": {
+    "description": "Web personal Silo Wrapped stat tile label under the count of active viewing days on the exported summary PNG.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.cardError": "Couldn’t create the summary image.",
+  "@web.wrapped.cardError": {
+    "description": "Web Silo Wrapped and Server Wrapped error shown when generating the shareable summary PNG fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.cardPrivacy": "Includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+  "@web.wrapped.cardPrivacy": {
+    "description": "Web Silo Wrapped and Server Wrapped privacy note on the closing scene confirming that the exported PNG includes only the year and summary counts, with no profile names, titles, or viewing dates.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.wrapped.consecutive": "{count, plural, one {# consecutive day} other {# consecutive days}}",
   "@web.wrapped.consecutive": {
     "description": "Web personal Silo Wrapped count of consecutive viewing days in the longest streak, with {count} as the number of days.",
@@ -227112,6 +227236,46 @@
         "type": "String"
       }
     }
+  },
+  "web.wrapped.inviteDescription": "Revisit the movies, series, and moments that made your year.",
+  "@web.wrapped.inviteDescription": {
+    "description": "Web personal Silo Wrapped seasonal invitation subtitle on Home with no viewing spoilers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteDismiss": "Hide Wrapped reminder until next year",
+  "@web.wrapped.inviteDismiss": {
+    "description": "Web Silo Wrapped accessible label for the button that hides the seasonal reminder until next year.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteLater": "Maybe later",
+  "@web.wrapped.inviteLater": {
+    "description": "Web Silo Wrapped secondary button label that closes the seasonal invitation and keeps a small reminder.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.inviteTitle": "Your {year} Silo Wrapped is here",
+  "@web.wrapped.inviteTitle": {
+    "description": "Web personal Silo Wrapped seasonal invitation heading and reminder title on Home, where {year} is the preformatted Wrapped year.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "web.wrapped.inviteWatch": "Watch my Wrapped",
+  "@web.wrapped.inviteWatch": {
+    "description": "Web personal Silo Wrapped primary button label that opens the seasonal recap.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.wrapped.latestTitle": "Latest title of the year",
   "@web.wrapped.latestTitle": {
@@ -227248,6 +227412,27 @@
   "web.wrapped.rhythm": "Your year, month by month",
   "@web.wrapped.rhythm": {
     "description": "Web, Silo Wrapped. Personal chart heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.saveCard": "Save PNG",
+  "@web.wrapped.saveCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that saves the generated summary card as a PNG image.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.shareCard": "Share image",
+  "@web.wrapped.shareCard": {
+    "description": "Web Silo Wrapped and Server Wrapped button label that generates a summary PNG on the device and opens the system share sheet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.wrapped.shareError": "Couldn’t share the summary image. Use Save PNG to download it.",
+  "@web.wrapped.shareError": {
+    "description": "Web Silo Wrapped and Server Wrapped error shown when system sharing fails, directing the viewer to use Save PNG.",
     "x-platforms": [
       "web"
     ]
