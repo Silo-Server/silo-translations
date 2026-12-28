@@ -129544,14 +129544,14 @@
       "web"
     ]
   },
-  "web.admin.settings.publicUrl.private": "Only people on the same network or VPN can open links that use this address.",
+  "web.admin.settings.publicUrl.private": "Silo still uses this address in links and emails. People outside your network or VPN may not be able to open those links.",
   "@web.admin.settings.publicUrl.private": {
     "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address that Silo already uses in links.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.publicUrl.privateHeld": "Only people on the same network or VPN can open this address. Silo won’t use it in links or emails until you confirm that everyone is on that network or VPN.",
+  "web.admin.settings.publicUrl.privateHeld": "This address may only work on your network or VPN. Silo will use it in links and emails once you confirm that everyone can open it.",
   "@web.admin.settings.publicUrl.privateHeld": {
     "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address nobody confirmed. The switch that confirms it is labeled \"Everyone uses this network or VPN\".",
     "x-platforms": [
