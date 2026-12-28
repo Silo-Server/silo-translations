@@ -82669,16 +82669,16 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessing": "Process dialogue",
+  "web.admin.common.libraryEditor.advanced.dialogueProcessing": "Understory",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessing": {
-    "description": "Web admin: label of the switch in a library's Advanced settings that lets Silo send subtitle text to the AI text provider to write recaps. The switch is shown only when the server's dialogue feature is on.",
+    "description": "Web admin: label of the switch in a library’s Advanced settings that turns Understory on for the library, which lets Silo send its subtitle text to the AI text provider to write recaps. Shown only while Understory is on for the server. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services (now {provider}). It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": {
-    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when an AI text provider is set up. {provider}: the name of the configured text provider.",
+    "description": "Web admin: consent text under the Understory switch in a library's Advanced settings when an AI text provider is set up. {provider}: the name of the configured text provider.",
     "x-platforms": [
       "web"
     ],
@@ -82690,21 +82690,21 @@
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services. It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": {
-    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when no provider name is shown: none is set up, or its name is not available.",
+    "description": "Web admin: consent text under the Understory switch in a library's Advanced settings when no provider name is shown: none is set up, or its name is not available.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": "No text provider is set, so nothing is sent. Set one up in AI Services.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": {
-    "description": "Web admin: warning under the Process dialogue switch when it is on but the AI text provider has been removed, so nothing is sent; the switch can still be turned off.",
+    "description": "Web admin: warning under the Understory switch when it is on but the AI text provider has been removed, so nothing is sent; the switch can still be turned off.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": "Set up a text provider in AI Services first.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": {
-    "description": "Web admin: warning under the Process dialogue switch when it is off and no AI text provider is set up, so it cannot be turned on yet.",
+    "description": "Web admin: warning under the Understory switch when it is off and no AI text provider is set up, so it cannot be turned on yet.",
     "x-platforms": [
       "web"
     ]
@@ -101393,16 +101393,16 @@
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.dialogueAsk": "Watch Companion Ask",
+  "web.admin.insights.ai.feature.dialogueAsk": "Understory Ask",
   "@web.admin.insights.ai.feature.dialogueAsk": {
-    "description": "Web admin: label of the Watch Companion Ask row and chart series in the AI usage tab of Insights, for AI calls that answer viewer questions in Ask.",
+    "description": "Web admin: label of the Understory Ask row and chart series in the AI usage tab of Insights, for AI calls that answer viewer questions in Ask. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.dialogueRecap": "Watch Companion Recaps",
+  "web.admin.insights.ai.feature.dialogueRecap": "Understory Recaps",
   "@web.admin.insights.ai.feature.dialogueRecap": {
-    "description": "Web admin: label of the Watch Companion recaps row and chart series in the AI usage tab of Insights, for AI calls that write or translate recaps.",
+    "description": "Web admin: label of the Understory recaps row and chart series in the AI usage tab of Insights, for AI calls that write or translate recaps. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
@@ -119737,14 +119737,14 @@
   },
   "web.admin.settings.ai.companionModel.description": "Used for recaps and answers. Defaults to the text model.",
   "@web.admin.settings.ai.companionModel.description": {
-    "description": "Web admin, AI Services page: description of the Watch Companion's own model field. “The text model” is the model set in the Text tile on the same page.",
+    "description": "Web admin, AI Services page: description of Understory's own model field. “The text model” is the model set in the Text tile on the same page.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.settings.ai.companionModel.shared": "Text model ({model})",
   "@web.admin.settings.ai.companionModel.shared": {
-    "description": "Web admin, AI Services page: shown in the Watch Companion's model field while it has no model of its own, as a select option or as placeholder text; it uses the text model. {model}: that model's id.",
+    "description": "Web admin, AI Services page: shown in Understory's model field while it has no model of its own, as a select option or as placeholder text; it uses the text model. {model}: that model's id.",
     "placeholders": {
       "model": {
         "type": "String",
@@ -119757,21 +119757,21 @@
   },
   "web.admin.settings.ai.companionModel.test": "Test model",
   "@web.admin.settings.ai.companionModel.test": {
-    "description": "Web admin, AI Services page: button that checks the Watch Companion's own model.",
+    "description": "Web admin, AI Services page: button that checks Understory's own model.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.settings.ai.companionModel.testing": "Testing model...",
   "@web.admin.settings.ai.companionModel.testing": {
-    "description": "Web admin, AI Services page: the button that checks the Watch Companion's own model, while the check runs.",
+    "description": "Web admin, AI Services page: the button that checks Understory's own model, while the check runs.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.ai.companionModel.title": "Watch Companion model",
+  "web.admin.settings.ai.companionModel.title": "Understory model",
   "@web.admin.settings.ai.companionModel.title": {
-    "description": "Web admin, AI Services page: title of a collapsible group of settings under the Watch Companion switch. “Watch Companion” is the feature's name; the group sets which AI model it uses.",
+    "description": "Web admin, AI Services page: title of a collapsible group of settings under the Understory switch; the group sets which AI model it uses. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
@@ -119879,6 +119879,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.features.understory": "Understory",
+  "@web.admin.settings.ai.features.understory": {
+    "description": "Web admin, AI Services page: label of the switch that turns Understory on for the whole server. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.features.viewerTranslation": "Description translation for viewers",
   "@web.admin.settings.ai.features.viewerTranslation": {
     "description": "Web admin, AI Services page: label of the select for how viewers get description translation.",
@@ -119914,9 +119921,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.features.watchCompanionDescription": "Gives viewers “Just said” in the player for the last lines spoken, without AI. Recaps and questions in “Ask” also need the text model and “Process dialogue” turned on in each library’s settings.",
+  "web.admin.settings.ai.features.watchCompanionDescription": "Gives viewers Watch Companion in the player and “Catch me up” on title pages. “Just said” shows the last lines spoken, without AI. Recaps and questions in “Ask” also need the text model and Understory turned on in each library’s settings.",
   "@web.admin.settings.ai.features.watchCompanionDescription": {
-    "description": "Web admin, AI Services page: description of the Watch Companion switch; “Just said”, “Ask”, and “Process dialogue” are existing labels.",
+    "description": "Web admin, AI Services page: description of the Understory switch; “Catch me up”, “Just said” and “Ask” are existing labels, and “Watch Companion” is the name of the panel in the player. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
