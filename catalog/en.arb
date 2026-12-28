@@ -219884,6 +219884,13 @@
       "web"
     ]
   },
+  "web.setup.s3.bucketHint": "Keep public access off. Silo stores private files here by default and hands out links that expire.",
+  "@web.setup.s3.bucketHint": {
+    "description": "Web first-run setup, hint under the field “Bucket” of the dialog “Save artwork in S3”. Public access is a setting of the S3 bucket.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.s3.endpointHint": "Phones, TVs and browsers download posters straight from this address. Don’t use an address only this server can reach.",
   "@web.setup.s3.endpointHint": {
     "description": "Web first-run setup, hint under the field “Endpoint” of the dialog “Save artwork in S3”.",
@@ -219898,9 +219905,9 @@
       "web"
     ]
   },
-  "web.setup.s3.keysTogether": "Enter both the access key and secret key, or leave both blank.",
-  "@web.setup.s3.keysTogether": {
-    "description": "Web first-run setup, error when only one of the two S3 keys was entered.",
+  "web.setup.s3.keysRequired": "Enter the access key and the secret key.",
+  "@web.setup.s3.keysRequired": {
+    "description": "Web first-run setup, error in the dialog “Save artwork in S3” when the “Access key” or “Secret key” field is empty.",
     "x-platforms": [
       "web"
     ]
