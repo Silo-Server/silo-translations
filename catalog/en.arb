@@ -119735,6 +119735,47 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.companionModel.description": "Used for recaps and answers. Defaults to the text model.",
+  "@web.admin.settings.ai.companionModel.description": {
+    "description": "Web admin, AI Services page: description of the Watch Companion's own model field. “The text model” is the model set in the Text tile on the same page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.shared": "Text model ({model})",
+  "@web.admin.settings.ai.companionModel.shared": {
+    "description": "Web admin, AI Services page: shown in the Watch Companion's model field while it has no model of its own, as a select option or as placeholder text; it uses the text model. {model}: that model's id.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "gpt-6-luna"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.test": "Test model",
+  "@web.admin.settings.ai.companionModel.test": {
+    "description": "Web admin, AI Services page: button that checks the Watch Companion's own model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.testing": "Testing model...",
+  "@web.admin.settings.ai.companionModel.testing": {
+    "description": "Web admin, AI Services page: the button that checks the Watch Companion's own model, while the check runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.title": "Watch Companion model",
+  "@web.admin.settings.ai.companionModel.title": {
+    "description": "Web admin, AI Services page: title of a collapsible group of settings under the Watch Companion switch. “Watch Companion” is the feature's name; the group sets which AI model it uses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.embeddingProvider.connect": "Connect a provider...",
   "@web.admin.settings.ai.embeddingProvider.connect": {
     "description": "Web admin, embedding provider select (Recommendations and setup): option that opens the Add AI provider dialog.",
@@ -218306,20 +218347,6 @@
       "web"
     ]
   },
-  "web.setup.choices.shareLabel": "Share skip times with Silo",
-  "@web.setup.choices.shareLabel": {
-    "description": "Web first-run setup, choices screen: label of the switch that shares this server's skip markers.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.choices.shareWhen": "This applies once you install a plugin that shares skip times, such as Silo’s own marker plugin.",
-  "@web.setup.choices.shareWhen": {
-    "description": "Web first-run setup, choices screen: added after the description of the sharing switch, which says what is shared.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.setup.choices.title": "A few choices",
   "@web.setup.choices.title": {
     "description": "Web first-run setup, choices screen: heading.",
@@ -218923,20 +218950,6 @@
       "web"
     ]
   },
-  "web.setup.media.chooseFolder": "Choose a folder",
-  "@web.setup.media.chooseFolder": {
-    "description": "Web first-run setup, media screen: button that opens the folder browser.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.continueWithout": "Continue without adding",
-  "@web.setup.media.continueWithout": {
-    "description": "Web first-run setup, media screen: button that goes on without adding the chosen folders, when a library already exists.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.setup.media.emptyBody": "If your files are right in this folder, use it as it is. If you expected folders here, check the MEDIA_ROOT path in your .env file.",
   "@web.setup.media.emptyBody": {
     "description": "Web first-run setup, media screen: text when the media folder has no folders in it. MEDIA_ROOT and .env are names; keep them as they are.",
@@ -218970,30 +218983,6 @@
       "web"
     ]
   },
-  "web.setup.media.foundIn": "Folders in {path}",
-  "@web.setup.media.foundIn": {
-    "description": "Web first-run setup, media screen: heading above the folders found on the server. path is a folder path such as /mnt/media.",
-    "placeholders": {
-      "path": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.includeFolder": "Add {folder}",
-  "@web.setup.media.includeFolder": {
-    "description": "Web first-run setup, media screen: accessible name of the checkbox that includes a folder. folder is the folder's name.",
-    "placeholders": {
-      "folder": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.setup.media.language": "Titles and descriptions in",
   "@web.setup.media.language": {
     "description": "Web first-run setup, media screen: label of the select with the language for titles and descriptions of all new libraries. The language name follows in the select.",
@@ -219011,13 +219000,6 @@
   "web.setup.media.later": "Add media later",
   "@web.setup.media.later": {
     "description": "Web first-run setup, media screen: button that goes on without a library.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.lede": "Choose the folders Silo should scan. It only reads your files and never changes, moves or deletes them.",
-  "@web.setup.media.lede": {
-    "description": "Web first-run setup, media screen: text under the heading.",
     "x-platforms": [
       "web"
     ]
@@ -219043,13 +219025,6 @@
       "web"
     ]
   },
-  "web.setup.media.looking": "Looking for media folders…",
-  "@web.setup.media.looking": {
-    "description": "Web first-run setup, media screen: shown while the server's folders are read.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.setup.media.metadataMissing": "Libraries you add now may have no posters or descriptions at first because the plugins that find them aren’t installed yet. Silo downloads those plugins the first time it starts, which needs an internet connection.",
   "@web.setup.media.metadataMissing": {
     "description": "Web first-run setup, media screen: warning when no online metadata provider is available.",
@@ -219067,37 +219042,6 @@
   "web.setup.media.missingTitle": "No media folder found",
   "@web.setup.media.missingTitle": {
     "description": "Web first-run setup, media screen: heading when none of the usual media folders exist on the server.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.moreFolders": "Only the first {count} folders are listed. Choose a folder to add others.",
-  "@web.setup.media.moreFolders": {
-    "description": "Web first-run setup, media screen: note under a list cut short. count is the number of folders listed, always above 1.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.nameLabel": "Library name for {folder}",
-  "@web.setup.media.nameLabel": {
-    "description": "Web first-run setup, media screen: accessible name of the field with the new library's name. folder is the folder's name.",
-    "placeholders": {
-      "folder": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.nameMissing": "Enter a name.",
-  "@web.setup.media.nameMissing": {
-    "description": "Web first-run setup, media screen: error under a chosen folder with an empty library name.",
     "x-platforms": [
       "web"
     ]
@@ -219159,32 +219103,6 @@
   "web.setup.media.title": "Add your media",
   "@web.setup.media.title": {
     "description": "Web first-run setup, media screen: heading.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.typeLabel": "Type of media in {folder}",
-  "@web.setup.media.typeLabel": {
-    "description": "Web first-run setup, media screen: accessible name of the select that says what a folder holds. folder is the folder's name.",
-    "placeholders": {
-      "folder": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.typeMissing": "Choose what this folder holds.",
-  "@web.setup.media.typeMissing": {
-    "description": "Web first-run setup, media screen: error under a chosen folder with no media type.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.setup.media.typePlaceholder": "What’s in it?",
-  "@web.setup.media.typePlaceholder": {
-    "description": "Web first-run setup, media screen: placeholder of the media type select on a folder whose type isn't known. Short: it sits in a narrow select.",
     "x-platforms": [
       "web"
     ]
