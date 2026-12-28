@@ -218284,9 +218284,145 @@
       "web"
     ]
   },
+  "web.setup.ai.descriptionsDescription": "Adds a Translate button to title pages when a description isn’t in the viewer’s language.",
+  "@web.setup.ai.descriptionsDescription": {
+    "description": "Web first-run setup, text under the switch “Translate descriptions”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.finishAnyway": "Finish without waiting",
+  "@web.setup.ai.finishAnyway": {
+    "description": "Web first-run setup, button shown when the restart takes long.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.lede": "Connect OpenAI, Gemini or a provider you run, such as Ollama, then choose what Silo uses it for. This step is optional; set it up or change it later in Admin.",
+  "@web.setup.ai.lede": {
+    "description": "Web first-run setup, text under “AI features”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.modelRequired": "Choose a model.",
+  "@web.setup.ai.modelRequired": {
+    "description": "Web first-run setup, error next to an AI model field that is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.modelsTitle": "Models to use",
+  "@web.setup.ai.modelsTitle": {
+    "description": "Web first-run setup, small heading above the AI models chosen for the features that are on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.providerNone": "No provider connected. You can finish setup without one.",
+  "@web.setup.ai.providerNone": {
+    "description": "Web first-run setup, shown under “AI provider” when there is none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.providerTitle": "AI provider",
+  "@web.setup.ai.providerTitle": {
+    "description": "Web first-run setup, small heading above the connected provider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.recommendationsDescription": "Suggests titles based on what each person watches, prepared overnight. The provider gets each title’s name, genres, cast and description, not who watched what.",
+  "@web.setup.ai.recommendationsDescription": {
+    "description": "Web first-run setup, text under the switch “Recommendations”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.removeProvider": "Remove {name}",
+  "@web.setup.ai.removeProvider": {
+    "description": "Web first-run setup, accessible label of a button that disconnects an AI provider; name is the provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartNote": "Silo restarts for a few seconds when setup finishes. Any scan in progress picks up again.",
+  "@web.setup.ai.restartNote": {
+    "description": "Web first-run setup, note beside the button “Finish setup”, shown only when a choice needs a restart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartingBody": "Silo is restarting to apply your settings. Setup finishes when it’s back.",
+  "@web.setup.ai.restartingBody": {
+    "description": "Web first-run setup, text under “Applying your settings”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartingTitle": "Applying your settings",
+  "@web.setup.ai.restartingTitle": {
+    "description": "Web first-run setup, heading shown while the server restarts at the end of setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.title": "AI features",
+  "@web.setup.ai.title": {
+    "description": "Web first-run setup, heading of the optional AI step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressHint": "For links in invitations, emails and notifications, or leave blank for home use only. This doesn’t open Silo to the internet; your domain or reverse proxy does.",
+  "@web.setup.choices.addressHint": {
+    "description": "Web first-run setup, hint under “Web address away from home”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressInvalid": "Enter a full address such as https://silo.example.com.",
+  "@web.setup.choices.addressInvalid": {
+    "description": "Web first-run setup, error under “Web address away from home”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressLabel": "Web address away from home",
+  "@web.setup.choices.addressLabel": {
+    "description": "Web first-run setup, label of an optional field for the server's public URL.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressUse": "Use {address}",
+  "@web.setup.choices.addressUse": {
+    "description": "Web first-run setup, small button that fills in the address this browser is using; address is a URL.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.choices.finish": "Finish setup",
   "@web.setup.choices.finish": {
     "description": "Web first-run setup, choices screen: main button; saves the choices and finishes setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.jellyfinDescription": "Apps made for Jellyfin, such as Infuse and Swiftfin, can sign in and play from Silo. On by default; Silo’s own apps don’t need it.",
+  "@web.setup.choices.jellyfinDescription": {
+    "description": "Web first-run setup, text under the switch “Allow Jellyfin apps to connect”.",
     "x-platforms": [
       "web"
     ]
@@ -218319,16 +218455,37 @@
       "web"
     ]
   },
-  "web.setup.choices.pushDescription": "Sends notifications to the iOS and Android apps through Silo’s relay.",
-  "@web.setup.choices.pushDescription": {
-    "description": "Web first-run setup, choices screen: description of the mobile push switch. The relay is a service Silo runs that passes notifications to Apple and Google.",
+  "web.setup.choices.pushAllow": "Allow",
+  "@web.setup.choices.pushAllow": {
+    "description": "Web first-run setup, answer to “Allow phone and tablet notifications?”.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.setup.choices.pushLabel": "Mobile notifications",
-  "@web.setup.choices.pushLabel": {
-    "description": "Web first-run setup, choices screen: label of the mobile push switch.",
+  "web.setup.choices.pushDeny": "Don’t allow",
+  "@web.setup.choices.pushDeny": {
+    "description": "Web first-run setup, answer to “Allow phone and tablet notifications?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushDescription": "To reach the iOS and Android apps, Silo sends a request through the Silo project’s push relay, then Apple or Google. The relay never receives titles, message text or names. The app fetches the content from your own server.",
+  "@web.setup.choices.pushDescription": {
+    "description": "Web first-run setup, text under “Allow phone and tablet notifications?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushRequired": "Choose whether to allow phone and tablet notifications.",
+  "@web.setup.choices.pushRequired": {
+    "description": "Web first-run setup, error when neither answer was picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushTitle": "Allow phone and tablet notifications?",
+  "@web.setup.choices.pushTitle": {
+    "description": "Web first-run setup, consent question about mobile push notifications.",
     "x-platforms": [
       "web"
     ]
@@ -218910,18 +219067,6 @@
       "web"
     ]
   },
-  "web.setup.media.add": "{count, plural, one {Add # library} other {Add # libraries}}",
-  "@web.setup.media.add": {
-    "description": "Web first-run setup, media screen: main button; adds the chosen folders as libraries. count is the number of folders chosen, at least 1.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.setup.media.addFailed": "Couldn’t add this library.",
   "@web.setup.media.addFailed": {
     "description": "Web first-run setup, media screen: error under a folder when the server gives no reason.",
@@ -219351,6 +219496,13 @@
       "web"
     ]
   },
+  "web.setup.progress.ai": "AI",
+  "@web.setup.progress.ai": {
+    "description": "Web first-run setup, progress list: the optional last step, about AI features.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.progress.choices": "Choices",
   "@web.setup.progress.choices": {
     "description": "Web first-run setup progress: the step with a few settings.",
@@ -219449,6 +219601,20 @@
       "web"
     ]
   },
+  "web.setup.ready.addressAway": "Away from home",
+  "@web.setup.ready.addressAway": {
+    "description": "Web first-run setup, label of the address to use from anywhere.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.addressHome": "At home",
+  "@web.setup.ready.addressHome": {
+    "description": "Web first-run setup, label of the address to use on the home network.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.ready.copied": "Address copied",
   "@web.setup.ready.copied": {
     "description": "Web first-run setup, last screen: message after the server's address was copied.",
@@ -219466,6 +219632,13 @@
   "web.setup.ready.deviceBody": "Install the Silo app, enter this address, and sign in with the account you just created.",
   "@web.setup.ready.deviceBody": {
     "description": "Web first-run setup, last screen: text above the server's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceBodyBoth": "Install the Silo app, enter one of these addresses, and sign in with the account you just created.",
+  "@web.setup.ready.deviceBodyBoth": {
+    "description": "Web first-run setup, text above two addresses, one for at home and one for away from home.",
     "x-platforms": [
       "web"
     ]
@@ -219492,6 +219665,13 @@
   "web.setup.ready.goHome": "Go to Home",
   "@web.setup.ready.goHome": {
     "description": "Web first-run setup, last screen: main button before any title is available; opens the Home page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeArriving": "Titles are arriving while Silo fetches posters. You can start watching now.",
+  "@web.setup.ready.ledeArriving": {
+    "description": "Web first-run setup, text under “Silo is ready”.",
     "x-platforms": [
       "web"
     ]
@@ -219527,6 +219707,13 @@
   "web.setup.ready.librariesTitle": "Your libraries",
   "@web.setup.ready.librariesTitle": {
     "description": "Web first-run setup, last screen: heading above the list of libraries and their scan state.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.looking": "Looking for your titles…",
+  "@web.setup.ready.looking": {
+    "description": "Web first-run setup, fills the empty poster area in the first seconds of a scan.",
     "x-platforms": [
       "web"
     ]
@@ -219583,6 +219770,20 @@
   "web.setup.ready.nextInviteDetail": "Give everyone their own account",
   "@web.setup.ready.nextInviteDetail": {
     "description": "Web first-run setup, last screen: detail under the invite link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextNotifications": "Set up notifications",
+  "@web.setup.ready.nextNotifications": {
+    "description": "Web first-run setup, link to the notification settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextNotificationsDetail": "Email, Discord, webhooks and browser notifications",
+  "@web.setup.ready.nextNotificationsDetail": {
+    "description": "Web first-run setup, text under “Set up notifications”.",
     "x-platforms": [
       "web"
     ]
@@ -219669,16 +219870,84 @@
       "web"
     ]
   },
-  "web.setup.ready.waitingForPosters": "Posters appear here as Silo finds your titles.",
-  "@web.setup.ready.waitingForPosters": {
-    "description": "Web first-run setup, last screen: shown in the empty space where posters will appear during the first scan.",
+  "web.setup.ready.watch": "Start watching",
+  "@web.setup.ready.watch": {
+    "description": "Web first-run setup, last screen: main button when titles are available; opens Home.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.setup.ready.watch": "Start watching",
-  "@web.setup.ready.watch": {
-    "description": "Web first-run setup, last screen: main button when titles are available; opens Home.",
+  "web.setup.s3.body": "Silo tests the bucket, saves these settings and restarts on its own, then setup continues. Choose S3 now if you want it; moving later means copying the files.",
+  "@web.setup.s3.body": {
+    "description": "Web first-run setup, dialog text under “Save artwork in S3”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.endpointHint": "Phones, TVs and browsers download posters straight from this address. Don’t use an address only this server can reach.",
+  "@web.setup.s3.endpointHint": {
+    "description": "Web first-run setup, hint under the field “Endpoint” of the dialog “Save artwork in S3”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.folderHint": "Optional. Silo creates a folder for artwork and one for private files inside it, or at the top of the bucket if left blank.",
+  "@web.setup.s3.folderHint": {
+    "description": "Web first-run setup, hint under the “Folder inside the bucket” field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.keysTogether": "Enter both the access key and secret key, or leave both blank.",
+  "@web.setup.s3.keysTogether": {
+    "description": "Web first-run setup, error when only one of the two S3 keys was entered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.more": "More options",
+  "@web.setup.s3.more": {
+    "description": "Web first-run setup, button in the S3 dialog that shows or hides less common fields.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateBucket": "Bucket for private files",
+  "@web.setup.s3.privateBucket": {
+    "description": "Web first-run setup, label of an optional field for a second S3 bucket.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateBucketHint": "For profile pictures and problem reports; needed if anyone can read the main bucket. Leave blank to keep them in their own folder in the same bucket.",
+  "@web.setup.s3.privateBucketHint": {
+    "description": "Web first-run setup, hint under “Bucket for private files”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateFailed": "Private files bucket test failed: {message}",
+  "@web.setup.s3.privateFailed": {
+    "description": "Web first-run setup, error; message is the server's own explanation.",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.submit": "Test and use S3",
+  "@web.setup.s3.submit": {
+    "description": "Web first-run setup, button that tests the bucket and then starts using it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.title": "Save artwork in S3",
+  "@web.setup.s3.title": {
+    "description": "Web first-run setup, dialog title: choosing the admin's own S3 bucket for posters and artwork.",
     "x-platforms": [
       "web"
     ]
