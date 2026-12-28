@@ -41420,6 +41420,20 @@
       "roku"
     ]
   },
+  "settings.onScreenLogos.help": "Show a channel's logo in the corner of the picture. Turn it off if you are worried about screen burn-in.",
+  "@settings.onScreenLogos.help": {
+    "description": "Roku Settings > Playback: help text for the Channel logos on screen switch. Same wording as settingsManifest.tv.on_screen_logos.description.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "settings.onScreenLogos.title": "Channel logos on screen",
+  "@settings.onScreenLogos.title": {
+    "description": "Roku Settings > Playback: label of the switch that shows a TV channel's logo in a corner of the picture. Same wording as settingsManifest.tv.on_screen_logos.label.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "settings.originalLanguage": "Original language",
   "@settings.originalLanguage": {
     "description": "Option on a Roku audio language settings row meaning use the language the title was originally made in.",
@@ -41987,14 +42001,16 @@
   "@settings.playback.virtualChannels.logoHdrBrightness": {
     "description": "Settings > Playback > Virtual Channels: picker for how bright a channel's logo is drawn over HDR and Dolby Vision video. The choices are Off and percentages. Also the picker's title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.logoHdrBrightnessHelp": "For HDR and Dolby Vision titles. Off hides the logo on them. Applies to this device only.",
   "@settings.playback.virtualChannels.logoHdrBrightnessHelp": {
     "description": "Settings > Playback > Virtual Channels: help text for the Logo brightness in HDR picker. 'Off' is the picker's Off choice. The logo is a TV channel's, shown in a corner of the picture.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
@@ -42015,7 +42031,8 @@
   "@settings.playback.virtualChannels.section": {
     "description": "Apple TV Settings > Playback: section heading for matching the TV's picture format to live channels and to virtual channels (scheduled channels made from the library).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.privacyPolicy.scanPrompt": "Scan this code with your phone or tablet to read Silo's privacy policy.",
@@ -58456,7 +58473,8 @@
   "@tv.player.startFailed.only4K": {
     "description": "Live TV player: text under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.startFailed.retrying": "Trying again shortly.",
