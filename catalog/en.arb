@@ -128256,6 +128256,18 @@
       "web"
     ]
   },
+  "web.admin.settings.playback.hwAccel.outOfReach": "{vendor} graphics card found, but Silo can’t use it.",
+  "@web.admin.settings.playback.hwAccel.outOfReach": {
+    "description": "Web admin, playback settings: result of the hardware check when the server has a graphics card that Silo can’t open. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.playback.hwAccel.software": "Software",
   "@web.admin.settings.playback.hwAccel.software": {
     "description": "Web admin, Playback settings page and setup wizard: Hardware acceleration option that encodes on the CPU, without graphics hardware.",
@@ -219335,6 +219347,13 @@
       "web"
     ]
   },
+  "web.setup.playback.about": "Most files play as they are. When a device can’t play one, Silo converts it while you watch. A graphics card makes that much faster.",
+  "@web.setup.playback.about": {
+    "description": "Web first-run setup, Playback screen: text under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.playback.allow4kDescription": "Heavy load on most hardware.",
   "@web.setup.playback.allow4kDescription": {
     "description": "Web first-run setup wizard, playback step: help text under the 4K transcoding switch.",
@@ -219377,6 +219396,13 @@
       "web"
     ]
   },
+  "web.setup.playback.downloadsDescription": "People can save movies and shows to watch offline. Silo makes a smaller or more compatible copy when a device needs one.",
+  "@web.setup.playback.downloadsDescription": {
+    "description": "Web first-run setup, Playback screen: text under the “Allow downloads” switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.playback.ffmpegPathDescription": "Leave blank to use the FFmpeg that ships with the server, at {path}.",
   "@web.setup.playback.ffmpegPathDescription": {
     "description": "Web first-run setup wizard, playback step: help text under the FFmpeg path setting. {path} is the default FFmpeg file path.",
@@ -219399,6 +219425,243 @@
   "web.setup.playback.footnote": "More in Admin › Settings › Playback.",
   "@web.setup.playback.footnote": {
     "description": "Web first-run setup wizard, playback step: note beside the buttons saying where more playback settings live. \"›\" separates menu levels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.about": "Not every device can play 4K files. Converting them while you watch is the heaviest work Silo does.",
+  "@web.setup.playback.fourK.about": {
+    "description": "Web first-run setup, Playback screen: text under “Let Silo convert 4K video?”. One of two sentences about the graphics card follows it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.allow": "Allow",
+  "@web.setup.playback.fourK.allow": {
+    "description": "Web first-run setup, Playback screen: answer to “Let Silo convert 4K video?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.deny": "Don’t allow",
+  "@web.setup.playback.fourK.deny": {
+    "description": "Web first-run setup, Playback screen: answer to “Let Silo convert 4K video?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.ifNot": "If you don’t allow it, a 4K file only plays on devices that support it, unless you also have a lower-quality version.",
+  "@web.setup.playback.fourK.ifNot": {
+    "description": "Web first-run setup, Playback screen: what happens after answering “Don’t allow” to converting 4K video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.required": "Choose whether Silo can convert 4K video.",
+  "@web.setup.playback.fourK.required": {
+    "description": "Web first-run setup, Playback screen: error when the 4K question wasn’t answered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.title": "Let Silo convert 4K video?",
+  "@web.setup.playback.fourK.title": {
+    "description": "Web first-run setup, Playback screen: question with the answers “Allow” and “Don’t allow”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.withCard": "Your graphics card makes this practical, so allowing it is recommended.",
+  "@web.setup.playback.fourK.withCard": {
+    "description": "Web first-run setup, Playback screen: follows the text about converting 4K, when a graphics card works.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.withoutCard": "Without a graphics card, most servers can’t keep up, so playback may pause.",
+  "@web.setup.playback.fourK.withoutCard": {
+    "description": "Web first-run setup, Playback screen: follows the text about converting 4K, when no graphics card works.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.blockedTitle": "Silo can’t use your {vendor} graphics card yet",
+  "@web.setup.playback.gpu.blockedTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the computer has a graphics card that Silo can’t open. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.checking": "Checking for a graphics card…",
+  "@web.setup.playback.gpu.checking": {
+    "description": "Web first-run setup, Playback screen: shown while the server tests its graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.decidedBody": "Your playback settings or transcode nodes decide how Silo converts video. You can change them in Admin after setup.",
+  "@web.setup.playback.gpu.decidedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Video conversion is already set”. Transcode nodes are other computers that convert video for Silo; Admin is the admin area’s name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.decidedTitle": "Video conversion is already set",
+  "@web.setup.playback.gpu.decidedTitle": {
+    "description": "Web first-run setup, Playback screen: heading shown instead of the graphics card check when the playback settings, or transcode nodes (other computers that convert video for Silo), already decide how video is converted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.errorHide": "Hide error",
+  "@web.setup.playback.gpu.errorHide": {
+    "description": "Web first-run setup, Playback screen: button that hides the technical error again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.errorShow": "Show error",
+  "@web.setup.playback.gpu.errorShow": {
+    "description": "Web first-run setup, Playback screen: button that shows the technical error from the graphics card test.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedBody": "Silo can see it, but a test conversion failed. Until that’s fixed, Silo converts video on the processor.",
+  "@web.setup.playback.gpu.failedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Your graphics card didn’t pass the test”. “It” is the graphics card; the processor is the computer’s CPU.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedTitle": "Your {vendor} graphics card didn’t pass the test",
+  "@web.setup.playback.gpu.failedTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the card failed its test. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedTitleGeneric": "Your graphics card didn’t pass the test",
+  "@web.setup.playback.gpu.failedTitleGeneric": {
+    "description": "Web first-run setup, Playback screen: heading when a graphics card failed its test and its brand isn’t known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.guide": "Read the full guide",
+  "@web.setup.playback.gpu.guide": {
+    "description": "Web first-run setup, Playback screen: link to the documentation about graphics cards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noDriverBody": "It’s in this server, but its driver isn’t running. Set up the {vendor} driver on the server, then restart Silo.",
+  "@web.setup.playback.gpu.noDriverBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noPermissionBody": "It’s in this server, but the account Silo runs as isn’t allowed to use it.",
+  "@web.setup.playback.gpu.noPermissionBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card; the account is the operating system user that runs Silo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noneBody": "Silo converts video on the processor. That works, though 4K can struggle. If this server has a card, <link>give Silo access to it</link>.",
+  "@web.setup.playback.gpu.noneBody": {
+    "description": "Web first-run setup, Playback screen: text under “No graphics card found”. The processor is the computer’s CPU; the link opens the documentation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noneTitle": "No graphics card found",
+  "@web.setup.playback.gpu.noneTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the server has no graphics card Silo knows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.notSharedBody": "It’s in this server, but Silo’s container doesn’t have access to it.",
+  "@web.setup.playback.gpu.notSharedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card; container means a Docker container.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyBody": "Silo ran a test conversion and will use it when converting video.",
+  "@web.setup.playback.gpu.readyBody": {
+    "description": "Web first-run setup, Playback screen: text under “Your graphics card is ready”. “It” is the graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyTitle": "Your {vendor} graphics card is ready",
+  "@web.setup.playback.gpu.readyTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the card passed its test. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyTitleGeneric": "Your graphics card is ready",
+  "@web.setup.playback.gpu.readyTitleGeneric": {
+    "description": "Web first-run setup, Playback screen: heading when a graphics card passed its test and its brand isn’t known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepCompose": "In docker-compose.yml, remove the # in front of these lines. If they aren’t there, add them under Silo’s service:",
+  "@web.setup.playback.gpu.stepCompose": {
+    "description": "Web first-run setup, Playback screen: step for giving Silo a graphics card, followed by lines of the file. docker-compose.yml is a file name, and the # marks a line as switched off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepRestart": "In the same folder, run:",
+  "@web.setup.playback.gpu.stepRestart": {
+    "description": "Web first-run setup, Playback screen: step for giving Silo a graphics card, followed by a terminal command. The folder is the one that holds docker-compose.yml.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepToolkit": "Install the <link>NVIDIA Container Toolkit</link> on the server.",
+  "@web.setup.playback.gpu.stepToolkit": {
+    "description": "Web first-run setup, Playback screen: first step for giving Silo an NVIDIA card. NVIDIA Container Toolkit is a product name; keep it in English.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepWait": "Silo restarts and this page updates on its own.",
+  "@web.setup.playback.gpu.stepWait": {
+    "description": "Web first-run setup, Playback screen: last step for giving Silo a graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.unknownTitle": "Silo couldn’t check for a graphics card",
+  "@web.setup.playback.gpu.unknownTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the check itself failed. A “Check again” button follows.",
     "x-platforms": [
       "web"
     ]
@@ -219427,6 +219690,13 @@
   "web.setup.playback.gpuToneMapMissing": "No validated hardware tone mapper found yet; enabling it here does no harm.",
   "@web.setup.playback.gpuToneMapMissing": {
     "description": "Web first-run setup wizard, playback step: status under the GPU tone mapping switch when no hardware tone mapper was found.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.heading": "Set up playback",
+  "@web.setup.playback.heading": {
+    "description": "Web first-run setup, Playback screen: page title.",
     "x-platforms": [
       "web"
     ]
@@ -219565,6 +219835,13 @@
   "web.setup.progress.media": "Media",
   "@web.setup.progress.media": {
     "description": "Web first-run setup progress: the step that adds libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.playback": "Playback",
+  "@web.setup.progress.playback": {
+    "description": "Web first-run setup, name of the step about converting video, 4K and downloads, in the row of step names at the top. Keep it to one short word if possible.",
     "x-platforms": [
       "web"
     ]
@@ -219787,6 +220064,13 @@
   "web.setup.ready.nextGraphicsDetail": "Silo didn’t find one, so it converts video on the processor",
   "@web.setup.ready.nextGraphicsDetail": {
     "description": "Web first-run setup, last screen: detail under the graphics card link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphicsWaiting": "Until it’s set up, Silo converts video on the processor",
+  "@web.setup.ready.nextGraphicsWaiting": {
+    "description": "Web first-run setup, last page: text under “Use your graphics card” when the server has a card Silo can’t use yet. The processor is the computer’s CPU.",
     "x-platforms": [
       "web"
     ]
