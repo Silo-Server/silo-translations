@@ -218888,6 +218888,13 @@
       "web"
     ]
   },
+  "web.setup.media.addFolders": "Add folders",
+  "@web.setup.media.addFolders": {
+    "description": "Web first-run setup, media screen: button on a library that opens the folder browser, where several folders can be chosen at once.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.media.adding": "Adding…",
   "@web.setup.media.adding": {
     "description": "Web first-run setup, media screen: main button while libraries are being added.",
@@ -218938,6 +218945,13 @@
   "web.setup.media.folderUnreadable": "Silo can’t read this folder. Check that the account it runs as (PUID and PGID) has access.",
   "@web.setup.media.folderUnreadable": {
     "description": "Web first-run setup, media screen: error under a folder the server couldn't open. PUID and PGID are Docker settings; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.foldersHint": "A library can have as many folders as you like, on any drive.",
+  "@web.setup.media.foldersHint": {
+    "description": "Web first-run setup, media screen: hint under the Folders label of a library.",
     "x-platforms": [
       "web"
     ]
@@ -218997,6 +219011,13 @@
   "web.setup.media.librariesFailed": "Couldn’t load your libraries.",
   "@web.setup.media.librariesFailed": {
     "description": "Web first-run setup, media screen: shown when the list of libraries can't be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.librariesLede": "Create a library for each kind of media. Silo only reads your files and never changes, moves, or deletes them.",
+  "@web.setup.media.librariesLede": {
+    "description": "Web first-run setup, media screen: text under the heading.",
     "x-platforms": [
       "web"
     ]
@@ -219150,6 +219171,13 @@
   "web.setup.media.typePlaceholder": "What’s in it?",
   "@web.setup.media.typePlaceholder": {
     "description": "Web first-run setup, media screen: placeholder of the media type select on a folder whose type isn't known. Short: it sits in a narrow select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.typeRequired": "Choose a library type.",
+  "@web.setup.media.typeRequired": {
+    "description": "Web first-run setup, media screen: error under the library types (Movies, Series and so on) when none is chosen.",
     "x-platforms": [
       "web"
     ]
