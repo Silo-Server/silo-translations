@@ -119735,6 +119735,47 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.companionModel.description": "Used for recaps and answers. Defaults to the text model.",
+  "@web.admin.settings.ai.companionModel.description": {
+    "description": "Web admin, AI Services page: description of the Watch Companion's own model field. “The text model” is the model set in the Text tile on the same page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.shared": "Text model ({model})",
+  "@web.admin.settings.ai.companionModel.shared": {
+    "description": "Web admin, AI Services page: shown in the Watch Companion's model field while it has no model of its own, as a select option or as placeholder text; it uses the text model. {model}: that model's id.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "gpt-6-luna"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.test": "Test model",
+  "@web.admin.settings.ai.companionModel.test": {
+    "description": "Web admin, AI Services page: button that checks the Watch Companion's own model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.testing": "Testing model...",
+  "@web.admin.settings.ai.companionModel.testing": {
+    "description": "Web admin, AI Services page: the button that checks the Watch Companion's own model, while the check runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.title": "Watch Companion model",
+  "@web.admin.settings.ai.companionModel.title": {
+    "description": "Web admin, AI Services page: title of a collapsible group of settings under the Watch Companion switch. “Watch Companion” is the feature's name; the group sets which AI model it uses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.embeddingProvider.connect": "Connect a provider...",
   "@web.admin.settings.ai.embeddingProvider.connect": {
     "description": "Web admin, embedding provider select (Recommendations and setup): option that opens the Add AI provider dialog.",
