@@ -41976,9 +41976,9 @@
       "roku"
     ]
   },
-  "settings.playback.virtualChannels.help": "Live TV matches dynamic range only. Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
+  "settings.playback.virtualChannels.help": "Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
   "@settings.playback.virtualChannels.help": {
-    "description": "Apple TV Settings > Playback: help shown when the Match Frame Rate or Match Dynamic Range switch for channels has focus. Live TV follows Match Dynamic Range but never Match Frame Rate; virtual channels follow both. Match Content is the name of the Apple TV system setting.",
+    "description": "Apple TV Settings > Playback: help shown when the Match Frame Rate or Match Dynamic Range switch for channels has focus. They apply to live channels and to virtual channels. Match Content is the name of the Apple TV system setting.",
     "x-platforms": [
       "apple"
     ]
@@ -42006,7 +42006,7 @@
   },
   "settings.playback.virtualChannels.matchFrameRate": "Match Frame Rate",
   "@settings.playback.virtualChannels.matchFrameRate": {
-    "description": "Apple TV Settings > Playback: switch to match the TV refresh rate to the program on a virtual channel.",
+    "description": "Apple TV Settings > Playback: switch to match the TV refresh rate to a live channel or to the program on a virtual channel.",
     "x-platforms": [
       "apple"
     ]
