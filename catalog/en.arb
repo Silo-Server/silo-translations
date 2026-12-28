@@ -44426,6 +44426,26 @@
       "android"
     ]
   },
+  "settings.subtitles.chooseLanguageNote": "Choose a preferred subtitle language. Without one, no subtitles are shown.",
+  "@settings.subtitles.chooseLanguageNote": {
+    "description": "Note under the subtitle settings while the subtitle behavior is Always on and no preferred subtitle language is set.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settings.subtitles.chooseLanguageTitle": "Choose a subtitle language",
+  "@settings.subtitles.chooseLanguageTitle": {
+    "description": "Title of the language list that opens when someone sets the subtitle behavior to Always on and no preferred subtitle language applies. Picking a language saves it together with Always on.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "settings.subtitles.color.black": "Black",
   "@settings.subtitles.color.black": {
     "description": "Android phone: subtitle color choice on Settings → Subtitles.",
