@@ -17546,6 +17546,10 @@
   "@error.playback_transport_superseded": {
     "description": "Error message shown when the server answers with the v2 problem type `playback_transport_superseded` (server title: \"Playback transport superseded\"): a media request came from a playlist that a playback change (such as a new subtitle or quality) replaced, while the playback session goes on. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.policy_lockout": "This override would stop you from managing policies, so it was not applied.",
+  "@error.policy_lockout": {
+    "description": "Shown on Admin > Policy when activating a version or turning on an override is refused, because it would deny the administrator doing it access to policy management. Nothing was changed. \"Override\" is the policy override (custom rule) being activated or turned on."
+  },
   "error.precondition_failed": "This changed since you loaded it. Reload and try again.",
   "@error.precondition_failed": {
     "description": "Error message shown when the server answers with the v2 problem type `precondition_failed` (server title: \"Precondition failed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -79233,7 +79237,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.exports.body": "Export jobs run in the background and upload finished seeds to the private internal S3 bucket.",
+  "web.admin.catalogMaintenance.exports.body": "Exports run in the background. Finished files are saved in this server’s private storage, either an S3 bucket or local disk.",
   "@web.admin.catalogMaintenance.exports.body": {
     "description": "Web admin, Maintenance page, catalog import and export: text under the export jobs heading.",
     "x-platforms": [
@@ -79333,7 +79337,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.header.body": "Queue full catalog exports, import seeds from files or S3, and watch background job progress in one place.",
+  "web.admin.catalogMaintenance.header.body": "Queue full catalog exports, import catalog seeds, and watch background job progress in one place.",
   "@web.admin.catalogMaintenance.header.body": {
     "description": "Web admin, Maintenance page, catalog import and export: text under the section heading.",
     "x-platforms": [
@@ -79375,16 +79379,16 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.bucketLabel": "Detected Bucket Artifacts",
+  "web.admin.catalogMaintenance.import.bucketLabel": "Saved exports",
   "@web.admin.catalogMaintenance.import.bucketLabel": {
-    "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing seeds found in the S3 bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing exports found in this server’s private storage.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.chooseBucketSeed": "Choose a catalog seed from the bucket",
+  "web.admin.catalogMaintenance.import.chooseBucketSeed": "Choose a saved export",
   "@web.admin.catalogMaintenance.import.chooseBucketSeed": {
-    "description": "Web admin, Maintenance page, catalog import and export: placeholder of the bucket seeds picker.",
+    "description": "Web admin, Maintenance page, catalog import and export: placeholder of the saved exports picker.",
     "x-platforms": [
       "web"
     ]
@@ -79399,6 +79403,13 @@
   "web.admin.catalogMaintenance.import.completedExportLabel": "Completed Export",
   "@web.admin.catalogMaintenance.import.completedExportLabel": {
     "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing finished exports.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.catalogMaintenance.import.conflictHelp": "This choice applies to titles, episodes, and files. Libraries already on this server only gain missing folders. Their name, type, settings, and whether they’re on don’t change. New libraries start with the default language, trailer types, and provider order, because exports don’t include them.",
+  "@web.admin.catalogMaintenance.import.conflictHelp": {
+    "description": "Web admin, Maintenance page, catalog import and export: help under the Conflict Mode picker (Skip Existing or Overwrite Existing) in the import dialog.",
     "x-platforms": [
       "web"
     ]
@@ -79473,7 +79484,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.exportJobHelp": "Silo will load the selected seed directly from the configured operational S3 bucket.",
+  "web.admin.catalogMaintenance.import.exportJobHelp": "Silo reads the selected export from where it was saved, so you don’t need to download it first.",
   "@web.admin.catalogMaintenance.import.exportJobHelp": {
     "description": "Web admin, Maintenance page, catalog import and export: help under the finished exports picker.",
     "x-platforms": [
@@ -79501,9 +79512,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.loadMoreBucket": "Load more bucket files",
+  "web.admin.catalogMaintenance.import.loadMoreBucket": "Load more",
   "@web.admin.catalogMaintenance.import.loadMoreBucket": {
-    "description": "Web admin, Maintenance page, catalog import and export: button that loads more seeds from the bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: button that loads more saved exports into the picker.",
     "x-platforms": [
       "web"
     ]
@@ -79515,9 +79526,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.noBucketSeeds": "No catalog seed objects found",
+  "web.admin.catalogMaintenance.import.noBucketSeeds": "No saved exports found",
   "@web.admin.catalogMaintenance.import.noBucketSeeds": {
-    "description": "Web admin, Maintenance page, catalog import and export: disabled entry in the bucket seeds picker when there are none.",
+    "description": "Web admin, Maintenance page, catalog import and export: disabled entry in the saved exports picker when there are none.",
     "x-platforms": [
       "web"
     ]
@@ -79578,6 +79589,13 @@
       "web"
     ]
   },
+  "web.admin.catalogMaintenance.import.savedExportsHelp": "Lists <code>catalog-seeds/*.json.gz</code> files in this server’s private storage, either an S3 bucket or local disk. Exports from other servers are included if they were put there.",
+  "@web.admin.catalogMaintenance.import.savedExportsHelp": {
+    "description": "Web admin, Maintenance page, catalog import and export: help under the saved exports picker. The text inside <code> is a file path pattern; keep it as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.catalogMaintenance.import.selectDetectedFile": "Select a detected file",
   "@web.admin.catalogMaintenance.import.selectDetectedFile": {
     "description": "Web admin, Maintenance page, catalog import and export: placeholder of the detected files picker.",
@@ -79585,9 +79603,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.sourceBucketArtifact": "Bucket Artifact",
+  "web.admin.catalogMaintenance.import.sourceBucketArtifact": "Private storage",
   "@web.admin.catalogMaintenance.import.sourceBucketArtifact": {
-    "description": "Web admin, Maintenance page, catalog import and export: source picker option: a seed stored in the S3 bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: source picker option: an export saved in this server’s private storage, which is an S3 bucket or local disk.",
     "x-platforms": [
       "web"
     ]
@@ -113676,6 +113694,33 @@
       "web"
     ]
   },
+  "web.admin.plugins.detail.uninstallKeepLinks": "Reinstalling the plugin doesn’t bring the links back, so someone who only signs in with {name} could be locked out. To keep the links, turn the plugin off instead.",
+  "@web.admin.plugins.detail.uninstallKeepLinks": {
+    "description": "Web admin, plugin page, confirmation before uninstalling a sign-in plugin (OIDC, LDAP or Tailscale): why to turn the plugin off rather than uninstall it. Links connect a person at the provider to their Silo account. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.detail.uninstallLinkedAccounts": "{count, plural, one {# account loses its link to {name}.} other {# accounts lose their link to {name}.}}",
+  "@web.admin.plugins.detail.uninstallLinkedAccounts": {
+    "description": "Web admin, plugin page, confirmation before uninstalling a sign-in plugin (OIDC, LDAP or Tailscale): how many Silo accounts are linked to a person at the provider. The accounts stay; the links are deleted. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.detail.uninstallMenu": "Uninstall...",
   "@web.admin.plugins.detail.uninstallMenu": {
     "description": "Web admin, plugin page: menu item that opens the uninstall confirmation.",
@@ -122578,6 +122623,13 @@
       "web"
     ]
   },
+  "web.admin.settings.health.state.checkAddress": "Check address",
+  "@web.admin.settings.health.state.checkAddress": {
+    "description": "Web admin, server setup health (Dashboard \"Needs attention\" notice, settings overview, sidebar dots): state of the public URL when some people can't open the saved address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.health.state.healthy": "Healthy",
   "@web.admin.settings.health.state.healthy": {
     "description": "Web admin, server setup health (Dashboard \"Needs attention\" notice, settings overview, sidebar dots): state of an item that works.",
@@ -123404,9 +123456,9 @@
       "web"
     ]
   },
-  "web.admin.settings.invitations.publicUrlMissing": "Set your server’s public URL in <link>General settings</link> to create invitation links.",
+  "web.admin.settings.invitations.publicUrlMissing": "Invitation links need a public URL that people can open. Check it in <link>General settings</link>.",
   "@web.admin.settings.invitations.publicUrlMissing": {
-    "description": "Web admin, Users page, Invitations tab: warning when the server's public URL is not set. <link> wraps a link to the General settings page.",
+    "description": "Web admin, Users page, Invitations tab: warning when the server's public URL is not set, or is an address Silo won't use in links. <link> wraps a link to the General settings page.",
     "x-platforms": [
       "web"
     ]
@@ -128769,9 +128821,9 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.allow4kDescription": "Heavy load on most hardware.",
+  "web.admin.settings.playback.transcoding.allow4kDescription": "Heavy load on most hardware. When off, 4K-only titles and 4K Live channels won’t play if their video needs converting, which a bitrate limit can cause for titles. You also can’t download 4K-only titles in a lower quality.",
   "@web.admin.settings.playback.transcoding.allow4kDescription": {
-    "description": "Web admin, Playback settings page: help under \"Allow 4K transcoding\".",
+    "description": "Web admin, Playback settings page: help under \"Allow 4K transcoding\". “Their” is the titles and channels. The bitrate limit is one an admin sets on a user or access group; it doesn’t apply to Live, the live TV feature.",
     "x-platforms": [
       "web"
     ]
@@ -129474,6 +129526,48 @@
   "web.admin.settings.providers.watchProvidersGroup": "Watch providers",
   "@web.admin.settings.providers.watchProvidersGroup": {
     "description": "Web admin, Providers settings page: heading of the group of watch-sync provider plugins.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.confirm.description": "Turn on if everyone who gets links or emails from Silo can open this address.",
+  "@web.admin.settings.publicUrl.confirm.description": {
+    "description": "Web admin, General settings page and setup wizard: description of the switch \"Everyone uses this network or VPN\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.confirm.label": "Everyone uses this network or VPN",
+  "@web.admin.settings.publicUrl.confirm.label": {
+    "description": "Web admin, General settings page and setup wizard: switch under the public URL, shown only for a home network or VPN address. Turning it on lets Silo use the address in links and emails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.private": "Only people on the same network or VPN can open links that use this address.",
+  "@web.admin.settings.publicUrl.private": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address that Silo already uses in links.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.privateHeld": "Only people on the same network or VPN can open this address. Silo won’t use it in links or emails until you confirm that everyone is on that network or VPN.",
+  "@web.admin.settings.publicUrl.privateHeld": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address nobody confirmed. The switch that confirms it is labeled \"Everyone uses this network or VPN\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.thisMachine": "Only the server itself can open this address, so Silo won’t use it in links or emails.",
+  "@web.admin.settings.publicUrl.thisMachine": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a localhost address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.unusable": "People can’t open this address, so Silo won’t use it in links or emails.",
+  "@web.admin.settings.publicUrl.unusable": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when the saved address can never work, such as 0.0.0.0.",
     "x-platforms": [
       "web"
     ]
@@ -137846,6 +137940,25 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.groupMapping.resumeDescription": "The group rules for {name} are saved but off. Turn them on to set access groups from the provider’s groups again. Accounts an administrator placed keep their group.",
+  "@web.admin.settings.signIn.groupMapping.resumeDescription": {
+    "description": "Web admin, Sign-in settings and plugin pages: body of the question shown right after a sign-in provider is turned on while its saved group rules (which set an account's access group from the provider's groups) are off. The buttons are 'Turn on' and 'Not now'. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.resumeTitle": "Turn group rules back on?",
+  "@web.admin.settings.signIn.groupMapping.resumeTitle": {
+    "description": "Web admin, Sign-in settings and plugin pages: title of the question shown right after a sign-in provider is turned on while its saved group rules (which set an account's access group from the provider's groups) are off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.groupMapping.ruleGroupLabel": "Access group of rule {position}",
   "@web.admin.settings.signIn.groupMapping.ruleGroupLabel": {
     "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's access group picker. {position} is the rule's number.",
@@ -138676,6 +138789,13 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.provider.binding.impactUnknown": "Silo couldn’t check how many accounts this affects.",
+  "@web.admin.settings.signIn.provider.binding.impactUnknown": {
+    "description": "Web admin, Sign-in settings and plugin pages: shown in the confirmation before turning off a sign-in provider or uninstalling its plugin when the account counts couldn't be loaded. The change is still possible.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.provider.binding.turnOffBlocked": "Password sign-in is off, so {name} is how everyone except break-glass admins signs in. Turn password sign-in back on first, then turn {name} off.",
   "@web.admin.settings.signIn.provider.binding.turnOffBlocked": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: shown instead of the turn-off confirmation when password sign-in is off, since the server refuses turning off the last sign-in provider then. {name}: the provider's name as shown on the login page.",
@@ -138710,6 +138830,18 @@
   "web.admin.settings.signIn.provider.binding.turnOffDescriptionBreakGlass": "Password sign-in is off, so only break-glass admins can sign in until {name} is back on. Silo accounts and their {name} connections stay intact.",
   "@web.admin.settings.signIn.provider.binding.turnOffDescriptionBreakGlass": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: confirmation text before turning a provider off while password sign-in is off. {name}: the provider's name as shown on the login page.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.provider.binding.turnOffRules": "The group rules for {name} turn off too. They stay saved for when it’s back on.",
+  "@web.admin.settings.signIn.provider.binding.turnOffRules": {
+    "description": "Web admin, Sign-in settings and plugin pages: a line in the confirmation before turning off a sign-in provider whose group rules (which set an account's access group from the provider's groups) are on. 'They' are the rules, 'it' is the provider. {name} is the provider's sign-in label, e.g. Keycloak.",
     "placeholders": {
       "name": {
         "type": "String"
@@ -163251,9 +163383,9 @@
       "web"
     ]
   },
-  "web.admin.users.passwordResetDialog.linkHintNoUrl": "Set the Silo public URL to create reset links. <link>General settings</link>",
+  "web.admin.users.passwordResetDialog.linkHintNoUrl": "Reset links need a public URL that people can open. <link>General settings</link>",
   "@web.admin.users.passwordResetDialog.linkHintNoUrl": {
-    "description": "Web: admin reset password dialog: under \"Create a link to share\" when the server's public URL is not set; <link> marks the link to General settings.",
+    "description": "Web: admin reset password dialog: under \"Create a link to share\" when the server's public URL is not set, or is an address Silo won't use in links; <link> marks the link to General settings.",
     "x-platforms": [
       "web"
     ]
@@ -201259,6 +201391,13 @@
   "web.profiles.helpers.quality.standardDescription": "Hide 4K and higher versions",
   "@web.profiles.helpers.quality.standardDescription": {
     "description": "Web profile and user access controls (profile editor, Settings → Profiles, admin user and access-group pages): explanation under the \"Standard\" maximum playback quality choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.helpers.quality.standardHint": "Titles that exist only in 4K won’t play, because this limit doesn’t convert them. To save bandwidth, set a bitrate limit instead.",
+  "@web.profiles.helpers.quality.standardHint": {
+    "description": "Web admin, access group page, user page and new user form: note under the maximum playback quality setting while it is \"Standard\", which hides 4K versions. The bitrate limits are separate settings right below it.",
     "x-platforms": [
       "web"
     ]
