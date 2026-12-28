@@ -198528,6 +198528,30 @@
       "web"
     ]
   },
+  "web.player.info.diskBuffer": "Disk buffer",
+  "@web.player.info.diskBuffer": {
+    "description": "Web player: row label in the playback info panel for the video kept on this computer's disk while it plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.info.diskBufferValue": "{size}, {time} ahead",
+  "@web.player.info.diskBufferValue": {
+    "description": "Web player: value of the Disk buffer row in the playback info panel. {size}: disk space used, already formatted, such as 422 MB. {time}: how far past the current position the stored video reaches, already formatted, such as 4:20.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "422 MB"
+      },
+      "time": {
+        "type": "String",
+        "example": "4:20"
+      }
+    }
+  },
   "web.player.info.droppedFrames": "Dropped frames",
   "@web.player.info.droppedFrames": {
     "description": "Web player: row label in the playback info panel for frames the browser skipped.",
@@ -213460,6 +213484,27 @@
   "web.settings.playback.browser.description": "Saved in this browser only. Other browsers and apps keep their own choice.",
   "@web.settings.playback.browser.description": {
     "description": "Web Settings → Playback: This browser group description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferDescription": "Keep a video buffer on disk so seeking within it is faster and playback continues if your connection slows or drops. It is cleared when playback ends, and some files buffer less or do not use it. Applies from the next video you start.",
+  "@web.settings.playback.browser.diskBufferDescription": {
+    "description": "Web Settings → Playback, This browser group: description of the Disk buffer dropdown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferLabel": "Disk buffer",
+  "@web.settings.playback.browser.diskBufferLabel": {
+    "description": "Web Settings → Playback, This browser group: label of the dropdown that sets how much disk space the video being watched may use as a buffer. Not a download.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferOff": "Off",
+  "@web.settings.playback.browser.diskBufferOff": {
+    "description": "Web Settings → Playback, This browser group: Disk buffer choice that keeps no video on disk. The other choices are sizes such as 500 MB.",
     "x-platforms": [
       "web"
     ]
