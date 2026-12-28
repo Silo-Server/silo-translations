@@ -85489,6 +85489,27 @@
       "web"
     ]
   },
+  "web.admin.common.setupBanner.action": "Finish setup",
+  "@web.admin.common.setupBanner.action": {
+    "description": "Web admin, first-run setup banner: button that opens setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.setupBanner.description": "Silo won’t look up intro and credits skip times online until setup is complete.",
+  "@web.admin.common.setupBanner.description": {
+    "description": "Web admin, first-run setup banner: text under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.setupBanner.title": "Setup isn’t finished",
+  "@web.admin.common.setupBanner.title": {
+    "description": "Web admin, banner at the top of every admin page while first-run setup is unfinished: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.subtitleAppearanceDialog.createsOverride": "Changing a value creates an override",
   "@web.admin.common.subtitleAppearanceDialog.createsOverride": {
     "description": "Web admin, subtitle appearance override dialog (device settings): footer status when the device has no override yet.",
@@ -218208,6 +218229,90 @@
       "web"
     ]
   },
+  "web.setup.choices.finish": "Finish setup",
+  "@web.setup.choices.finish": {
+    "description": "Web first-run setup, choices screen: main button; saves the choices and finishes setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.lede": "You can change any of these later in Admin.",
+  "@web.setup.choices.lede": {
+    "description": "Web first-run setup, choices screen: text under the heading. Admin is the name of the admin area.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.loadFailed": "Couldn’t load the server’s settings.",
+  "@web.setup.choices.loadFailed": {
+    "description": "Web first-run setup: shown when the settings request fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.onlineDescription": "Silo looks up when intros, recaps and credits start and end. It sends movie and show IDs, not file names, to online services such as TheIntroDB.",
+  "@web.setup.choices.onlineDescription": {
+    "description": "Web first-run setup, choices screen: description of the online skip marker switch. TheIntroDB is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.onlineLabel": "Skip intros and credits",
+  "@web.setup.choices.onlineLabel": {
+    "description": "Web first-run setup, choices screen: label of the switch that looks up skip markers online.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushDescription": "Sends notifications to the iOS and Android apps through Silo’s relay.",
+  "@web.setup.choices.pushDescription": {
+    "description": "Web first-run setup, choices screen: description of the mobile push switch. The relay is a service Silo runs that passes notifications to Apple and Google.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushLabel": "Mobile notifications",
+  "@web.setup.choices.pushLabel": {
+    "description": "Web first-run setup, choices screen: label of the mobile push switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.reload": "Load the latest settings",
+  "@web.setup.choices.reload": {
+    "description": "Web first-run setup, choices screen: button shown after a failed save; reads the settings again and drops unsaved choices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.saveFailed": "Couldn’t save your choices.",
+  "@web.setup.choices.saveFailed": {
+    "description": "Web first-run setup, choices screen: error when saving fails and the server gives no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.shareLabel": "Share skip times with Silo",
+  "@web.setup.choices.shareLabel": {
+    "description": "Web first-run setup, choices screen: label of the switch that shares this server's skip markers.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.shareWhen": "This applies once you install a plugin that shares skip times, such as Silo’s own marker plugin.",
+  "@web.setup.choices.shareWhen": {
+    "description": "Web first-run setup, choices screen: added after the description of the sharing switch, which says what is shared.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.title": "A few choices",
+  "@web.setup.choices.title": {
+    "description": "Web first-run setup, choices screen: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.connect.addressDescription": "What those apps connect to. Usually your public URL with the Jellyfin port.",
   "@web.setup.connect.addressDescription": {
     "description": "Web first-run setup wizard, connect apps step: help text under \"Address for Jellyfin apps\".",
@@ -218764,6 +218869,322 @@
       "web"
     ]
   },
+  "web.setup.media.add": "{count, plural, one {Add # library} other {Add # libraries}}",
+  "@web.setup.media.add": {
+    "description": "Web first-run setup, media screen: main button; adds the chosen folders as libraries. count is the number of folders chosen, at least 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.addFailed": "Couldn’t add this library.",
+  "@web.setup.media.addFailed": {
+    "description": "Web first-run setup, media screen: error under a folder when the server gives no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.adding": "Adding…",
+  "@web.setup.media.adding": {
+    "description": "Web first-run setup, media screen: main button while libraries are being added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.checkAgain": "Check again",
+  "@web.setup.media.checkAgain": {
+    "description": "Web first-run setup: button that repeats a check, such as looking for media folders.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.chooseFolder": "Choose a folder",
+  "@web.setup.media.chooseFolder": {
+    "description": "Web first-run setup, media screen: button that opens the folder browser.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.continueWithout": "Continue without adding",
+  "@web.setup.media.continueWithout": {
+    "description": "Web first-run setup, media screen: button that goes on without adding the chosen folders, when a library already exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.emptyBody": "If your files are right in this folder, use it as it is. If you expected folders here, check the MEDIA_ROOT path in your .env file.",
+  "@web.setup.media.emptyBody": {
+    "description": "Web first-run setup, media screen: text when the media folder has no folders in it. MEDIA_ROOT and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.emptyTitle": "No folders in {path}",
+  "@web.setup.media.emptyTitle": {
+    "description": "Web first-run setup, media screen: heading when the media folder has no folders in it. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.folderUnreadable": "Silo can’t read this folder. Check that the account it runs as (PUID and PGID) has access.",
+  "@web.setup.media.folderUnreadable": {
+    "description": "Web first-run setup, media screen: error under a folder the server couldn't open. PUID and PGID are Docker settings; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.foundIn": "Folders in {path}",
+  "@web.setup.media.foundIn": {
+    "description": "Web first-run setup, media screen: heading above the folders found on the server. path is a folder path such as /mnt/media.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.includeFolder": "Add {folder}",
+  "@web.setup.media.includeFolder": {
+    "description": "Web first-run setup, media screen: accessible name of the checkbox that includes a folder. folder is the folder's name.",
+    "placeholders": {
+      "folder": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.language": "Titles and descriptions in",
+  "@web.setup.media.language": {
+    "description": "Web first-run setup, media screen: label of the select with the language for titles and descriptions of all new libraries. The language name follows in the select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.languageHint": "Scanning starts as soon as you add a library. Changing this later means fetching everything again.",
+  "@web.setup.media.languageHint": {
+    "description": "Web first-run setup, media screen: hint under the language select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.later": "Add media later",
+  "@web.setup.media.later": {
+    "description": "Web first-run setup, media screen: button that goes on without a library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.lede": "Choose the folders Silo should scan. It only reads your files and never changes, moves or deletes them.",
+  "@web.setup.media.lede": {
+    "description": "Web first-run setup, media screen: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.librariesFailed": "Couldn’t load your libraries.",
+  "@web.setup.media.librariesFailed": {
+    "description": "Web first-run setup, media screen: shown when the list of libraries can't be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.loadFailed": "Couldn’t read the folders on this server.",
+  "@web.setup.media.loadFailed": {
+    "description": "Web first-run setup, media screen: shown when the folder list request fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.looking": "Looking for media folders…",
+  "@web.setup.media.looking": {
+    "description": "Web first-run setup, media screen: shown while the server's folders are read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.metadataMissing": "Libraries you add now may have no posters or descriptions at first because the plugins that find them aren’t installed yet. Silo downloads those plugins the first time it starts, which needs an internet connection.",
+  "@web.setup.media.metadataMissing": {
+    "description": "Web first-run setup, media screen: warning when no online metadata provider is available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.missingBody": "If Silo runs in Docker, set MEDIA_ROOT in your .env file to the folder on your server that holds your media, then recreate the container. If your media is mounted somewhere else, choose that folder.",
+  "@web.setup.media.missingBody": {
+    "description": "Web first-run setup, media screen: text when no media folder exists. MEDIA_ROOT and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.missingTitle": "No media folder found",
+  "@web.setup.media.missingTitle": {
+    "description": "Web first-run setup, media screen: heading when none of the usual media folders exist on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.moreFolders": "Only the first {count} folders are listed. Choose a folder to add others.",
+  "@web.setup.media.moreFolders": {
+    "description": "Web first-run setup, media screen: note under a list cut short. count is the number of folders listed, always above 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.nameLabel": "Library name for {folder}",
+  "@web.setup.media.nameLabel": {
+    "description": "Web first-run setup, media screen: accessible name of the field with the new library's name. folder is the folder's name.",
+    "placeholders": {
+      "folder": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.nameMissing": "Enter a name.",
+  "@web.setup.media.nameMissing": {
+    "description": "Web first-run setup, media screen: error under a chosen folder with an empty library name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.overlaps": "This overlaps with {path}. Choose one of them.",
+  "@web.setup.media.overlaps": {
+    "description": "Web first-run setup, media screen: error under a folder that contains, or is inside, another chosen or added folder. path is that other folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.restart": "Restart Silo",
+  "@web.setup.media.restart": {
+    "description": "Web first-run setup, media screen: button that restarts the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageLocal": "Posters and artwork are saved on this server. <link>Use S3 instead</link>",
+  "@web.setup.media.storageLocal": {
+    "description": "Web first-run setup, media screen: quiet line about where artwork is stored. The link opens the storage settings. S3 is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageRestartBody": "Libraries can be added after the restart, so their artwork goes to the right place.",
+  "@web.setup.media.storageRestartBody": {
+    "description": "Web first-run setup, media screen: text of the restart notice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageRestartTitle": "Restart Silo to use your new storage",
+  "@web.setup.media.storageRestartTitle": {
+    "description": "Web first-run setup, media screen: heading of a notice shown when saved storage settings wait for a restart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageS3": "Posters and artwork are saved in your S3 storage.",
+  "@web.setup.media.storageS3": {
+    "description": "Web first-run setup, media screen: quiet line about where artwork is stored when S3 is set up. S3 is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageUnknown": "Couldn’t check where artwork will be saved, so libraries can’t be added yet.",
+  "@web.setup.media.storageUnknown": {
+    "description": "Web first-run setup, media screen: shown when the server's storage status can't be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.title": "Add your media",
+  "@web.setup.media.title": {
+    "description": "Web first-run setup, media screen: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.typeLabel": "Type of media in {folder}",
+  "@web.setup.media.typeLabel": {
+    "description": "Web first-run setup, media screen: accessible name of the select that says what a folder holds. folder is the folder's name.",
+    "placeholders": {
+      "folder": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.typeMissing": "Choose what this folder holds.",
+  "@web.setup.media.typeMissing": {
+    "description": "Web first-run setup, media screen: error under a chosen folder with no media type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.typePlaceholder": "What’s in it?",
+  "@web.setup.media.typePlaceholder": {
+    "description": "Web first-run setup, media screen: placeholder of the media type select on a folder whose type isn't known. Short: it sits in a narrow select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.unreadableBody": "Set PUID and PGID in your .env file to an account that can read your media, then recreate the container.",
+  "@web.setup.media.unreadableBody": {
+    "description": "Web first-run setup, media screen: text when the media folder can't be opened. PUID, PGID and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.unreadableTitle": "Silo can’t read {path}",
+  "@web.setup.media.unreadableTitle": {
+    "description": "Web first-run setup, media screen: heading when the media folder exists but can't be opened. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.useRoot": "Use {path}",
+  "@web.setup.media.useRoot": {
+    "description": "Web first-run setup, media screen: button that adds the media folder itself. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.playback.allow4kDescription": "Heavy load on most hardware.",
   "@web.setup.playback.allow4kDescription": {
     "description": "Web first-run setup wizard, playback step: help text under the 4K transcoding switch.",
@@ -218963,6 +219384,34 @@
       "web"
     ]
   },
+  "web.setup.progress.account": "Account",
+  "@web.setup.progress.account": {
+    "description": "Web first-run setup progress: the step that creates the first account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.choices": "Choices",
+  "@web.setup.progress.choices": {
+    "description": "Web first-run setup progress: the step with a few settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.label": "Setup progress",
+  "@web.setup.progress.label": {
+    "description": "Web first-run setup: accessible name of the progress list at the top.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.media": "Media",
+  "@web.setup.progress.media": {
+    "description": "Web first-run setup progress: the step that adds libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.rail.account": "Account",
   "@web.setup.rail.account": {
     "description": "Web first-run setup wizard: step list beside the content, and the label of the matching line in the recap on the final screen. Step that creates the admin account.",
@@ -219029,6 +219478,247 @@
   "web.setup.rail.subtitles": "Subtitles",
   "@web.setup.rail.subtitles": {
     "description": "Web first-run setup wizard: step list beside the content, and the label of the matching line in the recap on the final screen. Step that turns on subtitle download sources.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.addLibrary": "Add a library",
+  "@web.setup.ready.addLibrary": {
+    "description": "Web first-run setup, last screen: main button when no library exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.copied": "Address copied",
+  "@web.setup.ready.copied": {
+    "description": "Web first-run setup, last screen: message after the server's address was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.copyAddress": "Copy address",
+  "@web.setup.ready.copyAddress": {
+    "description": "Web first-run setup, last screen: button that copies the server's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceBody": "Install the Silo app, enter this address, and sign in with the account you just created.",
+  "@web.setup.ready.deviceBody": {
+    "description": "Web first-run setup, last screen: text above the server's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceLocalhost": "You’re on the server itself, so this browser’s address won’t work on other devices. In the app, use the server’s IP address on your network with port {port}.",
+  "@web.setup.ready.deviceLocalhost": {
+    "description": "Web first-run setup, last screen: shown instead of the address when the page was opened through localhost. port is a number.",
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceTitle": "Watch on your phone, tablet or TV",
+  "@web.setup.ready.deviceTitle": {
+    "description": "Web first-run setup, last screen: heading of the part about the Silo apps.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.goHome": "Go to Home",
+  "@web.setup.ready.goHome": {
+    "description": "Web first-run setup, last screen: main button before any title is available; opens the Home page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeDone": "Your media is in. Time to watch something.",
+  "@web.setup.ready.ledeDone": {
+    "description": "Web first-run setup, last screen: text under the heading when titles are available and no scan runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeNoLibraries": "All that’s missing is something to watch. Add a library when your media is ready.",
+  "@web.setup.ready.ledeNoLibraries": {
+    "description": "Web first-run setup, last screen: text under the heading when no library was added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeNothingFound": "Silo hasn’t found any titles yet. Check your libraries below.",
+  "@web.setup.ready.ledeNothingFound": {
+    "description": "Web first-run setup, last screen: text under the heading when no scan runs and no title was found.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeScanning": "Silo is scanning your media. You can start watching as soon as titles appear.",
+  "@web.setup.ready.ledeScanning": {
+    "description": "Web first-run setup, last screen: text under the heading while libraries are scanned.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.librariesTitle": "Your libraries",
+  "@web.setup.ready.librariesTitle": {
+    "description": "Web first-run setup, last screen: heading above the list of libraries and their scan state.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextDownloads": "Allow downloads",
+  "@web.setup.ready.nextDownloads": {
+    "description": "Web first-run setup, last screen: link to the download settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextDownloadsDetail": "Save movies and shows to watch offline",
+  "@web.setup.ready.nextDownloadsDetail": {
+    "description": "Web first-run setup, last screen: detail under the downloads link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphics": "Use your graphics card",
+  "@web.setup.ready.nextGraphics": {
+    "description": "Web first-run setup, last screen: link to the playback settings, shown when Silo found no working video hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphicsDetail": "Silo didn’t find one, so it converts video on the processor",
+  "@web.setup.ready.nextGraphicsDetail": {
+    "description": "Web first-run setup, last screen: detail under the graphics card link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextHistory": "Bring your watch history",
+  "@web.setup.ready.nextHistory": {
+    "description": "Web first-run setup, last screen: link to the history import page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextHistoryDetail": "From Plex, Jellyfin or Emby",
+  "@web.setup.ready.nextHistoryDetail": {
+    "description": "Web first-run setup, last screen: detail under the history import link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextInvite": "Invite people",
+  "@web.setup.ready.nextInvite": {
+    "description": "Web first-run setup, last screen: link to the users page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextInviteDetail": "Give everyone their own account",
+  "@web.setup.ready.nextInviteDetail": {
+    "description": "Web first-run setup, last screen: detail under the invite link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextRemote": "Watch away from home",
+  "@web.setup.ready.nextRemote": {
+    "description": "Web first-run setup, last screen: link to the setting for the server's public address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextRemoteDetail": "Set the address people use outside your network",
+  "@web.setup.ready.nextRemoteDetail": {
+    "description": "Web first-run setup, last screen: detail under the link about access from outside. Invitation links use the same address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextSubtitles": "Find missing subtitles",
+  "@web.setup.ready.nextSubtitles": {
+    "description": "Web first-run setup, last screen: link to the subtitle provider settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextSubtitlesDetail": "Connect OpenSubtitles, SubDL or SubSource",
+  "@web.setup.ready.nextSubtitlesDetail": {
+    "description": "Web first-run setup, last screen: detail under the subtitles link. The names are products.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextTitle": "When you’re ready",
+  "@web.setup.ready.nextTitle": {
+    "description": "Web first-run setup, last screen: heading above links to optional setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanDone": "Scanned",
+  "@web.setup.ready.scanDone": {
+    "description": "Web first-run setup, last screen: state of a library whose scan finished.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanNone": "Not scanned yet",
+  "@web.setup.ready.scanNone": {
+    "description": "Web first-run setup, last screen: state of a library with no finished or running scan. A Scan now button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanNow": "Scan now",
+  "@web.setup.ready.scanNow": {
+    "description": "Web first-run setup, last screen: button that starts a library's scan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanPercent": "Scanning, {percent}",
+  "@web.setup.ready.scanPercent": {
+    "description": "Web first-run setup, last screen: state of a library being scanned. percent is a formatted percentage.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanQueued": "Waiting to scan",
+  "@web.setup.ready.scanQueued": {
+    "description": "Web first-run setup, last screen: state of a library whose scan is queued.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanRunning": "Scanning…",
+  "@web.setup.ready.scanRunning": {
+    "description": "Web first-run setup, last screen: state of a library being scanned, before the share done is known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.waitingForPosters": "Posters appear here as Silo finds your titles.",
+  "@web.setup.ready.waitingForPosters": {
+    "description": "Web first-run setup, last screen: shown in the empty space where posters will appear during the first scan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.watch": "Start watching",
+  "@web.setup.ready.watch": {
+    "description": "Web first-run setup, last screen: main button when titles are available; opens Home.",
     "x-platforms": [
       "web"
     ]
