@@ -99992,6 +99992,20 @@
       "web"
     ]
   },
+  "web.admin.historyImport.sourceDialog.enabledHint": "Lets admins run imports from this server. People allowed to import from servers you set up can also use it with their own Emby sign-in or Plex token.",
+  "@web.admin.historyImport.sourceDialog.enabledHint": {
+    "description": "Web admin, History Import page, add or edit server dialog: help text under the Enabled switch for an Emby or Plex server. In their own settings, people can pick this server and enter their own Emby username and password, or paste their own Plex token.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.sourceDialog.enabledHintJellyfin": "Lets admins run imports from this server.",
+  "@web.admin.historyImport.sourceDialog.enabledHintJellyfin": {
+    "description": "Web admin, History Import page, add or edit server dialog: help text under the Enabled switch for a Jellyfin server. People's own Jellyfin imports can't use a saved server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.historyImport.sourceDialog.name": "Name",
   "@web.admin.historyImport.sourceDialog.name": {
     "description": "Web admin, History Import page, add or edit server dialog: label of the server name field.",
@@ -122464,7 +122478,7 @@
       "web"
     ]
   },
-  "web.admin.settings.general.network.publicUrl.description": "The HTTPS address used to reach Silo. Needed for WebSocket connections, sign-in redirects, and email links.",
+  "web.admin.settings.general.network.publicUrl.description": "Use an HTTPS address people can reach for email links, sign-in redirects and WebSockets. If this is blank, TV sign-in QR codes use the address the TV connects to. Your phone may need to join the same network.",
   "@web.admin.settings.general.network.publicUrl.description": {
     "description": "Web admin, General settings page: what the public URL is used for.",
     "x-platforms": [
@@ -126645,9 +126659,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.discord.artworkDescription": "Server images reveal your server URL to anyone who sees the message.",
+  "web.admin.settings.notifications.discord.artworkDescription": "For Discord messages, server channels that post to Discord, and plugins that receive artwork. Server images reveal your server URL to anyone who sees the message.",
   "@web.admin.settings.notifications.discord.artworkDescription": {
-    "description": "Web admin, Notifications page, Discord: description of the artwork select.",
+    "description": "Web admin, Notifications page, Shared delivery settings: description of the Artwork select, which decides the images in Discord messages, server channels that post to Discord, and plugin notifications.",
     "x-platforms": [
       "web"
     ]
@@ -127020,9 +127034,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.inApp.description": "Notification inbox in the web, mobile, and TV apps.",
+  "web.admin.settings.notifications.inApp.description": "Shows the notification inbox in apps that support it. When off, Silo hides the inbox but keeps adding notifications to it.",
   "@web.admin.settings.notifications.inApp.description": {
-    "description": "Web admin, Notifications page: description of the in-app inbox channel.",
+    "description": "Web admin, Notifications page: description of the In-app channel switch. Turning it off hides the inbox; notifications are still stored in it.",
     "x-platforms": [
       "web"
     ]
@@ -127969,6 +127983,58 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.shared.description": "These apply to several channels, even when Discord or personal webhooks are off.",
+  "@web.admin.settings.notifications.shared.description": {
+    "description": "Web admin, Notifications page, Shared delivery settings: description under the heading. Discord and personal webhooks are channels with their own switch on the same page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffMayStop": "Server channels that will stop posting if their host has a private address: {names}.",
+  "@web.admin.settings.notifications.shared.privateOffMayStop": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving. {names}: list of the server channels on a host name, which may or may not have a private address.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffPersonal": "Personal webhooks to private addresses will stop.",
+  "@web.admin.settings.notifications.shared.privateOffPersonal": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving, while personal webhooks are on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffStops": "Server channels that will stop posting: {names}. This happens even if personal webhooks are off.",
+  "@web.admin.settings.notifications.shared.privateOffStops": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving. {names}: list of the server channels on a private address.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffUnknown": "Server channels with a private address will stop posting.",
+  "@web.admin.settings.notifications.shared.privateOffUnknown": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving, when the list of server channels could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.title": "Shared delivery settings",
+  "@web.admin.settings.notifications.shared.title": {
+    "description": "Web admin, Notifications page: heading of the group with settings that several notification channels use.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.title": "Notifications",
   "@web.admin.settings.notifications.title": {
     "description": "Web admin, Notifications page: page title.",
@@ -128004,9 +128070,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.webhooks.allowPrivateDescription": "Allows localhost and LAN addresses. For development only.",
+  "web.admin.settings.notifications.webhooks.allowPrivateDescription": "For personal webhooks and server channels. Allows localhost and LAN addresses. For development only.",
   "@web.admin.settings.notifications.webhooks.allowPrivateDescription": {
-    "description": "Web admin, Notifications page, personal webhooks: description of the private destinations switch.",
+    "description": "Web admin, Notifications page, Shared delivery settings: description of the switch that allows webhooks to private addresses.",
     "x-platforms": [
       "web"
     ]
@@ -128056,6 +128122,13 @@
   "web.admin.settings.notifications.webhooks.privateAllowed": "Private addresses allowed",
   "@web.admin.settings.notifications.webhooks.privateAllowed": {
     "description": "Web admin, Notifications page: warning chip when webhooks may target private addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.webhooks.privateHint": "Webhooks to private addresses must be allowed under Shared delivery settings.",
+  "@web.admin.settings.notifications.webhooks.privateHint": {
+    "description": "Web admin, Notifications page: note in the Personal webhooks card and under the webhook URL field of a server channel. \"Shared delivery settings\" is the heading of a group on the same page.",
     "x-platforms": [
       "web"
     ]
@@ -128170,14 +128243,7 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.hwAccel.checkAfterRestart": "Not checked yet. Restart the server to use the saved settings.",
-  "@web.admin.settings.playback.hwAccel.checkAfterRestart": {
-    "description": "Web admin, Playback settings page: status under Hardware acceleration in place of the detection result, after a hardware or FFmpeg setting was saved and before the restart that applies it.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.settings.playback.hwAccel.checkAfterSave": "Not checked yet. Save and restart the server to use these settings.",
+  "web.admin.settings.playback.hwAccel.checkAfterSave": "Not checked yet. Save these settings to check them.",
   "@web.admin.settings.playback.hwAccel.checkAfterSave": {
     "description": "Web admin, Playback settings page: status under Hardware acceleration in place of the detection result, while a hardware or FFmpeg setting has an unsaved change.",
     "x-platforms": [
@@ -147150,6 +147216,33 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.preview.above1080p": "{count, plural, one {{count_text} program in this preview is scheduled from a 4K file, so profiles limited to 1080p can’t watch it.} other {{count_text} programs in this preview are scheduled from 4K files, so profiles limited to 1080p can’t watch them.}}",
+  "@web.admin.tv.builder.preview.above1080p": {
+    "description": "Web admin: Live TV channel builder, preview: warning about programs that some profiles see as unavailable. It holds even when the title also has a 1080p version. The limit is a profile’s, user’s or access group’s maximum playback quality. {count_text}: the number as printed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.preview.above1080pFix": "To schedule smaller versions where they exist, choose “{choice}”. It leaves out anything that exists only in 4K.",
+  "@web.admin.tv.builder.preview.above1080pFix": {
+    "description": "Web admin: Live TV channel builder, preview: follows the warning about programs scheduled from 4K files, in the same paragraph. {choice}: the name of the Available versions choice \"Skip 4K-only\", as its button shows it.",
+    "placeholders": {
+      "choice": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.preview.airtime": "Most airtime: {list}",
   "@web.admin.tv.builder.preview.airtime": {
     "description": "Web admin: Live TV channel builder, preview: the shows that take the most of the next 14 days. {list}: names with percentages.",
@@ -156452,9 +156545,9 @@
       "web"
     ]
   },
-  "web.admin.tv.settings.scratchDescription": "Disk space for live video segments.",
+  "web.admin.tv.settings.scratchDescription": "Disk space each streaming server can use for live video, shared by all its channels. Needed even with timeshifting off. When it’s full, rewind gets shorter, then the newest streams end.",
   "@web.admin.tv.settings.scratchDescription": {
-    "description": "Live TV web admin. Settings page. Help for temporary storage.",
+    "description": "Web admin, Live TV settings page, Playback group: help under the Temporary storage (GiB) field. The limit is per server that runs live streams, not per channel. Timeshifting is the Enable timeshifting switch above it.",
     "x-platforms": [
       "web"
     ]
@@ -156806,9 +156899,9 @@
       "web"
     ]
   },
-  "web.admin.tv.streamLimits.timeshiftHelp": "Let viewers pause and rewind live channels.",
+  "web.admin.tv.streamLimits.timeshiftHelp": "Let viewers pause and rewind live channels. Child profiles and profiles with a maturity limit can’t rewind.",
   "@web.admin.tv.streamLimits.timeshiftHelp": {
-    "description": "Web admin. Explanation below the timeshifting switch.",
+    "description": "Web admin, Live TV settings page: help under the Enable timeshifting switch. A maturity limit is any content rating, advisory age or excluded tag limit set on a profile.",
     "x-platforms": [
       "web"
     ]
@@ -211924,9 +212017,16 @@
       "web"
     ]
   },
-  "web.settings.notifications.reason.requests": "Requests and watchlist",
+  "web.settings.notifications.reason.requests": "Requests, watchlist, and issue updates",
   "@web.settings.notifications.reason.requests": {
-    "description": "Web Settings → Notifications: webhook dialog toggle for notifying when a requested or followed title, or a title on the profile's watchlist, arrives in the library; also listed on webhook cards.",
+    "description": "Web Settings → Notifications: toggle on a webhook or plugin destination for updates about requested or followed titles, watchlist titles that arrive in the library, and issues the profile reported (resolved, dismissed or answered by an admin); also listed on webhook cards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.reason.requestsHelp": "Issue updates can include the title and the text of the admin's reply.",
+  "@web.settings.notifications.reason.requestsHelp": {
+    "description": "Web Settings → Notifications: help under the \"Requests, watchlist, and issue updates\" toggle of a webhook or plugin destination.",
     "x-platforms": [
       "web"
     ]
@@ -212179,6 +212279,13 @@
   "web.settings.notifications.webhooks.noReasons": "No reasons selected",
   "@web.settings.notifications.webhooks.noReasons": {
     "description": "Web Settings → Notifications: webhook card: shown when every notification reason is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.webhooks.privateHint": "Private addresses work only if an admin allows them.",
+  "@web.settings.notifications.webhooks.privateHint": {
+    "description": "Web Settings → Notifications: note under the webhook URL field for people who may not be admins. A private address is one on the local network or this server.",
     "x-platforms": [
       "web"
     ]
