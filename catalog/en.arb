@@ -17546,7 +17546,7 @@
   "@error.playback_transport_superseded": {
     "description": "Error message shown when the server answers with the v2 problem type `playback_transport_superseded` (server title: \"Playback transport superseded\"): a media request came from a playlist that a playback change (such as a new subtitle or quality) replaced, while the playback session goes on. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
-  "error.policy_lockout": "This override would stop you from managing policies, so it was not applied.",
+  "error.policy_lockout": "This change would stop you from managing policies, so it was not saved.",
   "@error.policy_lockout": {
     "description": "Shown on Admin > Policy when activating a version or turning on an override is refused, because it would deny the administrator doing it access to policy management. Nothing was changed. \"Override\" is the policy override (custom rule) being activated or turned on."
   },
@@ -113694,7 +113694,7 @@
       "web"
     ]
   },
-  "web.admin.plugins.detail.uninstallKeepLinks": "Reinstalling the plugin doesn’t bring the links back, so someone who only signs in with {name} could be locked out. To keep the links, turn the plugin off instead.",
+  "web.admin.plugins.detail.uninstallKeepLinks": "Reinstalling the plugin doesn’t bring the links back, so someone who only signs in with {name} could be locked out. To keep the links, leave the plugin installed and turned off.",
   "@web.admin.plugins.detail.uninstallKeepLinks": {
     "description": "Web admin, plugin page, confirmation before uninstalling a sign-in plugin (OIDC, LDAP or Tailscale): why to turn the plugin off rather than uninstall it. Links connect a person at the provider to their Silo account. {name} is the provider's sign-in label, e.g. Keycloak.",
     "placeholders": {
