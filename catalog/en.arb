@@ -71513,6 +71513,34 @@
       "web"
     ]
   },
+  "web.admin.autoscan.off.connectBody": "Turn it on before you save the connection. Until then Silo ignores imports, and the test in Sonarr or Radarr fails.",
+  "@web.admin.autoscan.off.connectBody": {
+    "description": "Web admin, Autoscan, last step of adding a webhook source: text under “Autoscan is off”. “It” is Autoscan; the connection is the one the admin is adding in Sonarr or Radarr, which tests it when it is saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.pageBody": "Sources aren’t checked and webhooks are ignored until you turn it on.",
+  "@web.admin.autoscan.off.pageBody": {
+    "description": "Web admin, Autoscan sources: text under “Autoscan is off” above the list of sources. “It” is Autoscan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.title": "Autoscan is off",
+  "@web.admin.autoscan.off.title": {
+    "description": "Web admin, Autoscan sources: heading of the notice shown while Autoscan itself is turned off, and the status of each source meanwhile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.turnOn": "Turn on Autoscan",
+  "@web.admin.autoscan.off.turnOn": {
+    "description": "Web admin, Autoscan: button in the “Autoscan is off” notice that turns Autoscan on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.autoscan.page.disabled": "Disabled",
   "@web.admin.autoscan.page.disabled": {
     "description": "Web admin, Autoscan page: badge in the header when Autoscan is turned off.",
@@ -71816,7 +71844,7 @@
       "web"
     ]
   },
-  "web.admin.autoscan.sourceDialog.connectDescription": "The source is created and listening. Paste this into your download manager to finish.",
+  "web.admin.autoscan.sourceDialog.connectDescription": "The source is created. Paste this into your download manager to finish.",
   "@web.admin.autoscan.sourceDialog.connectDescription": {
     "description": "Web admin, Add/Edit scan source dialog: description of the add dialog once a webhook source is created.",
     "x-platforms": [
@@ -72663,6 +72691,20 @@
       "web"
     ]
   },
+  "web.admin.autoscan.webhook.address.browser": "This link uses your browser’s address. If Sonarr or Radarr can’t open it, check the public URL and local network address in General settings.",
+  "@web.admin.autoscan.webhook.address.browser": {
+    "description": "Web admin, Autoscan: shown under a webhook URL, and on a source’s row after its URL is copied, when the server has no address of its own to build it on. “Public URL” and “Local network address” are fields in General settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.webhook.address.localhost": "This link points to the computer it’s opened on, so Sonarr or Radarr may not reach Silo. Replace the address with one they can reach.",
+  "@web.admin.autoscan.webhook.address.localhost": {
+    "description": "Web admin, Autoscan: warning on a webhook source whose copied link uses localhost or a 127.x address, which only works for a program on the same computer as Silo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.autoscan.webhook.copy.copied": "Webhook URL copied",
   "@web.admin.autoscan.webhook.copy.copied": {
     "description": "Web admin, Autoscan source edit dialog, webhook URL field: toast after the webhook URL was copied.",
@@ -72848,7 +72890,7 @@
       "web"
     ]
   },
-  "web.admin.autoscan.webhook.instructions.testDelivery": "Save the connection in your download manager. You can use its <b>Test</b> button — Silo accepts test payloads and will show the delivery on this source.",
+  "web.admin.autoscan.webhook.instructions.testDelivery": "Once Autoscan is on, use <b>Test</b> in Sonarr or Radarr, then save the connection.",
   "@web.admin.autoscan.webhook.instructions.testDelivery": {
     "description": "Web admin, Autoscan source dialog, webhook setup steps: closing text. <b> marks the name of Sonarr/Radarr's Test button; keep it in English.",
     "x-platforms": [
@@ -81341,6 +81383,13 @@
   "web.admin.common.connectionCheck.result.redisConnected": "Redis connection successful.",
   "@web.admin.common.connectionCheck.result.redisConnected": {
     "description": "Web admin, settings pages, connection check result sent by the server: the Redis check succeeded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.connectionCheck.result.s3ClientAddressFailed": "Storage works, but this server couldn't download a test file from the client address. Check that the address reaches the same storage.",
+  "@web.admin.common.connectionCheck.result.s3ClientAddressFailed": {
+    "description": "Web admin, result of Check connection for S3 public storage: the storage itself passed, but a test download through the \"Address clients download from\" setting failed.",
     "x-platforms": [
       "web"
     ]
@@ -121690,6 +121739,18 @@
       "web"
     ]
   },
+  "web.admin.settings.compatibilityProxies.jellyfin.useAddress": "Use {address}",
+  "@web.admin.settings.compatibilityProxies.jellyfin.useAddress": {
+    "description": "Web admin, Compatibility settings page: button under the warning that the address for Jellyfin apps only works on the server. Puts the suggested address in the field; the admin still saves it. address is a web address such as http://192.168.1.20:8096.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.compatibilityProxies.loading": "Loading settings",
   "@web.admin.settings.compatibilityProxies.loading": {
     "description": "Web admin, Compatibility settings page: screen-reader label while the page's settings load.",
@@ -124304,9 +124365,9 @@
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.maturity.unrated.description": "Whether profiles with a maturity limit see titles with no rating or marked Not Rated. Unrecognized ratings stay hidden either way; profiles without a limit always see them.",
+  "web.admin.settings.libraryMetadata.maturity.unrated.description": "Choose whether titles with no rating or marked Not Rated pass a profile’s content rating limit. Unrecognized ratings fail that check either way. This setting has no effect on profiles without a content rating limit or on live channels.",
   "@web.admin.settings.libraryMetadata.maturity.unrated.description": {
-    "description": "Web admin, Library & Metadata settings page: what the unrated titles choice decides.",
+    "description": "Web admin, Library & Metadata settings page: what the unrated titles choice decides. Live channels are channels from a tuner or playlist; they have their own rule.",
     "x-platforms": [
       "web"
     ]
@@ -124425,6 +124486,27 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": "Matcher workers",
   "@web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": {
     "description": "Web admin, Library & Metadata settings page: label of the number of metadata lookups run at once.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.description": "Movies, shows, audiobooks and ebooks are hidden as soon as a scan finds their files gone. If the files aren’t back after this time, a scan can delete them, with their places in collections and your edits. Movies and shows with watch history or playback progress are kept.",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.description": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: what the “Keep missing titles for” picker does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.label": "Keep missing titles for",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.label": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: label of a picker for how long a title is kept after its files disappear. The picker’s choices are lengths of time, such as “7 days”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.none": "Delete right away",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.none": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: choice in the “Keep missing titles for” picker, shown only when the saved limit is zero. Titles are deleted by the scan that finds their files gone.",
     "x-platforms": [
       "web"
     ]
@@ -135158,9 +135240,9 @@
       "web"
     ]
   },
-  "web.admin.settings.search.meili.index.description": "Only needed when Silo servers share one Meilisearch.",
+  "web.admin.settings.search.meili.index.description": "Change this only when separate Silo servers share one Meilisearch. Servers with the same prefix delete each other's index.",
   "@web.admin.settings.search.meili.index.description": {
-    "description": "Web admin, Search settings page: when to change the index name prefix.",
+    "description": "Web admin, Search settings page: when to change the index name prefix, and what happens when two separate Silo servers use the same one. A cluster of nodes sharing one database counts as one server.",
     "x-platforms": [
       "web"
     ]
@@ -135224,6 +135306,18 @@
   "web.admin.settings.search.meili.semantic.label": "Match by meaning as well as words",
   "@web.admin.settings.search.meili.semantic.label": {
     "description": "Web admin, Search settings page: label of the switch for semantic search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.search.meili.semantic.notReady": "Some or all searches match words only ({reason}).",
+  "@web.admin.settings.search.meili.semantic.notReady": {
+    "description": "Web admin, Search settings page: warning under the \"Match by meaning as well as words\" switch when it is on but does not work, or works only for some media types. {reason}: why, an English phrase from the server without a period, such as \"recommendations were off when Silo started\" or \"type \"series\" only 50% of type \"series\" has embeddings\".",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -138770,6 +138864,13 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.provider.autoProvision.descriptionWithEmailMatch": "Silo first links eligible accounts by verified email. Turn this on to create a new account if there’s no match. When off, people need a connected account or a verified email match.",
+  "@web.admin.settings.signIn.provider.autoProvision.descriptionWithEmailMatch": {
+    "description": "Web admin, Sign-in provider setup. Description of Create accounts on first sign-in when Match existing accounts by email is on. The provider verifies the email address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.provider.autoProvision.label": "Create accounts on first sign-in",
   "@web.admin.settings.signIn.provider.autoProvision.label": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: label of the switch that creates a Silo account for a new person signing in with the provider.",
@@ -140365,6 +140466,13 @@
   "web.admin.settings.storage.s3.secretKey": "Secret key",
   "@web.admin.settings.storage.s3.secretKey": {
     "description": "Web admin, Storage settings page: S3 secret key field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.s3.signedEndpointDescription": "Another address of the same storage, for apps that can't reach the endpoint, such as away from home. Leave blank to use the endpoint.",
+  "@web.admin.settings.storage.s3.signedEndpointDescription": {
+    "description": "Web admin, Storage settings page: help under the \"Address clients download from\" field while download links are signed. \"Endpoint\" is the field label web.admin.settings.storage.s3.endpoint.",
     "x-platforms": [
       "web"
     ]
@@ -145347,9 +145455,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.settings.guideUnrated": "Your guide data has no ratings, so for live channels, these profiles will only see ones with a manual rating.",
+  "web.admin.tv.access.settings.guideUnrated": "Your guide data has no ratings that Silo recognizes for current or upcoming programs on enabled live channels.",
   "@web.admin.tv.access.settings.guideUnrated": {
-    "description": "Web admin, Live, Access settings: second sentence after the one about live channels without a rating (web.admin.tv.access.settings.unrated), shown when no live channel has a rated program ahead in the guide. “These profiles” are the ones with a rating limit.",
+    "description": "Web admin, Live, Access settings: follows the text about live channels without a rating (web.admin.tv.access.settings.unrated), shown when no live channel has a rated program ahead in the guide.",
     "x-platforms": [
       "web"
     ]
@@ -145490,9 +145598,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.settings.unrated": "{count, plural, one {{count_text} enabled live channel has no rating and is hidden from rating-limited profiles unless its guide lists an eligible program. Set a channel rating to make it visible.} other {{count_text} enabled live channels have no rating and are hidden from rating-limited profiles unless their guide lists an eligible program. Set a channel rating to make them visible.}} <link>Open Channels</link>",
+  "web.admin.tv.access.settings.unrated": "{count, plural, one {{count_text} enabled live channel has no rating.} other {{count_text} enabled live channels have no rating.}} Profiles with a rating limit only see such a channel if its guide lists a program within their limit, you set a channel rating within the limit, or you grant them a collection that contains it. Child profiles always need the collection. <link>Open Channels</link>",
   "@web.admin.tv.access.settings.unrated": {
-    "description": "Web admin, Live settings, Access: explains why live channels are missing for some profiles. {count} is the number and selects the plural. {count_text} is that number formatted for display. The link tag wraps the linked words.",
+    "description": "Web admin, Live settings, Access: explains why live channels are missing for some profiles and how to show them. “Such a channel” is a live channel without a rating. A collection is a channel collection. Child profiles are profiles marked as a child's. {count} is the number and selects the plural. {count_text} is that number formatted for display. The link tag wraps the linked words.",
     "placeholders": {
       "count": {
         "type": "int"
