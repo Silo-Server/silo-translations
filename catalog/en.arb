@@ -81256,7 +81256,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": "Embeddings were created with {locked}-dimension vectors, but the model now returns {current}. Reset embeddings before switching models.",
+  "web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": "Stored embeddings have {locked} dimensions. The model now returns {current}. To use this size, save the settings, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the model now returns vectors of another size. {locked}: the size of the stored embeddings. {current}: the size the model returns now. Both are whole numbers.",
     "placeholders": {
@@ -81271,7 +81271,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingLockOutOfRange": "The embedding lock records {locked}-dimension vectors; Silo stores 1 to {max}. Reset embeddings and use a model that returns at most {max} dimensions.",
+  "web.admin.common.connectionCheck.result.embeddingLockOutOfRange": "Stored embeddings have {locked} dimensions. Save a model that returns 1 to {max} dimensions, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingLockOutOfRange": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the saved record of the stored embeddings names a size Silo cannot store. {locked}: that size. {max}: the most Silo can store. Both are whole numbers.",
     "placeholders": {
@@ -81293,7 +81293,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingModelMismatch": "Embeddings were created with model \"{locked_model}\", not \"{model}\". Reset embeddings before switching models.",
+  "web.admin.common.connectionCheck.result.embeddingModelMismatch": "Stored embeddings use \"{locked_model}\". To switch to \"{model}\", save the new model, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingModelMismatch": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the stored embeddings came from another model. {locked_model}: the model that created them. {model}: the model now chosen. Both are model names, kept as entered.",
     "placeholders": {
@@ -110801,12 +110801,48 @@
       "web"
     ]
   },
+  "web.admin.nodes.deleteDialog.drain": "Drain first",
+  "@web.admin.nodes.deleteDialog.drain": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Alternative to deleting a transcode node in web admin. Starts draining without deleting it."
+  },
+  "web.admin.nodes.deleteDialog.drainHelp": "Drain stops new jobs. Wait for current jobs to finish before deleting the node.",
+  "@web.admin.nodes.deleteDialog.drainHelp": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin transcode node deletion dialog explaining the Drain first button."
+  },
+  "web.admin.nodes.deleteDialog.jobs": "The node last reported {count, plural, one {{count_text} active job} other {{count_text} active jobs}}. Deleting it can interrupt playback.",
+  "@web.admin.nodes.deleteDialog.jobs": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin transcode node deletion. {count} selects the plural and {count_text} displays the number of active jobs at the last health check.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.nodes.deleteDialog.title": "Delete node",
   "@web.admin.nodes.deleteDialog.title": {
     "description": "Web admin, Stream Nodes page: title of the dialog confirming a node deletion.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.nodes.deleteDialog.unknown": "The active job count is unavailable. Deleting this node can interrupt playback.",
+  "@web.admin.nodes.deleteDialog.unknown": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin deletion warning for a transcode node without a reliable health report."
   },
   "web.admin.nodes.deniedFolders.line": "{count, plural, one {Library folder this node may not read:} other {# library folders this node may not read:}}",
   "@web.admin.nodes.deniedFolders.line": {
@@ -111457,9 +111493,9 @@
       "web"
     ]
   },
-  "web.admin.nodes.form.urlHelpTranscode": "Must be reachable from proxy nodes and the backend server. A private/internal IP or localhost is fine — no public URL needed.",
+  "web.admin.nodes.form.urlHelpTranscode": "Use an address the server and all proxy nodes can reach. In Docker, localhost points to the current container. On another machine, it points to that machine.",
   "@web.admin.nodes.form.urlHelpTranscode": {
-    "description": "Web admin, Stream Nodes page: node dialog: help under the URL field of a transcode node.",
+    "description": "Help below the transcode node URL in the web admin node form.",
     "x-platforms": [
       "web"
     ]
@@ -112395,6 +112431,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.nodes.privateProxy": "Viewers outside your network may lose access to streams and downloads. Set Public URL to an address they can reach.",
+  "@web.admin.nodes.privateProxy": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Warning on an enabled proxy and in its web admin form when viewers would get a private address."
   },
   "web.admin.nodes.process.heapDetail": "at the last GC",
   "@web.admin.nodes.process.heapDetail": {
@@ -115391,7 +115434,7 @@
       "web"
     ]
   },
-  "web.admin.recommendations.embedding.lockConflictNoProvider": "No embedding provider is chosen. Choose a provider that serves \"{locked_model}\", or reset embeddings to use another model.",
+  "web.admin.recommendations.embedding.lockConflictNoProvider": "Choose a provider that serves \"{locked_model}\" to keep your embeddings. To switch models, save the new provider and model, restart every server, then reset embeddings.",
   "@web.admin.recommendations.embedding.lockConflictNoProvider": {
     "description": "Web admin, Recommendations page: warning sent by the server when stored embeddings exist but no embedding provider is selected. {locked_model}: the model that created the stored embeddings, a model name kept as entered.",
     "placeholders": {
@@ -115850,7 +115893,7 @@
       "web"
     ]
   },
-  "web.admin.recommendations.reset.body": "Clears the model lock, stored embeddings, personal recommendations, and taste profiles so you can switch models. Run the Embeddings job afterward; taste profiles rebuild automatically as titles are re-embedded.",
+  "web.admin.recommendations.reset.body": "Resetting deletes all embeddings and personal recommendations and clears taste profiles and the model lock. If you’re switching models, save the new model and restart every server first. After the reset, run Embeddings. Taste profiles rebuild automatically.",
   "@web.admin.recommendations.reset.body": {
     "description": "Web admin, Recommendations page: text on the reset embeddings card.",
     "x-platforms": [
@@ -119898,6 +119941,21 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.features.autoTranslateCount": "{count, plural, one {Auto-translate is on for {count_text} library.} other {Auto-translate is on for {count_text} libraries.}}",
+  "@web.admin.settings.ai.features.autoTranslateCount": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, under Translate descriptions. {count} selects the plural and {count_text} shows the number of libraries with Auto-translate on.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.settings.ai.features.createSubtitles": "Create subtitles from audio",
   "@web.admin.settings.ai.features.createSubtitles": {
     "description": "Web admin, AI Services page: label of the transcription switch.",
@@ -119905,9 +119963,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.features.createSubtitlesDescription": "Writes timed subtitles from the audio track, on request.",
+  "web.admin.settings.ai.features.createSubtitlesDescription": "Any member can request subtitles for videos they can watch. Your speech provider may charge for each request.",
   "@web.admin.settings.ai.features.createSubtitlesDescription": {
-    "description": "Web admin, AI Services page: description of the transcription switch.",
+    "description": "Web admin, AI Services. Explains who can request transcription when Create subtitles from audio is on and warns about provider charges.",
     "x-platforms": [
       "web"
     ]
@@ -120075,6 +120133,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.modelField.unlisted": "This provider doesn’t list this model. You can still save it and test it.",
+  "@web.admin.settings.ai.modelField.unlisted": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, warning under the text model when its name is missing from the provider’s list."
+  },
   "web.admin.settings.ai.page.batchSizeInvalid": "Subtitle lines per request must be a whole number (1 or more).",
   "@web.admin.settings.ai.page.batchSizeInvalid": {
     "description": "Web admin, AI Services page: error toast on save for an invalid subtitle-lines-per-request value.",
@@ -120124,9 +120189,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.page.featuresIntro": "Nothing here runs on a schedule. Subtitle jobs start only on request; descriptions translate when queued by an admin or when someone opens a title page.",
+  "web.admin.settings.ai.page.featuresIntro": "Subtitle jobs start on request. In libraries with Auto-translate on, metadata refreshes can also queue description translations, including scheduled refreshes.",
   "@web.admin.settings.ai.page.featuresIntro": {
-    "description": "Web admin, AI Services page: introduction of the features group.",
+    "description": "Web admin, AI Services, introduction to Features. Auto-translate is a library setting.",
     "x-platforms": [
       "web"
     ]
@@ -120330,6 +120395,18 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.providers.embeddingUsageNote": "Used by {jobs}. API key changes take effect when you save. If you change the address, restart every server to resume embedding.",
+  "@web.admin.settings.ai.providers.embeddingUsageNote": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, under a provider used for embeddings. {jobs} lists the jobs that use this provider.",
+    "placeholders": {
+      "jobs": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.settings.ai.providers.keySaved": "key saved",
   "@web.admin.settings.ai.providers.keySaved": {
     "description": "Web admin, AI Services page, providers: part of a provider's tagline, after its type and host, when an API key is stored.",
@@ -120497,6 +120574,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.ai.providers.testHelp": "Test asks the provider for its model list. A provider can pass without listing models. Test a model separately to check that requests work.",
+  "@web.admin.settings.ai.providers.testHelp": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, explains the scope of Test in a provider’s settings."
   },
   "web.admin.settings.ai.providers.testing": "Testing...",
   "@web.admin.settings.ai.providers.testing": {
@@ -120838,6 +120922,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.tile.unlisted": "Model not listed",
+  "@web.admin.settings.ai.tile.unlisted": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, status on the collapsed text model when the provider omits its name."
+  },
   "web.admin.settings.ai.tuning.allowanceDescription": "Rolling window for the transcription allowance above.",
   "@web.admin.settings.ai.tuning.allowanceDescription": {
     "description": "Web admin, AI Services page: description of the allowance window select.",
@@ -120859,9 +120950,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.tuning.audioPerRequestRange": "Between 60 and 600.",
+  "web.admin.settings.ai.tuning.audioPerRequestRange": "Between 60 and 600. Doesn’t apply to subtitles created while a video is playing.",
   "@web.admin.settings.ai.tuning.audioPerRequestRange": {
-    "description": "Web admin, AI Services page: description of the audio-per-request field: the allowed range in seconds.",
+    "description": "Web admin, AI Services. Audio per request in seconds. Jobs delivering live cues to a playback session use a separate chunk size.",
     "x-platforms": [
       "web"
     ]
@@ -120901,9 +120992,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.tuning.perAccountCaption": "Counted per account and shared across all of its profiles.",
+  "web.admin.settings.ai.tuning.perAccountCaption": "All profiles share one account limit. Admins can exceed it on their primary profile or with no profile selected. Their jobs still count toward the limit for other profiles.",
   "@web.admin.settings.ai.tuning.perAccountCaption": {
-    "description": "Web admin, AI Services page: caption of the per-account limit fields.",
+    "description": "Web admin, AI Services. Admin jobs count toward shared usage even when the admin can exceed the limit.",
     "x-platforms": [
       "web"
     ]
@@ -121550,9 +121641,9 @@
       "web"
     ]
   },
-  "web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": "For example 24h.",
+  "web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": "For example 24h. After a restart, a shorter time also applies to apps that are already signed in, counted from the restart.",
   "@web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": {
-    "description": "Web admin, Compatibility settings page: description of Stay signed in for. “24h” is a duration value as typed (24 hours).",
+    "description": "Web admin, Compatibility settings, Jellyfin, Advanced: help under \"Stay signed in for\". Apps are Jellyfin apps. 24h is a duration as typed into the field.",
     "x-platforms": [
       "web"
     ]
@@ -122016,6 +122107,13 @@
       "web"
     ]
   },
+  "web.admin.settings.downloads.bandwidthProxyHint": "Without Redis, setting a bandwidth limit makes this server send downloads directly, bypassing proxy nodes.",
+  "@web.admin.settings.downloads.bandwidthProxyHint": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, Downloads settings. Hint for both the server and per-user bandwidth limits when the administrator has a proxy node."
+  },
   "web.admin.settings.downloads.budget.hint": "Applies to this server and nodes without their own budget. When exceeded, least recently used cached files are deleted first; pending downloads stay.",
   "@web.admin.settings.downloads.budget.hint": {
     "description": "Web admin, Downloads settings page: where the storage budget applies and what is deleted first when it is exceeded.",
@@ -122163,9 +122261,9 @@
       "web"
     ]
   },
-  "web.admin.settings.downloads.server.localFallback.description": "This is separate from live playback routing.",
+  "web.admin.settings.downloads.server.localFallback.description": "When off, downloads that need preparing wait for a transcode node. This setting doesn’t affect playback.",
   "@web.admin.settings.downloads.server.localFallback.description": {
-    "description": "Web admin, Downloads settings page: notes that this fallback does not affect playback routing.",
+    "description": "Web admin, Downloads settings. Help for the switch that lets the server prepare downloads locally when transcode nodes are unavailable.",
     "x-platforms": [
       "web"
     ]
@@ -122426,9 +122524,9 @@
       "web"
     ]
   },
-  "web.admin.settings.general.database.maxConnections.description": "Raise only if the logs show connection-pool waits.",
+  "web.admin.settings.general.database.maxConnections.description": "With automatic tuning on, this can also change PostgreSQL’s query memory when Silo restarts, and its connection limit at the PostgreSQL restart after that. Raise only if the logs show connection-pool waits. Each Silo server can have 8 to 180.",
   "@web.admin.settings.general.database.maxConnections.description": {
-    "description": "Web admin, General settings page: when to raise the connection pool size.",
+    "description": "Web admin, General settings, help for the PostgreSQL pool limit. Shown whether or not automatic tuning is on.",
     "x-platforms": [
       "web"
     ]
@@ -129661,9 +129759,9 @@
       "web"
     ]
   },
-  "web.admin.settings.recommendations.advanced.diversity.label": "Relevance vs. diversity (0–1)",
+  "web.admin.settings.recommendations.advanced.diversity.label": "Variety vs. relevance (0–1)",
   "@web.admin.settings.recommendations.advanced.diversity.label": {
-    "description": "Web admin, Recommendations page: label of the diversity versus relevance balance, a number from 0 to 1.",
+    "description": "Web admin, Recommendations, label for the balance between variety at 0 and relevance at 1.",
     "x-platforms": [
       "web"
     ]
@@ -129703,7 +129801,7 @@
       "web"
     ]
   },
-  "web.admin.settings.recommendations.embeddingLockNote": "To switch models, reset embeddings below (this deletes all stored embeddings). Switching to another provider with the same model applies after a restart.",
+  "web.admin.settings.recommendations.embeddingLockNote": "To switch models, save the new model, restart every server, then reset embeddings. If only the provider changes and the model and dimensions stay the same, keep your embeddings, and restart every server only if the address changes.",
   "@web.admin.settings.recommendations.embeddingLockNote": {
     "description": "Web admin, Recommendations page: note beside the locked embedding model.",
     "x-platforms": [
@@ -129801,6 +129899,13 @@
       "web"
     ]
   },
+  "web.admin.settings.recommendations.general.enabledHint": "After a restart, Silo sends details of existing and new titles to the embedding provider: title, type, year, description, tagline, genres, content rating, cast and character names, other credits, keywords, original language, studios, networks and countries. With semantic search on, Silo also sends what people search for. It doesn’t send watch history.",
+  "@web.admin.settings.recommendations.general.enabledHint": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, Recommendations, disclosure next to the switch that enables recommendations."
+  },
   "web.admin.settings.recommendations.general.title": "General",
   "@web.admin.settings.recommendations.general.title": {
     "description": "Web admin, Recommendations page: heading of the section with the recommendations switch.",
@@ -129857,6 +129962,20 @@
       "web"
     ]
   },
+  "web.admin.settings.redis.change": "Another server reported recently. After a restart, servers using different Redis addresses or databases won’t share events, rate limits or bandwidth limits.",
+  "@web.admin.settings.redis.change": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web General settings, why saving asks for confirmation and what happens when the Redis address or database changes."
+  },
+  "web.admin.settings.redis.confirmTitle": "Save Redis changes?",
+  "@web.admin.settings.redis.confirmTitle": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Title of the Web General settings confirmation before changing a shared Redis connection."
+  },
   "web.admin.settings.redis.db.description": "Overrides the URL’s database number. Each Silo server sharing Redis needs its own.",
   "@web.admin.settings.redis.db.description": {
     "description": "Web admin, General settings page, Redis group: what the database number does.",
@@ -129884,6 +130003,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.redis.off": "Another server or a proxy reported recently. After a restart, servers stop sharing events, each server applies its own rate and bandwidth limits, and the Apple and Android apps stop streaming through proxies.",
+  "@web.admin.settings.redis.off": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web General settings, why saving asks for confirmation and what happens when Redis is turned off. Proxies are Silo proxy nodes."
   },
   "web.admin.settings.redis.unavailable.description": "Couldn’t check saved Redis credentials or environment-managed settings. Reload this page to edit Redis settings.",
   "@web.admin.settings.redis.unavailable.description": {
@@ -142565,6 +142691,13 @@
       "web"
     ]
   },
+  "web.admin.tasks.detail.shortInterval": "Running this task this often can slow down the server.",
+  "@web.admin.tasks.detail.shortInterval": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Warning under a task interval shorter than 15 seconds. The administrator can still save it."
+  },
   "web.admin.tasks.detail.triggerType.daily": "Daily",
   "@web.admin.tasks.detail.triggerType.daily": {
     "description": "Web admin, task detail page: schedule editor trigger type: run once a day at a set time.",
@@ -142682,9 +142815,9 @@
       "web"
     ]
   },
-  "web.admin.tasks.hooks.tasks.scheduleSaved": "Schedule saved and applied on this server. Other servers load it on restart.",
+  "web.admin.tasks.hooks.tasks.scheduleSaved": "Schedule saved.",
   "@web.admin.tasks.hooks.tasks.scheduleSaved": {
-    "description": "Web admin, Scheduled Tasks pages: toast after a task's schedule is saved.",
+    "description": "Web admin, Scheduled Tasks pages: toast after a task's schedule is saved. It applies at once on this server; in a cluster the other servers check for changes every minute.",
     "x-platforms": [
       "web"
     ]
