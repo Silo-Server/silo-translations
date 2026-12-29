@@ -218443,6 +218443,46 @@
       "web"
     ]
   },
+  "web.setup.backups.enabledDescription": "Runs at 04:00 in the server’s time zone, keeps 7 copies, and backs up before upgrades.",
+  "@web.setup.backups.enabledDescription": {
+    "description": "Web first-run setup, backups screen: under the “Nightly backups” switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.lede": "Silo backs up the database and uploaded artwork, avatars, and subtitles, not your media files. Change the schedule later in Admin.",
+  "@web.setup.backups.lede": {
+    "description": "Web first-run setup, backups screen: short explanation under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.loadFailed": "Couldn’t load the server’s backup settings.",
+  "@web.setup.backups.loadFailed": {
+    "description": "Web first-run setup, backups screen: error shown when backup status or settings cannot be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.s3Summary": "Using bucket {bucket}.",
+  "@web.setup.backups.s3Summary": {
+    "description": "Web first-run setup, backups screen: shown under “In a separate S3 bucket” once a bucket is saved. {bucket} is the bucket name or path.",
+    "placeholders": {
+      "bucket": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.title": "Keep your server backed up",
+  "@web.setup.backups.title": {
+    "description": "Web first-run setup, backups screen: main heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.choices.addressHint": "For links in invitations, emails and notifications, or leave blank for home use only. This doesn’t open Silo to the internet; your domain or reverse proxy does.",
   "@web.setup.choices.addressHint": {
     "description": "Web first-run setup, hint under “Web address away from home”.",
@@ -218500,6 +218540,13 @@
   "web.setup.choices.loadFailed": "Couldn’t load the server’s settings.",
   "@web.setup.choices.loadFailed": {
     "description": "Web first-run setup: shown when the settings request fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.localAddressInvalid": "Enter a full address such as http://192.168.1.20:8080, with no path.",
+  "@web.setup.choices.localAddressInvalid": {
+    "description": "Web first-run setup, error under “Local network address”.",
     "x-platforms": [
       "web"
     ]
@@ -219296,6 +219343,20 @@
       "web"
     ]
   },
+  "web.setup.media.otherLanguages": "Other languages",
+  "@web.setup.media.otherLanguages": {
+    "description": "Web first-run setup, media screen: heading that opens the server-wide fallback and additional metadata language settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.otherLanguagesHint": "Fallback language when a title is missing, and extra languages to save during the first scan.",
+  "@web.setup.media.otherLanguagesHint": {
+    "description": "Web first-run setup, media screen: under the heading “Other languages”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.media.overlaps": "This overlaps with {path}. Choose one of them.",
   "@web.setup.media.overlaps": {
     "description": "Web first-run setup, media screen: error under a folder that contains, or is inside, another chosen or added folder. path is that other folder.",
@@ -219866,6 +219927,13 @@
       "web"
     ]
   },
+  "web.setup.progress.backups": "Backups",
+  "@web.setup.progress.backups": {
+    "description": "Web first-run setup, name of the step about automatic backups, in the row of step names at the top. Keep it to one short word if possible.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.progress.choices": "Choices",
   "@web.setup.progress.choices": {
     "description": "Web first-run setup progress: the step with a few settings.",
@@ -220098,6 +220166,13 @@
   "web.setup.ready.nextAutoscanDetail": "Let Sonarr, Radarr and other apps tell Silo when new files arrive",
   "@web.setup.ready.nextAutoscanDetail": {
     "description": "Web first-run setup, last page: under “Set up Autoscan”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextBackupsKey": "Confirm your backup key",
+  "@web.setup.ready.nextBackupsKey": {
+    "description": "Web first-run setup, last page: link title to the Backups page when S3 backups are paused waiting for SECRET_KEY confirmation.",
     "x-platforms": [
       "web"
     ]
