@@ -218532,9 +218532,9 @@
       "web"
     ]
   },
-  "web.setup.choices.pushDescription": "To reach the iOS and Android apps, Silo sends a request through the Silo project’s push relay, then Apple or Google. The relay never receives titles, message text or names. The app fetches the content from your own server.",
+  "web.setup.choices.pushDescription": "On by default; turning it off stops them on iOS and Android. Requests use the Silo project’s push relay, then Apple or Google. The relay gets no titles, message text or names; the app fetches content from your server.",
   "@web.setup.choices.pushDescription": {
-    "description": "Web first-run setup, text under “Allow phone and tablet notifications?”.",
+    "description": "Web first-run setup, Choices step: under the switch “Allow phone and tablet notifications”. “them” is the notifications.",
     "x-platforms": [
       "web"
     ]
@@ -218546,9 +218546,9 @@
       "web"
     ]
   },
-  "web.setup.choices.pushTitle": "Allow phone and tablet notifications?",
+  "web.setup.choices.pushTitle": "Allow phone and tablet notifications",
   "@web.setup.choices.pushTitle": {
-    "description": "Web first-run setup, consent question about mobile push notifications.",
+    "description": "Web first-run setup, Choices step: label of a switch that starts on, next to “Allow Jellyfin apps to connect”.",
     "x-platforms": [
       "web"
     ]
