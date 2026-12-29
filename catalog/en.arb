@@ -229223,5 +229223,221 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.setup.watch.title": "Watch for changes",
+  "@web.setup.watch.title": {
+    "description": "Web first-run setup, library editor: label of the switch that keeps a library up to date automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.description": "Silo updates this library within seconds when files are added, renamed or removed.",
+  "@web.setup.watch.description": {
+    "description": "Web first-run setup, library editor: under the switch “Watch for changes”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.checking": "Checking whether Silo can watch these folders…",
+  "@web.setup.watch.checking": {
+    "description": "Web first-run setup, library editor: shown while the server checks the chosen folders.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.ready": "This server lets Silo watch these folders. Test it to be sure changes come through.",
+  "@web.setup.watch.ready": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. The button “Test watching” follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.unsure": "{path} is on a pooled or shared drive ({filesystem}). Changes made outside this mount may not reach Silo, so test it to be sure.",
+  "@web.setup.watch.unsure": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as FUSE, never translated. The button “Test watching” follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.network": "{path} is on a network drive ({filesystem}), which doesn’t tell Silo about changes, so Silo can’t watch it.",
+  "@web.setup.watch.network": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as NFS or SMB, never translated. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.limit": "This server has reached its limit of watched folders, so Silo can’t watch {path}.",
+  "@web.setup.watch.limit": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.failed": "Silo can’t watch {path}.",
+  "@web.setup.watch.failed": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes” when watching fails for another reason. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.fallback": "The nightly scan will still find new files. To pick them up sooner, set up Autoscan after setup so Sonarr, Radarr and other apps tell Silo when files arrive.",
+  "@web.setup.watch.fallback": {
+    "description": "Web first-run setup, library editor: what to do when Silo can't watch a folder. Autoscan, Sonarr and Radarr are names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.off": "Only the nightly scan, Autoscan or “Scan now” will find new files.",
+  "@web.setup.watch.off": {
+    "description": "Web first-run setup, library editor: shown while “Watch for changes” is off. “Scan now” matches web.setup.ready.scanNow. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.try": "Test watching",
+  "@web.setup.watch.try": {
+    "description": "Web first-run setup, library editor: button that starts a one-minute test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryAgain": "Test again",
+  "@web.setup.watch.tryAgain": {
+    "description": "Web first-run setup, library editor: button that repeats the test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryTitle": "Make a new folder in {path}",
+  "@web.setup.watch.tryTitle": {
+    "description": "Web first-run setup, library editor: instruction while the test of folder watching runs. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryBody": "Any change directly in that folder counts. Silo will wait one minute and update here as soon as it sees one.",
+  "@web.setup.watch.tryBody": {
+    "description": "Web first-run setup, library editor: under web.setup.watch.tryTitle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.noChange": "A minute passed and Silo didn’t see any change in {path}.",
+  "@web.setup.watch.noChange": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.works": "Silo saw the change in {path}, so watching works. If you made a test folder, you can delete it now.",
+  "@web.setup.watch.works": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryFailed": "Silo couldn’t run the test.",
+  "@web.setup.watch.tryFailed": {
+    "description": "Web first-run setup, library editor: the request that tests folder watching failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.metadata": "Titles and artwork",
+  "@web.setup.library.metadata": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for metadata providers and local files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.metadataHint": "Which providers Silo asks, in what order, and whether to read files saved next to your media.",
+  "@web.setup.library.metadataHint": {
+    "description": "Web first-run setup, library editor: under the heading “Titles and artwork”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previews": "Previews and skip detection",
+  "@web.setup.library.previews": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for thumbnails, seek previews and finding intros and credits.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previewsHint": "Chapter thumbnails, seek previews, and finding parts to skip. These run on the processor in the background.",
+  "@web.setup.library.previewsHint": {
+    "description": "Web first-run setup, library editor: under the heading “Previews and skip detection”. Seek means moving along the playback bar, not searching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.watched": "Watching for changes",
+  "@web.setup.library.watched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server is watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.notWatched": "Can’t watch for changes",
+  "@web.setup.library.notWatched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server can't watch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscan": "Set up Autoscan",
+  "@web.setup.ready.nextAutoscan": {
+    "description": "Web first-run setup, last page: title of a next-step link, shown when a library can't be watched. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscanDetail": "Let Sonarr, Radarr and other apps tell Silo when new files arrive",
+  "@web.setup.ready.nextAutoscanDetail": {
+    "description": "Web first-run setup, last page: under “Set up Autoscan”.",
+    "x-platforms": [
+      "web"
+    ]
   }
 }
