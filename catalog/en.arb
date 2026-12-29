@@ -41424,6 +41424,20 @@
       "roku"
     ]
   },
+  "settings.onScreenLogos.help": "Show a channel's logo in the corner of the picture. Turn it off if you are worried about screen burn-in.",
+  "@settings.onScreenLogos.help": {
+    "description": "Roku Settings > Playback: help text for the Channel logos on screen switch. Same wording as settingsManifest.tv.on_screen_logos.description.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "settings.onScreenLogos.title": "Channel logos on screen",
+  "@settings.onScreenLogos.title": {
+    "description": "Roku Settings > Playback: label of the switch that shows a TV channel's logo in a corner of the picture. Same wording as settingsManifest.tv.on_screen_logos.label.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "settings.originalLanguage": "Original language",
   "@settings.originalLanguage": {
     "description": "Option on a Roku audio language settings row meaning use the language the title was originally made in.",
@@ -41991,14 +42005,16 @@
   "@settings.playback.virtualChannels.logoHdrBrightness": {
     "description": "Settings > Playback > Virtual Channels: picker for how bright a channel's logo is drawn over HDR and Dolby Vision video. The choices are Off and percentages. Also the picker's title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.logoHdrBrightnessHelp": "For HDR and Dolby Vision titles. Off hides the logo on them. Applies to this device only.",
   "@settings.playback.virtualChannels.logoHdrBrightnessHelp": {
     "description": "Settings > Playback > Virtual Channels: help text for the Logo brightness in HDR picker. 'Off' is the picker's Off choice. The logo is a TV channel's, shown in a corner of the picture.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
@@ -42019,7 +42035,8 @@
   "@settings.playback.virtualChannels.section": {
     "description": "Apple TV Settings > Playback: section heading for matching the TV's picture format to live channels and to virtual channels (scheduled channels made from the library).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.privacyPolicy.scanPrompt": "Scan this code with your phone or tablet to read Silo's privacy policy.",
@@ -58460,7 +58477,8 @@
   "@tv.player.startFailed.only4K": {
     "description": "Live TV player: text under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.startFailed.retrying": "Trying again shortly.",
@@ -218805,6 +218823,46 @@
       "web"
     ]
   },
+  "web.setup.backups.enabledDescription": "Runs at 04:00 in the server’s time zone, keeps 7 copies, and backs up before upgrades.",
+  "@web.setup.backups.enabledDescription": {
+    "description": "Web first-run setup, backups screen: under the “Nightly backups” switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.lede": "Silo backs up the database and uploaded artwork, avatars, and subtitles, not your media files. Change the schedule later in Admin.",
+  "@web.setup.backups.lede": {
+    "description": "Web first-run setup, backups screen: short explanation under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.loadFailed": "Couldn’t load the server’s backup settings.",
+  "@web.setup.backups.loadFailed": {
+    "description": "Web first-run setup, backups screen: error shown when backup status or settings cannot be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.s3Summary": "Using bucket {bucket}.",
+  "@web.setup.backups.s3Summary": {
+    "description": "Web first-run setup, backups screen: shown under “In a separate S3 bucket” once a bucket is saved. {bucket} is the bucket name or path.",
+    "placeholders": {
+      "bucket": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.title": "Keep your server backed up",
+  "@web.setup.backups.title": {
+    "description": "Web first-run setup, backups screen: main heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.choices.addressHint": "For links in invitations, emails and notifications, or leave blank for home use only. This doesn’t open Silo to the internet; your domain or reverse proxy does.",
   "@web.setup.choices.addressHint": {
     "description": "Web first-run setup, hint under “Web address away from home”.",
@@ -218866,6 +218924,13 @@
       "web"
     ]
   },
+  "web.setup.choices.localAddressInvalid": "Enter a full address such as http://192.168.1.20:8080, with no path.",
+  "@web.setup.choices.localAddressInvalid": {
+    "description": "Web first-run setup, error under “Local network address”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.choices.onlineDescription": "Silo looks up when intros, recaps and credits start and end. It sends movie and show IDs, not file names, to online services such as TheIntroDB.",
   "@web.setup.choices.onlineDescription": {
     "description": "Web first-run setup, choices screen: description of the online skip marker switch. TheIntroDB is a product name.",
@@ -218894,9 +218959,9 @@
       "web"
     ]
   },
-  "web.setup.choices.pushDescription": "To reach the iOS and Android apps, Silo sends a request through the Silo project’s push relay, then Apple or Google. The relay never receives titles, message text or names. The app fetches the content from your own server.",
+  "web.setup.choices.pushDescription": "Uses Silo Push Relay service",
   "@web.setup.choices.pushDescription": {
-    "description": "Web first-run setup, text under “Allow phone and tablet notifications?”.",
+    "description": "Web first-run setup, Choices step: short note in italics under the switch “Enable Push Notifications”. Silo Push Relay is a name.",
     "x-platforms": [
       "web"
     ]
@@ -218908,9 +218973,9 @@
       "web"
     ]
   },
-  "web.setup.choices.pushTitle": "Allow phone and tablet notifications?",
+  "web.setup.choices.pushTitle": "Enable Push Notifications",
   "@web.setup.choices.pushTitle": {
-    "description": "Web first-run setup, consent question about mobile push notifications.",
+    "description": "Web first-run setup, Choices step: label of a switch that starts on.",
     "x-platforms": [
       "web"
     ]
@@ -219434,9 +219499,44 @@
       "web"
     ]
   },
+  "web.setup.library.metadata": "Titles and artwork",
+  "@web.setup.library.metadata": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for metadata providers and local files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.metadataHint": "Which providers Silo asks, in what order, and whether to read files saved next to your media.",
+  "@web.setup.library.metadataHint": {
+    "description": "Web first-run setup, library editor: under the heading “Titles and artwork”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.library.newTitle": "New library",
   "@web.setup.library.newTitle": {
     "description": "Web first-run setup wizard, libraries step: heading of the form that adds a library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.notWatched": "Can’t watch for changes",
+  "@web.setup.library.notWatched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server can't watch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previews": "Previews and skip detection",
+  "@web.setup.library.previews": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for thumbnails, seek previews and finding intros and credits.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previewsHint": "Chapter thumbnails, seek previews, and finding parts to skip. These run on the processor in the background.",
+  "@web.setup.library.previewsHint": {
+    "description": "Web first-run setup, library editor: under the heading “Previews and skip detection”. Seek means moving along the playback bar, not searching.",
     "x-platforms": [
       "web"
     ]
@@ -219488,6 +219588,13 @@
   "web.setup.library.title": "Add your media",
   "@web.setup.library.title": {
     "description": "Web first-run setup wizard, libraries step: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.watched": "Watching for changes",
+  "@web.setup.library.watched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server is watching.",
     "x-platforms": [
       "web"
     ]
@@ -219612,6 +219719,20 @@
   "web.setup.media.missingTitle": "No media folder found",
   "@web.setup.media.missingTitle": {
     "description": "Web first-run setup, media screen: heading when none of the usual media folders exist on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.otherLanguages": "Other languages",
+  "@web.setup.media.otherLanguages": {
+    "description": "Web first-run setup, media screen: heading that opens the server-wide fallback and additional metadata language settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.otherLanguagesHint": "Fallback language when a title is missing, and extra languages to save during the first scan.",
+  "@web.setup.media.otherLanguagesHint": {
+    "description": "Web first-run setup, media screen: under the heading “Other languages”.",
     "x-platforms": [
       "web"
     ]
@@ -220186,6 +220307,13 @@
       "web"
     ]
   },
+  "web.setup.progress.backups": "Backups",
+  "@web.setup.progress.backups": {
+    "description": "Web first-run setup, name of the step about automatic backups, in the row of step names at the top. Keep it to one short word if possible.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.progress.choices": "Choices",
   "@web.setup.progress.choices": {
     "description": "Web first-run setup progress: the step with a few settings.",
@@ -220404,6 +220532,27 @@
   "web.setup.ready.looking": "Looking for your titles…",
   "@web.setup.ready.looking": {
     "description": "Web first-run setup, fills the empty poster area in the first seconds of a scan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscan": "Set up Autoscan",
+  "@web.setup.ready.nextAutoscan": {
+    "description": "Web first-run setup, last page: title of a next-step link, shown when a library can't be watched. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscanDetail": "Let Sonarr, Radarr and other apps tell Silo when new files arrive",
+  "@web.setup.ready.nextAutoscanDetail": {
+    "description": "Web first-run setup, last page: under “Set up Autoscan”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextBackupsKey": "Confirm your backup key",
+  "@web.setup.ready.nextBackupsKey": {
+    "description": "Web first-run setup, last page: link title to the Backups page when S3 backups are paused waiting for SECRET_KEY confirmation.",
     "x-platforms": [
       "web"
     ]
@@ -221337,6 +221486,166 @@
   "web.setup.subtitles.usernameKeep": "Leave blank to keep the saved username.",
   "@web.setup.subtitles.usernameKeep": {
     "description": "Web first-run setup wizard, subtitles step: help text under the OpenSubtitles username when credentials are already saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.checking": "Checking whether Silo can watch these folders…",
+  "@web.setup.watch.checking": {
+    "description": "Web first-run setup, library editor: shown while the server checks the chosen folders.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.description": "Silo updates this library within seconds when files are added, renamed or removed.",
+  "@web.setup.watch.description": {
+    "description": "Web first-run setup, library editor: under the switch “Watch for changes”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.failed": "Silo can’t watch {path}.",
+  "@web.setup.watch.failed": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes” when watching fails for another reason. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.fallback": "The nightly scan will still find new files. To pick them up sooner, set up Autoscan after setup so Sonarr, Radarr and other apps tell Silo when files arrive.",
+  "@web.setup.watch.fallback": {
+    "description": "Web first-run setup, library editor: what to do when Silo can't watch a folder. Autoscan, Sonarr and Radarr are names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.limit": "This server has reached its limit of watched folders, so Silo can’t watch {path}.",
+  "@web.setup.watch.limit": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.network": "{path} is on a network drive ({filesystem}), which doesn’t tell Silo about changes, so Silo can’t watch it.",
+  "@web.setup.watch.network": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as NFS or SMB, never translated. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.noChange": "A minute passed and Silo didn’t see any change in {path}.",
+  "@web.setup.watch.noChange": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.off": "Only the nightly scan, Autoscan or “Scan now” will find new files.",
+  "@web.setup.watch.off": {
+    "description": "Web first-run setup, library editor: shown while “Watch for changes” is off. “Scan now” matches web.setup.ready.scanNow. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.ready": "This server lets Silo watch these folders. Test it to be sure changes come through.",
+  "@web.setup.watch.ready": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. The button “Test watching” follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.title": "Watch for changes",
+  "@web.setup.watch.title": {
+    "description": "Web first-run setup, library editor: label of the switch that keeps a library up to date automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.try": "Test watching",
+  "@web.setup.watch.try": {
+    "description": "Web first-run setup, library editor: button that starts a one-minute test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryAgain": "Test again",
+  "@web.setup.watch.tryAgain": {
+    "description": "Web first-run setup, library editor: button that repeats the test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryBody": "Any change directly in that folder counts. Silo will wait one minute and update here as soon as it sees one.",
+  "@web.setup.watch.tryBody": {
+    "description": "Web first-run setup, library editor: under web.setup.watch.tryTitle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryFailed": "Silo couldn’t run the test.",
+  "@web.setup.watch.tryFailed": {
+    "description": "Web first-run setup, library editor: the request that tests folder watching failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryTitle": "Make a new folder in {path}",
+  "@web.setup.watch.tryTitle": {
+    "description": "Web first-run setup, library editor: instruction while the test of folder watching runs. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.unsure": "{path} is on a pooled or shared drive ({filesystem}). Changes made outside this mount may not reach Silo, so test it to be sure.",
+  "@web.setup.watch.unsure": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as FUSE, never translated. The button “Test watching” follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.works": "Silo saw the change in {path}, so watching works. If you made a test folder, you can delete it now.",
+  "@web.setup.watch.works": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
