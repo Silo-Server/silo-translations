@@ -58531,6 +58531,13 @@
       "roku"
     ]
   },
+  "tv.program.liveBroadcast": "Live broadcast",
+  "@tv.program.liveBroadcast": {
+    "description": "Live TV player on iPhone and iPad: mark under the title of a program that its guide marks as broadcast live, as it happens, such as a match, and not a recording. The player also shows tv.player.live, which says that the viewer is at the live point, so this one must read as a fact about the program.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "tv.program.premiere": "Premiere",
   "@tv.program.premiere": {
     "description": "Live guide, On Now, search and program details: mark on a program that its guide marks as a premiere, a film’s or a series’ first showing.",
@@ -223410,14 +223417,16 @@
   "@web.tv.guide.colorBy.channel": {
     "description": "Live TV guide, Color by: tint each program by its channel's color.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.label": "Color by",
   "@web.tv.guide.colorBy.label": {
     "description": "Live TV guide: the name of the choice of what program cells are tinted by.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.legend": "What the colors mean",
@@ -223431,14 +223440,16 @@
   "@web.tv.guide.colorBy.none": {
     "description": "Live TV guide, Color by: no tint.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.type": "Type",
   "@web.tv.guide.colorBy.type": {
     "description": "Live TV guide, Color by: tint each program by its kind (movie, series, sports, news, kids and so on).",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.compactRows": "Compact rows",
@@ -223674,56 +223685,64 @@
   "@web.tv.kind.documentary": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.kids": "Kids",
   "@web.tv.kind.kids": {
     "description": "Live TV: the kind of a program (for children), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.movie": "Movie",
   "@web.tv.kind.movie": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.music": "Music",
   "@web.tv.kind.music": {
     "description": "Live TV: the kind of a program (music videos and concerts), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.news": "News",
   "@web.tv.kind.news": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.series": "Series",
   "@web.tv.kind.series": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.shopping": "Shopping",
   "@web.tv.kind.shopping": {
     "description": "Live TV: the kind of a program (home shopping and paid programming), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.sports": "Sports",
   "@web.tv.kind.sports": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.lastTuned.resume": "Resume {channel}",
@@ -225493,28 +225512,32 @@
   "@web.tv.typeFilter.all": {
     "description": "Web, Live TV: first entry of the program type menu, and a button on the empty state: programs of every type.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.empty.body": "Channels appear here while they show a program of this type. Choose another type or show them all.",
   "@web.tv.typeFilter.empty.body": {
     "description": "Web, Live TV: explanation under Nothing of this type is on now.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.empty.title": "Nothing of this type is on now",
   "@web.tv.typeFilter.empty.title": {
     "description": "Web, Live TV: title when no channel shows a program of the chosen type at this moment.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.label": "Program type",
   "@web.tv.typeFilter.label": {
     "description": "Web, Live TV: name of the menu that keeps the guide and On Now to channels showing one type of program now, such as movies or sports.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.named": "Program type: {type}",
