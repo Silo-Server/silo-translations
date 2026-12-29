@@ -105597,16 +105597,16 @@
       "web"
     ]
   },
-  "web.admin.issues.settings.general.destination": "Send issues to",
+  "web.admin.issues.settings.general.destination": "Send new issues to",
   "@web.admin.issues.settings.general.destination": {
     "description": "Web admin, Issues settings page: label of the picker that chooses where new issues go.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.issues.settings.general.destinationDescription": "Silo always keeps every issue. A connected tracker also gets a copy and syncs status changes.",
+  "web.admin.issues.settings.general.destinationDescription": "Silo always keeps every issue. A connected tracker also gets a copy and syncs status changes. Changing this affects only new issues. Issues already linked to a tracker keep syncing until you disable that tracker.",
   "@web.admin.issues.settings.general.destinationDescription": {
-    "description": "Web admin, Issues settings page: description of the Send issues to picker.",
+    "description": "Web admin, Issues settings page: description of the Send new issues to picker.",
     "x-platforms": [
       "web"
     ]
@@ -105618,7 +105618,7 @@
       "web"
     ]
   },
-  "web.admin.issues.settings.general.enabledDescription": "Let people report issues with movies, series, seasons, and episodes from a title's page or the player.",
+  "web.admin.issues.settings.general.enabledDescription": "Let people report issues with movies, series, seasons, and episodes from a title's page or the player. While this is off, people can't open reports they already sent. Admins still can.",
   "@web.admin.issues.settings.general.enabledDescription": {
     "description": "Web admin, Issues settings page: description of the Allow issues switch.",
     "x-platforms": [
@@ -106366,7 +106366,7 @@
       "web"
     ]
   },
-  "web.admin.issues.trackers.active": "Active",
+  "web.admin.issues.trackers.active": "Gets new issues",
   "@web.admin.issues.trackers.active": {
     "description": "Web admin, Issues settings page: badge on the tracker connection new issues are sent to.",
     "x-platforms": [
@@ -106440,6 +106440,20 @@
       "web"
     ]
   },
+  "web.admin.issues.trackers.destinationOff": "While this tracker is disabled, new issues wait for it. To stop that, also choose Silo only and save.",
+  "@web.admin.issues.trackers.destinationOff": {
+    "description": "Web admin, Issues settings page: under the tracker new issues go to, while that tracker is disabled. Silo only is the option settings.general.siloOnly in the Send new issues to picker. \"Also\" means besides disabling the tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.destinationUnsaved": "Save your changes to send new issues here.",
+  "@web.admin.issues.trackers.destinationUnsaved": {
+    "description": "Web admin, Issues settings page: under a tracker the admin has chosen in the Send new issues to picker but not saved yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.trackers.edit": "Edit",
   "@web.admin.issues.trackers.edit": {
     "description": "Web admin, Issues settings page: button that edits a connection.",
@@ -106484,7 +106498,7 @@
   },
   "web.admin.issues.trackers.editor.categoriesNote": "This tracker takes {categories} issues. Other issues stay on this server.",
   "@web.admin.issues.trackers.editor.categoriesNote": {
-    "description": "Web admin, issue tracker connection dialog (Issues settings): note naming the issue categories the chosen tracker accepts. {categories} is a list of category names, such as \"Video, Audio and Subtitles\".",
+    "description": "Web admin, issue tracker connection dialog (Issues settings) and the tracker list on that page: note naming the issue categories the tracker accepts. {categories} is a list of category names, such as \"Video, Audio and Subtitles\".",
     "placeholders": {
       "categories": {
         "type": "String"
@@ -106515,7 +106529,7 @@
       "web"
     ]
   },
-  "web.admin.issues.trackers.editor.enabledDescription": "Disabling this tracker pauses syncing its issues until you enable it again.",
+  "web.admin.issues.trackers.editor.enabledDescription": "Disabling this tracker pauses syncing its issues until you enable it again. If new issues go to it, they wait too.",
   "@web.admin.issues.trackers.editor.enabledDescription": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Enabled switch.",
     "x-platforms": [
@@ -106677,6 +106691,20 @@
   "web.admin.issues.trackers.noPlugin": "No issue tracker plugins are installed. Find one in <link>Plugins</link>.",
   "@web.admin.issues.trackers.noPlugin": {
     "description": "Web admin, Issues settings page: shown when no issue tracker plugin is installed. <link>…</link>: a link to the Plugins page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.notDestination": "New issues don't go here. To change that, choose this tracker under Send new issues to and save.",
+  "@web.admin.issues.trackers.notDestination": {
+    "description": "Web admin, Issues settings page: under an enabled tracker that new issues don't go to. Send new issues to is the picker label settings.general.destination.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.notDestinationOff": "New issues don't go here. Enable this tracker before you save it under Send new issues to.",
+  "@web.admin.issues.trackers.notDestinationOff": {
+    "description": "Web admin, Issues settings page: under a disabled tracker that isn't the saved choice for new issues, also while the admin has chosen it but not saved. Silo refuses to save a disabled tracker as a new choice. Send new issues to is the picker label settings.general.destination.",
     "x-platforms": [
       "web"
     ]
@@ -117436,6 +117464,21 @@
       "web"
     ]
   },
+  "web.admin.requests.filter.newestOrderHelp": "Latest dates first, which can include titles that aren't out yet. To set a last year, use {field} under {more_options}.",
+  "@web.admin.requests.filter.newestOrderHelp": {
+    "description": "Web admin, Requests > Discover Page, row dialog, TMDB filter fields: help under the sort picker when sorting by newest. {field} is the label of the year range field (web.admin.requests.filter.released for movies, web.admin.requests.filter.firstAired for series), {more_options} the title of the collapsed box that holds it (web.home.addRow.more.title). A last year is the latest release or first-air year to include.",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "more_options": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.filter.noRatingLimit": "No limit",
   "@web.admin.requests.filter.noRatingLimit": {
     "description": "Web admin, Requests > Discover Page, row dialog, TMDB filter fields: Rating limit option that sets no limit.",
@@ -119550,6 +119593,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.chatgptConnection.disconnectDescription": "Features that use this ChatGPT plan will stop working until you choose a connected account or another text provider.",
+  "@web.admin.settings.ai.chatgptConnection.disconnectDescription": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the confirmation before the account in use is disconnected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.chatgptConnection.disconnectEmail": "Disconnect {email}",
   "@web.admin.settings.ai.chatgptConnection.disconnectEmail": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: button that disconnects a saved account. {email}: the account's email.",
@@ -119577,6 +119627,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.disconnectTitle": "Disconnect ChatGPT?",
+  "@web.admin.settings.ai.chatgptConnection.disconnectTitle": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: title of the confirmation before the account in use is disconnected.",
     "x-platforms": [
       "web"
     ]
@@ -119623,6 +119680,19 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.chatgptConnection.modelChanged": "The saved text model is now {model}.",
+  "@web.admin.settings.ai.chatgptConnection.modelChanged": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the new account doesn't offer the saved text model and Silo picked another. {model}: the new model's ID.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "gpt-6-luna"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.chatgptConnection.modelsFailed": "Could not load models. Reconnect if your sign-in expired.",
   "@web.admin.settings.ai.chatgptConnection.modelsFailed": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: warning when the account's model list could not load.",
@@ -119647,6 +119717,13 @@
   "web.admin.settings.ai.chatgptConnection.planIneligible": "This account cannot share ChatGPT plan usage. Check ChatGPT usage settings.",
   "@web.admin.settings.ai.chatgptConnection.planIneligible": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: warning next to an account whose plan cannot be shared.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.reasoningReset": "The saved reasoning level is now Provider default.",
+  "@web.admin.settings.ai.chatgptConnection.reasoningReset": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the saved reasoning level doesn't work with the text model and was cleared. Provider default is the option's name in the Reasoning level select.",
     "x-platforms": [
       "web"
     ]
@@ -119720,6 +119797,13 @@
   "web.admin.settings.ai.chatgptConnection.switchFailed": "Couldn’t switch ChatGPT accounts. Reload the page and try again.",
   "@web.admin.settings.ai.chatgptConnection.switchFailed": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: error toast when choosing another saved account failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.understoryReset": "Understory now uses the text model.",
+  "@web.admin.settings.ai.chatgptConnection.understoryReset": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the new account doesn't offer the model saved for Understory. Understory is a feature name.",
     "x-platforms": [
       "web"
     ]
@@ -126865,6 +126949,27 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.discord.linkingNeedsOAuth": "People can’t link Discord until you add the client ID and client secret. Accounts already linked aren’t affected.",
+  "@web.admin.settings.notifications.discord.linkingNeedsOAuth": {
+    "description": "Web admin, Notifications page, Discord channel: status line while the bot token is saved but the application's client ID or client secret is not. Linking means a member connecting their own Discord account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.discord.linkingNeedsPublicUrl": "People can’t link Discord until you set your server’s public URL in <link>General settings</link>. Accounts already linked aren’t affected.",
+  "@web.admin.settings.notifications.discord.linkingNeedsPublicUrl": {
+    "description": "Web admin, Notifications page, Discord channel: status line while the application credentials are saved but the server's public URL is not. <link> wraps a link to the General settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.discord.linkingUnavailable": "Linking unavailable",
+  "@web.admin.settings.notifications.discord.linkingUnavailable": {
+    "description": "Web admin, Notifications page, Discord channel: status chip while the bot token is saved but members can't link a Discord account, because other credentials or the public URL are missing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.discord.mustBeInServer": "Users must be in that server to receive DMs.",
   "@web.admin.settings.notifications.discord.mustBeInServer": {
     "description": "Web admin, Notifications page, Discord: note under the invite buttons.",
@@ -128338,6 +128443,13 @@
   "web.admin.settings.playback.hwAccel.detecting": "Detecting hardware…",
   "@web.admin.settings.playback.hwAccel.detecting": {
     "description": "Web admin, Playback settings page: status under Hardware acceleration while the server probes for graphics hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.hwAccel.fromNode": "Reported by a transcode node, which can use other settings than these.",
+  "@web.admin.settings.playback.hwAccel.fromNode": {
+    "description": "Web admin, Playback settings page: note under Hardware acceleration, below what a transcode node reports about its own hardware. It says the report does not confirm the settings on this page.",
     "x-platforms": [
       "web"
     ]
@@ -188522,6 +188634,13 @@
       }
     }
   },
+  "web.home.rows.restore.onNowKept": "On Now rows stay on Home. Those at the top keep their place, and the rest move to the end.",
+  "@web.home.rows.restore.onNowKept": {
+    "description": "Web: admin restore-defaults dialog for Home: bullet shown when Home has On Now rows (rows of what live TV has on now). They are not replaced. A row at the top of Home stays there; one that stood below a replaced row moves after the last default row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.restore.resetHelpOff": "Profiles keep rows they added. What they hid or renamed on the old rows no longer applies.",
   "@web.home.rows.restore.resetHelpOff": {
     "description": "Web: admin restore-defaults dialog: help under the reset-profiles switch while it is off.",
@@ -211526,6 +211645,13 @@
   "web.settings.notifications.discord.primaryOnly": "Switch to the primary profile to manage Discord notifications for this account.",
   "@web.settings.notifications.discord.primaryOnly": {
     "description": "Web Settings → Notifications: Discord Notifications: notice on a profile that is not the household's primary profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.discord.relinkUnavailable": "If you unlink, you can’t link again until an admin finishes setting up Discord.",
+  "@web.settings.notifications.discord.relinkUnavailable": {
+    "description": "Web Settings → Notifications: Discord Notifications: note under a linked account while the server can't start a new link.",
     "x-platforms": [
       "web"
     ]
