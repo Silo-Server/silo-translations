@@ -79407,7 +79407,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.conflictHelp": "This choice applies to titles, episodes, and files. Libraries already on this server only gain missing folders. Their name, type, settings, and whether they’re on don’t change. New libraries start with the default language, trailer types, and provider order, because exports don’t include them.",
+  "web.admin.catalogMaintenance.import.conflictHelp": "This choice applies to titles, episodes, and files. A library already on this server, matched by its folders, only gains missing folders and keeps its name and settings. A new library takes its name, type, and whether it’s on from the export. Its other settings, such as language, trailer types, and provider order, start at their defaults.",
   "@web.admin.catalogMaintenance.import.conflictHelp": {
     "description": "Web admin, Maintenance page, catalog import and export: help under the Conflict Mode picker (Skip Existing or Overwrite Existing) in the import dialog.",
     "x-platforms": [
