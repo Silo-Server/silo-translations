@@ -67778,14 +67778,14 @@
       "web"
     ]
   },
-  "web.admin.access.policy.pipeline.log.detail": "Denials are always recorded; allowed requests are sampled.",
+  "web.admin.access.policy.pipeline.log.detail": "Silo may sample successful scope checks. Denials and errors skip sampling. A full queue can drop any entry.",
   "@web.admin.access.policy.pipeline.log.detail": {
     "description": "Web: admin Policy page: text under the third policy step.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.access.policy.pipeline.log.title": "Every decision is logged",
+  "web.admin.access.policy.pipeline.log.title": "What the decision log records",
   "@web.admin.access.policy.pipeline.log.title": {
     "description": "Web: admin Policy page: third step of the strip explaining how policy is applied.",
     "x-platforms": [
@@ -85586,7 +85586,7 @@
       "web"
     ]
   },
-  "web.admin.common.subtitles.delete.description": "Remove {language} subtitle “{name}”? Metadata is removed first; stored-file cleanup is best effort.",
+  "web.admin.common.subtitles.delete.description": "Remove the {language} subtitle “{name}” for everyone? Subtitle files stored beside the video stay on disk.",
   "@web.admin.common.subtitles.delete.description": {
     "description": "Web admin, Subtitles page, delete subtitle dialog: confirmation question. {language}: the language code in capitals, such as EN. {name}: the subtitle's release name, or its id.",
     "placeholders": {
@@ -120315,7 +120315,7 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.providers.removeDescription": "Removes this provider and any saved API key. You can add it again later.",
+  "web.admin.settings.ai.providers.removeDescription": "This removes the provider from Silo. Upgraded servers may still keep an older API key for rollback, including in backups. To stop the key from working, revoke it with the provider.",
   "@web.admin.settings.ai.providers.removeDescription": {
     "description": "Web admin, AI Services page, providers: body of the confirmation before removing a provider.",
     "x-platforms": [
@@ -124528,7 +124528,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.retention.description": "How much log history the database keeps.",
+  "web.admin.settings.logging.retention.description": "Server Log entries can expire sooner due to category, size or entry limits. The Audit log has its own retention period of 90 days by default.",
   "@web.admin.settings.logging.retention.description": {
     "description": "Web admin, Logging settings page: what the log retention group controls.",
     "x-platforms": [
@@ -124570,7 +124570,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.retention.permissions.verbosity.description": "Full also stores a sample of each request.",
+  "web.admin.settings.logging.retention.permissions.verbosity.description": "Full adds request and result details to logged decisions. Sampling still applies.",
   "@web.admin.settings.logging.retention.permissions.verbosity.description": {
     "description": "Web admin, Logging settings page: explains the Full option of the permission log detail choice.",
     "x-platforms": [
@@ -124654,7 +124654,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.server.quiet.description": "Comma-separated prefixes for log lines to drop from console and container output.",
+  "web.admin.settings.logging.server.quiet.description": "Enter prefixes separated by commas. Matching messages, including errors, disappear from console and container output. Server Log still captures them according to its own settings.",
   "@web.admin.settings.logging.server.quiet.description": {
     "description": "Web admin, Logging settings page: what the quiet prefixes do.",
     "x-platforms": [
@@ -128897,7 +128897,7 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.enabledDescription": "When off, Silo never re-encodes video. It still repackages files and converts audio when a device needs it.",
+  "web.admin.settings.playback.transcoding.enabledDescription": "Controls video conversion during playback in Silo apps. Silo can still repackage files and convert audio. To control conversion for downloads, see Prepare device-friendly copies in Downloads.",
   "@web.admin.settings.playback.transcoding.enabledDescription": {
     "description": "Web admin, Playback settings page: help under the Video transcoding switch.",
     "x-platforms": [
