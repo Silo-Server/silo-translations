@@ -29099,6 +29099,19 @@
       }
     }
   },
+  "player.returnToTitle": "Return to {title}",
+  "@player.returnToTitle": {
+    "description": "Apple TV and Android TV player: player button shown for a short time after the viewer switched to another episode or title. Plays the one before again, where the viewer left it. {title}: a short episode code such as E1 or S1 E8, or the name of a series or movie.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "player.route.originalHttp": "Original http",
   "@player.route.originalHttp": {
     "description": "Roku player options panel, Info tab: value of the Route row when the server sends the original file as it is, over HTTP. HLS and HTTP are protocol names.",
@@ -58491,6 +58504,14 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.player.nextEpisodes": "Next Episodes",
+  "@tv.player.nextEpisodes": {
+    "description": "Apple TV and Android TV player: heading of a row of the episodes that come after the one playing, under the player buttons. Select on a card plays that episode instead.",
+    "x-platforms": [
+      "apple",
+      "android"
     ]
   },
   "tv.player.nextLabel": "Next",
