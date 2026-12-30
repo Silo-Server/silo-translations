@@ -20969,7 +20969,7 @@
   },
   "home.seasonEpisode": "S{season} E{episode}",
   "@home.seasonEpisode": {
-    "description": "Home card subtitle (Roku) and Home marquee line (Apple tvOS) for an episode. {season}: the season number; {episode}: the episode number. S and E abbreviate Season and Episode. Apple iOS and macOS: the first fact on a downloaded episode's offline page.",
+    "description": "Home card subtitle (Roku) and Home marquee line (Apple tvOS) for an episode. {season}: the season number; {episode}: the episode number. S and E abbreviate Season and Episode. Apple iOS and macOS: the first fact on a downloaded episode's offline page. Android TV: the number of an episode from another season on a card in the player.",
     "placeholders": {
       "season": {
         "type": "String"
@@ -20980,7 +20980,8 @@
     },
     "x-platforms": [
       "roku",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.seasonOnly": "Season {season}",
