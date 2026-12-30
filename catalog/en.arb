@@ -201490,6 +201490,28 @@
       "web"
     ]
   },
+  "web.profiles.librarySelect.unavailable": "{count, plural, one {{count_text} unavailable library} other {{count_text} unavailable libraries}}",
+  "@web.profiles.librarySelect.unavailable": {
+    "description": "Web library picker, used in the web app and the web admin: libraries that were picked before and are not in the list any more, because they were deleted or are hidden from this person. Shown as one ticked entry that can be unticked, and on the picker’s button when nothing else is picked. {count}: how many, picks the plural form. {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.librarySelect.unavailableHelp": "Deleted or hidden",
+  "@web.profiles.librarySelect.unavailableHelp": {
+    "description": "Web library picker: small line under “1 unavailable library” that says why those libraries are not in the list. Refers to one or several libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.profiles.noLibraries": "No libraries available.",
   "@web.profiles.noLibraries": {
     "description": "Web profile editor and admin library access picker: shown instead of the library list when there are no libraries.",
