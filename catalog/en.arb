@@ -100391,7 +100391,7 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.description": "Search and open admin sections.",
+  "web.admin.homeRows.commandDialog.description": "Type a name or question to open a setting or page.",
   "@web.admin.homeRows.commandDialog.description": {
     "description": "Web admin, admin search dialog: description of the dialog, read by screen readers.",
     "x-platforms": [
@@ -100400,7 +100400,7 @@
   },
   "web.admin.homeRows.commandDialog.matchCount": "{count, plural, one {# match} other {# matches}}",
   "@web.admin.homeRows.commandDialog.matchCount": {
-    "description": "Web admin, admin search dialog: footer while searching. {count}: how many admin pages match.",
+    "description": "Web admin, admin search dialog: footer while searching. {count}: how many settings and pages match.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -100410,30 +100410,37 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.noMatches": "No matching admin sections",
+  "web.admin.homeRows.commandDialog.noMatches": "No matching settings or pages",
   "@web.admin.homeRows.commandDialog.noMatches": {
-    "description": "Web admin, admin search dialog: shown when no admin page matches the search.",
+    "description": "Web admin, admin search dialog: shown when no setting or page matches the search.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.resultsLabel": "Admin sections",
+  "web.admin.homeRows.commandDialog.personalSettings": "Your settings",
+  "@web.admin.homeRows.commandDialog.personalSettings": {
+    "description": "Web admin, admin search dialog: start of a result's location, before the page's section, when the result is one of the administrator's own personal settings rather than a server setting: “Your settings › Playback”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.homeRows.commandDialog.resultsLabel": "Settings and admin pages",
   "@web.admin.homeRows.commandDialog.resultsLabel": {
-    "description": "Web admin, admin search dialog: accessible name of the list of matching admin pages.",
+    "description": "Web admin, admin search dialog: accessible name of the list of matching settings and admin pages.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.searchLabel": "Search admin sections",
+  "web.admin.homeRows.commandDialog.searchLabel": "Search settings and admin pages",
   "@web.admin.homeRows.commandDialog.searchLabel": {
     "description": "Web admin, admin search dialog: accessible name of the search box.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.searchPlaceholder": "Search admin sections...",
+  "web.admin.homeRows.commandDialog.searchPlaceholder": "Search settings or type a question…",
   "@web.admin.homeRows.commandDialog.searchPlaceholder": {
-    "description": "Web admin, admin search dialog: placeholder in the search box.",
+    "description": "Web admin, admin search dialog: placeholder in the search box. People can type a plain question, such as “how do I stop people downloading”, and get the setting for it.",
     "x-platforms": [
       "web"
     ]
@@ -100450,9 +100457,9 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.title": "Search admin sections",
+  "web.admin.homeRows.commandDialog.title": "Search settings and admin pages",
   "@web.admin.homeRows.commandDialog.title": {
-    "description": "Web admin, admin search dialog: title of the dialog (read by screen readers) that searches the admin pages; opened with Ctrl+K or Cmd+K.",
+    "description": "Web admin, admin search dialog: title of the dialog (read by screen readers) that searches settings and admin pages; opened with Ctrl+K or Cmd+K.",
     "x-platforms": [
       "web"
     ]
@@ -141219,14 +141226,14 @@
       "web"
     ]
   },
-  "web.admin.shell.search.label": "Search admin sections",
+  "web.admin.shell.search.label": "Search settings and admin pages",
   "@web.admin.shell.search.label": {
     "description": "Web admin, admin sidebar and phone header: accessible label of the button that opens the admin section search (command palette).",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.shell.search.title": "Search admin sections ({shortcut})",
+  "web.admin.shell.search.title": "Search settings and admin pages ({shortcut})",
   "@web.admin.shell.search.title": {
     "description": "Web admin, admin sidebar and phone header: tooltip of the button that opens the admin section search. {shortcut}: the keyboard shortcut, such as ⌘K or Ctrl+K.",
     "placeholders": {
@@ -209696,7 +209703,7 @@
       "web"
     ]
   },
-  "web.settings.index.noMatchesHint": "Try a category, feature, or setting name.",
+  "web.settings.index.noMatchesHint": "Try a setting name or describe what you want to change.",
   "@web.settings.index.noMatchesHint": {
     "description": "Web Settings (phone layout): hint under \"No matching settings\" in the list of settings pages.",
     "x-platforms": [
