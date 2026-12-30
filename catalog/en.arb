@@ -28348,6 +28348,14 @@
       "android"
     ]
   },
+  "player.info.selectForDetails": "Select for full details",
+  "@player.info.selectForDetails": {
+    "description": "Apple TV and Android TV player: small hint on the player’s Info row. Select is a button on the remote.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "player.introSkip.undoAccessibility": "Intro skipped. Watch Intro",
   "@player.introSkip.undoAccessibility": {
     "description": "Apple iOS/tvOS/macOS: screen reader label of the Watch Intro button shown after an intro was skipped automatically.",
@@ -29078,6 +29086,19 @@
       "roku"
     ]
   },
+  "player.returnTo": "Return to {time}",
+  "@player.returnTo": {
+    "description": "Apple TV and Android TV player: player button shown for a few seconds after a jump. Goes back to where the viewer was. {time}: that position, such as 18:50.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "player.route.originalHttp": "Original http",
   "@player.route.originalHttp": {
     "description": "Roku player options panel, Info tab: value of the Route row when the server sends the original file as it is, over HTTP. HLS and HTTP are protocol names.",
@@ -29140,6 +29161,7 @@
   "@player.scrubber.hint": {
     "description": "Apple tvOS: one-line hint under the player's timeline in scrub mode, while the viewer moves a preview along the timeline. Select and Back are the remote's buttons. Select jumps to the previewed point; playback resumes there only if it was playing when scrub mode began, so don't say it plays. Back leaves scrub mode without moving.",
     "x-platforms": [
+      "android",
       "apple"
     ],
     "x-maxLength": 60
@@ -58317,6 +58339,30 @@
       "android"
     ]
   },
+  "tv.player.allChannels": "All channels",
+  "@tv.player.allChannels": {
+    "description": "Apple TV and Android TV player: card at the end of a row of channels, and an entry of the channel list’s side menu. Opens the full channel list.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.allCollections": "All collections",
+  "@tv.player.allCollections": {
+    "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every collection of channels.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.allGroups": "All groups",
+  "@tv.player.allGroups": {
+    "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every channel group.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.backToGuide": "Back to guide",
   "@tv.player.backToGuide": {
     "description": "Live TV player (Apple, Android): button on a message card with no picture that closes the player and returns to the guide.",
@@ -58386,6 +58432,30 @@
       "roku"
     ]
   },
+  "tv.player.groups": "Groups",
+  "@tv.player.groups": {
+    "description": "Apple TV and Android TV player: heading in the channel list’s side menu, above the names of the channel groups.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.hideTips": "Hide tips",
+  "@tv.player.hideTips": {
+    "description": "Apple TV and Android TV player: last entry of the channel list’s side menu. Hides the tip above the picture for good.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.holdTip": "Hold Up or Down while watching to open this list",
+  "@tv.player.holdTip": {
+    "description": "Apple TV and Android TV player: small tip above the picture beside the channel list. Up and Down are buttons on the remote.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.live": "Live",
   "@tv.player.live": {
     "description": "Live TV player: badge shown while the viewer is at the point the channel has reached.",
@@ -58395,6 +58465,19 @@
       "roku"
     ],
     "x-maxLength": 10
+  },
+  "tv.player.moreIn": "More in {group}",
+  "@tv.player.moreIn": {
+    "description": "Apple TV and Android TV player: heading of a row of the channels around the one playing. {group}: name of the channel group or collection, not translated.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
   },
   "tv.player.next": "Next: {program}",
   "@tv.player.next": {
@@ -58408,6 +58491,22 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.player.nextLabel": "Next",
+  "@tv.player.nextLabel": {
+    "description": "Apple TV and Android TV player: label of a row in the Info panel of a channel. Its value is the next program and its time, such as “Canal News, 10:30 PM”. Not a button.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.notAired": "Not aired yet",
+  "@tv.player.notAired": {
+    "description": "Apple TV and Android TV player: under a chapter of a scheduled channel’s program that the channel has not reached, so it can’t be opened.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.player.nothingPlaying.between": "The next program starts soon.",
@@ -58453,11 +58552,48 @@
       "roku"
     ]
   },
+  "tv.player.recentChannels": "Recent Channels",
+  "@tv.player.recentChannels": {
+    "description": "Apple TV and Android TV player: heading of a row of the channels watched last, under the player buttons.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.remoteHint": "Up and Down change the channel. Back returns to the guide.",
   "@tv.player.remoteHint": {
     "description": "Android TV Live TV player: hint on a message screen shown in place of the picture. Up, Down and Back are remote buttons.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "tv.player.rewindFrom": "Can rewind to {time}",
+  "@tv.player.rewindFrom": {
+    "description": "Apple TV and Android TV player: beside the player timeline of a live channel. {time}: the earliest clock time the viewer can go back to, already formatted.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tv.player.rewindUnavailable": "Rewind isn’t available",
+  "@tv.player.rewindUnavailable": {
+    "description": "Apple TV and Android TV player: beside the player timeline when the viewer tries to go back on a channel that can’t, or further than it keeps.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.searchGroups": "Search groups",
+  "@tv.player.searchGroups": {
+    "description": "Apple TV and Android TV player: search field above the list of channel groups.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.player.startFailed.nextProgram": "The channel continues with the next program.",
@@ -58495,6 +58631,22 @@
       "roku"
     ]
   },
+  "tv.player.subtitlesOff": "Subtitles: Off",
+  "@tv.player.subtitlesOff": {
+    "description": "Apple TV and Android TV player: player button that turns a live channel’s subtitles on. It names what is set now.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.subtitlesOn": "Subtitles: On",
+  "@tv.player.subtitlesOn": {
+    "description": "Apple TV and Android TV player: player button that turns a live channel’s subtitles off. It names what is set now.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.tuning": "Tuning…",
   "@tv.player.tuning": {
     "description": "Live TV player: shown while the channel is being opened.",
@@ -58520,6 +58672,14 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.player.watching": "Watching",
+  "@tv.player.watching": {
+    "description": "Apple TV and Android TV player: on the card or list row of the channel that is playing, where other channels say how much time is left.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.program.live": "Live",
