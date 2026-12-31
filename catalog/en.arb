@@ -29152,7 +29152,8 @@
     "x-platforms": [
       "android",
       "apple",
-      "web"
+      "web",
+      "roku"
     ]
   },
   "player.scrubber.fineSpeed": "Fine Scrubbing",
@@ -30260,7 +30261,8 @@
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while paused.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.stats.phasePlaying": "Playing",
@@ -48328,7 +48330,8 @@
     "description": "Android phone server setup screen (first screen with no server): heading over the list of recently used servers. Apple (iPhone, iPad, Mac): same heading on the server setup screen.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "setup.recovery.badgeNotRecognized": "Not recognized",
@@ -57373,7 +57376,8 @@
     "description": "Live TV program details (Apple, Android): text shown for a stretch of time with no program.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.detail.openInLibrary": "Open in library",
@@ -57555,7 +57559,8 @@
   "@tv.guide.guide": {
     "description": "Live TV on iPhone: the choice that shows the guide as a grid of channels by time, next to “On now”.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.guide.hideCollection": "Hide collection",
@@ -57857,7 +57862,8 @@
     },
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.live.captions.first": "Captions",
@@ -58640,6 +58646,7 @@
     "description": "Live TV player: text under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
     "x-platforms": [
       "apple",
+      "android",
       "roku"
     ]
   },
@@ -146371,7 +146378,7 @@
       "web"
     ]
   },
-  "web.admin.tv.builder.how.help": "What’s on now still plays to its end after a change.",
+  "web.admin.tv.builder.how.help": "What’s on now plays to its end unless you replace it when you save.",
   "@web.admin.tv.builder.how.help": {
     "description": "Web admin: Live TV channel builder, under the heading \"How it plays\".",
     "x-platforms": [
@@ -146871,6 +146878,64 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.onAir.keep": "Let it finish",
+  "@web.admin.tv.builder.onAir.keep": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: button that saves and lets the program playing now play to its end.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.noViewers": "Nobody is watching this channel right now.",
+  "@web.admin.tv.builder.onAir.noViewers": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: shown in place of the viewer warning when no one is watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.playing": "“{title}” is on until {time}. Let it finish before the new schedule starts, or replace it now.",
+  "@web.admin.tv.builder.onAir.playing": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule. {title}: the program playing now. {time}: the clock time it ends, already formatted.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.replace": "Replace it now",
+  "@web.admin.tv.builder.onAir.replace": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: button that saves, ends the program playing now and stops playback for everyone watching it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.title": "Replace the program that’s on now?",
+  "@web.admin.tv.builder.onAir.title": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.viewers": "{count, plural, one {Replacing it now will stop playback for {count_text} current viewer. They can open the channel again.} other {Replacing it now will stop playback for all {count_text} current viewers. They can open the channel again.}}",
+  "@web.admin.tv.builder.onAir.viewers": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: warning about the people watching now. {count}: how many, picks the plural form. {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.opensNewTab": "(opens in a new tab)",
   "@web.admin.tv.builder.opensNewTab": {
     "description": "Web admin: Live TV channel builder: screen-reader note after a link that opens in a new browser tab.",
@@ -147018,6 +147083,13 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.plays.librariesGone": "The libraries this channel plays from were deleted. Choose which libraries it should play from now.",
+  "@web.admin.tv.builder.plays.librariesGone": {
+    "description": "Web admin: Live TV channel builder, above the library picker: every library the channel was set to play from has been deleted, so nothing plays until another is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.plays.needsResave": "This channel uses a legacy Smart collection rule and has no active schedule. Save to update it.",
   "@web.admin.tv.builder.plays.needsResave": {
     "description": "Web admin: Live TV channel builder: notice on a channel whose stored rule plays nothing until it is saved again.",
@@ -147028,6 +147100,13 @@
   "web.admin.tv.builder.plays.rules": "Rules",
   "@web.admin.tv.builder.plays.rules": {
     "description": "Web admin: Live TV channel builder, What it plays: heading of the rule builder that narrows what plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.plays.someLibrariesGone": "A library this channel played from was deleted. It keeps playing from the others.",
+  "@web.admin.tv.builder.plays.someLibrariesGone": {
+    "description": "Web admin: Live TV channel builder, above the library picker: some, not all, of the libraries the channel plays from have been deleted.",
     "x-platforms": [
       "web"
     ]
@@ -147614,6 +147693,13 @@
   "web.admin.tv.builder.save.needsGuideMin": "Enter a valid minimum guide duration.",
   "@web.admin.tv.builder.save.needsGuideMin": {
     "description": "Web admin: Live TV channel builder, save bar: the minimum guide duration is not one the server takes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.save.needsLibrary": "Can’t save yet: choose a library.",
+  "@web.admin.tv.builder.save.needsLibrary": {
+    "description": "Web admin: Live TV channel builder, save bar: the libraries the channel played from were deleted and none has been chosen instead.",
     "x-platforms": [
       "web"
     ]
@@ -157017,6 +157103,13 @@
   "web.admin.tv.tieBreak.wouldStop": "Would stop first",
   "@web.admin.tv.tieBreak.wouldStop": {
     "description": "Web admin: marks the live channel that would stop first if its source is full.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.warning.onAirKept": "The program that’s on now wasn’t replaced. It plays to its end.",
+  "@web.admin.tv.warning.onAirKept": {
+    "description": "Web admin: TV channel editor: warning after a save that asked to replace the program playing now, when nothing could follow it.",
     "x-platforms": [
       "web"
     ]
@@ -201583,6 +201676,28 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.librarySelect.unavailable": "{count, plural, one {{count_text} unavailable library} other {{count_text} unavailable libraries}}",
+  "@web.profiles.librarySelect.unavailable": {
+    "description": "Web library picker, used in the web app and the web admin: libraries that were picked before and are not in the list any more, because they were deleted or are hidden from this person. Shown as one ticked entry that can be unticked, and on the picker’s button when nothing else is picked. {count}: how many, picks the plural form. {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.librarySelect.unavailableHelp": "Deleted or hidden",
+  "@web.profiles.librarySelect.unavailableHelp": {
+    "description": "Web library picker: small line under “1 unavailable library” that says why those libraries are not in the list. Refers to one or several libraries.",
     "x-platforms": [
       "web"
     ]
