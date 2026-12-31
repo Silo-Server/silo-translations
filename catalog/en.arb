@@ -212236,6 +212236,20 @@
       "web"
     ]
   },
+  "web.settings.notifications.webhooks.discordFormat": "Discord format",
+  "@web.settings.notifications.webhooks.discordFormat": {
+    "description": "Web Settings → Notifications webhook dialog and the admin server channel dialog: switch, shown when creating, that sends messages in Discord's webhook format instead of Silo's signed JSON. Keep “Discord” as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.webhooks.discordFormatHelp": "Sends Discord embeds instead of signed JSON. Turn this on for services that accept Discord webhooks at their own address, such as Fluxer. Discord URLs always use it.",
+  "@web.settings.notifications.webhooks.discordFormatHelp": {
+    "description": "Web Settings → Notifications webhook dialog and the admin server channel dialog: help text under the Discord format switch. “Discord” and “Fluxer” are product names; keep them as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.notifications.webhooks.edit": "Edit",
   "@web.settings.notifications.webhooks.edit": {
     "description": "Web Settings → Notifications: webhook card: button that opens the edit dialog.",
