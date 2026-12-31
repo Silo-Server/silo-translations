@@ -19539,7 +19539,8 @@
     "description": "Form section header for anniversary milestone schedule.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "home.addRow.sectionServerCollections": "Server Collections",
@@ -29092,7 +29093,8 @@
     "description": "Apple TV and Android TV player: player button shown for a few seconds after a jump. Goes back to where the viewer was. {time}: that position, such as 18:50.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ],
     "placeholders": {
       "time": {
@@ -29105,7 +29107,8 @@
     "description": "Apple TV and Android TV player: player button shown for a short time after the viewer switched to another episode or title. Plays the one before again, where the viewer left it. {title}: a short episode code such as E1 or S1 E8, or the name of a series or movie.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ],
     "placeholders": {
       "title": {
@@ -29681,7 +29684,8 @@
     },
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.sleepTimer.minutes": "{count, plural, one {# minute} other {# minutes}}",
@@ -29705,7 +29709,8 @@
       }
     },
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.sleepTimer.off": "Off",
@@ -29713,7 +29718,8 @@
     "description": "Android phone: player settings menu; value of the Sleep timer row when no timer is running. Apple iOS: first option of the Sleep Timer picker in the iPhone and iPad player settings sheet. Apple tvOS: first option of the Sleep Timer list in the player menu's Video tab, and the row's value when no timer is running.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.sleepTimer.pausingIn": "Pausing in {time}",
@@ -29732,7 +29738,8 @@
   "@player.sleepTimer.pickerTitle": {
     "description": "Apple iOS: picker row in the iPhone and iPad player settings sheet that pauses playback after a chosen time. Apple tvOS: the Sleep Timer row in the Video tab of the player menu, and the title of the list of durations it opens.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "player.sleepTimer.remaining": "Remaining",
@@ -58426,7 +58433,8 @@
     "description": "Apple TV and Android TV player: card at the end of a row of channels, and an entry of the channel list’s side menu. Opens the full channel list.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.allCollections": "All collections",
@@ -58434,7 +58442,8 @@
     "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every collection of channels.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.allGroups": "All groups",
@@ -58442,7 +58451,8 @@
     "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every channel group.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.backToGuide": "Back to guide",
@@ -58519,7 +58529,8 @@
     "description": "Apple TV and Android TV player: heading in the channel list’s side menu, above the names of the channel groups.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.hideTips": "Hide tips",
@@ -58527,7 +58538,8 @@
     "description": "Apple TV and Android TV player: last entry of the channel list’s side menu. Hides the tip above the picture for good.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.holdTip": "Hold Up or Down while watching to open this list",
@@ -58535,7 +58547,8 @@
     "description": "Apple TV and Android TV player: small tip above the picture beside the channel list. Up and Down are buttons on the remote.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.live": "Live",
@@ -58553,7 +58566,8 @@
     "description": "Apple TV and Android TV player: heading of a row of the channels around the one playing. {group}: name of the channel group or collection, not translated.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ],
     "placeholders": {
       "group": {
@@ -58580,7 +58594,8 @@
     "description": "Apple TV and Android TV player: heading of a row of the episodes that come after the one playing, under the player buttons. Select on a card plays that episode instead.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.player.nextLabel": "Next",
@@ -58588,7 +58603,8 @@
     "description": "Apple TV and Android TV player: label of a row in the Info panel of a channel. Its value is the next program and its time, such as “Canal News, 10:30 PM”. Not a button.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.notAired": "Not aired yet",
@@ -58647,7 +58663,8 @@
     "description": "Apple TV and Android TV player: heading of a row of the channels watched last, under the player buttons.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.remoteHint": "Up and Down change the channel. Back returns to the guide.",
@@ -58662,7 +58679,8 @@
     "description": "Apple TV and Android TV player: button in the panel of a channel card. Takes the channel out of Recent Channels, the row of channels watched last. Recent is also the name of that list.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.player.rewindFrom": "Can rewind to {time}",
@@ -58683,7 +58701,8 @@
     "description": "Apple TV and Android TV player: beside the player timeline when the viewer tries to go back on a channel that can’t, or further than it keeps.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.searchGroups": "Search groups",
@@ -58691,7 +58710,8 @@
     "description": "Apple TV and Android TV player: search field above the list of channel groups.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.player.startFailed.nextProgram": "The channel continues with the next program.",
@@ -58778,7 +58798,8 @@
     "description": "Apple TV and Android TV player: on the card or list row of the channel that is playing, where other channels say how much time is left.",
     "x-platforms": [
       "android",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.program.live": "Live",
@@ -224073,7 +224094,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.kids": "Kids",
@@ -224082,7 +224104,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.movie": "Movie",
@@ -224091,7 +224114,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.music": "Music",
@@ -224100,7 +224124,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.news": "News",
@@ -224109,7 +224134,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.series": "Series",
@@ -224118,7 +224144,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.shopping": "Shopping",
@@ -224127,7 +224154,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.kind.sports": "Sports",
@@ -224136,7 +224164,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.lastTuned.resume": "Resume {channel}",
@@ -225908,7 +225937,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.typeFilter.empty.body": "Channels appear here while they show a program of this type. Choose another type or show them all.",
@@ -225926,7 +225956,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.typeFilter.label": "Program type",
@@ -225935,7 +225966,8 @@
     "x-platforms": [
       "android",
       "web",
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "web.tv.typeFilter.named": "Program type: {type}",
