@@ -39725,6 +39725,13 @@
     ],
     "x-maxLength": 75
   },
+  "settings.control.fallbackLanguage": "Fallback subtitle language",
+  "@settings.control.fallbackLanguage": {
+    "description": "Roku Settings > Subtitles: row title for the second subtitle language, used when a title has no subtitles in the preferred one.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "settings.control.forced": "Show Forced Subtitles",
   "@settings.control.forced": {
     "description": "Toggle row label in Subtitles settings; show forced subtitles (translations of foreign-language lines only) (Roku; Android Settings → Subtitles). Apple Settings > Subtitles (iPhone, iPad, Mac) and Apple TV Settings > Subtitles: switch.",
@@ -44592,6 +44599,13 @@
       "android"
     ]
   },
+  "settings.subtitles.fallbackLanguageCaption": "Used when a title has no subtitles in your preferred language.",
+  "@settings.subtitles.fallbackLanguageCaption": {
+    "description": "Roku Settings > Subtitles: help text for the Fallback subtitle language row.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "settings.subtitles.followsDeviceCaptions": "Subtitles follow this device’s caption style. When captions are on in Android’s accessibility settings, subtitles also turn on in the caption language set there.",
   "@settings.subtitles.followsDeviceCaptions": {
     "description": "Android phone and TV: Settings > Subtitles > Appearance: help text under the Use system captions switch while it is on. Captions and caption language are the settings in Android’s own Accessibility > Caption preferences.",
@@ -46297,6 +46311,34 @@
       "web",
       "apple",
       "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_fallback_language.description": "Used when a title has no subtitles in your preferred language.",
+  "@settingsManifest.playback.subtitle_fallback_language.description": {
+    "description": "Help text under the playback.subtitle_fallback_language setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_fallback_language.label": "Fallback subtitle language",
+  "@settingsManifest.playback.subtitle_fallback_language.label": {
+    "description": "Label of the playback.subtitle_fallback_language setting in settings screens. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android"
+    ]
+  },
+  "settingsManifest.playback.subtitle_fallback_language.unsetLabel": "None",
+  "@settingsManifest.playback.subtitle_fallback_language.unsetLabel": {
+    "description": "Choice for the playback.subtitle_fallback_language setting that leaves it unset. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "settingsManifest.playback.subtitle_language.description": "Choose which subtitle language Silo should prefer first.",
@@ -210689,6 +210731,18 @@
     "description": "Web Settings → Libraries: part of a library's override summary (parts joined with \" • \"). {mode}: the subtitle behavior's name, such as \"Auto\".",
     "placeholders": {
       "mode": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.library.summary.fallbackSubtitles": "Fallback subtitles: {language}",
+  "@web.settings.library.summary.fallbackSubtitles": {
+    "description": "Web Settings → Libraries: part of a library's override summary (parts joined with \" • \"). {language}: the fallback subtitle language's name, or \"None\".",
+    "placeholders": {
+      "language": {
         "type": "String"
       }
     },
