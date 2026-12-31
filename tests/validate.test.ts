@@ -1,6 +1,7 @@
 // Table tests for every validator rule. Each case is a small catalog and the issues it must
 // produce (substring match); an empty list means the catalog is valid.
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { checkRepository } from "../tools/lib/check.ts";
 import { entry, makeRepo } from "./helpers.ts";
@@ -19,6 +20,9 @@ interface Case {
 }
 
 const cases: Case[] = [
+  { name: "literal identifier metadata must be a list", en: entry("a.b", "e.g. user", { "x-literals": "user" }), errors: ["x-literals must list identifiers"] },
+  { name: "literal metadata cannot select an empty prefix", en: entry("a.b", "e.g. user", { "x-literals": [{ text: "user", after: "" }] }), errors: ["x-literals must list identifiers"] },
+  { name: "a literal source prefix must identify an occurrence", en: entry("a.b", "one user", { "x-literals": [{ text: "user", after: "e.g. " }] }), errors: ["x-literals must match"] },
   { name: "valid simple, placeholder and plural", en: { ...entry("a.b", "Hi"), ...entry("a.c", "Hi {name}", NAME), ...entry("a.d", SEASONS, COUNT) } },
   { name: "missing metadata", en: { "a.b": "Hi" }, errors: ["missing @metadata"] },
   { name: "empty description", en: entry("a.b", "Hi", { description: " " }), errors: ["description is required"] },
@@ -256,5 +260,40 @@ for (const c of cases) {
     if (!c.errors) assert.deepEqual(errors, []);
     for (const want of c.warnings ?? []) assert.ok(warnings.some((w) => w.includes(want)), `missing warning "${want}" in ${JSON.stringify(warnings)}`);
     if (!c.warnings) assert.deepEqual(warnings, []);
+  });
+}
+
+// Exercise both the matcher and the renderings shipped in the project glossary.
+const siloGlossary = readFileSync(new URL("../glossary.csv", import.meta.url), "utf8");
+const glossaryExamples: [english: string, target: string, translation: string, missing?: string][] = [
+  ["Choose a Plex Home user", "sv", "Välj en Plex Home-användare"],
+  ["Choose a Plex Home user", "de", "Plex-Home-Benutzer auswählen"],
+  ["User-Agent", "sv", "User-Agent"],
+  ["Your phone or tablet is checking this code for you.", "sv", "Din telefon eller surfplatta kontrollerar koden åt dig."],
+  ["For you and anyone you share it with", "sv", "För både dig och dem du delar den med"],
+  ["Plex Home", "sv", "Plex", "Plex Home"],
+  ["User-Agent", "sv", "Agent", "User-Agent"],
+  ["Plex Home user", "sv", "Plex Home", "User"],
+  ["User-Agent for this user", "sv", "User-Agent för personen", "User"],
+  ["Go to Home from Plex Home", "sv", "Gå tillbaka från Plex Home", "Home"],
+  ["Home", "sv", "Översikt", "Home"],
+  ["User", "sv", "Person", "User"],
+  ["For You", "sv", "Urval", "For You"],
+  ["FOR YOU", "sv", "URVAL", "For You"],
+  ["Recommended for You", "sv", "Rekommendationer", "For You"],
+  ['Open the "For You" tab', "sv", "Öppna fliken Urval", "For You"],
+];
+
+for (const [english, target, translation, missing] of glossaryExamples) {
+  test(`validator: glossary for ${english} → ${translation}`, () => {
+    const root = makeRepo({ en: entry("a.b", english), [target]: { "a.b": translation } }, siloGlossary);
+    const { issues } = checkRepository(root);
+    if (missing) {
+      assert.equal(issues.length, 1);
+      assert.equal(issues[0]!.level, "warning");
+      assert.ok(issues[0]!.message.startsWith(`glossary: "${missing}" should be `), issues[0]!.message);
+    } else {
+      assert.deepEqual(issues, []);
+    }
   });
 }

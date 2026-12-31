@@ -2,6 +2,8 @@ import { CATEGORY_ORDER, categoriesFor } from "./plural.ts";
 import { analyze, literalLength, TYPE, type Analysis, type MessageFormatElement } from "./icu.ts";
 import { catalogPath, INFO_PLIST_APPS, INFO_PLIST_PREFIX, infoPlistApp, inScope, isInfoPlist, isShared, loadCatalog, PLIST_KEY_PATTERN, type Catalog, type Issue, type SourceEntry } from "./catalog.ts";
 import { loadGlossary, termsIn, usesRendering, type GlossaryTerm } from "./glossary.ts";
+import { checkGlossaryLiterals, maskGlossarySource, visibleGlossaryText } from "./glossary-literals.ts";
+import { swedishShortLibraryStatus, usesSwedishGlossaryForm } from "./glossary-swedish.ts";
 import { loadLocales, type Locale, type Locales } from "./locales.ts";
 import { readFileSync } from "node:fs";
 import { formattedFiles, LAYOUT_MESSAGE, layoutProblems } from "./format.ts";
@@ -55,6 +57,12 @@ function selectOptions(elements: MessageFormatElement[], out = new Map<string, S
 /** Problems with the English message and its metadata. */
 export function checkSource(entry: SourceEntry, en: Analysis, source: Locale): string[] {
   const problems = [...en.problems];
+  if (entry.literals) {
+    const text = visibleGlossaryText(en.ast);
+    if (entry.literals.some((spec) => maskGlossarySource(text, [spec]) === text)) {
+      problems.push("x-literals must match whole identifiers in the visible English text");
+    }
+  }
   const declared = new Set(entry.placeholders.map((p) => p.name));
   // FormatJS reads arguments and tag handlers from one values object, so a name can't be both.
   const both = [...en.args].filter((a) => en.tags.has(a));
@@ -227,7 +235,7 @@ export function checkRepository(root: string): CheckedCatalog {
     if (layout) issues.push({ level: "error", file, message: LAYOUT_MESSAGE, rule: "layout" });
   }
 
-  const glossaryTerms = new Map(catalog.entries.map((e) => [e.key, termsIn(glossary, e.message)]));
+  const glossaryTerms = new Map(catalog.entries.map((e) => [e.key, termsIn(glossary, e, english.get(e.key))]));
   const valid = new Map<string, Map<string, Analysis>>();
   for (const locale of locales.targets) {
     const messages = catalog.translations.get(locale.tag);
@@ -249,10 +257,20 @@ export function checkRepository(root: string): CheckedCatalog {
       if (entry.maxLength !== undefined && literalLength(tr.ast) > entry.maxLength) {
         issues.push({ level: "warning", file, key, message: `longer than x-maxLength ${entry.maxLength}` });
       }
+      const { prose, missing } = entry.literals
+        ? checkGlossaryLiterals(visibleGlossaryText(tr.ast), entry.literals, locale.tag)
+        : { prose: message, missing: [] };
+      for (const literal of missing) {
+        issues.push({ level: "warning", file, key, message: `glossary: keep the exact identifier "${literal}"` });
+      }
       for (const term of glossaryTerms.get(key)!) {
         const want = term.renderings.get(locale.tag);
-        if (want && !usesRendering(message, want, locale.tag)) {
-          issues.push({ level: "warning", file, key, message: `glossary: "${term.term}" should be "${want.split("|").join('" or "')}"` });
+        if (want && !usesRendering(prose, want, locale.tag)
+          && !(locale.tag === "sv" && usesSwedishGlossaryForm(term.term, entry, prose))) {
+          const short = locale.tag === "sv" && term.term === "Library" ? swedishShortLibraryStatus(entry) : undefined;
+          const message = short ? `glossary: "${term.term}" in this short status: use "${short}"`
+            : `glossary: "${term.term}" should be "${want.split("|").join('" or "')}"`;
+          issues.push({ level: "warning", file, key, message });
         }
       }
     }
