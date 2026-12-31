@@ -151306,6 +151306,55 @@
       "web"
     ]
   },
+  "web.admin.tv.collections.filter.grantedHelp": "Only profiles with a direct grant see the filter. Other profiles can still watch channels they have access to.",
+  "@web.admin.tv.collections.filter.grantedHelp": {
+    "description": "Live TV web admin. Explains the guide filter option for granted profiles only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.help": "This setting only affects the guide filter. Manage channel access in Users and Access groups.",
+  "@web.admin.tv.collections.filter.help": {
+    "description": "Live TV web admin. Explains where to grant access to the channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.limited": "Guide filter for granted profiles only",
+  "@web.admin.tv.collections.filter.limited": {
+    "description": "Live TV web admin. Standalone guide filter status for a collection limited to profiles with a direct grant.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.show": "Show by default",
+  "@web.admin.tv.collections.filter.show": {
+    "description": "Live TV web admin. Guide filter option for eligible profiles without a direct grant.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.showHelp": "Profiles see the filter if they can watch a channel in the collection. Child profiles always need a direct grant.",
+  "@web.admin.tv.collections.filter.showHelp": {
+    "description": "Live TV web admin. Explains when the guide filter appears by default.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.shown": "Guide filter shown by default",
+  "@web.admin.tv.collections.filter.shown": {
+    "description": "Live TV web admin. Standalone guide filter status for a collection in a compact list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.filter.title": "Guide filter",
+  "@web.admin.tv.collections.filter.title": {
+    "description": "Live TV web admin. Label for the collection display setting and column in the list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.collections.granted.account": "Account {id}",
   "@web.admin.tv.collections.granted.account": {
     "description": "Web admin: TV channel collection editor: row for an account whose name has not loaded. {id}: the account's identifier.",
@@ -151562,6 +151611,13 @@
       "web"
     ]
   },
+  "web.admin.tv.collections.profileHelp": "These grants also appear in Users under each profile’s Live permissions. Child profiles need a direct grant. Rating and library limits still apply.",
+  "@web.admin.tv.collections.profileHelp": {
+    "description": "Live TV web admin. How direct collection grants relate to the permissions in Users.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.collections.profileLimit": "Up to {limit} profiles can be granted access. Remove some profiles before saving.",
   "@web.admin.tv.collections.profileLimit": {
     "description": "Shown in the TV collection editor when the list of profiles is too long to save. The limit is the maximum number of profiles in one replacement.",
@@ -151570,6 +151626,39 @@
         "type": "int"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.profilePermissions": "Profile permissions",
+  "@web.admin.tv.collections.profilePermissions": {
+    "description": "Live TV web admin. Heading for direct profile grants in the Live collection editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.reorder.drag": "Reorder {name}",
+  "@web.admin.tv.collections.reorder.drag": {
+    "description": "Web admin, Live collections. Drag handle label. {name} is the collection name.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "web.admin.tv.collections.reorder.orderChanged": "The collection list changed. Review the latest order and try again.",
+  "@web.admin.tv.collections.reorder.orderChanged": {
+    "description": "Web admin, Live collections. Shown when a concurrent edit prevented reordering.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.collections.reorder.orderFailed": "Could not save the collection order.",
+  "@web.admin.tv.collections.reorder.orderFailed": {
+    "description": "Web admin, Live collections. Shown after a failed reorder.",
     "x-platforms": [
       "web"
     ]
