@@ -127575,7 +127575,7 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.serverChannels.dialogDescription": "Posts server-wide events to a shared channel without filtering by account or library access. Discord webhook URLs post as embeds; other HTTPS URLs receive signed JSON.",
+  "web.admin.settings.notifications.serverChannels.dialogDescription": "Posts server-wide events to a shared channel without filtering by account or library access. Discord and Discord-compatible webhooks receive embeds; other HTTPS URLs receive signed JSON.",
   "@web.admin.settings.notifications.serverChannels.dialogDescription": {
     "description": "Web admin, Notifications page, Server Channels: description of the add and edit dialog.",
     "x-platforms": [
@@ -212203,14 +212203,14 @@
       "web"
     ]
   },
-  "web.settings.notifications.webhooks.description": "Send this profile's notifications to a webhook URL. Discord URLs render as native embeds; other URLs receive signed JSON.",
+  "web.settings.notifications.webhooks.description": "Send this profile's notifications to a webhook URL. Discord and Discord-compatible webhooks receive embeds; other URLs receive signed JSON.",
   "@web.settings.notifications.webhooks.description": {
     "description": "Web Settings → Notifications: description of Webhooks.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.settings.notifications.webhooks.dialogDescription": "Discord webhook URLs render as native embeds. Any other HTTPS endpoint receives signed JSON.",
+  "web.settings.notifications.webhooks.dialogDescription": "Discord and Discord-compatible webhooks receive embeds. Any other HTTPS endpoint receives signed JSON.",
   "@web.settings.notifications.webhooks.dialogDescription": {
     "description": "Web Settings → Notifications: webhook dialog description.",
     "x-platforms": [
