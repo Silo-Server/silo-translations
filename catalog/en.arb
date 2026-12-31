@@ -44495,9 +44495,9 @@
       "android"
     ]
   },
-  "settings.subtitles.chooseLanguageNote": "Choose a preferred subtitle language. Without one, no subtitles are shown.",
+  "settings.subtitles.chooseLanguageNote": "Choose a preferred subtitle language. Without one, only forced subtitles can appear.",
   "@settings.subtitles.chooseLanguageNote": {
-    "description": "Note under the subtitle settings while the subtitle behavior is Always on and no preferred subtitle language is set.",
+    "description": "Note under the preferred subtitle language setting while no language is set, whatever the subtitle behavior is (Auto, Always on or Off). Use the same words as the labels \"Preferred subtitle language\" (settingsManifest.playback.subtitle_language.label) and \"Show forced subtitles\" (settingsManifest.playback.show_forced_subtitles.label). Keep it short: it also shows on TV.",
     "x-platforms": [
       "web",
       "apple",
