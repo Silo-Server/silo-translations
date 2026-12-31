@@ -20969,7 +20969,7 @@
   },
   "home.seasonEpisode": "S{season} E{episode}",
   "@home.seasonEpisode": {
-    "description": "Home card subtitle (Roku) and Home marquee line (Apple tvOS) for an episode. {season}: the season number; {episode}: the episode number. S and E abbreviate Season and Episode. Apple iOS and macOS: the first fact on a downloaded episode's offline page.",
+    "description": "Home card subtitle (Roku) and Home marquee line (Apple tvOS) for an episode. {season}: the season number; {episode}: the episode number. S and E abbreviate Season and Episode. Apple iOS and macOS: the first fact on a downloaded episode's offline page. Android TV: the number of an episode from another season on a card in the player.",
     "placeholders": {
       "season": {
         "type": "String"
@@ -20980,7 +20980,8 @@
     },
     "x-platforms": [
       "roku",
-      "apple"
+      "apple",
+      "android"
     ]
   },
   "home.seasonOnly": "Season {season}",
@@ -28348,6 +28349,14 @@
       "android"
     ]
   },
+  "player.info.selectForDetails": "Select for full details",
+  "@player.info.selectForDetails": {
+    "description": "Apple TV and Android TV player: small hint on the player’s Info row. Select is a button on the remote.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "player.introSkip.undoAccessibility": "Intro skipped. Watch Intro",
   "@player.introSkip.undoAccessibility": {
     "description": "Apple iOS/tvOS/macOS: screen reader label of the Watch Intro button shown after an intro was skipped automatically.",
@@ -29078,6 +29087,32 @@
       "roku"
     ]
   },
+  "player.returnTo": "Return to {time}",
+  "@player.returnTo": {
+    "description": "Apple TV and Android TV player: player button shown for a few seconds after a jump. Goes back to where the viewer was. {time}: that position, such as 18:50.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "player.returnToTitle": "Return to {title}",
+  "@player.returnToTitle": {
+    "description": "Apple TV and Android TV player: player button shown for a short time after the viewer switched to another episode or title. Plays the one before again, where the viewer left it. {title}: a short episode code such as E1 or S1 E8, or the name of a series or movie.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "player.route.originalHttp": "Original http",
   "@player.route.originalHttp": {
     "description": "Roku player options panel, Info tab: value of the Route row when the server sends the original file as it is, over HTTP. HLS and HTTP are protocol names.",
@@ -29117,7 +29152,8 @@
     "x-platforms": [
       "android",
       "apple",
-      "web"
+      "web",
+      "roku"
     ]
   },
   "player.scrubber.fineSpeed": "Fine Scrubbing",
@@ -29140,6 +29176,7 @@
   "@player.scrubber.hint": {
     "description": "Apple tvOS: one-line hint under the player's timeline in scrub mode, while the viewer moves a preview along the timeline. Select and Back are the remote's buttons. Select jumps to the previewed point; playback resumes there only if it was playing when scrub mode began, so don't say it plays. Back leaves scrub mode without moving.",
     "x-platforms": [
+      "android",
       "apple"
     ],
     "x-maxLength": 60
@@ -30224,7 +30261,8 @@
     "description": "Apple iOS/tvOS/macOS: playback stats panel (iPhone overlay, tvOS Info HUD Stats pane, Mac stats); value of the Playback status row while paused.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "player.stats.phasePlaying": "Playing",
@@ -41427,6 +41465,20 @@
       "roku"
     ]
   },
+  "settings.onScreenLogos.help": "Show a channel's logo in the corner of the picture. Turn it off if you are worried about screen burn-in.",
+  "@settings.onScreenLogos.help": {
+    "description": "Roku Settings > Playback: help text for the Channel logos on screen switch. Same wording as settingsManifest.tv.on_screen_logos.description.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "settings.onScreenLogos.title": "Channel logos on screen",
+  "@settings.onScreenLogos.title": {
+    "description": "Roku Settings > Playback: label of the switch that shows a TV channel's logo in a corner of the picture. Same wording as settingsManifest.tv.on_screen_logos.label.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
   "settings.originalLanguage": "Original language",
   "@settings.originalLanguage": {
     "description": "Option on a Roku audio language settings row meaning use the language the title was originally made in.",
@@ -41983,9 +42035,9 @@
       "roku"
     ]
   },
-  "settings.playback.virtualChannels.help": "Applies to virtual channels only. Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
+  "settings.playback.virtualChannels.help": "Match Content in Apple TV Settings must allow matching, and switching formats may briefly blank the TV.",
   "@settings.playback.virtualChannels.help": {
-    "description": "Apple TV Settings > Playback: help shown when either virtual channel switch has focus. Match Content is the name of the Apple TV system setting.",
+    "description": "Apple TV Settings > Playback: help shown when the Match Frame Rate or Match Dynamic Range switch for channels has focus. They apply to live channels and to virtual channels. Match Content is the name of the Apple TV system setting.",
     "x-platforms": [
       "apple"
     ]
@@ -41994,35 +42046,38 @@
   "@settings.playback.virtualChannels.logoHdrBrightness": {
     "description": "Settings > Playback > Virtual Channels: picker for how bright a channel's logo is drawn over HDR and Dolby Vision video. The choices are Off and percentages. Also the picker's title.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.logoHdrBrightnessHelp": "For HDR and Dolby Vision titles. Off hides the logo on them. Applies to this device only.",
   "@settings.playback.virtualChannels.logoHdrBrightnessHelp": {
     "description": "Settings > Playback > Virtual Channels: help text for the Logo brightness in HDR picker. 'Off' is the picker's Off choice. The logo is a TV channel's, shown in a corner of the picture.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.playback.virtualChannels.matchDynamicRange": "Match Dynamic Range",
   "@settings.playback.virtualChannels.matchDynamicRange": {
-    "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to the program on a virtual channel.",
+    "description": "Apple TV Settings > Playback: switch to match the TV dynamic range (SDR, HDR or Dolby Vision) to a live channel or to the program on a virtual channel.",
     "x-platforms": [
       "apple"
     ]
   },
   "settings.playback.virtualChannels.matchFrameRate": "Match Frame Rate",
   "@settings.playback.virtualChannels.matchFrameRate": {
-    "description": "Apple TV Settings > Playback: switch to match the TV refresh rate to the program on a virtual channel.",
+    "description": "Apple TV Settings > Playback: switch to match the TV refresh rate to a live channel or to the program on a virtual channel.",
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.playback.virtualChannels.section": "Virtual Channels",
+  "settings.playback.virtualChannels.section": "Live TV and Virtual Channels",
   "@settings.playback.virtualChannels.section": {
-    "description": "Apple TV Settings > Playback: section heading for matching the picture format on scheduled library channels.",
+    "description": "Apple TV Settings > Playback: section heading for matching the TV's picture format to live channels and to virtual channels (scheduled channels made from the library).",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "settings.privacyPolicy.scanPrompt": "Scan this code with your phone or tablet to read Silo's privacy policy.",
@@ -48317,7 +48372,8 @@
     "description": "Android phone server setup screen (first screen with no server): heading over the list of recently used servers. Apple (iPhone, iPad, Mac): same heading on the server setup screen.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "setup.recovery.badgeNotRecognized": "Not recognized",
@@ -57362,7 +57418,8 @@
     "description": "Live TV program details (Apple, Android): text shown for a stretch of time with no program.",
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.detail.openInLibrary": "Open in library",
@@ -57544,7 +57601,8 @@
   "@tv.guide.guide": {
     "description": "Live TV on iPhone: the choice that shows the guide as a grid of channels by time, next to “On now”.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "roku"
     ]
   },
   "tv.guide.hideCollection": "Hide collection",
@@ -57846,7 +57904,8 @@
     },
     "x-platforms": [
       "apple",
-      "android"
+      "android",
+      "roku"
     ]
   },
   "tv.live.captions.first": "Captions",
@@ -58342,6 +58401,30 @@
       "android"
     ]
   },
+  "tv.player.allChannels": "All channels",
+  "@tv.player.allChannels": {
+    "description": "Apple TV and Android TV player: card at the end of a row of channels, and an entry of the channel list’s side menu. Opens the full channel list.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.allCollections": "All collections",
+  "@tv.player.allCollections": {
+    "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every collection of channels.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.allGroups": "All groups",
+  "@tv.player.allGroups": {
+    "description": "Apple TV and Android TV player: entry of the channel list’s side menu that opens a searchable list of every channel group.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.backToGuide": "Back to guide",
   "@tv.player.backToGuide": {
     "description": "Live TV player (Apple, Android): button on a message card with no picture that closes the player and returns to the guide.",
@@ -58411,6 +58494,30 @@
       "roku"
     ]
   },
+  "tv.player.groups": "Groups",
+  "@tv.player.groups": {
+    "description": "Apple TV and Android TV player: heading in the channel list’s side menu, above the names of the channel groups.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.hideTips": "Hide tips",
+  "@tv.player.hideTips": {
+    "description": "Apple TV and Android TV player: last entry of the channel list’s side menu. Hides the tip above the picture for good.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.holdTip": "Hold Up or Down while watching to open this list",
+  "@tv.player.holdTip": {
+    "description": "Apple TV and Android TV player: small tip above the picture beside the channel list. Up and Down are buttons on the remote.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.live": "Live",
   "@tv.player.live": {
     "description": "Live TV player: badge shown while the viewer is at the point the channel has reached.",
@@ -58420,6 +58527,19 @@
       "roku"
     ],
     "x-maxLength": 10
+  },
+  "tv.player.moreIn": "More in {group}",
+  "@tv.player.moreIn": {
+    "description": "Apple TV and Android TV player: heading of a row of the channels around the one playing. {group}: name of the channel group or collection, not translated.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
   },
   "tv.player.next": "Next: {program}",
   "@tv.player.next": {
@@ -58433,6 +58553,30 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.player.nextEpisodes": "Next Episodes",
+  "@tv.player.nextEpisodes": {
+    "description": "Apple TV and Android TV player: heading of a row of the episodes that come after the one playing, under the player buttons. Select on a card plays that episode instead.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "tv.player.nextLabel": "Next",
+  "@tv.player.nextLabel": {
+    "description": "Apple TV and Android TV player: label of a row in the Info panel of a channel. Its value is the next program and its time, such as “Canal News, 10:30 PM”. Not a button.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.notAired": "Not aired yet",
+  "@tv.player.notAired": {
+    "description": "Apple TV and Android TV player: under a chapter of a scheduled channel’s program that the channel has not reached, so it can’t be opened.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.player.nothingPlaying.between": "The next program starts soon.",
@@ -58478,11 +58622,56 @@
       "roku"
     ]
   },
+  "tv.player.recentChannels": "Recent Channels",
+  "@tv.player.recentChannels": {
+    "description": "Apple TV and Android TV player: heading of a row of the channels watched last, under the player buttons.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.player.remoteHint": "Up and Down change the channel. Back returns to the guide.",
   "@tv.player.remoteHint": {
     "description": "Android TV Live TV player: hint on a message screen shown in place of the picture. Up, Down and Back are remote buttons.",
     "x-platforms": [
       "android"
+    ]
+  },
+  "tv.player.removeRecent": "Remove from Recent",
+  "@tv.player.removeRecent": {
+    "description": "Apple TV and Android TV player: button in the panel of a channel card. Takes the channel out of Recent Channels, the row of channels watched last. Recent is also the name of that list.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "tv.player.rewindFrom": "Can rewind to {time}",
+  "@tv.player.rewindFrom": {
+    "description": "Apple TV and Android TV player: beside the player timeline of a live channel. {time}: the earliest clock time the viewer can go back to, already formatted.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ],
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tv.player.rewindUnavailable": "Rewind isn’t available",
+  "@tv.player.rewindUnavailable": {
+    "description": "Apple TV and Android TV player: beside the player timeline when the viewer tries to go back on a channel that can’t, or further than it keeps.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.searchGroups": "Search groups",
+  "@tv.player.searchGroups": {
+    "description": "Apple TV and Android TV player: search field above the list of channel groups.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.player.startFailed.nextProgram": "The channel continues with the next program.",
@@ -58498,7 +58687,9 @@
   "@tv.player.startFailed.only4K": {
     "description": "Live TV player: text under “This program can’t be played right now” when every version of the program is 4K, this device can’t play them as they are, and the administrator turned off “Allow 4K transcoding”. The line “The channel continues with the next program.” follows it.",
     "x-platforms": [
-      "apple"
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "tv.player.startFailed.retrying": "Trying again shortly.",
@@ -58517,6 +58708,22 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.player.subtitlesOff": "Subtitles: Off",
+  "@tv.player.subtitlesOff": {
+    "description": "Apple TV and Android TV player: player button that turns a live channel’s subtitles on. It names what is set now.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
+  "tv.player.subtitlesOn": "Subtitles: On",
+  "@tv.player.subtitlesOn": {
+    "description": "Apple TV and Android TV player: player button that turns a live channel’s subtitles off. It names what is set now.",
+    "x-platforms": [
+      "android",
+      "apple"
     ]
   },
   "tv.player.tuning": "Tuning…",
@@ -58546,6 +58753,14 @@
       "roku"
     ]
   },
+  "tv.player.watching": "Watching",
+  "@tv.player.watching": {
+    "description": "Apple TV and Android TV player: on the card or list row of the channel that is playing, where other channels say how much time is left.",
+    "x-platforms": [
+      "android",
+      "apple"
+    ]
+  },
   "tv.program.live": "Live",
   "@tv.program.live": {
     "description": "Live guide, On Now, search and program details: mark on a program that its guide marks as broadcast live, as it happens, such as a match, and not a recording. It does not say that the viewer is at the live point of the channel; that is tv.player.live.",
@@ -58553,6 +58768,13 @@
       "apple",
       "android",
       "roku"
+    ]
+  },
+  "tv.program.liveBroadcast": "Live broadcast",
+  "@tv.program.liveBroadcast": {
+    "description": "Live TV player on iPhone and iPad: mark under the title of a program that its guide marks as broadcast live, as it happens, such as a match, and not a recording. The player also shows tv.player.live, which says that the viewer is at the live point, so this one must read as a fact about the program.",
+    "x-platforms": [
+      "apple"
     ]
   },
   "tv.program.premiere": "Premiere",
@@ -61840,9 +62062,9 @@
       "roku"
     ]
   },
-  "watchCompanion.state.preparingHelp": "This can take up to a minute. You can close this and come back.",
+  "watchCompanion.state.preparingHelp": "This can take a few minutes. You can close this and come back.",
   "@watchCompanion.state.preparingHelp": {
-    "description": "Phone, tablet and TV: second line under a heading such as Writing recap…, in the player's Watch Companion panel and the Catch Me Up panel, while a recap is being written.",
+    "description": "Phone, tablet and TV: second line under a heading such as Writing recap…, in the player's Watch Companion panel and the Catch Me Up panel, while a recap is being written. Most recaps finish in under a minute, though some take several, so say \"a few minutes\", not \"a moment\" or \"a minute\".",
     "x-platforms": [
       "apple",
       "android",
@@ -82692,9 +82914,9 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderDescription": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services (now {provider}). It writes recaps, translates them into the viewer’s app language, and stores them on this server. When a viewer asks a question in Ask, Silo sends the question and subtitle text up to where they are in that title and its earlier episodes to the same provider. Silo does not store the question or the answer. Just said works without this.",
+  "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderDescription": "Allows AI recaps and answers for this library. When viewers watch or use Understory, Silo sends subtitle text, episode descriptions, and their questions to {provider}.",
   "@web.admin.common.libraryEditor.advanced.dialogueAskWithProviderDescription": {
-    "description": "Web admin: text under the Process dialogue switch in a library's Advanced settings when an AI text provider is set up and named. It says what is sent to the provider for recaps and Ask. {provider}: the name of the configured text provider.",
+    "description": "Web admin: consent text under the Understory switch in a library's Advanced settings when the AI text provider has a name. It must keep all three things that are sent: subtitle text, episode descriptions and viewers' questions. {provider}: the name of the configured text provider. “Understory” is the name of the overall feature; keep it in English.",
     "x-platforms": [
       "web"
     ],
@@ -82704,49 +82926,30 @@
       }
     }
   },
-  "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderUnnamedDescription": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services. It writes recaps, translates them into the viewer’s app language, and stores them on this server. When a viewer asks a question in Ask, Silo sends the question and subtitle text up to where they are in that title and its earlier episodes to the same provider. Silo does not store the question or the answer. Just said works without this.",
+  "web.admin.common.libraryEditor.advanced.dialogueAskWithProviderUnnamedDescription": "Allows AI recaps and answers for this library. When viewers watch or use Understory, Silo sends subtitle text, episode descriptions, and their questions to the text provider set in AI Services.",
   "@web.admin.common.libraryEditor.advanced.dialogueAskWithProviderUnnamedDescription": {
-    "description": "Web admin: text under the Process dialogue switch in a library's Advanced settings when a text provider is set up without a display name, such as a ChatGPT plan. It says what is sent to the provider for recaps and Ask.",
+    "description": "Web admin: consent text under the Understory switch in a library's Advanced settings when the AI text provider has no name to show, such as a ChatGPT plan, or none is set. It must keep all three things that are sent: subtitle text, episode descriptions and viewers' questions. “AI Services” is the settings page. “Understory” is the name of the overall feature; keep it in English.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessing": "Process dialogue",
+  "web.admin.common.libraryEditor.advanced.dialogueProcessing": "Understory",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessing": {
-    "description": "Web admin: label of the switch in a library's Advanced settings that lets Silo send subtitle text to the AI text provider to write recaps. The switch is shown only when the server's dialogue feature is on.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services (now {provider}). It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
-  "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescription": {
-    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when an AI text provider is set up. {provider}: the name of the configured text provider.",
-    "x-platforms": [
-      "web"
-    ],
-    "placeholders": {
-      "provider": {
-        "type": "String"
-      }
-    }
-  },
-  "web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": "When someone starts an episode, pauses an episode or movie, or opens Catch me up, Silo sends subtitle text from that title and the earlier episodes it recaps, plus those episodes’ descriptions, to the text provider set in AI Services. It writes recaps, translates them into the viewer’s app language, and stores them on this server. Just said works without this.",
-  "@web.admin.common.libraryEditor.advanced.dialogueProcessingDescriptionNoProvider": {
-    "description": "Web admin: consent text under the Process dialogue switch in a library's Advanced settings when no provider name is shown: none is set up, or its name is not available.",
+    "description": "Web admin: label of the switch in a library’s Advanced settings that turns Understory on for the library, which lets Silo send its subtitle text to the AI text provider to write recaps. Shown only while Understory is on for the server. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": "No text provider is set, so nothing is sent. Set one up in AI Services.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingNoProviderEnabled": {
-    "description": "Web admin: warning under the Process dialogue switch when it is on but the AI text provider has been removed, so nothing is sent; the switch can still be turned off.",
+    "description": "Web admin: warning under the Understory switch when it is on but the AI text provider has been removed, so nothing is sent; the switch can still be turned off.",
     "x-platforms": [
       "web"
     ]
   },
   "web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": "Set up a text provider in AI Services first.",
   "@web.admin.common.libraryEditor.advanced.dialogueProcessingUnavailable": {
-    "description": "Web admin: warning under the Process dialogue switch when it is off and no AI text provider is set up, so it cannot be turned on yet.",
+    "description": "Web admin: warning under the Understory switch when it is off and no AI text provider is set up, so it cannot be turned on yet.",
     "x-platforms": [
       "web"
     ]
@@ -85527,6 +85730,27 @@
   "web.admin.common.serverActivity.viewAll": "View all",
   "@web.admin.common.serverActivity.viewAll": {
     "description": "Web admin, server activity popover: link to a section's full page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.setupBanner.action": "Finish setup",
+  "@web.admin.common.setupBanner.action": {
+    "description": "Web admin, first-run setup banner: button that opens setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.setupBanner.description": "Silo won’t look up intro and credits skip times online until setup is complete.",
+  "@web.admin.common.setupBanner.description": {
+    "description": "Web admin, first-run setup banner: text under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.setupBanner.title": "Setup isn’t finished",
+  "@web.admin.common.setupBanner.title": {
+    "description": "Web admin, banner at the top of every admin page while first-run setup is unfinished: title.",
     "x-platforms": [
       "web"
     ]
@@ -100406,7 +100630,7 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.description": "Search and open admin sections.",
+  "web.admin.homeRows.commandDialog.description": "Type a name or question to open a setting or page.",
   "@web.admin.homeRows.commandDialog.description": {
     "description": "Web admin, admin search dialog: description of the dialog, read by screen readers.",
     "x-platforms": [
@@ -100415,7 +100639,7 @@
   },
   "web.admin.homeRows.commandDialog.matchCount": "{count, plural, one {# match} other {# matches}}",
   "@web.admin.homeRows.commandDialog.matchCount": {
-    "description": "Web admin, admin search dialog: footer while searching. {count}: how many admin pages match.",
+    "description": "Web admin, admin search dialog: footer while searching. {count}: how many settings and pages match.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -100425,30 +100649,37 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.noMatches": "No matching admin sections",
+  "web.admin.homeRows.commandDialog.noMatches": "No matching settings or pages",
   "@web.admin.homeRows.commandDialog.noMatches": {
-    "description": "Web admin, admin search dialog: shown when no admin page matches the search.",
+    "description": "Web admin, admin search dialog: shown when no setting or page matches the search.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.resultsLabel": "Admin sections",
+  "web.admin.homeRows.commandDialog.personalSettings": "Your settings",
+  "@web.admin.homeRows.commandDialog.personalSettings": {
+    "description": "Web admin, admin search dialog: start of a result's location, before the page's section, when the result is one of the administrator's own personal settings rather than a server setting: “Your settings › Playback”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.homeRows.commandDialog.resultsLabel": "Settings and admin pages",
   "@web.admin.homeRows.commandDialog.resultsLabel": {
-    "description": "Web admin, admin search dialog: accessible name of the list of matching admin pages.",
+    "description": "Web admin, admin search dialog: accessible name of the list of matching settings and admin pages.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.searchLabel": "Search admin sections",
+  "web.admin.homeRows.commandDialog.searchLabel": "Search settings and admin pages",
   "@web.admin.homeRows.commandDialog.searchLabel": {
     "description": "Web admin, admin search dialog: accessible name of the search box.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.searchPlaceholder": "Search admin sections...",
+  "web.admin.homeRows.commandDialog.searchPlaceholder": "Search settings or type a question…",
   "@web.admin.homeRows.commandDialog.searchPlaceholder": {
-    "description": "Web admin, admin search dialog: placeholder in the search box.",
+    "description": "Web admin, admin search dialog: placeholder in the search box. People can type a plain question, such as “how do I stop people downloading”, and get the setting for it.",
     "x-platforms": [
       "web"
     ]
@@ -100465,9 +100696,9 @@
       "web"
     ]
   },
-  "web.admin.homeRows.commandDialog.title": "Search admin sections",
+  "web.admin.homeRows.commandDialog.title": "Search settings and admin pages",
   "@web.admin.homeRows.commandDialog.title": {
-    "description": "Web admin, admin search dialog: title of the dialog (read by screen readers) that searches the admin pages; opened with Ctrl+K or Cmd+K.",
+    "description": "Web admin, admin search dialog: title of the dialog (read by screen readers) that searches settings and admin pages; opened with Ctrl+K or Cmd+K.",
     "x-platforms": [
       "web"
     ]
@@ -101414,16 +101645,16 @@
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.dialogueAsk": "Watch Companion Ask",
+  "web.admin.insights.ai.feature.dialogueAsk": "Understory Ask",
   "@web.admin.insights.ai.feature.dialogueAsk": {
-    "description": "Web admin: label of the Watch Companion Ask row and chart series in the AI usage tab of Insights, for AI calls that answer viewer questions in Ask.",
+    "description": "Web admin: label of the Understory Ask row and chart series in the AI usage tab of Insights, for AI calls that answer viewer questions in Ask. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.insights.ai.feature.dialogueRecap": "Watch Companion Recaps",
+  "web.admin.insights.ai.feature.dialogueRecap": "Understory Recaps",
   "@web.admin.insights.ai.feature.dialogueRecap": {
-    "description": "Web admin: label of the Watch Companion recaps row and chart series in the AI usage tab of Insights, for AI calls that write or translate recaps.",
+    "description": "Web admin: label of the Understory recaps row and chart series in the AI usage tab of Insights, for AI calls that write or translate recaps. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
     "x-platforms": [
       "web"
     ]
@@ -119756,6 +119987,47 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.companionModel.description": "Used for recaps and answers. Defaults to the text model.",
+  "@web.admin.settings.ai.companionModel.description": {
+    "description": "Web admin, AI Services page: description of Understory's own model field. “The text model” is the model set in the Text tile on the same page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.shared": "Text model ({model})",
+  "@web.admin.settings.ai.companionModel.shared": {
+    "description": "Web admin, AI Services page: shown in Understory's model field while it has no model of its own, as a select option or as placeholder text; it uses the text model. {model}: that model's id.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "gpt-6-luna"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.test": "Test model",
+  "@web.admin.settings.ai.companionModel.test": {
+    "description": "Web admin, AI Services page: button that checks Understory's own model.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.testing": "Testing model...",
+  "@web.admin.settings.ai.companionModel.testing": {
+    "description": "Web admin, AI Services page: the button that checks Understory's own model, while the check runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.companionModel.title": "Understory model",
+  "@web.admin.settings.ai.companionModel.title": {
+    "description": "Web admin, AI Services page: title of a collapsible group of settings under the Understory switch; the group sets which AI model it uses. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.embeddingProvider.connect": "Connect a provider...",
   "@web.admin.settings.ai.embeddingProvider.connect": {
     "description": "Web admin, embedding provider select (Recommendations and setup): option that opens the Add AI provider dialog.",
@@ -119859,6 +120131,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.features.understory": "Understory",
+  "@web.admin.settings.ai.features.understory": {
+    "description": "Web admin, AI Services page: label of the switch that turns Understory on for the whole server. “Understory” is the name of the overall feature (Watch Companion in the player and Catch me up on title pages); keep it in English.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.features.viewerTranslation": "Description translation for viewers",
   "@web.admin.settings.ai.features.viewerTranslation": {
     "description": "Web admin, AI Services page: label of the select for how viewers get description translation.",
@@ -119894,9 +120173,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.features.watchCompanionDescription": "Gives viewers “Just said” in the player for the last lines spoken, without AI. Recaps and questions in “Ask” also need the text model and “Process dialogue” turned on in each library’s settings.",
+  "web.admin.settings.ai.features.watchCompanionDescription": "Shows story recaps, the last spoken lines, and answers to questions. Uses AI only in libraries where Understory is also on.",
   "@web.admin.settings.ai.features.watchCompanionDescription": {
-    "description": "Web admin, AI Services page: description of the Watch Companion switch; “Just said”, “Ask”, and “Process dialogue” are existing labels.",
+    "description": "Web admin, AI Services page: description of the Understory switch for the whole server. It says what viewers get, and that AI is used only in libraries whose own Understory switch is on. “Understory” is the name of the overall feature; keep it in English.",
     "x-platforms": [
       "web"
     ]
@@ -128229,6 +128508,18 @@
     "description": "Web admin, Playback settings page: warning under Hardware acceleration when NVIDIA NVENC is used with several devices selected. NVENC is a product name. {device}: the first selected device path.",
     "placeholders": {
       "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.hwAccel.outOfReach": "{vendor} graphics card found, but Silo can’t use it.",
+  "@web.admin.settings.playback.hwAccel.outOfReach": {
+    "description": "Web admin, playback settings: result of the hardware check when the server has a graphics card that Silo can’t open. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
         "type": "String"
       }
     },
@@ -141174,14 +141465,14 @@
       "web"
     ]
   },
-  "web.admin.shell.search.label": "Search admin sections",
+  "web.admin.shell.search.label": "Search settings and admin pages",
   "@web.admin.shell.search.label": {
     "description": "Web admin, admin sidebar and phone header: accessible label of the button that opens the admin section search (command palette).",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.shell.search.title": "Search admin sections ({shortcut})",
+  "web.admin.shell.search.title": "Search settings and admin pages ({shortcut})",
   "@web.admin.shell.search.title": {
     "description": "Web admin, admin sidebar and phone header: tooltip of the button that opens the admin section search. {shortcut}: the keyboard shortcut, such as ⌘K or Ctrl+K.",
     "placeholders": {
@@ -146129,7 +146420,7 @@
       "web"
     ]
   },
-  "web.admin.tv.builder.how.help": "What’s on now still plays to its end after a change.",
+  "web.admin.tv.builder.how.help": "What’s on now plays to its end unless you replace it when you save.",
   "@web.admin.tv.builder.how.help": {
     "description": "Web admin: Live TV channel builder, under the heading \"How it plays\".",
     "x-platforms": [
@@ -146629,6 +146920,64 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.onAir.keep": "Let it finish",
+  "@web.admin.tv.builder.onAir.keep": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: button that saves and lets the program playing now play to its end.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.noViewers": "Nobody is watching this channel right now.",
+  "@web.admin.tv.builder.onAir.noViewers": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: shown in place of the viewer warning when no one is watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.playing": "“{title}” is on until {time}. Let it finish before the new schedule starts, or replace it now.",
+  "@web.admin.tv.builder.onAir.playing": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule. {title}: the program playing now. {time}: the clock time it ends, already formatted.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.replace": "Replace it now",
+  "@web.admin.tv.builder.onAir.replace": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: button that saves, ends the program playing now and stops playback for everyone watching it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.title": "Replace the program that’s on now?",
+  "@web.admin.tv.builder.onAir.title": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.onAir.viewers": "{count, plural, one {Replacing it now will stop playback for {count_text} current viewer. They can open the channel again.} other {Replacing it now will stop playback for all {count_text} current viewers. They can open the channel again.}}",
+  "@web.admin.tv.builder.onAir.viewers": {
+    "description": "Web admin: Live TV channel builder, dialog on saving a changed schedule: warning about the people watching now. {count}: how many, picks the plural form. {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.opensNewTab": "(opens in a new tab)",
   "@web.admin.tv.builder.opensNewTab": {
     "description": "Web admin: Live TV channel builder: screen-reader note after a link that opens in a new browser tab.",
@@ -146776,6 +147125,13 @@
       "web"
     ]
   },
+  "web.admin.tv.builder.plays.librariesGone": "The libraries this channel plays from were deleted. Choose which libraries it should play from now.",
+  "@web.admin.tv.builder.plays.librariesGone": {
+    "description": "Web admin: Live TV channel builder, above the library picker: every library the channel was set to play from has been deleted, so nothing plays until another is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.builder.plays.needsResave": "This channel uses a legacy Smart collection rule and has no active schedule. Save to update it.",
   "@web.admin.tv.builder.plays.needsResave": {
     "description": "Web admin: Live TV channel builder: notice on a channel whose stored rule plays nothing until it is saved again.",
@@ -146786,6 +147142,13 @@
   "web.admin.tv.builder.plays.rules": "Rules",
   "@web.admin.tv.builder.plays.rules": {
     "description": "Web admin: Live TV channel builder, What it plays: heading of the rule builder that narrows what plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.plays.someLibrariesGone": "A library this channel played from was deleted. It keeps playing from the others.",
+  "@web.admin.tv.builder.plays.someLibrariesGone": {
+    "description": "Web admin: Live TV channel builder, above the library picker: some, not all, of the libraries the channel plays from have been deleted.",
     "x-platforms": [
       "web"
     ]
@@ -147372,6 +147735,13 @@
   "web.admin.tv.builder.save.needsGuideMin": "Enter a valid minimum guide duration.",
   "@web.admin.tv.builder.save.needsGuideMin": {
     "description": "Web admin: Live TV channel builder, save bar: the minimum guide duration is not one the server takes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.save.needsLibrary": "Can’t save yet: choose a library.",
+  "@web.admin.tv.builder.save.needsLibrary": {
+    "description": "Web admin: Live TV channel builder, save bar: the libraries the channel played from were deleted and none has been chosen instead.",
     "x-platforms": [
       "web"
     ]
@@ -151481,6 +151851,20 @@
         "example": "Open groups of pictures"
       }
     }
+  },
+  "web.admin.tv.live.activity.startBuffer": "Buffer at start",
+  "@web.admin.tv.live.activity.startBuffer": {
+    "description": "Web admin, Insights, Activity: a live TV session's details panel: label of how many seconds of the channel the player was given ahead when it began.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.activity.startup": "Time to start",
+  "@web.admin.tv.live.activity.startup": {
+    "description": "Web admin, Insights, Activity: a live TV session's details panel: label of how long the server took to have the channel ready, such as 0.9 s. It is a duration, not the time of day at which the stream started.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.admin.tv.live.activity.title": "Live",
   "@web.admin.tv.live.activity.title": {
@@ -156761,6 +157145,13 @@
   "web.admin.tv.tieBreak.wouldStop": "Would stop first",
   "@web.admin.tv.tieBreak.wouldStop": {
     "description": "Web admin: marks the live channel that would stop first if its source is full.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.warning.onAirKept": "The program that’s on now wasn’t replaced. It plays to its end.",
+  "@web.admin.tv.warning.onAirKept": {
+    "description": "Web admin: TV channel editor: warning after a save that asked to replace the program playing now, when nothing could follow it.",
     "x-platforms": [
       "web"
     ]
@@ -198508,6 +198899,30 @@
       "web"
     ]
   },
+  "web.player.info.diskBuffer": "Disk buffer",
+  "@web.player.info.diskBuffer": {
+    "description": "Web player: row label in the playback info panel for the video kept on this computer's disk while it plays.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.player.info.diskBufferValue": "{size}, {time} ahead",
+  "@web.player.info.diskBufferValue": {
+    "description": "Web player: value of the Disk buffer row in the playback info panel. {size}: disk space used, already formatted, such as 422 MB. {time}: how far past the current position the stored video reaches, already formatted, such as 4:20.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "422 MB"
+      },
+      "time": {
+        "type": "String",
+        "example": "4:20"
+      }
+    }
+  },
   "web.player.info.droppedFrames": "Dropped frames",
   "@web.player.info.droppedFrames": {
     "description": "Web player: row label in the playback info panel for frames the browser skipped.",
@@ -201303,6 +201718,28 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.librarySelect.unavailable": "{count, plural, one {{count_text} unavailable library} other {{count_text} unavailable libraries}}",
+  "@web.profiles.librarySelect.unavailable": {
+    "description": "Web library picker, used in the web app and the web admin: libraries that were picked before and are not in the list any more, because they were deleted or are hidden from this person. Shown as one ticked entry that can be unticked, and on the picker’s button when nothing else is picked. {count}: how many, picks the plural form. {count_text}: the same number, already formatted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.librarySelect.unavailableHelp": "Deleted or hidden",
+  "@web.profiles.librarySelect.unavailableHelp": {
+    "description": "Web library picker: small line under “1 unavailable library” that says why those libraries are not in the list. Refers to one or several libraries.",
     "x-platforms": [
       "web"
     ]
@@ -209613,7 +210050,7 @@
       "web"
     ]
   },
-  "web.settings.index.noMatchesHint": "Try a category, feature, or setting name.",
+  "web.settings.index.noMatchesHint": "Try a setting name or describe what you want to change.",
   "@web.settings.index.noMatchesHint": {
     "description": "Web Settings (phone layout): hint under \"No matching settings\" in the list of settings pages.",
     "x-platforms": [
@@ -213452,6 +213889,27 @@
   "web.settings.playback.browser.description": "Saved in this browser only. Other browsers and apps keep their own choice.",
   "@web.settings.playback.browser.description": {
     "description": "Web Settings → Playback: This browser group description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferDescription": "Keep a video buffer on disk so seeking within it is faster and playback continues if your connection slows or drops. It is cleared when playback ends, and some files buffer less or do not use it. Applies from the next video you start.",
+  "@web.settings.playback.browser.diskBufferDescription": {
+    "description": "Web Settings → Playback, This browser group: description of the Disk buffer dropdown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferLabel": "Disk buffer",
+  "@web.settings.playback.browser.diskBufferLabel": {
+    "description": "Web Settings → Playback, This browser group: label of the dropdown that sets how much disk space the video being watched may use as a buffer. Not a download.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.playback.browser.diskBufferOff": "Off",
+  "@web.settings.playback.browser.diskBufferOff": {
+    "description": "Web Settings → Playback, This browser group: Disk buffer choice that keeps no video on disk. The other choices are sizes such as 500 MB.",
     "x-platforms": [
       "web"
     ]
@@ -218262,6 +218720,280 @@
       "web"
     ]
   },
+  "web.setup.ai.descriptionsDescription": "Adds a Translate button to title pages when a description isn’t in the viewer’s language.",
+  "@web.setup.ai.descriptionsDescription": {
+    "description": "Web first-run setup, text under the switch “Translate descriptions”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.finishAnyway": "Finish without waiting",
+  "@web.setup.ai.finishAnyway": {
+    "description": "Web first-run setup, button shown when the restart takes long.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.lede": "Connect OpenAI, Gemini or a provider you run, such as Ollama, then choose what Silo uses it for. This step is optional; set it up or change it later in Admin.",
+  "@web.setup.ai.lede": {
+    "description": "Web first-run setup, text under “AI features”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.modelRequired": "Choose a model.",
+  "@web.setup.ai.modelRequired": {
+    "description": "Web first-run setup, error next to an AI model field that is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.modelsTitle": "Models to use",
+  "@web.setup.ai.modelsTitle": {
+    "description": "Web first-run setup, small heading above the AI models chosen for the features that are on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.providerNone": "No provider connected. You can finish setup without one.",
+  "@web.setup.ai.providerNone": {
+    "description": "Web first-run setup, shown under “AI provider” when there is none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.providerTitle": "AI provider",
+  "@web.setup.ai.providerTitle": {
+    "description": "Web first-run setup, small heading above the connected provider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.recommendationsDescription": "Suggests titles based on what each person watches, prepared overnight. The provider gets each title’s name, genres, cast and description, not who watched what.",
+  "@web.setup.ai.recommendationsDescription": {
+    "description": "Web first-run setup, text under the switch “Recommendations”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.removeProvider": "Remove {name}",
+  "@web.setup.ai.removeProvider": {
+    "description": "Web first-run setup, accessible label of a button that disconnects an AI provider; name is the provider's name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartNote": "Silo restarts for a few seconds when setup finishes. Any scan in progress picks up again.",
+  "@web.setup.ai.restartNote": {
+    "description": "Web first-run setup, note beside the button “Finish setup”, shown only when a choice needs a restart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartingBody": "Silo is restarting to apply your settings. Setup finishes when it’s back.",
+  "@web.setup.ai.restartingBody": {
+    "description": "Web first-run setup, text under “Applying your settings”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.restartingTitle": "Applying your settings",
+  "@web.setup.ai.restartingTitle": {
+    "description": "Web first-run setup, heading shown while the server restarts at the end of setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ai.title": "AI features",
+  "@web.setup.ai.title": {
+    "description": "Web first-run setup, heading of the optional AI step.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.enabledDescription": "Runs at 04:00 in the server’s time zone, keeps 7 copies, and backs up before upgrades.",
+  "@web.setup.backups.enabledDescription": {
+    "description": "Web first-run setup, backups screen: under the “Nightly backups” switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.lede": "Silo backs up the database and uploaded artwork, avatars, and subtitles, not your media files. Change the schedule later in Admin.",
+  "@web.setup.backups.lede": {
+    "description": "Web first-run setup, backups screen: short explanation under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.loadFailed": "Couldn’t load the server’s backup settings.",
+  "@web.setup.backups.loadFailed": {
+    "description": "Web first-run setup, backups screen: error shown when backup status or settings cannot be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.s3Summary": "Using bucket {bucket}.",
+  "@web.setup.backups.s3Summary": {
+    "description": "Web first-run setup, backups screen: shown under “In a separate S3 bucket” once a bucket is saved. {bucket} is the bucket name or path.",
+    "placeholders": {
+      "bucket": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.backups.title": "Keep your server backed up",
+  "@web.setup.backups.title": {
+    "description": "Web first-run setup, backups screen: main heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressHint": "For links in invitations, emails and notifications, or leave blank for home use only. This doesn’t open Silo to the internet; your domain or reverse proxy does.",
+  "@web.setup.choices.addressHint": {
+    "description": "Web first-run setup, hint under “Web address away from home”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressInvalid": "Enter a full address such as https://silo.example.com.",
+  "@web.setup.choices.addressInvalid": {
+    "description": "Web first-run setup, error under “Web address away from home”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressLabel": "Web address away from home",
+  "@web.setup.choices.addressLabel": {
+    "description": "Web first-run setup, label of an optional field for the server's public URL.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.addressUse": "Use {address}",
+  "@web.setup.choices.addressUse": {
+    "description": "Web first-run setup, small button that fills in the address this browser is using; address is a URL.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.finish": "Finish setup",
+  "@web.setup.choices.finish": {
+    "description": "Web first-run setup, choices screen: main button; saves the choices and finishes setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.jellyfinDescription": "Apps made for Jellyfin, such as Infuse and Swiftfin, can sign in and play from Silo. On by default; Silo’s own apps don’t need it.",
+  "@web.setup.choices.jellyfinDescription": {
+    "description": "Web first-run setup, text under the switch “Allow Jellyfin apps to connect”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.lede": "You can change any of these later in Admin.",
+  "@web.setup.choices.lede": {
+    "description": "Web first-run setup, choices screen: text under the heading. Admin is the name of the admin area.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.loadFailed": "Couldn’t load the server’s settings.",
+  "@web.setup.choices.loadFailed": {
+    "description": "Web first-run setup: shown when the settings request fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.localAddressInvalid": "Enter a full address such as http://192.168.1.20:8080, with no path.",
+  "@web.setup.choices.localAddressInvalid": {
+    "description": "Web first-run setup, error under “Local network address”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.onlineDescription": "Silo looks up when intros, recaps and credits start and end. It sends movie and show IDs, not file names, to online services such as TheIntroDB.",
+  "@web.setup.choices.onlineDescription": {
+    "description": "Web first-run setup, choices screen: description of the online skip marker switch. TheIntroDB is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.onlineLabel": "Skip intros and credits",
+  "@web.setup.choices.onlineLabel": {
+    "description": "Web first-run setup, choices screen: label of the switch that looks up skip markers online.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushAllow": "Allow",
+  "@web.setup.choices.pushAllow": {
+    "description": "Web first-run setup, answer to “Allow phone and tablet notifications?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushDeny": "Don’t allow",
+  "@web.setup.choices.pushDeny": {
+    "description": "Web first-run setup, answer to “Allow phone and tablet notifications?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushDescription": "Uses Silo Push Relay service",
+  "@web.setup.choices.pushDescription": {
+    "description": "Web first-run setup, Choices step: short note in italics under the switch “Enable Push Notifications”. Silo Push Relay is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushRequired": "Choose whether to allow phone and tablet notifications.",
+  "@web.setup.choices.pushRequired": {
+    "description": "Web first-run setup, error when neither answer was picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.pushTitle": "Enable Push Notifications",
+  "@web.setup.choices.pushTitle": {
+    "description": "Web first-run setup, Choices step: label of a switch that starts on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.reload": "Load the latest settings",
+  "@web.setup.choices.reload": {
+    "description": "Web first-run setup, choices screen: button shown after a failed save; reads the settings again and drops unsaved choices.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.saveFailed": "Couldn’t save your choices.",
+  "@web.setup.choices.saveFailed": {
+    "description": "Web first-run setup, choices screen: error when saving fails and the server gives no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.choices.title": "A few choices",
+  "@web.setup.choices.title": {
+    "description": "Web first-run setup, choices screen: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.connect.addressDescription": "What those apps connect to. Usually your public URL with the Jellyfin port.",
   "@web.setup.connect.addressDescription": {
     "description": "Web first-run setup wizard, connect apps step: help text under \"Address for Jellyfin apps\".",
@@ -218760,9 +219492,44 @@
       "web"
     ]
   },
+  "web.setup.library.metadata": "Titles and artwork",
+  "@web.setup.library.metadata": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for metadata providers and local files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.metadataHint": "Which providers Silo asks, in what order, and whether to read files saved next to your media.",
+  "@web.setup.library.metadataHint": {
+    "description": "Web first-run setup, library editor: under the heading “Titles and artwork”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.library.newTitle": "New library",
   "@web.setup.library.newTitle": {
     "description": "Web first-run setup wizard, libraries step: heading of the form that adds a library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.notWatched": "Can’t watch for changes",
+  "@web.setup.library.notWatched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server can't watch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previews": "Previews and skip detection",
+  "@web.setup.library.previews": {
+    "description": "Web first-run setup, library editor: heading that opens the settings for thumbnails, seek previews and finding intros and credits.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.library.previewsHint": "Chapter thumbnails, seek previews, and finding parts to skip. These run on the processor in the background.",
+  "@web.setup.library.previewsHint": {
+    "description": "Web first-run setup, library editor: under the heading “Previews and skip detection”. Seek means moving along the playback bar, not searching.",
     "x-platforms": [
       "web"
     ]
@@ -218818,6 +219585,257 @@
       "web"
     ]
   },
+  "web.setup.library.watched": "Watching for changes",
+  "@web.setup.library.watched": {
+    "description": "Web first-run setup, library list: under a library whose folders the server is watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.addFailed": "Couldn’t add this library.",
+  "@web.setup.media.addFailed": {
+    "description": "Web first-run setup, media screen: error under a folder when the server gives no reason.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.addFolders": "Add folders",
+  "@web.setup.media.addFolders": {
+    "description": "Web first-run setup, media screen: button on a library that opens the folder browser, where several folders can be chosen at once.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.adding": "Adding…",
+  "@web.setup.media.adding": {
+    "description": "Web first-run setup, media screen: main button while libraries are being added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.checkAgain": "Check again",
+  "@web.setup.media.checkAgain": {
+    "description": "Web first-run setup: button that repeats a check, such as looking for media folders.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.emptyBody": "If your files are right in this folder, use it as it is. If you expected folders here, check the MEDIA_ROOT path in your .env file.",
+  "@web.setup.media.emptyBody": {
+    "description": "Web first-run setup, media screen: text when the media folder has no folders in it. MEDIA_ROOT and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.emptyTitle": "No folders in {path}",
+  "@web.setup.media.emptyTitle": {
+    "description": "Web first-run setup, media screen: heading when the media folder has no folders in it. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.folderUnreadable": "Silo can’t read this folder. Check that the account it runs as (PUID and PGID) has access.",
+  "@web.setup.media.folderUnreadable": {
+    "description": "Web first-run setup, media screen: error under a folder the server couldn't open. PUID and PGID are Docker settings; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.foldersHint": "A library can have as many folders as you like, on any drive.",
+  "@web.setup.media.foldersHint": {
+    "description": "Web first-run setup, media screen: hint under the Folders label of a library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.language": "Titles and descriptions in",
+  "@web.setup.media.language": {
+    "description": "Web first-run setup, media screen: label of the select with the language for titles and descriptions of all new libraries. The language name follows in the select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.languageHint": "Scanning starts as soon as you add a library. Changing this later means fetching everything again.",
+  "@web.setup.media.languageHint": {
+    "description": "Web first-run setup, media screen: hint under the language select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.later": "Add media later",
+  "@web.setup.media.later": {
+    "description": "Web first-run setup, media screen: button that goes on without a library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.librariesFailed": "Couldn’t load your libraries.",
+  "@web.setup.media.librariesFailed": {
+    "description": "Web first-run setup, media screen: shown when the list of libraries can't be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.librariesLede": "Create a library for each kind of media. Silo only reads your files and never changes, moves, or deletes them.",
+  "@web.setup.media.librariesLede": {
+    "description": "Web first-run setup, media screen: text under the heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.loadFailed": "Couldn’t read the folders on this server.",
+  "@web.setup.media.loadFailed": {
+    "description": "Web first-run setup, media screen: shown when the folder list request fails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.metadataMissing": "Libraries you add now may have no posters or descriptions at first because the plugins that find them aren’t installed yet. Silo downloads those plugins the first time it starts, which needs an internet connection.",
+  "@web.setup.media.metadataMissing": {
+    "description": "Web first-run setup, media screen: warning when no online metadata provider is available.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.missingBody": "If Silo runs in Docker, set MEDIA_ROOT in your .env file to the folder on your server that holds your media, then recreate the container. If your media is mounted somewhere else, choose that folder.",
+  "@web.setup.media.missingBody": {
+    "description": "Web first-run setup, media screen: text when no media folder exists. MEDIA_ROOT and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.missingTitle": "No media folder found",
+  "@web.setup.media.missingTitle": {
+    "description": "Web first-run setup, media screen: heading when none of the usual media folders exist on the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.otherLanguages": "Other languages",
+  "@web.setup.media.otherLanguages": {
+    "description": "Web first-run setup, media screen: heading that opens the server-wide fallback and additional metadata language settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.otherLanguagesHint": "Fallback language when a title is missing, and extra languages to save during the first scan.",
+  "@web.setup.media.otherLanguagesHint": {
+    "description": "Web first-run setup, media screen: under the heading “Other languages”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.overlaps": "This overlaps with {path}. Choose one of them.",
+  "@web.setup.media.overlaps": {
+    "description": "Web first-run setup, media screen: error under a folder that contains, or is inside, another chosen or added folder. path is that other folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.restart": "Restart Silo",
+  "@web.setup.media.restart": {
+    "description": "Web first-run setup, media screen: button that restarts the server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageLocal": "Posters and artwork are saved on this server. <link>Use S3 instead</link>",
+  "@web.setup.media.storageLocal": {
+    "description": "Web first-run setup, media screen: quiet line about where artwork is stored. The link opens the storage settings. S3 is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageRestartBody": "Libraries can be added after the restart, so their artwork goes to the right place.",
+  "@web.setup.media.storageRestartBody": {
+    "description": "Web first-run setup, media screen: text of the restart notice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageRestartTitle": "Restart Silo to use your new storage",
+  "@web.setup.media.storageRestartTitle": {
+    "description": "Web first-run setup, media screen: heading of a notice shown when saved storage settings wait for a restart.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageS3": "Posters and artwork are saved in your S3 storage.",
+  "@web.setup.media.storageS3": {
+    "description": "Web first-run setup, media screen: quiet line about where artwork is stored when S3 is set up. S3 is a product name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.storageUnknown": "Couldn’t check where artwork will be saved, so libraries can’t be added yet.",
+  "@web.setup.media.storageUnknown": {
+    "description": "Web first-run setup, media screen: shown when the server's storage status can't be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.title": "Add your media",
+  "@web.setup.media.title": {
+    "description": "Web first-run setup, media screen: heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.typeRequired": "Choose a library type.",
+  "@web.setup.media.typeRequired": {
+    "description": "Web first-run setup, media screen: error under the library types (Movies, Series and so on) when none is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.unreadableBody": "Set PUID and PGID in your .env file to an account that can read your media, then recreate the container.",
+  "@web.setup.media.unreadableBody": {
+    "description": "Web first-run setup, media screen: text when the media folder can't be opened. PUID, PGID and .env are names; keep them as they are.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.unreadableTitle": "Silo can’t read {path}",
+  "@web.setup.media.unreadableTitle": {
+    "description": "Web first-run setup, media screen: heading when the media folder exists but can't be opened. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.media.useRoot": "Use {path}",
+  "@web.setup.media.useRoot": {
+    "description": "Web first-run setup, media screen: button that adds the media folder itself. path is a folder path.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.about": "Most files play as they are. When a device can’t play one, Silo converts it while you watch. A graphics card makes that much faster.",
+  "@web.setup.playback.about": {
+    "description": "Web first-run setup, Playback screen: text under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.playback.allow4kDescription": "Heavy load on most hardware.",
   "@web.setup.playback.allow4kDescription": {
     "description": "Web first-run setup wizard, playback step: help text under the 4K transcoding switch.",
@@ -218860,6 +219878,13 @@
       "web"
     ]
   },
+  "web.setup.playback.downloadsDescription": "People can save movies and shows to watch offline. Silo makes a smaller or more compatible copy when a device needs one.",
+  "@web.setup.playback.downloadsDescription": {
+    "description": "Web first-run setup, Playback screen: text under the “Allow downloads” switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.playback.ffmpegPathDescription": "Leave blank to use the FFmpeg that ships with the server, at {path}.",
   "@web.setup.playback.ffmpegPathDescription": {
     "description": "Web first-run setup wizard, playback step: help text under the FFmpeg path setting. {path} is the default FFmpeg file path.",
@@ -218882,6 +219907,243 @@
   "web.setup.playback.footnote": "More in Admin › Settings › Playback.",
   "@web.setup.playback.footnote": {
     "description": "Web first-run setup wizard, playback step: note beside the buttons saying where more playback settings live. \"›\" separates menu levels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.about": "Not every device can play 4K files. Converting them while you watch is the heaviest work Silo does.",
+  "@web.setup.playback.fourK.about": {
+    "description": "Web first-run setup, Playback screen: text under “Let Silo convert 4K video?”. One of two sentences about the graphics card follows it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.allow": "Allow",
+  "@web.setup.playback.fourK.allow": {
+    "description": "Web first-run setup, Playback screen: answer to “Let Silo convert 4K video?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.deny": "Don’t allow",
+  "@web.setup.playback.fourK.deny": {
+    "description": "Web first-run setup, Playback screen: answer to “Let Silo convert 4K video?”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.ifNot": "If you don’t allow it, a 4K file only plays on devices that support it, unless you also have a lower-quality version.",
+  "@web.setup.playback.fourK.ifNot": {
+    "description": "Web first-run setup, Playback screen: what happens after answering “Don’t allow” to converting 4K video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.required": "Choose whether Silo can convert 4K video.",
+  "@web.setup.playback.fourK.required": {
+    "description": "Web first-run setup, Playback screen: error when the 4K question wasn’t answered.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.title": "Let Silo convert 4K video?",
+  "@web.setup.playback.fourK.title": {
+    "description": "Web first-run setup, Playback screen: question with the answers “Allow” and “Don’t allow”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.withCard": "Your graphics card makes this practical, so allowing it is recommended.",
+  "@web.setup.playback.fourK.withCard": {
+    "description": "Web first-run setup, Playback screen: follows the text about converting 4K, when a graphics card works.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.fourK.withoutCard": "Without a graphics card, most servers can’t keep up, so playback may pause.",
+  "@web.setup.playback.fourK.withoutCard": {
+    "description": "Web first-run setup, Playback screen: follows the text about converting 4K, when no graphics card works.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.blockedTitle": "Silo can’t use your {vendor} graphics card yet",
+  "@web.setup.playback.gpu.blockedTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the computer has a graphics card that Silo can’t open. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.checking": "Checking for a graphics card…",
+  "@web.setup.playback.gpu.checking": {
+    "description": "Web first-run setup, Playback screen: shown while the server tests its graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.decidedBody": "Your playback settings or transcode nodes decide how Silo converts video. You can change them in Admin after setup.",
+  "@web.setup.playback.gpu.decidedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Video conversion is already set”. Transcode nodes are other computers that convert video for Silo; Admin is the admin area’s name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.decidedTitle": "Video conversion is already set",
+  "@web.setup.playback.gpu.decidedTitle": {
+    "description": "Web first-run setup, Playback screen: heading shown instead of the graphics card check when the playback settings, or transcode nodes (other computers that convert video for Silo), already decide how video is converted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.errorHide": "Hide error",
+  "@web.setup.playback.gpu.errorHide": {
+    "description": "Web first-run setup, Playback screen: button that hides the technical error again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.errorShow": "Show error",
+  "@web.setup.playback.gpu.errorShow": {
+    "description": "Web first-run setup, Playback screen: button that shows the technical error from the graphics card test.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedBody": "Silo can see it, but a test conversion failed. Until that’s fixed, Silo converts video on the processor.",
+  "@web.setup.playback.gpu.failedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Your graphics card didn’t pass the test”. “It” is the graphics card; the processor is the computer’s CPU.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedTitle": "Your {vendor} graphics card didn’t pass the test",
+  "@web.setup.playback.gpu.failedTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the card failed its test. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.failedTitleGeneric": "Your graphics card didn’t pass the test",
+  "@web.setup.playback.gpu.failedTitleGeneric": {
+    "description": "Web first-run setup, Playback screen: heading when a graphics card failed its test and its brand isn’t known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.guide": "Read the full guide",
+  "@web.setup.playback.gpu.guide": {
+    "description": "Web first-run setup, Playback screen: link to the documentation about graphics cards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noDriverBody": "It’s in this server, but its driver isn’t running. Set up the {vendor} driver on the server, then restart Silo.",
+  "@web.setup.playback.gpu.noDriverBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noPermissionBody": "It’s in this server, but the account Silo runs as isn’t allowed to use it.",
+  "@web.setup.playback.gpu.noPermissionBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card; the account is the operating system user that runs Silo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noneBody": "Silo converts video on the processor. That works, though 4K can struggle. If this server has a card, <link>give Silo access to it</link>.",
+  "@web.setup.playback.gpu.noneBody": {
+    "description": "Web first-run setup, Playback screen: text under “No graphics card found”. The processor is the computer’s CPU; the link opens the documentation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.noneTitle": "No graphics card found",
+  "@web.setup.playback.gpu.noneTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the server has no graphics card Silo knows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.notSharedBody": "It’s in this server, but Silo’s container doesn’t have access to it.",
+  "@web.setup.playback.gpu.notSharedBody": {
+    "description": "Web first-run setup, Playback screen: text under “Silo can’t use your graphics card yet”. “It” is the graphics card; container means a Docker container.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyBody": "Silo ran a test conversion and will use it when converting video.",
+  "@web.setup.playback.gpu.readyBody": {
+    "description": "Web first-run setup, Playback screen: text under “Your graphics card is ready”. “It” is the graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyTitle": "Your {vendor} graphics card is ready",
+  "@web.setup.playback.gpu.readyTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the card passed its test. {vendor} is a brand name such as NVIDIA, Intel or AMD.",
+    "placeholders": {
+      "vendor": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.readyTitleGeneric": "Your graphics card is ready",
+  "@web.setup.playback.gpu.readyTitleGeneric": {
+    "description": "Web first-run setup, Playback screen: heading when a graphics card passed its test and its brand isn’t known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepCompose": "In docker-compose.yml, remove the # in front of these lines. If they aren’t there, add them under Silo’s service:",
+  "@web.setup.playback.gpu.stepCompose": {
+    "description": "Web first-run setup, Playback screen: step for giving Silo a graphics card, followed by lines of the file. docker-compose.yml is a file name, and the # marks a line as switched off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepRestart": "In the same folder, run:",
+  "@web.setup.playback.gpu.stepRestart": {
+    "description": "Web first-run setup, Playback screen: step for giving Silo a graphics card, followed by a terminal command. The folder is the one that holds docker-compose.yml.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepToolkit": "Install the <link>NVIDIA Container Toolkit</link> on the server.",
+  "@web.setup.playback.gpu.stepToolkit": {
+    "description": "Web first-run setup, Playback screen: first step for giving Silo an NVIDIA card. NVIDIA Container Toolkit is a product name; keep it in English.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.stepWait": "Silo restarts and this page updates on its own.",
+  "@web.setup.playback.gpu.stepWait": {
+    "description": "Web first-run setup, Playback screen: last step for giving Silo a graphics card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.gpu.unknownTitle": "Silo couldn’t check for a graphics card",
+  "@web.setup.playback.gpu.unknownTitle": {
+    "description": "Web first-run setup, Playback screen: heading when the check itself failed. A “Check again” button follows.",
     "x-platforms": [
       "web"
     ]
@@ -218910,6 +220172,13 @@
   "web.setup.playback.gpuToneMapMissing": "No validated hardware tone mapper found yet; enabling it here does no harm.",
   "@web.setup.playback.gpuToneMapMissing": {
     "description": "Web first-run setup wizard, playback step: status under the GPU tone mapping switch when no hardware tone mapper was found.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.playback.heading": "Set up playback",
+  "@web.setup.playback.heading": {
+    "description": "Web first-run setup, Playback screen: page title.",
     "x-platforms": [
       "web"
     ]
@@ -219017,6 +220286,55 @@
       "web"
     ]
   },
+  "web.setup.progress.account": "Account",
+  "@web.setup.progress.account": {
+    "description": "Web first-run setup progress: the step that creates the first account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.ai": "AI",
+  "@web.setup.progress.ai": {
+    "description": "Web first-run setup, progress list: the optional last step, about AI features.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.backups": "Backups",
+  "@web.setup.progress.backups": {
+    "description": "Web first-run setup, name of the step about automatic backups, in the row of step names at the top. Keep it to one short word if possible.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.choices": "Choices",
+  "@web.setup.progress.choices": {
+    "description": "Web first-run setup progress: the step with a few settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.label": "Setup progress",
+  "@web.setup.progress.label": {
+    "description": "Web first-run setup: accessible name of the progress list at the top.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.media": "Media",
+  "@web.setup.progress.media": {
+    "description": "Web first-run setup progress: the step that adds libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.progress.playback": "Playback",
+  "@web.setup.progress.playback": {
+    "description": "Web first-run setup, name of the step about converting video, 4K and downloads, in the row of step names at the top. Keep it to one short word if possible.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.setup.rail.account": "Account",
   "@web.setup.rail.account": {
     "description": "Web first-run setup wizard: step list beside the content, and the label of the matching line in the recap on the final screen. Step that creates the admin account.",
@@ -219083,6 +220401,399 @@
   "web.setup.rail.subtitles": "Subtitles",
   "@web.setup.rail.subtitles": {
     "description": "Web first-run setup wizard: step list beside the content, and the label of the matching line in the recap on the final screen. Step that turns on subtitle download sources.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.addLibrary": "Add a library",
+  "@web.setup.ready.addLibrary": {
+    "description": "Web first-run setup, last screen: main button when no library exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.addressAway": "Away from home",
+  "@web.setup.ready.addressAway": {
+    "description": "Web first-run setup, label of the address to use from anywhere.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.addressHome": "At home",
+  "@web.setup.ready.addressHome": {
+    "description": "Web first-run setup, label of the address to use on the home network.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.copied": "Address copied",
+  "@web.setup.ready.copied": {
+    "description": "Web first-run setup, last screen: message after the server's address was copied.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.copyAddress": "Copy address",
+  "@web.setup.ready.copyAddress": {
+    "description": "Web first-run setup, last screen: button that copies the server's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceBody": "Install the Silo app, enter this address, and sign in with the account you just created.",
+  "@web.setup.ready.deviceBody": {
+    "description": "Web first-run setup, last screen: text above the server's address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceBodyBoth": "Install the Silo app, enter one of these addresses, and sign in with the account you just created.",
+  "@web.setup.ready.deviceBodyBoth": {
+    "description": "Web first-run setup, text above two addresses, one for at home and one for away from home.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceLocalhost": "You’re on the server itself, so this browser’s address won’t work on other devices. In the app, use the server’s IP address on your network with port {port}.",
+  "@web.setup.ready.deviceLocalhost": {
+    "description": "Web first-run setup, last screen: shown instead of the address when the page was opened through localhost. port is a number.",
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.deviceTitle": "Watch on your phone, tablet or TV",
+  "@web.setup.ready.deviceTitle": {
+    "description": "Web first-run setup, last screen: heading of the part about the Silo apps.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.goHome": "Go to Home",
+  "@web.setup.ready.goHome": {
+    "description": "Web first-run setup, last screen: main button before any title is available; opens the Home page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeArriving": "Titles are arriving while Silo fetches posters. You can start watching now.",
+  "@web.setup.ready.ledeArriving": {
+    "description": "Web first-run setup, text under “Silo is ready”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeDone": "Your media is in. Time to watch something.",
+  "@web.setup.ready.ledeDone": {
+    "description": "Web first-run setup, last screen: text under the heading when titles are available and no scan runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeNoLibraries": "All that’s missing is something to watch. Add a library when your media is ready.",
+  "@web.setup.ready.ledeNoLibraries": {
+    "description": "Web first-run setup, last screen: text under the heading when no library was added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeNothingFound": "Silo hasn’t found any titles yet. Check your libraries below.",
+  "@web.setup.ready.ledeNothingFound": {
+    "description": "Web first-run setup, last screen: text under the heading when no scan runs and no title was found.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.ledeScanning": "Silo is scanning your media. You can start watching as soon as titles appear.",
+  "@web.setup.ready.ledeScanning": {
+    "description": "Web first-run setup, last screen: text under the heading while libraries are scanned.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.librariesTitle": "Your libraries",
+  "@web.setup.ready.librariesTitle": {
+    "description": "Web first-run setup, last screen: heading above the list of libraries and their scan state.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.looking": "Looking for your titles…",
+  "@web.setup.ready.looking": {
+    "description": "Web first-run setup, fills the empty poster area in the first seconds of a scan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscan": "Set up Autoscan",
+  "@web.setup.ready.nextAutoscan": {
+    "description": "Web first-run setup, last page: title of a next-step link, shown when a library can't be watched. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextAutoscanDetail": "Let Sonarr, Radarr and other apps tell Silo when new files arrive",
+  "@web.setup.ready.nextAutoscanDetail": {
+    "description": "Web first-run setup, last page: under “Set up Autoscan”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextBackupsKey": "Confirm your backup key",
+  "@web.setup.ready.nextBackupsKey": {
+    "description": "Web first-run setup, last page: link title to the Backups page when S3 backups are paused waiting for SECRET_KEY confirmation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextDownloads": "Allow downloads",
+  "@web.setup.ready.nextDownloads": {
+    "description": "Web first-run setup, last screen: link to the download settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextDownloadsDetail": "Save movies and shows to watch offline",
+  "@web.setup.ready.nextDownloadsDetail": {
+    "description": "Web first-run setup, last screen: detail under the downloads link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphics": "Use your graphics card",
+  "@web.setup.ready.nextGraphics": {
+    "description": "Web first-run setup, last screen: link to the playback settings, shown when Silo found no working video hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphicsDetail": "Silo didn’t find one, so it converts video on the processor",
+  "@web.setup.ready.nextGraphicsDetail": {
+    "description": "Web first-run setup, last screen: detail under the graphics card link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextGraphicsWaiting": "Until it’s set up, Silo converts video on the processor",
+  "@web.setup.ready.nextGraphicsWaiting": {
+    "description": "Web first-run setup, last page: text under “Use your graphics card” when the server has a card Silo can’t use yet. The processor is the computer’s CPU.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextHistory": "Bring your watch history",
+  "@web.setup.ready.nextHistory": {
+    "description": "Web first-run setup, last screen: link to the history import page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextHistoryDetail": "From Plex, Jellyfin or Emby",
+  "@web.setup.ready.nextHistoryDetail": {
+    "description": "Web first-run setup, last screen: detail under the history import link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextInvite": "Invite people",
+  "@web.setup.ready.nextInvite": {
+    "description": "Web first-run setup, last screen: link to the users page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextInviteDetail": "Give everyone their own account",
+  "@web.setup.ready.nextInviteDetail": {
+    "description": "Web first-run setup, last screen: detail under the invite link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextNotifications": "Set up notifications",
+  "@web.setup.ready.nextNotifications": {
+    "description": "Web first-run setup, link to the notification settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextNotificationsDetail": "Email, Discord, webhooks and browser notifications",
+  "@web.setup.ready.nextNotificationsDetail": {
+    "description": "Web first-run setup, text under “Set up notifications”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextRemote": "Watch away from home",
+  "@web.setup.ready.nextRemote": {
+    "description": "Web first-run setup, last screen: link to the setting for the server's public address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextRemoteDetail": "Set the address people use outside your network",
+  "@web.setup.ready.nextRemoteDetail": {
+    "description": "Web first-run setup, last screen: detail under the link about access from outside. Invitation links use the same address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextSubtitles": "Find missing subtitles",
+  "@web.setup.ready.nextSubtitles": {
+    "description": "Web first-run setup, last screen: link to the subtitle provider settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextSubtitlesDetail": "Connect OpenSubtitles, SubDL or SubSource",
+  "@web.setup.ready.nextSubtitlesDetail": {
+    "description": "Web first-run setup, last screen: detail under the subtitles link. The names are products.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.nextTitle": "When you’re ready",
+  "@web.setup.ready.nextTitle": {
+    "description": "Web first-run setup, last screen: heading above links to optional setup.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanDone": "Scanned",
+  "@web.setup.ready.scanDone": {
+    "description": "Web first-run setup, last screen: state of a library whose scan finished.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanNone": "Not scanned yet",
+  "@web.setup.ready.scanNone": {
+    "description": "Web first-run setup, last screen: state of a library with no finished or running scan. A Scan now button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanNow": "Scan now",
+  "@web.setup.ready.scanNow": {
+    "description": "Web first-run setup, last screen: button that starts a library's scan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanPercent": "Scanning, {percent}",
+  "@web.setup.ready.scanPercent": {
+    "description": "Web first-run setup, last screen: state of a library being scanned. percent is a formatted percentage.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanQueued": "Waiting to scan",
+  "@web.setup.ready.scanQueued": {
+    "description": "Web first-run setup, last screen: state of a library whose scan is queued.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.scanRunning": "Scanning…",
+  "@web.setup.ready.scanRunning": {
+    "description": "Web first-run setup, last screen: state of a library being scanned, before the share done is known.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.ready.watch": "Start watching",
+  "@web.setup.ready.watch": {
+    "description": "Web first-run setup, last screen: main button when titles are available; opens Home.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.body": "Silo tests the bucket, saves these settings and restarts on its own, then setup continues. Choose S3 now if you want it; moving later means copying the files.",
+  "@web.setup.s3.body": {
+    "description": "Web first-run setup, dialog text under “Save artwork in S3”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.bucketHint": "Keep public access off. Silo stores private files here by default and hands out links that expire.",
+  "@web.setup.s3.bucketHint": {
+    "description": "Web first-run setup, hint under the field “Bucket” of the dialog “Save artwork in S3”. Public access is a setting of the S3 bucket.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.endpointHint": "Phones, TVs and browsers download posters straight from this address. Don’t use an address only this server can reach.",
+  "@web.setup.s3.endpointHint": {
+    "description": "Web first-run setup, hint under the field “Endpoint” of the dialog “Save artwork in S3”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.folderHint": "Optional. Silo creates a folder for artwork and one for private files inside it, or at the top of the bucket if left blank.",
+  "@web.setup.s3.folderHint": {
+    "description": "Web first-run setup, hint under the “Folder inside the bucket” field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.keysRequired": "Enter the access key and the secret key.",
+  "@web.setup.s3.keysRequired": {
+    "description": "Web first-run setup, error in the dialog “Save artwork in S3” when the “Access key” or “Secret key” field is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.more": "More options",
+  "@web.setup.s3.more": {
+    "description": "Web first-run setup, button in the S3 dialog that shows or hides less common fields.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateBucket": "Bucket for private files",
+  "@web.setup.s3.privateBucket": {
+    "description": "Web first-run setup, label of an optional field for a second S3 bucket.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateBucketHint": "For profile pictures and problem reports; needed if anyone can read the main bucket. Leave blank to keep them in their own folder in the same bucket.",
+  "@web.setup.s3.privateBucketHint": {
+    "description": "Web first-run setup, hint under “Bucket for private files”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.privateFailed": "Private files bucket test failed: {message}",
+  "@web.setup.s3.privateFailed": {
+    "description": "Web first-run setup, error; message is the server's own explanation.",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.submit": "Test and use S3",
+  "@web.setup.s3.submit": {
+    "description": "Web first-run setup, button that tests the bucket and then starts using it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.s3.title": "Save artwork in S3",
+  "@web.setup.s3.title": {
+    "description": "Web first-run setup, dialog title: choosing the admin's own S3 bucket for posters and artwork.",
     "x-platforms": [
       "web"
     ]
@@ -219768,6 +221479,166 @@
   "web.setup.subtitles.usernameKeep": "Leave blank to keep the saved username.",
   "@web.setup.subtitles.usernameKeep": {
     "description": "Web first-run setup wizard, subtitles step: help text under the OpenSubtitles username when credentials are already saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.checking": "Checking whether Silo can watch these folders…",
+  "@web.setup.watch.checking": {
+    "description": "Web first-run setup, library editor: shown while the server checks the chosen folders.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.description": "Silo updates this library within seconds when files are added, renamed or removed.",
+  "@web.setup.watch.description": {
+    "description": "Web first-run setup, library editor: under the switch “Watch for changes”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.failed": "Silo can’t watch {path}.",
+  "@web.setup.watch.failed": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes” when watching fails for another reason. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.fallback": "The nightly scan will still find new files. To pick them up sooner, set up Autoscan after setup so Sonarr, Radarr and other apps tell Silo when files arrive.",
+  "@web.setup.watch.fallback": {
+    "description": "Web first-run setup, library editor: what to do when Silo can't watch a folder. Autoscan, Sonarr and Radarr are names.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.limit": "This server has reached its limit of watched folders, so Silo can’t watch {path}.",
+  "@web.setup.watch.limit": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.network": "{path} is on a network drive ({filesystem}), which doesn’t tell Silo about changes, so Silo can’t watch it.",
+  "@web.setup.watch.network": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as NFS or SMB, never translated. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.noChange": "A minute passed and Silo didn’t see any change in {path}.",
+  "@web.setup.watch.noChange": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder. web.setup.watch.fallback follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.off": "Only the nightly scan, Autoscan or “Scan now” will find new files.",
+  "@web.setup.watch.off": {
+    "description": "Web first-run setup, library editor: shown while “Watch for changes” is off. “Scan now” matches web.setup.ready.scanNow. Autoscan is a name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.ready": "This server lets Silo watch these folders. Test it to be sure changes come through.",
+  "@web.setup.watch.ready": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. The button “Test watching” follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.title": "Watch for changes",
+  "@web.setup.watch.title": {
+    "description": "Web first-run setup, library editor: label of the switch that keeps a library up to date automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.try": "Test watching",
+  "@web.setup.watch.try": {
+    "description": "Web first-run setup, library editor: button that starts a one-minute test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryAgain": "Test again",
+  "@web.setup.watch.tryAgain": {
+    "description": "Web first-run setup, library editor: button that repeats the test of folder watching.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryBody": "Any change directly in that folder counts. Silo will wait one minute and update here as soon as it sees one.",
+  "@web.setup.watch.tryBody": {
+    "description": "Web first-run setup, library editor: under web.setup.watch.tryTitle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryFailed": "Silo couldn’t run the test.",
+  "@web.setup.watch.tryFailed": {
+    "description": "Web first-run setup, library editor: the request that tests folder watching failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.tryTitle": "Make a new folder in {path}",
+  "@web.setup.watch.tryTitle": {
+    "description": "Web first-run setup, library editor: instruction while the test of folder watching runs. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.unsure": "{path} is on a pooled or shared drive ({filesystem}). Changes made outside this mount may not reach Silo, so test it to be sure.",
+  "@web.setup.watch.unsure": {
+    "description": "Web first-run setup, library editor: result under “Watch for changes”. path is a folder; filesystem is a technical name such as FUSE, never translated. The button “Test watching” follows.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "filesystem": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.setup.watch.works": "Silo saw the change in {path}, so watching works. If you made a test folder, you can delete it now.",
+  "@web.setup.watch.works": {
+    "description": "Web first-run setup, library editor: result of the test of folder watching. path is a folder.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -221912,14 +223783,16 @@
   "@web.tv.guide.colorBy.channel": {
     "description": "Live TV guide, Color by: tint each program by its channel's color.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.label": "Color by",
   "@web.tv.guide.colorBy.label": {
     "description": "Live TV guide: the name of the choice of what program cells are tinted by.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.legend": "What the colors mean",
@@ -221933,14 +223806,16 @@
   "@web.tv.guide.colorBy.none": {
     "description": "Live TV guide, Color by: no tint.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.colorBy.type": "Type",
   "@web.tv.guide.colorBy.type": {
     "description": "Live TV guide, Color by: tint each program by its kind (movie, series, sports, news, kids and so on).",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.guide.compactRows": "Compact rows",
@@ -222176,56 +224051,64 @@
   "@web.tv.kind.documentary": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.kids": "Kids",
   "@web.tv.kind.kids": {
     "description": "Live TV: the kind of a program (for children), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.movie": "Movie",
   "@web.tv.kind.movie": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.music": "Music",
   "@web.tv.kind.music": {
     "description": "Live TV: the kind of a program (music videos and concerts), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.news": "News",
   "@web.tv.kind.news": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.series": "Series",
   "@web.tv.kind.series": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.shopping": "Shopping",
   "@web.tv.kind.shopping": {
     "description": "Live TV: the kind of a program (home shopping and paid programming), shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.kind.sports": "Sports",
   "@web.tv.kind.sports": {
     "description": "Live TV: the kind of a program, shown as a label and in the guide's color legend.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.lastTuned.resume": "Resume {channel}",
@@ -223995,28 +225878,32 @@
   "@web.tv.typeFilter.all": {
     "description": "Web, Live TV: first entry of the program type menu, and a button on the empty state: programs of every type.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.empty.body": "Channels appear here while they show a program of this type. Choose another type or show them all.",
   "@web.tv.typeFilter.empty.body": {
     "description": "Web, Live TV: explanation under Nothing of this type is on now.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.empty.title": "Nothing of this type is on now",
   "@web.tv.typeFilter.empty.title": {
     "description": "Web, Live TV: title when no channel shows a program of the chosen type at this moment.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.label": "Program type",
   "@web.tv.typeFilter.label": {
     "description": "Web, Live TV: name of the menu that keeps the guide and On Now to channels showing one type of program now, such as movies or sports.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple"
     ]
   },
   "web.tv.typeFilter.named": "Program type: {type}",
