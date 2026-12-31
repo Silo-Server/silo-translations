@@ -14622,7 +14622,7 @@
     "model": "claude-opus-5-5"
   },
   "home.seasonEpisode": {
-    "source": "29e3fe146b5db02a",
+    "source": "9d71bc126b5c66ec",
     "value": "ba15db173f289345",
     "by": "opus",
     "model": "claude-opus-5-5"
@@ -20057,6 +20057,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "player.info.selectForDetails": {
+    "source": "7f748cdec0490d9b",
+    "value": "9345fd95055e7d42",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "player.introSkip.undoAccessibility": {
     "source": "dfaf4c8197043192",
     "value": "4c09fabfadb47399",
@@ -20618,6 +20624,18 @@
   "player.qualityRefused": {
     "source": "48793eac4b449951",
     "value": "0ec5b79f9c55a8d9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.returnTo": {
+    "source": "4b18d9040d88bbf7",
+    "value": "e0592b8ea99fc445",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.returnToTitle": {
+    "source": "c620dccbc3cc8790",
+    "value": "78439f7483f45f08",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -42041,6 +42059,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "tv.player.allChannels": {
+    "source": "5105cc9d1e4525d8",
+    "value": "4884e99d548f6fb3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.allCollections": {
+    "source": "3f34190853ad77c9",
+    "value": "1dfc78e0af74db73",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.allGroups": {
+    "source": "0013420c79994b8b",
+    "value": "bf0a7c270bd43693",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "tv.player.backToGuide": {
     "source": "033689340e5f7cb9",
     "value": "b44f8f2368671dee",
@@ -42089,15 +42125,57 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "tv.player.groups": {
+    "source": "e07b8cda8bd0e35f",
+    "value": "053f0755eeb3d882",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.hideTips": {
+    "source": "1b11f0240033a327",
+    "value": "b97d8d7534a5d503",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.holdTip": {
+    "source": "eb4d5728abf1ecc3",
+    "value": "f0d088a6128d2b3b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "tv.player.live": {
     "source": "3600012ea054bff5",
     "value": "b2b4d926afd6b77e",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "tv.player.moreIn": {
+    "source": "e507d6f1d9dd45e2",
+    "value": "5d3894d397ad72a0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "tv.player.next": {
     "source": "b614897c5ca0e91c",
     "value": "e4e7849896e9c437",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.nextEpisodes": {
+    "source": "ee830974e014513f",
+    "value": "a178a2678f1a12b0",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.nextLabel": {
+    "source": "c41ff52b1bbdb76a",
+    "value": "e60cf337bba721d6",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.notAired": {
+    "source": "a77d9e30637ec0ac",
+    "value": "b6eabc729f0271ca",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -42125,9 +42203,39 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "tv.player.recentChannels": {
+    "source": "34db1fa2fd08753a",
+    "value": "167ccc7dfb5cf58d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "tv.player.remoteHint": {
     "source": "62a4b320e6ba1bda",
     "value": "1ae876dea5ebeac5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.removeRecent": {
+    "source": "3a37855bf5386425",
+    "value": "1fcf4f56293cf51a",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.rewindFrom": {
+    "source": "99364282b23f99c0",
+    "value": "7890db93b208127b",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.rewindUnavailable": {
+    "source": "24b2078f1ad4b254",
+    "value": "c6ab51f92c0d55cd",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.searchGroups": {
+    "source": "74f0a2b4b33930e2",
+    "value": "d956adf5b446f52c",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -42155,6 +42263,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "tv.player.subtitlesOff": {
+    "source": "9f856f9f32eac221",
+    "value": "0358ddcbff79d7b4",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.subtitlesOn": {
+    "source": "5ed4e7f2877e6fdf",
+    "value": "e7c2b2c310b9af60",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "tv.player.tuning": {
     "source": "bad370593814adc8",
     "value": "965aa7c4ef44bf35",
@@ -42170,6 +42290,12 @@
   "tv.player.unreachable.title": {
     "source": "c95ad24f125ff191",
     "value": "e7887b43e9e4231c",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "tv.player.watching": {
+    "source": "aec7f9c0a36aa862",
+    "value": "1bb66bf9cd0c8760",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
