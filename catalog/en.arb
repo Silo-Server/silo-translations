@@ -156269,6 +156269,215 @@
       "web"
     ]
   },
+  "web.admin.tv.liveAccess.collection.affects": "Affects {names}",
+  "@web.admin.tv.liveAccess.collection.affects": {
+    "description": "Web admin, live channel access, a collection's playlist group is gone. {names}: access groups, users and profiles that have the collection.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.allow": "Allow",
+  "@web.admin.tv.liveAccess.collection.allow": {
+    "description": "Web admin, live channel access, button next to a waiting channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.allowNamed": "Allow {channel}",
+  "@web.admin.tv.liveAccess.collection.allowNamed": {
+    "description": "Web admin, live channel access, screen reader name of that button. {channel}: the channel.",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.allowThese": "Allow all {count_text}",
+  "@web.admin.tv.liveAccess.collection.allowThese": {
+    "description": "Web admin, live channel access, button that allows every waiting channel in the list. {count_text}: how many, 2 or more.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.deleteText": "The channels stay in Silo. If this changes who has access, you see whose before it is deleted.",
+  "@web.admin.tv.liveAccess.collection.deleteText": {
+    "description": "Web admin, live channel access, text of the question before a collection is deleted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.filter": "Show as a filter in the guide",
+  "@web.admin.tv.liveAccess.collection.filter": {
+    "description": "Web admin, live channel access, switch on a collection's page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.filterHelp": "Lets viewers filter the guide by this collection. It doesn’t change access.",
+  "@web.admin.tv.liveAccess.collection.filterHelp": {
+    "description": "Web admin, live channel access, under that switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.leaveOut": "Leave out",
+  "@web.admin.tv.liveAccess.collection.leaveOut": {
+    "description": "Web admin, live channel access, button next to a waiting channel: takes it out of the collection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.leaveOutNamed": "Leave out {channel}",
+  "@web.admin.tv.liveAccess.collection.leaveOutNamed": {
+    "description": "Web admin, live channel access, screen reader name of that button. {channel}: the channel.",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.moreWaiting": "{count_text} more are shown once you have answered these.",
+  "@web.admin.tv.liveAccess.collection.moreWaiting": {
+    "description": "Web admin, live channel access, under a list of waiting channels that was cut short. {count_text}: how many are not shown.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.saveFirst": "Save or discard your changes to this collection before you allow channels.",
+  "@web.admin.tv.liveAccess.collection.saveFirst": {
+    "description": "Web admin, live channel access, shown with the waiting channels while the page has unsaved changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.syncWaits": "Kids or profiles with a limit have this collection. You see today’s channels before they are added. Later ones wait until you allow them.",
+  "@web.admin.tv.liveAccess.collection.syncWaits": {
+    "description": "Web admin, live channel access, shown when a playlist group is about to be kept in sync with a collection.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.waitingHint": "Allow adds access for all of them. Leave out removes the channel from this collection for everyone.",
+  "@web.admin.tv.liveAccess.collection.waitingHint": {
+    "description": "Web admin, live channel access, under the waiting channels. Them: kids and profiles with a limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.waitingText": "{count, plural, one {Kids and profiles with a limit have no access until you allow it.} other {Kids and profiles with a limit have no access until you allow them.}}",
+  "@web.admin.tv.liveAccess.collection.waitingText": {
+    "description": "Web admin, live channel access, under that title. {count}: the number of channels (selects the plural).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collection.waitingTitle": "{count, plural, one {{count_text} new channel waiting} other {{count_text} new channels waiting}}",
+  "@web.admin.tv.liveAccess.collection.waitingTitle": {
+    "description": "Web admin, live channel access, title on a collection's page: channels its playlist added. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.filter": "Filter in the guide",
+  "@web.admin.tv.liveAccess.collections.filter": {
+    "description": "Web admin, live channel access, a collection viewers can filter the guide by.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.noFilter": "Not a filter",
+  "@web.admin.tv.liveAccess.collections.noFilter": {
+    "description": "Web admin, live channel access, a collection that is not among the guide's filters.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.selectAll": "Select all",
+  "@web.admin.tv.liveAccess.collections.selectAll": {
+    "description": "Web admin, live channel access, checkbox above the list of channel collections.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.selectAllNamed": "Select all collections",
+  "@web.admin.tv.liveAccess.collections.selectAllNamed": {
+    "description": "Web admin, live channel access, screen reader name of that checkbox.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.selectHint": "Select collections to add or remove access.",
+  "@web.admin.tv.liveAccess.collections.selectHint": {
+    "description": "Web admin, live channel access, next to that checkbox while none is selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.selectOne": "Select {name}",
+  "@web.admin.tv.liveAccess.collections.selectOne": {
+    "description": "Web admin, live channel access, screen reader name of a collection's checkbox. {name}: the collection.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.selected": "{count_text} selected",
+  "@web.admin.tv.liveAccess.collections.selected": {
+    "description": "Web admin, live channel access, next to that checkbox. {count_text}: how many collections are selected.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.collections.subtitle": "Your own selections of channels from your sources.",
+  "@web.admin.tv.liveAccess.collections.subtitle": {
+    "description": "Web admin, live channel access, under the title of the Channel collections page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.liveAccess.count.channels": "{count, plural, one {{count_text} channel} other {{count_text} channels}}",
   "@web.admin.tv.liveAccess.count.channels": {
     "description": "Web admin, live channel access, how many channels. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
@@ -157319,6 +157528,386 @@
   "web.admin.tv.liveAccess.sees.waiting": "Waiting",
   "@web.admin.tv.liveAccess.sees.waiting": {
     "description": "Web admin, live channel access, reason a channel can't be watched: an administrator has to allow it first.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.settings.enable": "Shows {label} to everyone with access to at least one channel and builds channel schedules. Turning it off keeps your channels, collections and access.",
+  "@web.admin.tv.liveAccess.settings.enable": {
+    "description": "Web admin, live channel access, under the switch that turns Live on for the server. {label}: the name of Live.",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.settings.where": "Set access on the <groups>access group</groups> or the <users>user</users>.",
+  "@web.admin.tv.liveAccess.settings.where": {
+    "description": "Web admin, live channel access, under that switch. Each link opens the page with that list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.add": "Add access",
+  "@web.admin.tv.liveAccess.shortcut.add": {
+    "description": "Web admin, live channel access, button, and title of its dialog: gives somebody access to the selected collections.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.addInstead": "Add access for {group} instead",
+  "@web.admin.tv.liveAccess.shortcut.addInstead": {
+    "description": "Web admin, live channel access, button that picks the user's access group in place of the user. {group}: the access group.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.changedElsewhere": "This access was changed somewhere else. Check it and try again.",
+  "@web.admin.tv.liveAccess.shortcut.changedElsewhere": {
+    "description": "Web admin, live channel access, a save in that dialog was refused.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.chooseFirst": "<person>{name}</person> has access to all channels. Choose channels on its page first.",
+  "@web.admin.tv.liveAccess.shortcut.chooseFirst": {
+    "description": "Web admin, live channel access, a collection can't be removed from somebody with all channels. {name}: an access group or a user. <person> opens that page.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.find": "Find an access group, user or profile",
+  "@web.admin.tv.liveAccess.shortcut.find": {
+    "description": "Web admin, live channel access, placeholder of the search in that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.hasAll": "{name} already has access to all channels.",
+  "@web.admin.tv.liveAccess.shortcut.hasAll": {
+    "description": "Web admin, live channel access, nothing can be added. {name}: an access group or a user.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.regular": "Regular profiles have the same access as their user.",
+  "@web.admin.tv.liveAccess.shortcut.regular": {
+    "description": "Web admin, live channel access, under the list in that dialog, which leaves them out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.remove": "Remove access",
+  "@web.admin.tv.liveAccess.shortcut.remove": {
+    "description": "Web admin, live channel access, button, and title of its dialog: takes away somebody's access to the selected collections.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.removeInstead": "Remove access for {group} instead",
+  "@web.admin.tv.liveAccess.shortcut.removeInstead": {
+    "description": "Web admin, live channel access, button that picks the user's access group in place of the user. {group}: the access group.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.reviewAdd": "Add access to {collections} for {name}?",
+  "@web.admin.tv.liveAccess.shortcut.reviewAdd": {
+    "description": "Web admin, live channel access, title of the review. {collections}: names of collections. {name}: an access group, user or profile.",
+    "placeholders": {
+      "collections": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.reviewRemove": "Remove access to {collections} for {name}?",
+  "@web.admin.tv.liveAccess.shortcut.reviewRemove": {
+    "description": "Web admin, live channel access, title of the review. {collections}: names of collections. {name}: an access group, user or profile.",
+    "placeholders": {
+      "collections": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.throughGroup": "{name} has access through {group}.",
+  "@web.admin.tv.liveAccess.shortcut.throughGroup": {
+    "description": "Web admin, live channel access, a collection can't be removed for a user who follows an access group. {name}: the user. {group}: the access group.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.unchanged": "Unchanged: {collections}",
+  "@web.admin.tv.liveAccess.shortcut.unchanged": {
+    "description": "Web admin, live channel access, collections that are already added, or not there to remove. {collections}: their names.",
+    "placeholders": {
+      "collections": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.user": "user",
+  "@web.admin.tv.liveAccess.shortcut.user": {
+    "description": "Web admin, live channel access, after a name in that dialog: a user who follows an access group. Lower case, in the middle of a line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.shortcut.who": "Who",
+  "@web.admin.tv.liveAccess.shortcut.who": {
+    "description": "Web admin, live channel access, screen reader name of the list of access groups, users and profiles in that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.aboveLimit": "{count_text} above the limit",
+  "@web.admin.tv.liveAccess.who.aboveLimit": {
+    "description": "Web admin, live channel access, part of the same line: channels rated above a profile's rating limit. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.accessTo": "Access to {channel}",
+  "@web.admin.tv.liveAccess.who.accessTo": {
+    "description": "Web admin, live channel access, title of that list. {channel}: the channel.",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.admins": "Admins have access to all of them.",
+  "@web.admin.tv.liveAccess.who.admins": {
+    "description": "Web admin, live channel access, above that list for a source. Them: the source's channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.automatic": "Automatic, within the rating limit",
+  "@web.admin.tv.liveAccess.who.automatic": {
+    "description": "Web admin, live channel access, why a kids profile, or one with a limit, has access to the channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.collectionsHelp": "Adding a channel to a collection can change who has access.",
+  "@web.admin.tv.liveAccess.who.collectionsHelp": {
+    "description": "Web admin, live channel access, above the list of collections on a channel's page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.empty": "Nobody has access.",
+  "@web.admin.tv.liveAccess.who.empty": {
+    "description": "Web admin, live channel access, shown in that list when it is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.everyone": "See everyone",
+  "@web.admin.tv.liveAccess.who.everyone": {
+    "description": "Web admin, live channel access, button on a channel's page that opens the full list of who has access and who doesn't.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.from": "{count, plural, one {From {source}. In the collection {names}.} other {From {source}. In the collections {names}.}}",
+  "@web.admin.tv.liveAccess.who.from": {
+    "description": "Web admin, live channel access, where a channel comes from. {source}: a tuner or playlist, or Virtual channels. {count}: the number of collections (selects the plural). {names}: the collections it is in.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "source": {
+        "type": "String"
+      },
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.fromAlone": "From {source}. Not in a collection.",
+  "@web.admin.tv.liveAccess.who.fromAlone": {
+    "description": "Web admin, live channel access, where a channel comes from. {source}: a tuner or playlist, or Virtual channels.",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.group": "access group",
+  "@web.admin.tv.liveAccess.who.group": {
+    "description": "Web admin, live channel access, after a name in that list: what it is. Lower case, in the middle of a line.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.help": "To add or remove access, open a name, or use <link>Channel collections</link>. A profile never has access to more than its user, or to a channel rated above its limit.",
+  "@web.admin.tv.liveAccess.who.help": {
+    "description": "Web admin, live channel access, above that list for a collection. <link> opens the page of that name.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.more": "and {count_text} more",
+  "@web.admin.tv.liveAccess.who.more": {
+    "description": "Web admin, live channel access, link after the first few names of a list. {count_text}: how many are not named.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.nobody": "Nobody",
+  "@web.admin.tv.liveAccess.who.nobody": {
+    "description": "Web admin, live channel access, that list in a word, when it is empty.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.part": "{count, plural, one {{some_text} of {total_text} channel} other {{some_text} of {total_text} channels}}",
+  "@web.admin.tv.liveAccess.who.part": {
+    "description": "Web admin, live channel access, how many of a source's or collection's channels somebody has. {count}: the number in all (selects the plural). {some_text}: how many they have. {total_text}: how many there are.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "some_text": {
+        "type": "String"
+      },
+      "total_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.profile": "profile of {user}",
+  "@web.admin.tv.liveAccess.who.profile": {
+    "description": "Web admin, live channel access, after a name in that list: a kids profile, or one with a limit. {user}: its user. Lower case, in the middle of a line.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.rating": "Above the rating limit",
+  "@web.admin.tv.liveAccess.who.rating": {
+    "description": "Web admin, live channel access, why a profile has no access to the channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.ratingHelp": "If a new rating changes who has access, you see whose before it is saved.",
+  "@web.admin.tv.liveAccess.who.ratingHelp": {
+    "description": "Web admin, live channel access, under the content rating of a virtual channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.through": "{channels}, through {names}",
+  "@web.admin.tv.liveAccess.who.through": {
+    "description": "Web admin, live channel access, the same with what gives them. {channels}: a count, such as 3 of 14 channels. {names}: collections, playlist groups or channels.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      },
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.title": "Who has access",
+  "@web.admin.tv.liveAccess.who.title": {
+    "description": "Web admin, live channel access, title of the list of access groups, users and profiles with access to a source, a collection or a channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.usedBy": "Used by {names}",
+  "@web.admin.tv.liveAccess.who.usedBy": {
+    "description": "Web admin, live channel access, under an access group in that list. {names}: the users who follow it.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.who.user": "user, own setting",
+  "@web.admin.tv.liveAccess.who.user": {
+    "description": "Web admin, live channel access, after a name in that list: a user who doesn't follow an access group for Live. Lower case, in the middle of a line.",
     "x-platforms": [
       "web"
     ]
