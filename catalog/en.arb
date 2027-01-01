@@ -17554,6 +17554,10 @@
   "@error.playback_transport_superseded": {
     "description": "Error message shown when the server answers with the v2 problem type `playback_transport_superseded` (server title: \"Playback transport superseded\"): a media request came from a playlist that a playback change (such as a new subtitle or quality) replaced, while the playback session goes on. Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.policy_lockout": "This change would stop you from managing policies, so it was not saved.",
+  "@error.policy_lockout": {
+    "description": "Shown on Admin > Policy when activating a version or turning on an override is refused, because it would deny the administrator doing it access to policy management. Nothing was changed. \"Override\" is the policy override (custom rule) being activated or turned on."
+  },
   "error.precondition_failed": "This changed since you loaded it. Reload and try again.",
   "@error.precondition_failed": {
     "description": "Error message shown when the server answers with the v2 problem type `precondition_failed` (server title: \"Precondition failed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
@@ -71829,6 +71833,34 @@
       "web"
     ]
   },
+  "web.admin.autoscan.off.connectBody": "Turn it on before you save the connection. Until then Silo ignores imports, and the test in Sonarr or Radarr fails.",
+  "@web.admin.autoscan.off.connectBody": {
+    "description": "Web admin, Autoscan, last step of adding a webhook source: text under “Autoscan is off”. “It” is Autoscan; the connection is the one the admin is adding in Sonarr or Radarr, which tests it when it is saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.pageBody": "Sources aren’t checked and webhooks are ignored until you turn it on.",
+  "@web.admin.autoscan.off.pageBody": {
+    "description": "Web admin, Autoscan sources: text under “Autoscan is off” above the list of sources. “It” is Autoscan.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.title": "Autoscan is off",
+  "@web.admin.autoscan.off.title": {
+    "description": "Web admin, Autoscan sources: heading of the notice shown while Autoscan itself is turned off, and the status of each source meanwhile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.off.turnOn": "Turn on Autoscan",
+  "@web.admin.autoscan.off.turnOn": {
+    "description": "Web admin, Autoscan: button in the “Autoscan is off” notice that turns Autoscan on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.autoscan.page.disabled": "Disabled",
   "@web.admin.autoscan.page.disabled": {
     "description": "Web admin, Autoscan page: badge in the header when Autoscan is turned off.",
@@ -72132,7 +72164,7 @@
       "web"
     ]
   },
-  "web.admin.autoscan.sourceDialog.connectDescription": "The source is created and listening. Paste this into your download manager to finish.",
+  "web.admin.autoscan.sourceDialog.connectDescription": "The source is created. Paste this into your download manager to finish.",
   "@web.admin.autoscan.sourceDialog.connectDescription": {
     "description": "Web admin, Add/Edit scan source dialog: description of the add dialog once a webhook source is created.",
     "x-platforms": [
@@ -72979,6 +73011,20 @@
       "web"
     ]
   },
+  "web.admin.autoscan.webhook.address.browser": "This link uses your browser’s address. If Sonarr or Radarr can’t open it, check the public URL and local network address in General settings.",
+  "@web.admin.autoscan.webhook.address.browser": {
+    "description": "Web admin, Autoscan: shown under a webhook URL, and on a source’s row after its URL is copied, when the server has no address of its own to build it on. “Public URL” and “Local network address” are fields in General settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.autoscan.webhook.address.localhost": "This link points to the computer it’s opened on, so Sonarr or Radarr may not reach Silo. Replace the address with one they can reach.",
+  "@web.admin.autoscan.webhook.address.localhost": {
+    "description": "Web admin, Autoscan: warning on a webhook source whose copied link uses localhost or a 127.x address, which only works for a program on the same computer as Silo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.autoscan.webhook.copy.copied": "Webhook URL copied",
   "@web.admin.autoscan.webhook.copy.copied": {
     "description": "Web admin, Autoscan source edit dialog, webhook URL field: toast after the webhook URL was copied.",
@@ -73164,7 +73210,7 @@
       "web"
     ]
   },
-  "web.admin.autoscan.webhook.instructions.testDelivery": "Save the connection in your download manager. You can use its <b>Test</b> button — Silo accepts test payloads and will show the delivery on this source.",
+  "web.admin.autoscan.webhook.instructions.testDelivery": "Once Autoscan is on, use <b>Test</b> in Sonarr or Radarr, then save the connection.",
   "@web.admin.autoscan.webhook.instructions.testDelivery": {
     "description": "Web admin, Autoscan source dialog, webhook setup steps: closing text. <b> marks the name of Sonarr/Radarr's Test button; keep it in English.",
     "x-platforms": [
@@ -79553,7 +79599,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.exports.body": "Export jobs run in the background and upload finished seeds to the private internal S3 bucket.",
+  "web.admin.catalogMaintenance.exports.body": "Exports run in the background. Finished files are saved in this server’s private storage, either an S3 bucket or local disk.",
   "@web.admin.catalogMaintenance.exports.body": {
     "description": "Web admin, Maintenance page, catalog import and export: text under the export jobs heading.",
     "x-platforms": [
@@ -79653,7 +79699,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.header.body": "Queue full catalog exports, import seeds from files or S3, and watch background job progress in one place.",
+  "web.admin.catalogMaintenance.header.body": "Queue full catalog exports, import catalog seeds, and watch background job progress in one place.",
   "@web.admin.catalogMaintenance.header.body": {
     "description": "Web admin, Maintenance page, catalog import and export: text under the section heading.",
     "x-platforms": [
@@ -79695,16 +79741,16 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.bucketLabel": "Detected Bucket Artifacts",
+  "web.admin.catalogMaintenance.import.bucketLabel": "Saved exports",
   "@web.admin.catalogMaintenance.import.bucketLabel": {
-    "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing seeds found in the S3 bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing exports found in this server’s private storage.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.chooseBucketSeed": "Choose a catalog seed from the bucket",
+  "web.admin.catalogMaintenance.import.chooseBucketSeed": "Choose a saved export",
   "@web.admin.catalogMaintenance.import.chooseBucketSeed": {
-    "description": "Web admin, Maintenance page, catalog import and export: placeholder of the bucket seeds picker.",
+    "description": "Web admin, Maintenance page, catalog import and export: placeholder of the saved exports picker.",
     "x-platforms": [
       "web"
     ]
@@ -79719,6 +79765,13 @@
   "web.admin.catalogMaintenance.import.completedExportLabel": "Completed Export",
   "@web.admin.catalogMaintenance.import.completedExportLabel": {
     "description": "Web admin, Maintenance page, catalog import and export: label of the picker listing finished exports.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.catalogMaintenance.import.conflictHelp": "This choice applies to titles, episodes, and files. A library already on this server, matched by its folders, only gains missing folders and keeps its name and settings. A new library takes its name, type, and whether it’s on from the export. Its other settings, such as language, trailer types, and provider order, start at their defaults.",
+  "@web.admin.catalogMaintenance.import.conflictHelp": {
+    "description": "Web admin, Maintenance page, catalog import and export: help under the Conflict Mode picker (Skip Existing or Overwrite Existing) in the import dialog.",
     "x-platforms": [
       "web"
     ]
@@ -79793,7 +79846,7 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.exportJobHelp": "Silo will load the selected seed directly from the configured operational S3 bucket.",
+  "web.admin.catalogMaintenance.import.exportJobHelp": "Silo reads the selected export from where it was saved, so you don’t need to download it first.",
   "@web.admin.catalogMaintenance.import.exportJobHelp": {
     "description": "Web admin, Maintenance page, catalog import and export: help under the finished exports picker.",
     "x-platforms": [
@@ -79821,9 +79874,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.loadMoreBucket": "Load more bucket files",
+  "web.admin.catalogMaintenance.import.loadMoreBucket": "Load more",
   "@web.admin.catalogMaintenance.import.loadMoreBucket": {
-    "description": "Web admin, Maintenance page, catalog import and export: button that loads more seeds from the bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: button that loads more saved exports into the picker.",
     "x-platforms": [
       "web"
     ]
@@ -79835,9 +79888,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.noBucketSeeds": "No catalog seed objects found",
+  "web.admin.catalogMaintenance.import.noBucketSeeds": "No saved exports found",
   "@web.admin.catalogMaintenance.import.noBucketSeeds": {
-    "description": "Web admin, Maintenance page, catalog import and export: disabled entry in the bucket seeds picker when there are none.",
+    "description": "Web admin, Maintenance page, catalog import and export: disabled entry in the saved exports picker when there are none.",
     "x-platforms": [
       "web"
     ]
@@ -79898,6 +79951,13 @@
       "web"
     ]
   },
+  "web.admin.catalogMaintenance.import.savedExportsHelp": "Lists <code>catalog-seeds/*.json.gz</code> files in this server’s private storage, either an S3 bucket or local disk. Exports from other servers are included if they were put there.",
+  "@web.admin.catalogMaintenance.import.savedExportsHelp": {
+    "description": "Web admin, Maintenance page, catalog import and export: help under the saved exports picker. The text inside <code> is a file path pattern; keep it as is.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.catalogMaintenance.import.selectDetectedFile": "Select a detected file",
   "@web.admin.catalogMaintenance.import.selectDetectedFile": {
     "description": "Web admin, Maintenance page, catalog import and export: placeholder of the detected files picker.",
@@ -79905,9 +79965,9 @@
       "web"
     ]
   },
-  "web.admin.catalogMaintenance.import.sourceBucketArtifact": "Bucket Artifact",
+  "web.admin.catalogMaintenance.import.sourceBucketArtifact": "Private storage",
   "@web.admin.catalogMaintenance.import.sourceBucketArtifact": {
-    "description": "Web admin, Maintenance page, catalog import and export: source picker option: a seed stored in the S3 bucket.",
+    "description": "Web admin, Maintenance page, catalog import and export: source picker option: an export saved in this server’s private storage, which is an S3 bucket or local disk.",
     "x-platforms": [
       "web"
     ]
@@ -81516,7 +81576,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": "Embeddings were created with {locked}-dimension vectors, but the model now returns {current}. Reset embeddings before switching models.",
+  "web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": "Stored embeddings have {locked} dimensions. The model now returns {current}. To use this size, save the settings, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingDimensionsMismatch": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the model now returns vectors of another size. {locked}: the size of the stored embeddings. {current}: the size the model returns now. Both are whole numbers.",
     "placeholders": {
@@ -81531,7 +81591,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingLockOutOfRange": "The embedding lock records {locked}-dimension vectors; Silo stores 1 to {max}. Reset embeddings and use a model that returns at most {max} dimensions.",
+  "web.admin.common.connectionCheck.result.embeddingLockOutOfRange": "Stored embeddings have {locked} dimensions. Save a model that returns 1 to {max} dimensions, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingLockOutOfRange": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the saved record of the stored embeddings names a size Silo cannot store. {locked}: that size. {max}: the most Silo can store. Both are whole numbers.",
     "placeholders": {
@@ -81553,7 +81613,7 @@
       "web"
     ]
   },
-  "web.admin.common.connectionCheck.result.embeddingModelMismatch": "Embeddings were created with model \"{locked_model}\", not \"{model}\". Reset embeddings before switching models.",
+  "web.admin.common.connectionCheck.result.embeddingModelMismatch": "Stored embeddings use \"{locked_model}\". To switch to \"{model}\", save the new model, restart every server, then reset embeddings.",
   "@web.admin.common.connectionCheck.result.embeddingModelMismatch": {
     "description": "Web admin, settings pages, connection check result sent by the server: the recommendations embedding check failed because the stored embeddings came from another model. {locked_model}: the model that created them. {model}: the model now chosen. Both are model names, kept as entered.",
     "placeholders": {
@@ -81643,6 +81703,13 @@
   "web.admin.common.connectionCheck.result.redisConnected": "Redis connection successful.",
   "@web.admin.common.connectionCheck.result.redisConnected": {
     "description": "Web admin, settings pages, connection check result sent by the server: the Redis check succeeded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.connectionCheck.result.s3ClientAddressFailed": "Storage works, but this server couldn't download a test file from the client address. Check that the address reaches the same storage.",
+  "@web.admin.common.connectionCheck.result.s3ClientAddressFailed": {
+    "description": "Web admin, result of Check connection for S3 public storage: the storage itself passed, but a test download through the \"Address clients download from\" setting failed.",
     "x-platforms": [
       "web"
     ]
@@ -111061,12 +111128,48 @@
       "web"
     ]
   },
+  "web.admin.nodes.deleteDialog.drain": "Drain first",
+  "@web.admin.nodes.deleteDialog.drain": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Alternative to deleting a transcode node in web admin. Starts draining without deleting it."
+  },
+  "web.admin.nodes.deleteDialog.drainHelp": "Drain stops new jobs. Wait for current jobs to finish before deleting the node.",
+  "@web.admin.nodes.deleteDialog.drainHelp": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin transcode node deletion dialog explaining the Drain first button."
+  },
+  "web.admin.nodes.deleteDialog.jobs": "The node last reported {count, plural, one {{count_text} active job} other {{count_text} active jobs}}. Deleting it can interrupt playback.",
+  "@web.admin.nodes.deleteDialog.jobs": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin transcode node deletion. {count} selects the plural and {count_text} displays the number of active jobs at the last health check.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.nodes.deleteDialog.title": "Delete node",
   "@web.admin.nodes.deleteDialog.title": {
     "description": "Web admin, Stream Nodes page: title of the dialog confirming a node deletion.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.nodes.deleteDialog.unknown": "The active job count is unavailable. Deleting this node can interrupt playback.",
+  "@web.admin.nodes.deleteDialog.unknown": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin deletion warning for a transcode node without a reliable health report."
   },
   "web.admin.nodes.deniedFolders.line": "{count, plural, one {Library folder this node may not read:} other {# library folders this node may not read:}}",
   "@web.admin.nodes.deniedFolders.line": {
@@ -111717,9 +111820,9 @@
       "web"
     ]
   },
-  "web.admin.nodes.form.urlHelpTranscode": "Must be reachable from proxy nodes and the backend server. A private/internal IP or localhost is fine — no public URL needed.",
+  "web.admin.nodes.form.urlHelpTranscode": "Use an address the server and all proxy nodes can reach. In Docker, localhost points to the current container. On another machine, it points to that machine.",
   "@web.admin.nodes.form.urlHelpTranscode": {
-    "description": "Web admin, Stream Nodes page: node dialog: help under the URL field of a transcode node.",
+    "description": "Help below the transcode node URL in the web admin node form.",
     "x-platforms": [
       "web"
     ]
@@ -112655,6 +112758,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.nodes.privateProxy": "Viewers outside your network may lose access to streams and downloads. Set Public URL to an address they can reach.",
+  "@web.admin.nodes.privateProxy": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Warning on an enabled proxy and in its web admin form when viewers would get a private address."
   },
   "web.admin.nodes.process.heapDetail": "at the last GC",
   "@web.admin.nodes.process.heapDetail": {
@@ -113999,6 +114109,33 @@
   "web.admin.plugins.detail.uninstallDescription": "Silo will stop the plugin, then remove its installation, configuration, and installed files. This cannot be undone.",
   "@web.admin.plugins.detail.uninstallDescription": {
     "description": "Web admin, plugin page, uninstall dialog: what uninstalling does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.detail.uninstallKeepLinks": "Reinstalling the plugin doesn’t bring the links back, so someone who only signs in with {name} could be locked out. To keep the links, leave the plugin installed and turned off.",
+  "@web.admin.plugins.detail.uninstallKeepLinks": {
+    "description": "Web admin, plugin page, confirmation before uninstalling a sign-in plugin (OIDC, LDAP or Tailscale): why to turn the plugin off rather than uninstall it. Links connect a person at the provider to their Silo account. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.detail.uninstallLinkedAccounts": "{count, plural, one {# account loses its link to {name}.} other {# accounts lose their link to {name}.}}",
+  "@web.admin.plugins.detail.uninstallLinkedAccounts": {
+    "description": "Web admin, plugin page, confirmation before uninstalling a sign-in plugin (OIDC, LDAP or Tailscale): how many Silo accounts are linked to a person at the provider. The accounts stay; the links are deleted. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -115624,7 +115761,7 @@
       "web"
     ]
   },
-  "web.admin.recommendations.embedding.lockConflictNoProvider": "No embedding provider is chosen. Choose a provider that serves \"{locked_model}\", or reset embeddings to use another model.",
+  "web.admin.recommendations.embedding.lockConflictNoProvider": "Choose a provider that serves \"{locked_model}\" to keep your embeddings. To switch models, save the new provider and model, restart every server, then reset embeddings.",
   "@web.admin.recommendations.embedding.lockConflictNoProvider": {
     "description": "Web admin, Recommendations page: warning sent by the server when stored embeddings exist but no embedding provider is selected. {locked_model}: the model that created the stored embeddings, a model name kept as entered.",
     "placeholders": {
@@ -116083,7 +116220,7 @@
       "web"
     ]
   },
-  "web.admin.recommendations.reset.body": "Clears the model lock, stored embeddings, personal recommendations, and taste profiles so you can switch models. Run the Embeddings job afterward; taste profiles rebuild automatically as titles are re-embedded.",
+  "web.admin.recommendations.reset.body": "Resetting deletes all embeddings and personal recommendations and clears taste profiles and the model lock. If you’re switching models, save the new model and restart every server first. After the reset, run Embeddings. Taste profiles rebuild automatically.",
   "@web.admin.recommendations.reset.body": {
     "description": "Web admin, Recommendations page: text on the reset embeddings card.",
     "x-platforms": [
@@ -120131,6 +120268,21 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.features.autoTranslateCount": "{count, plural, one {Auto-translate is on for {count_text} library.} other {Auto-translate is on for {count_text} libraries.}}",
+  "@web.admin.settings.ai.features.autoTranslateCount": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, under Translate descriptions. {count} selects the plural and {count_text} shows the number of libraries with Auto-translate on.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.settings.ai.features.createSubtitles": "Create subtitles from audio",
   "@web.admin.settings.ai.features.createSubtitles": {
     "description": "Web admin, AI Services page: label of the transcription switch.",
@@ -120138,9 +120290,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.features.createSubtitlesDescription": "Writes timed subtitles from the audio track, on request.",
+  "web.admin.settings.ai.features.createSubtitlesDescription": "Any member can request subtitles for videos they can watch. Your speech provider may charge for each request.",
   "@web.admin.settings.ai.features.createSubtitlesDescription": {
-    "description": "Web admin, AI Services page: description of the transcription switch.",
+    "description": "Web admin, AI Services. Explains who can request transcription when Create subtitles from audio is on and warns about provider charges.",
     "x-platforms": [
       "web"
     ]
@@ -120308,6 +120460,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.modelField.unlisted": "This provider doesn’t list this model. You can still save it and test it.",
+  "@web.admin.settings.ai.modelField.unlisted": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, warning under the text model when its name is missing from the provider’s list."
+  },
   "web.admin.settings.ai.page.batchSizeInvalid": "Subtitle lines per request must be a whole number (1 or more).",
   "@web.admin.settings.ai.page.batchSizeInvalid": {
     "description": "Web admin, AI Services page: error toast on save for an invalid subtitle-lines-per-request value.",
@@ -120357,9 +120516,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.page.featuresIntro": "Nothing here runs on a schedule. Subtitle jobs start only on request; descriptions translate when queued by an admin or when someone opens a title page.",
+  "web.admin.settings.ai.page.featuresIntro": "Subtitle jobs start on request. In libraries with Auto-translate on, metadata refreshes can also queue description translations, including scheduled refreshes.",
   "@web.admin.settings.ai.page.featuresIntro": {
-    "description": "Web admin, AI Services page: introduction of the features group.",
+    "description": "Web admin, AI Services, introduction to Features. Auto-translate is a library setting.",
     "x-platforms": [
       "web"
     ]
@@ -120563,6 +120722,18 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.providers.embeddingUsageNote": "Used by {jobs}. API key changes take effect when you save. If you change the address, restart every server to resume embedding.",
+  "@web.admin.settings.ai.providers.embeddingUsageNote": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, under a provider used for embeddings. {jobs} lists the jobs that use this provider.",
+    "placeholders": {
+      "jobs": {
+        "type": "String"
+      }
+    }
+  },
   "web.admin.settings.ai.providers.keySaved": "key saved",
   "@web.admin.settings.ai.providers.keySaved": {
     "description": "Web admin, AI Services page, providers: part of a provider's tagline, after its type and host, when an API key is stored.",
@@ -120730,6 +120901,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.ai.providers.testHelp": "Test asks the provider for its model list. A provider can pass without listing models. Test a model separately to check that requests work.",
+  "@web.admin.settings.ai.providers.testHelp": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, explains the scope of Test in a provider’s settings."
   },
   "web.admin.settings.ai.providers.testing": "Testing...",
   "@web.admin.settings.ai.providers.testing": {
@@ -121071,6 +121249,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.tile.unlisted": "Model not listed",
+  "@web.admin.settings.ai.tile.unlisted": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, AI Services, status on the collapsed text model when the provider omits its name."
+  },
   "web.admin.settings.ai.tuning.allowanceDescription": "Rolling window for the transcription allowance above.",
   "@web.admin.settings.ai.tuning.allowanceDescription": {
     "description": "Web admin, AI Services page: description of the allowance window select.",
@@ -121092,9 +121277,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.tuning.audioPerRequestRange": "Between 60 and 600.",
+  "web.admin.settings.ai.tuning.audioPerRequestRange": "Between 60 and 600. Doesn’t apply to subtitles created while a video is playing.",
   "@web.admin.settings.ai.tuning.audioPerRequestRange": {
-    "description": "Web admin, AI Services page: description of the audio-per-request field: the allowed range in seconds.",
+    "description": "Web admin, AI Services. Audio per request in seconds. Jobs delivering live cues to a playback session use a separate chunk size.",
     "x-platforms": [
       "web"
     ]
@@ -121134,9 +121319,9 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.tuning.perAccountCaption": "Counted per account and shared across all of its profiles.",
+  "web.admin.settings.ai.tuning.perAccountCaption": "All profiles share one account limit. Admins can exceed it on their primary profile or with no profile selected. Their jobs still count toward the limit for other profiles.",
   "@web.admin.settings.ai.tuning.perAccountCaption": {
-    "description": "Web admin, AI Services page: caption of the per-account limit fields.",
+    "description": "Web admin, AI Services. Admin jobs count toward shared usage even when the admin can exceed the limit.",
     "x-platforms": [
       "web"
     ]
@@ -121783,9 +121968,9 @@
       "web"
     ]
   },
-  "web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": "For example 24h.",
+  "web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": "For example 24h. After a restart, a shorter time also applies to apps that are already signed in, counted from the restart.",
   "@web.admin.settings.compatibilityProxies.advanced.sessionTtlDescription": {
-    "description": "Web admin, Compatibility settings page: description of Stay signed in for. “24h” is a duration value as typed (24 hours).",
+    "description": "Web admin, Compatibility settings, Jellyfin, Advanced: help under \"Stay signed in for\". Apps are Jellyfin apps. 24h is a duration as typed into the field.",
     "x-platforms": [
       "web"
     ]
@@ -121968,6 +122153,18 @@
   "web.admin.settings.compatibilityProxies.jellyfin.loopbackWarning": "That URL only works on this server. Enter one other devices can reach.",
   "@web.admin.settings.compatibilityProxies.jellyfin.loopbackWarning": {
     "description": "Web admin, Compatibility settings page: warning when the address for Jellyfin apps points back at the server itself (localhost).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.compatibilityProxies.jellyfin.useAddress": "Use {address}",
+  "@web.admin.settings.compatibilityProxies.jellyfin.useAddress": {
+    "description": "Web admin, Compatibility settings page: button under the warning that the address for Jellyfin apps only works on the server. Puts the suggested address in the field; the admin still saves it. address is a web address such as http://192.168.1.20:8096.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -122237,6 +122434,13 @@
       "web"
     ]
   },
+  "web.admin.settings.downloads.bandwidthProxyHint": "Without Redis, setting a bandwidth limit makes this server send downloads directly, bypassing proxy nodes.",
+  "@web.admin.settings.downloads.bandwidthProxyHint": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, Downloads settings. Hint for both the server and per-user bandwidth limits when the administrator has a proxy node."
+  },
   "web.admin.settings.downloads.budget.hint": "Applies to this server and nodes without their own budget. When exceeded, least recently used cached files are deleted first; pending downloads stay.",
   "@web.admin.settings.downloads.budget.hint": {
     "description": "Web admin, Downloads settings page: where the storage budget applies and what is deleted first when it is exceeded.",
@@ -122384,9 +122588,9 @@
       "web"
     ]
   },
-  "web.admin.settings.downloads.server.localFallback.description": "This is separate from live playback routing.",
+  "web.admin.settings.downloads.server.localFallback.description": "When off, downloads that need preparing wait for a transcode node. This setting doesn’t affect playback.",
   "@web.admin.settings.downloads.server.localFallback.description": {
-    "description": "Web admin, Downloads settings page: notes that this fallback does not affect playback routing.",
+    "description": "Web admin, Downloads settings. Help for the switch that lets the server prepare downloads locally when transcode nodes are unavailable.",
     "x-platforms": [
       "web"
     ]
@@ -122647,9 +122851,9 @@
       "web"
     ]
   },
-  "web.admin.settings.general.database.maxConnections.description": "Raise only if the logs show connection-pool waits.",
+  "web.admin.settings.general.database.maxConnections.description": "With automatic tuning on, this can also change PostgreSQL’s query memory when Silo restarts, and its connection limit at the PostgreSQL restart after that. Raise only if the logs show connection-pool waits. Each Silo server can have 8 to 180.",
   "@web.admin.settings.general.database.maxConnections.description": {
-    "description": "Web admin, General settings page: when to raise the connection pool size.",
+    "description": "Web admin, General settings, help for the PostgreSQL pool limit. Shown whether or not automatic tuning is on.",
     "x-platforms": [
       "web"
     ]
@@ -122901,6 +123105,13 @@
   "web.admin.settings.health.search.meiliUnreachable": "Meilisearch not reachable",
   "@web.admin.settings.health.search.meiliUnreachable": {
     "description": "Web admin, server setup health (Dashboard \"Needs attention\" notice, settings overview, sidebar dots): search detail when Meilisearch is active but cannot be reached.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.health.state.checkAddress": "Check address",
+  "@web.admin.settings.health.state.checkAddress": {
+    "description": "Web admin, server setup health (Dashboard \"Needs attention\" notice, settings overview, sidebar dots): state of the public URL when some people can't open the saved address.",
     "x-platforms": [
       "web"
     ]
@@ -123731,9 +123942,9 @@
       "web"
     ]
   },
-  "web.admin.settings.invitations.publicUrlMissing": "Set your server’s public URL in <link>General settings</link> to create invitation links.",
+  "web.admin.settings.invitations.publicUrlMissing": "Invitation links need a public URL that people can open. Check it in <link>General settings</link>.",
   "@web.admin.settings.invitations.publicUrlMissing": {
-    "description": "Web admin, Users page, Invitations tab: warning when the server's public URL is not set. <link> wraps a link to the General settings page.",
+    "description": "Web admin, Users page, Invitations tab: warning when the server's public URL is not set, or is an address Silo won't use in links. <link> wraps a link to the General settings page.",
     "x-platforms": [
       "web"
     ]
@@ -124579,9 +124790,9 @@
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.maturity.unrated.description": "Whether profiles with a maturity limit see titles with no rating or marked Not Rated. Unrecognized ratings stay hidden either way; profiles without a limit always see them.",
+  "web.admin.settings.libraryMetadata.maturity.unrated.description": "Choose whether titles with no rating or marked Not Rated pass a profile’s content rating limit. Unrecognized ratings fail that check either way. This setting has no effect on profiles without a content rating limit or on live channels.",
   "@web.admin.settings.libraryMetadata.maturity.unrated.description": {
-    "description": "Web admin, Library & Metadata settings page: what the unrated titles choice decides.",
+    "description": "Web admin, Library & Metadata settings page: what the unrated titles choice decides. Live channels are channels from a tuner or playlist; they have their own rule.",
     "x-platforms": [
       "web"
     ]
@@ -124700,6 +124911,27 @@
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": "Matcher workers",
   "@web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": {
     "description": "Web admin, Library & Metadata settings page: label of the number of metadata lookups run at once.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.description": "Movies, shows, audiobooks and ebooks are hidden as soon as a scan finds their files gone. If the files aren’t back after this time, a scan can delete them, with their places in collections and your edits. Movies and shows with watch history or playback progress are kept.",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.description": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: what the “Keep missing titles for” picker does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.label": "Keep missing titles for",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.label": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: label of a picker for how long a title is kept after its files disappear. The picker’s choices are lengths of time, such as “7 days”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.libraryMetadata.scanning.missingTitles.none": "Delete right away",
+  "@web.admin.settings.libraryMetadata.scanning.missingTitles.none": {
+    "description": "Web admin, Library & Metadata settings page, Scanning group: choice in the “Keep missing titles for” picker, shown only when the saved limit is zero. Titles are deleted by the scan that finds their files gone.",
     "x-platforms": [
       "web"
     ]
@@ -129096,9 +129328,9 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.allow4kDescription": "Heavy load on most hardware.",
+  "web.admin.settings.playback.transcoding.allow4kDescription": "Heavy load on most hardware. When off, 4K-only titles and 4K Live channels won’t play if their video needs converting, which a bitrate limit can cause for titles. You also can’t download 4K-only titles in a lower quality.",
   "@web.admin.settings.playback.transcoding.allow4kDescription": {
-    "description": "Web admin, Playback settings page: help under \"Allow 4K transcoding\".",
+    "description": "Web admin, Playback settings page: help under \"Allow 4K transcoding\". “Their” is the titles and channels. The bitrate limit is one an admin sets on a user or access group; it doesn’t apply to Live, the live TV feature.",
     "x-platforms": [
       "web"
     ]
@@ -129805,6 +130037,48 @@
       "web"
     ]
   },
+  "web.admin.settings.publicUrl.confirm.description": "Turn on if everyone who gets links or emails from Silo can open this address.",
+  "@web.admin.settings.publicUrl.confirm.description": {
+    "description": "Web admin, General settings page and setup wizard: description of the switch \"Everyone uses this network or VPN\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.confirm.label": "Everyone uses this network or VPN",
+  "@web.admin.settings.publicUrl.confirm.label": {
+    "description": "Web admin, General settings page and setup wizard: switch under the public URL, shown only for a home network or VPN address. Turning it on lets Silo use the address in links and emails.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.private": "Silo still uses this address in links and emails. People outside your network or VPN may not be able to open those links.",
+  "@web.admin.settings.publicUrl.private": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address that Silo already uses in links.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.privateHeld": "This address may only work on your network or VPN. Silo will use it in links and emails once you confirm that everyone can open it.",
+  "@web.admin.settings.publicUrl.privateHeld": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a home network or VPN address nobody confirmed. The switch that confirms it is labeled \"Everyone uses this network or VPN\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.thisMachine": "Only the server itself can open this address, so Silo won’t use it in links or emails.",
+  "@web.admin.settings.publicUrl.thisMachine": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when it is a localhost address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.publicUrl.unusable": "People can’t open this address, so Silo won’t use it in links or emails.",
+  "@web.admin.settings.publicUrl.unusable": {
+    "description": "Web admin, General settings page, setup wizard and server setup health: warning under the server's public URL when the saved address can never work, such as 0.0.0.0.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.recommendations.advanced.diversity.hint": "0 = more variety, 1 = closer match",
   "@web.admin.settings.recommendations.advanced.diversity.hint": {
     "description": "Web admin, Recommendations page: what the ends of the diversity lambda mean.",
@@ -129812,9 +130086,9 @@
       "web"
     ]
   },
-  "web.admin.settings.recommendations.advanced.diversity.label": "Relevance vs. diversity (0–1)",
+  "web.admin.settings.recommendations.advanced.diversity.label": "Variety vs. relevance (0–1)",
   "@web.admin.settings.recommendations.advanced.diversity.label": {
-    "description": "Web admin, Recommendations page: label of the diversity versus relevance balance, a number from 0 to 1.",
+    "description": "Web admin, Recommendations, label for the balance between variety at 0 and relevance at 1.",
     "x-platforms": [
       "web"
     ]
@@ -129854,7 +130128,7 @@
       "web"
     ]
   },
-  "web.admin.settings.recommendations.embeddingLockNote": "To switch models, reset embeddings below (this deletes all stored embeddings). Switching to another provider with the same model applies after a restart.",
+  "web.admin.settings.recommendations.embeddingLockNote": "To switch models, save the new model, restart every server, then reset embeddings. If only the provider changes and the model and dimensions stay the same, keep your embeddings, and restart every server only if the address changes.",
   "@web.admin.settings.recommendations.embeddingLockNote": {
     "description": "Web admin, Recommendations page: note beside the locked embedding model.",
     "x-platforms": [
@@ -129952,6 +130226,13 @@
       "web"
     ]
   },
+  "web.admin.settings.recommendations.general.enabledHint": "After a restart, Silo sends details of existing and new titles to the embedding provider: title, type, year, description, tagline, genres, content rating, cast and character names, other credits, keywords, original language, studios, networks and countries. With semantic search on, Silo also sends what people search for. It doesn’t send watch history.",
+  "@web.admin.settings.recommendations.general.enabledHint": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web admin, Recommendations, disclosure next to the switch that enables recommendations."
+  },
   "web.admin.settings.recommendations.general.title": "General",
   "@web.admin.settings.recommendations.general.title": {
     "description": "Web admin, Recommendations page: heading of the section with the recommendations switch.",
@@ -130008,6 +130289,20 @@
       "web"
     ]
   },
+  "web.admin.settings.redis.change": "Another server reported recently. After a restart, servers using different Redis addresses or databases won’t share events, rate limits or bandwidth limits.",
+  "@web.admin.settings.redis.change": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web General settings, why saving asks for confirmation and what happens when the Redis address or database changes."
+  },
+  "web.admin.settings.redis.confirmTitle": "Save Redis changes?",
+  "@web.admin.settings.redis.confirmTitle": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Title of the Web General settings confirmation before changing a shared Redis connection."
+  },
   "web.admin.settings.redis.db.description": "Overrides the URL’s database number. Each Silo server sharing Redis needs its own.",
   "@web.admin.settings.redis.db.description": {
     "description": "Web admin, General settings page, Redis group: what the database number does.",
@@ -130035,6 +130330,13 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.redis.off": "Another server or a proxy reported recently. After a restart, servers stop sharing events, each server applies its own rate and bandwidth limits, and the Apple and Android apps stop streaming through proxies.",
+  "@web.admin.settings.redis.off": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Web General settings, why saving asks for confirmation and what happens when Redis is turned off. Proxies are Silo proxy nodes."
   },
   "web.admin.settings.redis.unavailable.description": "Couldn’t check saved Redis credentials or environment-managed settings. Reload this page to edit Redis settings.",
   "@web.admin.settings.redis.unavailable.description": {
@@ -135391,9 +135693,9 @@
       "web"
     ]
   },
-  "web.admin.settings.search.meili.index.description": "Only needed when Silo servers share one Meilisearch.",
+  "web.admin.settings.search.meili.index.description": "Change this only when separate Silo servers share one Meilisearch. Servers with the same prefix delete each other's index.",
   "@web.admin.settings.search.meili.index.description": {
-    "description": "Web admin, Search settings page: when to change the index name prefix.",
+    "description": "Web admin, Search settings page: when to change the index name prefix, and what happens when two separate Silo servers use the same one. A cluster of nodes sharing one database counts as one server.",
     "x-platforms": [
       "web"
     ]
@@ -135457,6 +135759,18 @@
   "web.admin.settings.search.meili.semantic.label": "Match by meaning as well as words",
   "@web.admin.settings.search.meili.semantic.label": {
     "description": "Web admin, Search settings page: label of the switch for semantic search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.search.meili.semantic.notReady": "Some or all searches match words only ({reason}).",
+  "@web.admin.settings.search.meili.semantic.notReady": {
+    "description": "Web admin, Search settings page: warning under the \"Match by meaning as well as words\" switch when it is on but does not work, or works only for some media types. {reason}: why, an English phrase from the server without a period, such as \"recommendations were off when Silo started\" or \"type \"series\" only 50% of type \"series\" has embeddings\".",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -138173,6 +138487,25 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.groupMapping.resumeDescription": "The group rules for {name} are saved but off. Turn them on to set access groups from the provider’s groups again. Accounts an administrator placed keep their group.",
+  "@web.admin.settings.signIn.groupMapping.resumeDescription": {
+    "description": "Web admin, Sign-in settings and plugin pages: body of the question shown right after a sign-in provider is turned on while its saved group rules (which set an account's access group from the provider's groups) are off. The buttons are 'Turn on' and 'Not now'. {name} is the provider's sign-in label, e.g. Keycloak.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.groupMapping.resumeTitle": "Turn group rules back on?",
+  "@web.admin.settings.signIn.groupMapping.resumeTitle": {
+    "description": "Web admin, Sign-in settings and plugin pages: title of the question shown right after a sign-in provider is turned on while its saved group rules (which set an account's access group from the provider's groups) are off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.groupMapping.ruleGroupLabel": "Access group of rule {position}",
   "@web.admin.settings.signIn.groupMapping.ruleGroupLabel": {
     "description": "Web admin, Sign-in settings page, 'Access groups from provider groups' section (rules that set an account's access group from the groups the sign-in provider (OIDC or LDAP) reports): accessible label of a rule's access group picker. {position} is the rule's number.",
@@ -138984,6 +139317,13 @@
       "web"
     ]
   },
+  "web.admin.settings.signIn.provider.autoProvision.descriptionWithEmailMatch": "Silo first links eligible accounts by verified email. Turn this on to create a new account if there’s no match. When off, people need a connected account or a verified email match.",
+  "@web.admin.settings.signIn.provider.autoProvision.descriptionWithEmailMatch": {
+    "description": "Web admin, Sign-in provider setup. Description of Create accounts on first sign-in when Match existing accounts by email is on. The provider verifies the email address.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.signIn.provider.autoProvision.label": "Create accounts on first sign-in",
   "@web.admin.settings.signIn.provider.autoProvision.label": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: label of the switch that creates a Silo account for a new person signing in with the provider.",
@@ -138999,6 +139339,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.provider.binding.impactUnknown": "Silo couldn’t check how many accounts this affects.",
+  "@web.admin.settings.signIn.provider.binding.impactUnknown": {
+    "description": "Web admin, Sign-in settings and plugin pages: shown in the confirmation before turning off a sign-in provider or uninstalling its plugin when the account counts couldn't be loaded. The change is still possible.",
     "x-platforms": [
       "web"
     ]
@@ -139022,7 +139369,7 @@
       "web"
     ]
   },
-  "web.admin.settings.signIn.provider.binding.turnOffDescription": "People using {name} won’t be able to sign in until you turn it back on. Their Silo accounts and {name} connections stay intact.",
+  "web.admin.settings.signIn.provider.binding.turnOffDescription": "People using {name} won’t be able to sign in until you turn it back on, unless they have a password. People who are signed in stay signed in. Their Silo accounts and {name} connections stay intact.",
   "@web.admin.settings.signIn.provider.binding.turnOffDescription": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: confirmation text before turning a provider off while password sign-in is on. {name}: the provider's name as shown on the login page.",
     "placeholders": {
@@ -139037,6 +139384,18 @@
   "web.admin.settings.signIn.provider.binding.turnOffDescriptionBreakGlass": "Password sign-in is off, so only break-glass admins can sign in until {name} is back on. Silo accounts and their {name} connections stay intact.",
   "@web.admin.settings.signIn.provider.binding.turnOffDescriptionBreakGlass": {
     "description": "Web admin, Sign-in settings page, sign-in provider setup: confirmation text before turning a provider off while password sign-in is off. {name}: the provider's name as shown on the login page.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.provider.binding.turnOffRules": "The group rules for {name} turn off too. They stay saved for when it’s back on.",
+  "@web.admin.settings.signIn.provider.binding.turnOffRules": {
+    "description": "Web admin, Sign-in settings and plugin pages: a line in the confirmation before turning off a sign-in provider whose group rules (which set an account's access group from the provider's groups) are on. 'They' are the rules, 'it' is the provider. {name} is the provider's sign-in label, e.g. Keycloak.",
     "placeholders": {
       "name": {
         "type": "String"
@@ -140560,6 +140919,13 @@
   "web.admin.settings.storage.s3.secretKey": "Secret key",
   "@web.admin.settings.storage.s3.secretKey": {
     "description": "Web admin, Storage settings page: S3 secret key field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.storage.s3.signedEndpointDescription": "Another address of the same storage, for apps that can't reach the endpoint, such as away from home. Leave blank to use the endpoint.",
+  "@web.admin.settings.storage.s3.signedEndpointDescription": {
+    "description": "Web admin, Storage settings page: help under the \"Address clients download from\" field while download links are signed. \"Endpoint\" is the field label web.admin.settings.storage.s3.endpoint.",
     "x-platforms": [
       "web"
     ]
@@ -142652,6 +143018,13 @@
       "web"
     ]
   },
+  "web.admin.tasks.detail.shortInterval": "Running this task this often can slow down the server.",
+  "@web.admin.tasks.detail.shortInterval": {
+    "x-platforms": [
+      "web"
+    ],
+    "description": "Warning under a task interval shorter than 15 seconds. The administrator can still save it."
+  },
   "web.admin.tasks.detail.triggerType.daily": "Daily",
   "@web.admin.tasks.detail.triggerType.daily": {
     "description": "Web admin, task detail page: schedule editor trigger type: run once a day at a set time.",
@@ -142769,9 +143142,9 @@
       "web"
     ]
   },
-  "web.admin.tasks.hooks.tasks.scheduleSaved": "Schedule saved and applied on this server. Other servers load it on restart.",
+  "web.admin.tasks.hooks.tasks.scheduleSaved": "Schedule saved.",
   "@web.admin.tasks.hooks.tasks.scheduleSaved": {
-    "description": "Web admin, Scheduled Tasks pages: toast after a task's schedule is saved.",
+    "description": "Web admin, Scheduled Tasks pages: toast after a task's schedule is saved. It applies at once on this server; in a cluster the other servers check for changes every minute.",
     "x-platforms": [
       "web"
     ]
@@ -145542,9 +145915,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.settings.guideUnrated": "Your guide data has no ratings, so for live channels, these profiles will only see ones with a manual rating.",
+  "web.admin.tv.access.settings.guideUnrated": "Your guide data has no ratings that Silo recognizes for current or upcoming programs on enabled live channels.",
   "@web.admin.tv.access.settings.guideUnrated": {
-    "description": "Web admin, Live, Access settings: second sentence after the one about live channels without a rating (web.admin.tv.access.settings.unrated), shown when no live channel has a rated program ahead in the guide. “These profiles” are the ones with a rating limit.",
+    "description": "Web admin, Live, Access settings: follows the text about live channels without a rating (web.admin.tv.access.settings.unrated), shown when no live channel has a rated program ahead in the guide.",
     "x-platforms": [
       "web"
     ]
@@ -145685,9 +146058,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.settings.unrated": "{count, plural, one {{count_text} enabled live channel has no rating and is hidden from rating-limited profiles unless its guide lists an eligible program. Set a channel rating to make it visible.} other {{count_text} enabled live channels have no rating and are hidden from rating-limited profiles unless their guide lists an eligible program. Set a channel rating to make them visible.}} <link>Open Channels</link>",
+  "web.admin.tv.access.settings.unrated": "{count, plural, one {{count_text} enabled live channel has no rating.} other {{count_text} enabled live channels have no rating.}} Profiles with a rating limit only see such a channel if its guide lists a program within their limit, you set a channel rating within the limit, or you grant them a collection that contains it. Child profiles always need the collection. <link>Open Channels</link>",
   "@web.admin.tv.access.settings.unrated": {
-    "description": "Web admin, Live settings, Access: explains why live channels are missing for some profiles. {count} is the number and selects the plural. {count_text} is that number formatted for display. The link tag wraps the linked words.",
+    "description": "Web admin, Live settings, Access: explains why live channels are missing for some profiles and how to show them. “Such a channel” is a live channel without a rating. A collection is a channel collection. Child profiles are profiles marked as a child's. {count} is the number and selects the plural. {count_text} is that number formatted for display. The link tag wraps the linked words.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -163664,9 +164037,9 @@
       "web"
     ]
   },
-  "web.admin.users.passwordResetDialog.linkHintNoUrl": "Set the Silo public URL to create reset links. <link>General settings</link>",
+  "web.admin.users.passwordResetDialog.linkHintNoUrl": "Reset links need a public URL that people can open. <link>General settings</link>",
   "@web.admin.users.passwordResetDialog.linkHintNoUrl": {
-    "description": "Web: admin reset password dialog: under \"Create a link to share\" when the server's public URL is not set; <link> marks the link to General settings.",
+    "description": "Web: admin reset password dialog: under \"Create a link to share\" when the server's public URL is not set, or is an address Silo won't use in links; <link> marks the link to General settings.",
     "x-platforms": [
       "web"
     ]
@@ -201672,6 +202045,13 @@
   "web.profiles.helpers.quality.standardDescription": "Hide 4K and higher versions",
   "@web.profiles.helpers.quality.standardDescription": {
     "description": "Web profile and user access controls (profile editor, Settings → Profiles, admin user and access-group pages): explanation under the \"Standard\" maximum playback quality choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.profiles.helpers.quality.standardHint": "Titles that exist only in 4K won’t play, because this limit doesn’t convert them. To save bandwidth, set a bitrate limit instead.",
+  "@web.profiles.helpers.quality.standardHint": {
+    "description": "Web admin, access group page, user page and new user form: note under the maximum playback quality setting while it is \"Standard\", which hides 4K versions. The bitrate limits are separate settings right below it.",
     "x-platforms": [
       "web"
     ]
