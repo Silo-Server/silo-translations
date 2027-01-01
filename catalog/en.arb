@@ -28334,6 +28334,34 @@
       "android"
     ]
   },
+  "player.hud.upscaling": "Video Upscaling",
+  "@player.hud.upscaling": {
+    "description": "On/off row label in the Picture section of the Apple TV player Playback menu, under Aspect, paired with On or Off. Opts into upscaling eligible low-resolution video.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.hud.upscalingDeferred": "Applies next time a video loads",
+  "@player.hud.upscalingDeferred": {
+    "description": "Short single-line detail under the Video Upscaling row in the Picture section of the Apple TV player Playback menu. Shown when a non-seekable video keeps playing after toggling upscaling, so the saved choice takes effect the next time a video loads, including reopening the current one.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.hud.upscalingFailure": "Couldn’t change video upscaling.",
+  "@player.hud.upscalingFailure": {
+    "description": "Short single-line error detail under the Video Upscaling row in the Picture section of the Apple TV player Playback menu when toggling upscaling fails to reload playback.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "player.hud.upscalingInactive": "Playing at original resolution",
+  "@player.hud.upscalingInactive": {
+    "description": "Short single-line detail under the Video Upscaling row in the Picture section of the Apple TV player Playback menu. Shown when upscaling is On and no scaler is active, so playback stays at source resolution.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
   "player.hud.video": "Video",
   "@player.hud.video": {
     "description": "Android TV: player Info panel, Stream column; row label for the video codec in use, such as HEVC. Apple iOS/tvOS/macOS: Video row of the playback stats panel (codec, size, bitrate).",
