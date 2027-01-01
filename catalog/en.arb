@@ -156114,6 +156114,1215 @@
       "web"
     ]
   },
+  "web.admin.tv.liveAccess.badge.all": "Live: all channels",
+  "@web.admin.tv.liveAccess.badge.all": {
+    "description": "Web admin, live channel access, badge on an access group's card: it has every channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.badge.channels": "Live: {count, plural, one {{count_text} channel} other {{count_text} channels}}",
+  "@web.admin.tv.liveAccess.badge.channels": {
+    "description": "Web admin, live channel access, badge on an access group's card in the list of groups. “Live” is the feature, as in the navigation. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.badge.none": "No Live",
+  "@web.admin.tv.liveAccess.badge.none": {
+    "description": "Web admin, live channel access, badge on an access group's card: it has no live channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.accessFor": "Access for {name}",
+  "@web.admin.tv.liveAccess.card.accessFor": {
+    "description": "Web admin, live channel access, link that opens the list of channels a person can and can't watch, and the title of that list. {name}: a user or profile.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.administrator": "Administrators have access to all channels. A kids profile, or one with a limit, has its own on the Profiles tab.",
+  "@web.admin.tv.liveAccess.card.administrator": {
+    "description": "Web admin, live channel access, an administrator's page, in place of the Live card.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.edit": "Edit",
+  "@web.admin.tv.liveAccess.card.edit": {
+    "description": "Web admin, live channel access, button that opens the editor on the Live card of an access group or a user.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.editChannels": "Edit channels",
+  "@web.admin.tv.liveAccess.card.editChannels": {
+    "description": "Web admin, live channel access, button on a kids profile's row, and link in the profile editor, that opens the editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.editFor": "Edit channels for {name}",
+  "@web.admin.tv.liveAccess.card.editFor": {
+    "description": "Web admin, live channel access, screen reader name of the Edit button. {name}: the access group, user or profile.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.group": "Members use these channels unless they have their own setting.",
+  "@web.admin.tv.liveAccess.card.group": {
+    "description": "Web admin, live channel access, text under the title of an access group's Live card. Members: users in the group. These channels: those named below it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.loadFailed": "Could not load the channels.",
+  "@web.admin.tv.liveAccess.card.loadFailed": {
+    "description": "Web admin, live channel access, shown when the setting could not be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.noGroup": "{name} has no access group and no setting here, so no channels.",
+  "@web.admin.tv.liveAccess.card.noGroup": {
+    "description": "Web admin, live channel access, a user's Live card when there is nothing to take channels from. {name}: the user.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.noStreamsGroup": "Members can see tuner and playlist channels but can’t play them without a reserved live stream.",
+  "@web.admin.tv.liveAccess.card.noStreamsGroup": {
+    "description": "Web admin, live channel access, note on an access group's page when its standard live stream limit is 0 and it has such channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.noStreamsUser": "{name} can see tuner and playlist channels but can’t play them.",
+  "@web.admin.tv.liveAccess.card.noStreamsUser": {
+    "description": "Web admin, live channel access, note on a user's page when both of their live stream limits are 0 and they have such channels. {name}: the user.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.own": "Own setting · {channels}",
+  "@web.admin.tv.liveAccess.card.own": {
+    "description": "Web admin, live channel access, a user's Live card, when the user has a setting of their own. {channels}: what it holds, such as “Virtual channels, Sports”.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.replaces": "This setting replaces the one from {group}.",
+  "@web.admin.tv.liveAccess.card.replaces": {
+    "description": "Web admin, live channel access, text under the title of a user's Live card when the user has a setting of their own. {group}: the user's access group.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.card.sameAs": "Same as {name}",
+  "@web.admin.tv.liveAccess.card.sameAs": {
+    "description": "Web admin, live channel access, choice and summary: a user has the channels of their access group, or a profile those of its user. {name}: that group or user.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.count.channels": "{count, plural, one {{count_text} channel} other {{count_text} channels}}",
+  "@web.admin.tv.liveAccess.count.channels": {
+    "description": "Web admin, live channel access, how many channels. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.above": "{count_text} above {rating}",
+  "@web.admin.tv.liveAccess.editor.above": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: part of a collection's note. {count_text}: how many channels are rated above the limit. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      },
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.accessTo": "Access to {ready_text} of {total_text}",
+  "@web.admin.tv.liveAccess.editor.accessTo": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a collection that is ticked, for a limited profile. {ready_text}: how many of its channels the profile has. {total_text}: how many it holds.",
+    "placeholders": {
+      "ready_text": {
+        "type": "String"
+      },
+      "total_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.adds": "Adds {ready_text} of {total_text}",
+  "@web.admin.tv.liveAccess.editor.adds": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a collection that isn't ticked, for a limited profile. {ready_text}: how many of its channels the profile would have. {total_text}: how many it holds.",
+    "placeholders": {
+      "ready_text": {
+        "type": "String"
+      },
+      "total_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.alreadyIncluded": "Already included in {name}",
+  "@web.admin.tv.liveAccess.editor.alreadyIncluded": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a collection whose channels all come from a ticked source. {name}: the source.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticHint": "Add other channels {user} has access to. Programs rated above {rating} stay blocked.",
+  "@web.admin.tv.liveAccess.editor.automaticHint": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under the automatic channels. {user}: the profile's user. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticHintAny": "Add other channels {user} has access to.",
+  "@web.admin.tv.liveAccess.editor.automaticHintAny": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under the automatic channels, for a profile without a rating limit. {user}: the profile's user.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticNew": "New ones are added by themselves",
+  "@web.admin.tv.liveAccess.editor.automaticNew": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under that heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticNone": "No matching channels yet.",
+  "@web.admin.tv.liveAccess.editor.automaticNone": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under that heading when there are none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticTitle": "Automatic: virtual channels up to {rating}",
+  "@web.admin.tv.liveAccess.editor.automaticTitle": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: heading, for a kids profile or one with a rating limit. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticTitleAny": "Automatic: virtual channels with a rating",
+  "@web.admin.tv.liveAccess.editor.automaticTitleAny": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: heading, for a profile that has an advisory age limit and no rating limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.automaticWithin": "Automatic, within {rating}",
+  "@web.admin.tv.liveAccess.editor.automaticWithin": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a channel a profile has through its limit. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.changedElsewhere": "This setting was changed somewhere else. Close and open it again.",
+  "@web.admin.tv.liveAccess.editor.changedElsewhere": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: shown when someone else saved it first.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.channelOff": "Off",
+  "@web.admin.tv.liveAccess.editor.channelOff": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a channel that is switched off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.channelsIn": "Channels in {name}",
+  "@web.admin.tv.liveAccess.editor.channelsIn": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that shows a collection's or playlist group's channels. {name}: its name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.choices": "Channels",
+  "@web.admin.tv.liveAccess.editor.choices": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: screen reader name of the choice between all, chosen and no channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.chooseGroup": "Choose a playlist group",
+  "@web.admin.tv.liveAccess.editor.chooseGroup": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: first entry of that menu.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.collections": "Your collections",
+  "@web.admin.tv.liveAccess.editor.collections": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: heading above the collections to tick.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.discard": "Discard",
+  "@web.admin.tv.liveAccess.editor.discard": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that closes the editor without saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.discardText": "Your channel choices have not been saved.",
+  "@web.admin.tv.liveAccess.editor.discardText": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under that question.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.discardTitle": "Discard changes?",
+  "@web.admin.tv.liveAccess.editor.discardTitle": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: question when the editor is closed with changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.findChannel": "Find a channel",
+  "@web.admin.tv.liveAccess.editor.findChannel": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: placeholder and name of the channel search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.findGroup": "Find a playlist group",
+  "@web.admin.tv.liveAccess.editor.findGroup": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: placeholder and name of the search in a playlist's groups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.groupGone": "{group} is no longer in {source}.",
+  "@web.admin.tv.liveAccess.editor.groupGone": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: a playlist group that is ticked and that the playlist no longer has. {group}: the group. {source}: the playlist.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.groupsHint": "New channels are automatically included. To leave some out, use a collection.",
+  "@web.admin.tv.liveAccess.editor.groupsHint": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: hint under a playlist's groups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.included": "Included in {name}",
+  "@web.admin.tv.liveAccess.editor.included": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a playlist group whose whole playlist is ticked. {name}: the playlist.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.includedThrough": "Included through {name}",
+  "@web.admin.tv.liveAccess.editor.includedThrough": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a channel that something ticked already gives. {name}: the collection, source or playlist group.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.keep": "Keep editing",
+  "@web.admin.tv.liveAccess.editor.keep": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that goes back to the editor.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.noChannelsIn": "No channels",
+  "@web.admin.tv.liveAccess.editor.noChannelsIn": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: a collection or playlist group that holds none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.nothingChosen": "Choose at least one channel, or select No channels.",
+  "@web.admin.tv.liveAccess.editor.nothingChosen": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside the buttons while nothing is ticked. “No channels” is the choice above.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.nothingFound": "No channels found.",
+  "@web.admin.tv.liveAccess.editor.nothingFound": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: under a search without results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.off": "{count_text} off",
+  "@web.admin.tv.liveAccess.editor.off": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: part of a collection's note. {count_text}: how many channels are switched off.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.playlistGroups": "Playlist groups",
+  "@web.admin.tv.liveAccess.editor.playlistGroups": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that opens a playlist's groups.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.ratingAbove": "Above {rating}",
+  "@web.admin.tv.liveAccess.editor.ratingAbove": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a channel rated above a profile's limit. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.removeGroup": "Remove it",
+  "@web.admin.tv.liveAccess.editor.removeGroup": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: last entry of that menu: no other group is picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.replaceGroup": "Replace {group}",
+  "@web.admin.tv.liveAccess.editor.replaceGroup": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: name of the menu that picks another playlist group. {group}: the one that is gone.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.replacesGroup": "A setting here replaces the access group’s.",
+  "@web.admin.tv.liveAccess.editor.replacesGroup": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: hint above the choices for a user.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.results": "{count, plural, one {{count_text} result} other {{count_text} results}}",
+  "@web.admin.tv.liveAccess.editor.results": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: read aloud after a search. {count}: the number of results (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.reviewButton": "Review changes",
+  "@web.admin.tv.liveAccess.editor.reviewButton": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that shows what saving would change, and the heading of that list.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.save": "Save changes",
+  "@web.admin.tv.liveAccess.editor.save": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button that saves what was reviewed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.saveFailed": "Could not save the channels.",
+  "@web.admin.tv.liveAccess.editor.saveFailed": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: shown when saving failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.saved": "Channels saved",
+  "@web.admin.tv.liveAccess.editor.saved": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: toast after saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.singles": "Single channels",
+  "@web.admin.tv.liveAccess.editor.singles": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: heading above the search for one channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.sources": "Sources",
+  "@web.admin.tv.liveAccess.editor.sources": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: heading above the tuners and playlists to tick.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.split": "Add its channels one by one",
+  "@web.admin.tv.liveAccess.editor.split": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: button under a channel that one ticked collection or source already gives: replaces that with its channels, each ticked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.splitNamed": "Add {name} channels one by one",
+  "@web.admin.tv.liveAccess.editor.splitNamed": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: the same button when several ticked things give the channel. {name}: the collection, source or playlist group.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.splitNote": "{subject} stops following {name}. New channels in it won’t be added through it.",
+  "@web.admin.tv.liveAccess.editor.splitNote": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: shown after that button was used. {subject}: the access group, user or profile. {name}: the collection or source.",
+    "placeholders": {
+      "subject": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.splitTooMany": "{name} has too many channels to add one by one.",
+  "@web.admin.tv.liveAccess.editor.splitTooMany": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: shown when that button can't be used. {name}: the collection or source.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.title": "Channels for {name}",
+  "@web.admin.tv.liveAccess.editor.title": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: title. {name}: the access group, user or profile.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.userMissing": "{user} has no access to {count_text}",
+  "@web.admin.tv.liveAccess.editor.userMissing": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: part of a collection's note. {user}: the profile's user. {count_text}: how many of its channels the user lacks.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.userMissingRest": "{user} has no access to the other {count_text}",
+  "@web.admin.tv.liveAccess.editor.userMissingRest": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: part of a collection's note, when the user lacks all the channels the profile doesn't get. {user}: the profile's user. {count_text}: how many.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.userNoAccess": "{user} has no access",
+  "@web.admin.tv.liveAccess.editor.userNoAccess": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: beside a channel a profile can't be given. {user}: the profile's user.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.editor.waiting": "{count_text} waiting",
+  "@web.admin.tv.liveAccess.editor.waiting": {
+    "description": "Web admin, live channel access, the editor where channels are chosen for an access group, a user or a kids profile: part of a collection's note: channels that wait until an administrator allows them. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.mode.all": "All channels",
+  "@web.admin.tv.liveAccess.mode.all": {
+    "description": "Web admin, live channel access, choice: every channel, those added later included.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.mode.chosen": "Only chosen channels",
+  "@web.admin.tv.liveAccess.mode.chosen": {
+    "description": "Web admin, live channel access, choice: the channels ticked below it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.mode.none": "No channels",
+  "@web.admin.tv.liveAccess.mode.none": {
+    "description": "Web admin, live channel access, choice, and summary when there are none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.names.gone": "Removed",
+  "@web.admin.tv.liveAccess.names.gone": {
+    "description": "Web admin, live channel access, stands for the name of a collection, source or channel that no longer exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.names.groupIn": "{group} in {source}",
+  "@web.admin.tv.liveAccess.names.groupIn": {
+    "description": "Web admin, live channel access, a playlist group with its playlist. {group}: the group's name. {source}: the playlist's name.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.names.more": "{names} and {count_text} more",
+  "@web.admin.tv.liveAccess.names.more": {
+    "description": "Web admin, live channel access, a short list of collections and sources. {names}: the first ones, joined. {count_text}: how many more there are.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.names.virtual": "Virtual channels",
+  "@web.admin.tv.liveAccess.names.virtual": {
+    "description": "Web admin, live channel access, the source of all channels made from the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.added": "{count_text} added",
+  "@web.admin.tv.liveAccess.profiles.added": {
+    "description": "Web admin, live channel access, part of that line: channels an administrator added. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.automatic": "{count_text} automatic",
+  "@web.admin.tv.liveAccess.profiles.automatic": {
+    "description": "Web admin, live channel access, part of that line: channels the profile has through its rating limit. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.editorAfterSave": "Saving shows which channels are added or removed.",
+  "@web.admin.tv.liveAccess.profiles.editorAfterSave": {
+    "description": "Web admin, live channel access, under that label while the kids switch or a limit was changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.editorKidsDefault": "Virtual channels up to PG are automatic. That is the limit for kids when none is set.",
+  "@web.admin.tv.liveAccess.profiles.editorKidsDefault": {
+    "description": "Web admin, live channel access, under that label, for a kids profile without a rating limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.editorRegular": "Same channels as {user}.",
+  "@web.admin.tv.liveAccess.profiles.editorRegular": {
+    "description": "Web admin, live channel access, under that label, for a profile without a limit. {user}: the profile's user.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.editorTitle": "Live channels",
+  "@web.admin.tv.liveAccess.profiles.editorTitle": {
+    "description": "Web admin, live channel access, label in the profile editor beside the profile's channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.editorUpTo": "Virtual channels up to {rating} are automatic.",
+  "@web.admin.tv.liveAccess.profiles.editorUpTo": {
+    "description": "Web admin, live channel access, under that label, for a kids profile or one with a limit. {rating}: the limit, such as PG.",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.profiles.label": "Live:",
+  "@web.admin.tv.liveAccess.profiles.label": {
+    "description": "Web admin, live channel access, start of the line on a profile's row that says which channels it has. “Live” is the feature, as in the navigation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.added": "{count, plural, one {{count_text} channel added} other {{count_text} channels added}}",
+  "@web.admin.tv.liveAccess.review.added": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person gains. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.allowIn": "Allow in {collection} for kids and profiles with a limit",
+  "@web.admin.tv.liveAccess.review.allowIn": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: heading above playlist channels that saving allows. {collection}: the collection they are in.",
+    "placeholders": {
+      "collection": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.allowLater": "New playlist channels will wait for you.",
+  "@web.admin.tv.liveAccess.review.allowLater": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: under those channels: later ones have to be allowed first.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.changed": "Something changed while you were reading. This is the new list.",
+  "@web.admin.tv.liveAccess.review.changed": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: shown above the list when saving would now do something else.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.declined": "This change was not saved.",
+  "@web.admin.tv.liveAccess.review.declined": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: message after an administrator closed the list without saving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.detached": "{user} will get their own setting and stop following {group}.",
+  "@web.admin.tv.liveAccess.review.detached": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: the user's channels no longer come from the access group. {user}: the user. {group}: the access group.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.laterText": "These changes count once the channels are turned on.",
+  "@web.admin.tv.liveAccess.review.laterText": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: under that heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.laterTitle": "Channels that are off now",
+  "@web.admin.tv.liveAccess.review.laterTitle": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: heading above changes to channels that are switched off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.limits": "The new limit changes which programs can play.",
+  "@web.admin.tv.liveAccess.review.limits": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: a profile's rating or age limit changes while it keeps its channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.more": "{names} and {count_text} more",
+  "@web.admin.tv.liveAccess.review.more": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: a list of channels that was cut short. {names}: the first ones, joined. {count_text}: how many more there are.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.morePeople": "{count, plural, one {And {count_text} more profile} other {And {count_text} more profiles}}",
+  "@web.admin.tv.liveAccess.review.morePeople": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: the list of people was cut short. {count}: how many profiles are left out (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.nothing": "No channels change right now.",
+  "@web.admin.tv.liveAccess.review.nothing": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: shown when nobody gains or loses a channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.openUnrated": "Also allow programs without a rating",
+  "@web.admin.tv.liveAccess.review.openUnrated": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: checkbox, off at first, for a kids profile or one with a limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.openUnratedHint": "They were blocked on these channels before the update, and stay blocked unless you allow them.",
+  "@web.admin.tv.liveAccess.review.openUnratedHint": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: under that checkbox.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.profileOf": "{profile} ({user})",
+  "@web.admin.tv.liveAccess.review.profileOf": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: a profile and its user. {profile}: the profile. {user}: the user.",
+    "placeholders": {
+      "profile": {
+        "type": "String"
+      },
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.removed": "{count, plural, one {{count_text} channel removed} other {{count_text} channels removed}}",
+  "@web.admin.tv.liveAccess.review.removed": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person loses while keeping others. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.removedAll": "{count, plural, one {{count_text} channel removed} other {All {count_text} channels removed}}",
+  "@web.admin.tv.liveAccess.review.removedAll": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person loses when none are left. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.stillAdded": "Still added separately: {channels}",
+  "@web.admin.tv.liveAccess.review.stillAdded": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a limited profile keeps because they were also added one by one. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.stillAutomatic": "Still automatic: {channels}",
+  "@web.admin.tv.liveAccess.review.stillAutomatic": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a limited profile keeps through its rating limit. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.stillThrough": "Still there through {name}: {channels}",
+  "@web.admin.tv.liveAccess.review.stillThrough": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels that stay although something that gave them goes. {name}: what still gives them. {channels}: their names.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.title": "Review channel changes",
+  "@web.admin.tv.liveAccess.review.title": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: title of the dialog that shows the list when another change, such as moving a user or deleting a group, affects channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.unratedClosed": "Programs without a rating can no longer play: {channels}",
+  "@web.admin.tv.liveAccess.review.unratedClosed": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person keeps. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.unratedGranted": "Programs without a rating can keep playing, whatever rating these channels get: {channels}",
+  "@web.admin.tv.liveAccess.review.unratedGranted": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person keeps. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.unratedOpened": "Programs without a rating can now play: {channels}",
+  "@web.admin.tv.liveAccess.review.unratedOpened": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person keeps. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.unratedUngranted": "Programs without a rating can play only while the channel’s own rating allows them: {channels}",
+  "@web.admin.tv.liveAccess.review.unratedUngranted": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: channels a person keeps. {channels}: their names.",
+    "placeholders": {
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.review.waits": "{count, plural, one {Waits for your answer: {channels}} other {Wait for your answer: {channels}}}",
+  "@web.admin.tv.liveAccess.review.waits": {
+    "description": "Web admin, live channel access, the list of changes an administrator reads before saving: playlist channels a limited profile gets only once an administrator allows them. {count}: the number of channels (selects the plural). {channels}: their names.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "channels": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.all": "All channels",
+  "@web.admin.tv.liveAccess.sees.all": {
+    "description": "Web admin, live channel access, reason a channel can be watched: every channel is allowed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.failed": "Could not load the list.",
+  "@web.admin.tv.liveAccess.sees.failed": {
+    "description": "Web admin, live channel access, shown when the list could not be read.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.groupNoAccess": "{group} has no access",
+  "@web.admin.tv.liveAccess.sees.groupNoAccess": {
+    "description": "Web admin, live channel access, reason a channel can't be watched. {group}: the user's access group.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.has": "Has access · {count_text}",
+  "@web.admin.tv.liveAccess.sees.has": {
+    "description": "Web admin, live channel access, heading above the channels a person can watch. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.hasNot": "No access · {count_text}",
+  "@web.admin.tv.liveAccess.sees.hasNot": {
+    "description": "Web admin, live channel access, heading above the channels a person can't watch. {count_text}: how many.",
+    "placeholders": {
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.more": "Show more",
+  "@web.admin.tv.liveAccess.sees.more": {
+    "description": "Web admin, live channel access, button that loads more channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.off": "Channel off",
+  "@web.admin.tv.liveAccess.sees.off": {
+    "description": "Web admin, live channel access, reason a channel can't be watched: it, its source or Live is switched off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.sameAs": "{user} has the same access as {group}.",
+  "@web.admin.tv.liveAccess.sees.sameAs": {
+    "description": "Web admin, live channel access, above the list. {user}: the user. {group}: the access group.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.through": "Through {name}",
+  "@web.admin.tv.liveAccess.sees.through": {
+    "description": "Web admin, live channel access, reason a channel can be watched. {name}: the collection, source or playlist group that gives it.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.sees.waiting": "Waiting",
+  "@web.admin.tv.liveAccess.sees.waiting": {
+    "description": "Web admin, live channel access, reason a channel can't be watched: an administrator has to allow it first.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.liveBuffer.help": "Add extra buffer so playback stalls less on unstable channels, at the cost of slower starts and more delay behind live. Viewers can choose their own setting.",
   "@web.admin.tv.liveBuffer.help": {
     "description": "Web admin, Live TV settings, Playback: help under \"Default live TV buffer\". More delay behind live: the picture is further behind the broadcast.",
