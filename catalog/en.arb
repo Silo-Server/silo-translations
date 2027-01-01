@@ -68073,14 +68073,14 @@
       "web"
     ]
   },
-  "web.admin.access.policy.pipeline.log.detail": "Denials are always recorded; allowed requests are sampled.",
+  "web.admin.access.policy.pipeline.log.detail": "Silo samples only successful scope checks. A full queue can drop any entry, including denials and errors.",
   "@web.admin.access.policy.pipeline.log.detail": {
     "description": "Web: admin Policy page: text under the third policy step.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.access.policy.pipeline.log.title": "Every decision is logged",
+  "web.admin.access.policy.pipeline.log.title": "What the decision log records",
   "@web.admin.access.policy.pipeline.log.title": {
     "description": "Web: admin Policy page: third step of the strip explaining how policy is applied.",
     "x-platforms": [
@@ -83656,7 +83656,7 @@
       "web"
     ]
   },
-  "web.admin.common.libraryEditor.metadata.episodeOrderHelp": "Which provider's seasons and episode numbers this library's shows follow. File names are read in this order.",
+  "web.admin.common.libraryEditor.metadata.episodeOrderHelp": "Which provider's seasons and episode numbers this library's shows follow. File names are read in this order. A show in several libraries follows the first enabled one in the library list that has an order chosen.",
   "@web.admin.common.libraryEditor.metadata.episodeOrderHelp": {
     "description": "Web admin, library editor dialog: explanation under the Episode order label.",
     "x-platforms": [
@@ -83688,6 +83688,27 @@
   "web.admin.common.libraryEditor.metadata.language": "Metadata Language",
   "@web.admin.common.libraryEditor.metadata.language": {
     "description": "Web admin, library editor dialog: label of the library's metadata language picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.metadata.languageAndOrderChange": "Saving refreshes this whole library for the new language and episode order. Locked fields stay as they are.",
+  "@web.admin.common.libraryEditor.metadata.languageAndOrderChange": {
+    "description": "Web admin, library editor dialog, under Metadata Language, shown when the admin has changed both the language and the episode order but not saved yet. One refresh covers both changes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.metadata.languageChange": "Saving refreshes this library to fetch titles, summaries, and artwork in the new language. Locked fields stay as they are.",
+  "@web.admin.common.libraryEditor.metadata.languageChange": {
+    "description": "Web admin, library editor dialog, under Metadata Language, shown after the admin picks a different language than the saved one. Saving starts a metadata refresh.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.metadata.languageChangeTranslate": "Missing translations may use your AI provider.",
+  "@web.admin.common.libraryEditor.metadata.languageChangeTranslate": {
+    "description": "Web admin, library editor dialog: sentence after languageChange or languageAndOrderChange when Auto-translate descriptions is on. The AI provider is the service set up in AI settings, which may charge for use.",
     "x-platforms": [
       "web"
     ]
@@ -85881,7 +85902,7 @@
       "web"
     ]
   },
-  "web.admin.common.subtitles.delete.description": "Remove {language} subtitle “{name}”? Metadata is removed first; stored-file cleanup is best effort.",
+  "web.admin.common.subtitles.delete.description": "Remove the {language} subtitle “{name}” for everyone? Silo tries to delete its stored copy and leaves files beside the video alone.",
   "@web.admin.common.subtitles.delete.description": {
     "description": "Web admin, Subtitles page, delete subtitle dialog: confirmation question. {language}: the language code in capitals, such as EN. {name}: the subtitle's release name, or its id.",
     "placeholders": {
@@ -86392,6 +86413,20 @@
   "web.admin.common.taskStatus.skipped": "skipped",
   "@web.admin.common.taskStatus.skipped": {
     "description": "Web admin, task status badge (Tasks page, task detail, marker tasks): status of a task run that did nothing, for example because a setting rules it out. Not a failure. Lower case.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.thisConnection.local": "This connection counts as local. To check another viewer, open <link>playback history</link>.",
+  "@web.admin.common.thisConnection.local": {
+    "description": "Web admin: note below the remote and local bitrate limits of an access group or an account. Says that the server treats the connection of the admin reading the page as local. <link>…</link> links to the playback history page, which shows local or remote for each stream.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.thisConnection.remote": "This connection counts as remote. To check another viewer, open <link>playback history</link>.",
+  "@web.admin.common.thisConnection.remote": {
+    "description": "Web admin: note below the remote and local bitrate limits of an access group or an account. Says that the server treats the connection of the admin reading the page as remote. <link>…</link> links to the playback history page, which shows local or remote for each stream.",
     "x-platforms": [
       "web"
     ]
@@ -100252,6 +100287,20 @@
       "web"
     ]
   },
+  "web.admin.historyImport.sourceDialog.enabledHint": "Lets admins run imports from this server. People allowed to import from servers you set up can also use it with their own Emby sign-in or Plex token.",
+  "@web.admin.historyImport.sourceDialog.enabledHint": {
+    "description": "Web admin, History Import page, add or edit server dialog: help text under the Enabled switch for an Emby or Plex server. In their own settings, people can pick this server and enter their own Emby username and password, or paste their own Plex token.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.historyImport.sourceDialog.enabledHintJellyfin": "Lets admins run imports from this server.",
+  "@web.admin.historyImport.sourceDialog.enabledHintJellyfin": {
+    "description": "Web admin, History Import page, add or edit server dialog: help text under the Enabled switch for a Jellyfin server. People's own Jellyfin imports can't use a saved server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.historyImport.sourceDialog.name": "Name",
   "@web.admin.historyImport.sourceDialog.name": {
     "description": "Web admin, History Import page, add or edit server dialog: label of the server name field.",
@@ -105850,16 +105899,16 @@
       "web"
     ]
   },
-  "web.admin.issues.settings.general.destination": "Send issues to",
+  "web.admin.issues.settings.general.destination": "Send new issues to",
   "@web.admin.issues.settings.general.destination": {
     "description": "Web admin, Issues settings page: label of the picker that chooses where new issues go.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.issues.settings.general.destinationDescription": "Silo always keeps every issue. A connected tracker also gets a copy and syncs status changes.",
+  "web.admin.issues.settings.general.destinationDescription": "Silo always keeps every issue. A connected tracker also gets a copy and syncs status changes. Changing this affects only new issues. Issues already linked to a tracker keep syncing until you disable that tracker.",
   "@web.admin.issues.settings.general.destinationDescription": {
-    "description": "Web admin, Issues settings page: description of the Send issues to picker.",
+    "description": "Web admin, Issues settings page: description of the Send new issues to picker.",
     "x-platforms": [
       "web"
     ]
@@ -105871,7 +105920,7 @@
       "web"
     ]
   },
-  "web.admin.issues.settings.general.enabledDescription": "Let people report issues with movies, series, seasons, and episodes from a title's page or the player.",
+  "web.admin.issues.settings.general.enabledDescription": "Let people report issues with movies, series, seasons, and episodes from a title's page or the player. While this is off, people can't open reports they already sent. Admins still can.",
   "@web.admin.issues.settings.general.enabledDescription": {
     "description": "Web admin, Issues settings page: description of the Allow issues switch.",
     "x-platforms": [
@@ -106619,7 +106668,7 @@
       "web"
     ]
   },
-  "web.admin.issues.trackers.active": "Active",
+  "web.admin.issues.trackers.active": "Gets new issues",
   "@web.admin.issues.trackers.active": {
     "description": "Web admin, Issues settings page: badge on the tracker connection new issues are sent to.",
     "x-platforms": [
@@ -106693,6 +106742,20 @@
       "web"
     ]
   },
+  "web.admin.issues.trackers.destinationOff": "While this tracker is disabled, new issues wait for it. To stop that, also choose Silo only and save.",
+  "@web.admin.issues.trackers.destinationOff": {
+    "description": "Web admin, Issues settings page: under the tracker new issues go to, while that tracker is disabled. Silo only is the option settings.general.siloOnly in the Send new issues to picker. \"Also\" means besides disabling the tracker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.destinationUnsaved": "Save your changes to send new issues here.",
+  "@web.admin.issues.trackers.destinationUnsaved": {
+    "description": "Web admin, Issues settings page: under a tracker the admin has chosen in the Send new issues to picker but not saved yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.issues.trackers.edit": "Edit",
   "@web.admin.issues.trackers.edit": {
     "description": "Web admin, Issues settings page: button that edits a connection.",
@@ -106737,7 +106800,7 @@
   },
   "web.admin.issues.trackers.editor.categoriesNote": "This tracker takes {categories} issues. Other issues stay on this server.",
   "@web.admin.issues.trackers.editor.categoriesNote": {
-    "description": "Web admin, issue tracker connection dialog (Issues settings): note naming the issue categories the chosen tracker accepts. {categories} is a list of category names, such as \"Video, Audio and Subtitles\".",
+    "description": "Web admin, issue tracker connection dialog (Issues settings) and the tracker list on that page: note naming the issue categories the tracker accepts. {categories} is a list of category names, such as \"Video, Audio and Subtitles\".",
     "placeholders": {
       "categories": {
         "type": "String"
@@ -106768,7 +106831,7 @@
       "web"
     ]
   },
-  "web.admin.issues.trackers.editor.enabledDescription": "Disabling this tracker pauses syncing its issues until you enable it again.",
+  "web.admin.issues.trackers.editor.enabledDescription": "Disabling this tracker pauses syncing its issues until you enable it again. If new issues go to it, they wait too.",
   "@web.admin.issues.trackers.editor.enabledDescription": {
     "description": "Web admin, issue tracker connection dialog (Issues settings): description of the Enabled switch.",
     "x-platforms": [
@@ -106930,6 +106993,20 @@
   "web.admin.issues.trackers.noPlugin": "No issue tracker plugins are installed. Find one in <link>Plugins</link>.",
   "@web.admin.issues.trackers.noPlugin": {
     "description": "Web admin, Issues settings page: shown when no issue tracker plugin is installed. <link>…</link>: a link to the Plugins page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.notDestination": "New issues don't go here. To change that, choose this tracker under Send new issues to and save.",
+  "@web.admin.issues.trackers.notDestination": {
+    "description": "Web admin, Issues settings page: under an enabled tracker that new issues don't go to. Send new issues to is the picker label settings.general.destination.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.issues.trackers.notDestinationOff": "New issues don't go here. Enable this tracker before you save it under Send new issues to.",
+  "@web.admin.issues.trackers.notDestinationOff": {
+    "description": "Web admin, Issues settings page: under a disabled tracker that isn't the saved choice for new issues, also while the admin has chosen it but not saved. Silo refuses to save a disabled tracker as a new choice. Send new issues to is the picker label settings.general.destination.",
     "x-platforms": [
       "web"
     ]
@@ -107455,7 +107532,7 @@
       "web"
     ]
   },
-  "web.admin.libraries.deleteDialog.description": "Delete library \"{name}\"? This action cannot be undone.",
+  "web.admin.libraries.deleteDialog.description": "Deletes \"{name}\" with its sections, profile access, match corrections, and any collections that use only this library. Adding it again won't bring them back. Your media files stay on disk. To change folders, edit the library instead.",
   "@web.admin.libraries.deleteDialog.description": {
     "description": "Web admin, Libraries page: confirmation shown before deleting a library. {name}: the library's name as the admin typed it.",
     "placeholders": {
@@ -111127,7 +111204,7 @@
       "web"
     ]
   },
-  "web.admin.nodes.devicePicker.unreportedTitle": "{path} — not in this node's last capability report. A transcode pinned to a device the node cannot open falls back to software.",
+  "web.admin.nodes.devicePicker.unreportedTitle": "{path} — not in this node's last capability report. A transcode pinned to a device the node cannot open may fail or use software.",
   "@web.admin.nodes.devicePicker.unreportedTitle": {
     "description": "Web admin, Stream Nodes page: edit-node dialog, tooltip on a pinned device the node does not report. {path}: the device path.",
     "placeholders": {
@@ -117689,6 +117766,21 @@
       "web"
     ]
   },
+  "web.admin.requests.filter.newestOrderHelp": "Latest dates first, which can include titles that aren't out yet. To set a last year, use {field} under {more_options}.",
+  "@web.admin.requests.filter.newestOrderHelp": {
+    "description": "Web admin, Requests > Discover Page, row dialog, TMDB filter fields: help under the sort picker when sorting by newest. {field} is the label of the year range field (web.admin.requests.filter.released for movies, web.admin.requests.filter.firstAired for series), {more_options} the title of the collapsed box that holds it (web.home.addRow.more.title). A last year is the latest release or first-air year to include.",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "more_options": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.requests.filter.noRatingLimit": "No limit",
   "@web.admin.requests.filter.noRatingLimit": {
     "description": "Web admin, Requests > Discover Page, row dialog, TMDB filter fields: Rating limit option that sets no limit.",
@@ -119803,6 +119895,13 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.chatgptConnection.disconnectDescription": "Features that use this ChatGPT plan will stop working until you choose a connected account or another text provider.",
+  "@web.admin.settings.ai.chatgptConnection.disconnectDescription": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the confirmation before the account in use is disconnected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.chatgptConnection.disconnectEmail": "Disconnect {email}",
   "@web.admin.settings.ai.chatgptConnection.disconnectEmail": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: button that disconnects a saved account. {email}: the account's email.",
@@ -119830,6 +119929,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.disconnectTitle": "Disconnect ChatGPT?",
+  "@web.admin.settings.ai.chatgptConnection.disconnectTitle": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: title of the confirmation before the account in use is disconnected.",
     "x-platforms": [
       "web"
     ]
@@ -119876,6 +119982,19 @@
       "web"
     ]
   },
+  "web.admin.settings.ai.chatgptConnection.modelChanged": "The saved text model is now {model}.",
+  "@web.admin.settings.ai.chatgptConnection.modelChanged": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the new account doesn't offer the saved text model and Silo picked another. {model}: the new model's ID.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "gpt-6-luna"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.ai.chatgptConnection.modelsFailed": "Could not load models. Reconnect if your sign-in expired.",
   "@web.admin.settings.ai.chatgptConnection.modelsFailed": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: warning when the account's model list could not load.",
@@ -119900,6 +120019,13 @@
   "web.admin.settings.ai.chatgptConnection.planIneligible": "This account cannot share ChatGPT plan usage. Check ChatGPT usage settings.",
   "@web.admin.settings.ai.chatgptConnection.planIneligible": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: warning next to an account whose plan cannot be shared.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.reasoningReset": "The saved reasoning level is now Provider default.",
+  "@web.admin.settings.ai.chatgptConnection.reasoningReset": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the saved reasoning level doesn't work with the text model and was cleared. Provider default is the option's name in the Reasoning level select.",
     "x-platforms": [
       "web"
     ]
@@ -119973,6 +120099,13 @@
   "web.admin.settings.ai.chatgptConnection.switchFailed": "Couldn’t switch ChatGPT accounts. Reload the page and try again.",
   "@web.admin.settings.ai.chatgptConnection.switchFailed": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: error toast when choosing another saved account failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.chatgptConnection.understoryReset": "Understory now uses the text model.",
+  "@web.admin.settings.ai.chatgptConnection.understoryReset": {
+    "description": "Web admin, AI Services page, ChatGPT plan setup: line in the toast after connecting or switching accounts, when the new account doesn't offer the model saved for Understory. Understory is a feature name.",
     "x-platforms": [
       "web"
     ]
@@ -120617,7 +120750,7 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.providers.removeDescription": "Removes this provider and any saved API key. You can add it again later.",
+  "web.admin.settings.ai.providers.removeDescription": "This removes the provider from Silo. Upgraded servers may still keep an older API key for rollback, including in backups. To stop the key from working, revoke it with the provider.",
   "@web.admin.settings.ai.providers.removeDescription": {
     "description": "Web admin, AI Services page, providers: body of the confirmation before removing a provider.",
     "x-platforms": [
@@ -122731,7 +122864,7 @@
       "web"
     ]
   },
-  "web.admin.settings.general.network.publicUrl.description": "The HTTPS address used to reach Silo. Needed for WebSocket connections, sign-in redirects, and email links.",
+  "web.admin.settings.general.network.publicUrl.description": "Use an HTTPS address people can reach for email links, sign-in redirects and WebSockets. If this is blank, TV sign-in QR codes use the address the TV connects to. Your phone may need to join the same network.",
   "@web.admin.settings.general.network.publicUrl.description": {
     "description": "Web admin, General settings page: what the public URL is used for.",
     "x-platforms": [
@@ -123731,6 +123864,13 @@
       "web"
     ]
   },
+  "web.admin.settings.invitations.passwordsOff": "Invitations can’t be created or accepted while password sign-in is off. Turn it on in <link>Sign-in settings</link>.",
+  "@web.admin.settings.invitations.passwordsOff": {
+    "description": "Web admin, Users page, Invitations tab: warning while password sign-in is off; the invite buttons are disabled. <link> wraps a link to the Sign-in settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.invitations.publicUrlMissing": "Set your server’s public URL in <link>General settings</link> to create invitation links.",
   "@web.admin.settings.invitations.publicUrlMissing": {
     "description": "Web admin, Users page, Invitations tab: warning when the server's public URL is not set. <link> wraps a link to the General settings page.",
@@ -124114,6 +124254,13 @@
   "web.admin.settings.inviteCodes.loading": "Loading invite codes...",
   "@web.admin.settings.inviteCodes.loading": {
     "description": "Web admin, Users page, Invite codes tab: shown while invite codes load.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.inviteCodes.passwordsOff": "<b>Nobody can sign up</b> while password sign-in is off. Unused codes work again once <link>password sign-in and public signups</link> are both on.",
+  "@web.admin.settings.inviteCodes.passwordsOff": {
+    "description": "Web admin, Users page, Invite codes tab: warning while password sign-in is off, whatever the Public signups switch says. <b> marks the highlighted part. <link> wraps a link to the Sign-in settings page, which has both switches.",
     "x-platforms": [
       "web"
     ]
@@ -124676,7 +124823,7 @@
       "web"
     ]
   },
-  "web.admin.settings.libraryMetadata.scanning.matcherBatch.description": "How many items each matcher worker takes at a time.",
+  "web.admin.settings.libraryMetadata.scanning.matcherBatch.description": "The most items Silo takes from a matching queue per round, shared by all matcher workers.",
   "@web.admin.settings.libraryMetadata.scanning.matcherBatch.description": {
     "description": "Web admin, Library & Metadata settings page: what the matcher batch size controls.",
     "x-platforms": [
@@ -124830,7 +124977,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.retention.description": "How much log history the database keeps.",
+  "web.admin.settings.logging.retention.description": "Category, size and entry limits can remove Server Log entries before the age limit. Audit keeps its own history for 90 days by default.",
   "@web.admin.settings.logging.retention.description": {
     "description": "Web admin, Logging settings page: what the log retention group controls.",
     "x-platforms": [
@@ -124872,7 +125019,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.retention.permissions.verbosity.description": "Full also stores a sample of each request.",
+  "web.admin.settings.logging.retention.permissions.verbosity.description": "Full adds request and result details to logged decisions. Sampling still applies.",
   "@web.admin.settings.logging.retention.permissions.verbosity.description": {
     "description": "Web admin, Logging settings page: explains the Full option of the permission log detail choice.",
     "x-platforms": [
@@ -124956,7 +125103,7 @@
       "web"
     ]
   },
-  "web.admin.settings.logging.server.quiet.description": "Comma-separated prefixes for log lines to drop from console and container output.",
+  "web.admin.settings.logging.server.quiet.description": "Enter prefixes separated by commas. Matching messages, including errors, can be hidden from console and container output. Server Log uses its own capture settings.",
   "@web.admin.settings.logging.server.quiet.description": {
     "description": "Web admin, Logging settings page: what the quiet prefixes do.",
     "x-platforms": [
@@ -126898,9 +127045,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.discord.artworkDescription": "Server images reveal your server URL to anyone who sees the message.",
+  "web.admin.settings.notifications.discord.artworkDescription": "For Discord messages, server channels that post to Discord, and plugins that receive artwork. Server images reveal your server URL to anyone who sees the message.",
   "@web.admin.settings.notifications.discord.artworkDescription": {
-    "description": "Web admin, Notifications page, Discord: description of the artwork select.",
+    "description": "Web admin, Notifications page, Shared delivery settings: description of the Artwork select, which decides the images in Discord messages, server channels that post to Discord, and plugin notifications.",
     "x-platforms": [
       "web"
     ]
@@ -127104,6 +127251,27 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.discord.linkingNeedsOAuth": "People can’t link Discord until you add the client ID and client secret. Accounts already linked aren’t affected.",
+  "@web.admin.settings.notifications.discord.linkingNeedsOAuth": {
+    "description": "Web admin, Notifications page, Discord channel: status line while the bot token is saved but the application's client ID or client secret is not. Linking means a member connecting their own Discord account.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.discord.linkingNeedsPublicUrl": "People can’t link Discord until you set your server’s public URL in <link>General settings</link>. Accounts already linked aren’t affected.",
+  "@web.admin.settings.notifications.discord.linkingNeedsPublicUrl": {
+    "description": "Web admin, Notifications page, Discord channel: status line while the application credentials are saved but the server's public URL is not. <link> wraps a link to the General settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.discord.linkingUnavailable": "Linking unavailable",
+  "@web.admin.settings.notifications.discord.linkingUnavailable": {
+    "description": "Web admin, Notifications page, Discord channel: status chip while the bot token is saved but members can't link a Discord account, because other credentials or the public URL are missing.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.discord.mustBeInServer": "Users must be in that server to receive DMs.",
   "@web.admin.settings.notifications.discord.mustBeInServer": {
     "description": "Web admin, Notifications page, Discord: note under the invite buttons.",
@@ -127273,9 +127441,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.inApp.description": "Notification inbox in the web, mobile, and TV apps.",
+  "web.admin.settings.notifications.inApp.description": "Shows the notification inbox in apps that support it. When off, Silo hides the inbox but keeps adding notifications to it.",
   "@web.admin.settings.notifications.inApp.description": {
-    "description": "Web admin, Notifications page: description of the in-app inbox channel.",
+    "description": "Web admin, Notifications page: description of the In-app channel switch. Turning it off hides the inbox; notifications are still stored in it.",
     "x-platforms": [
       "web"
     ]
@@ -127308,9 +127476,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.relay.applyUrl": "Register or rotate the credential above to apply the new relay URL.",
+  "web.admin.settings.notifications.relay.applyUrl": "Register the relay above to apply the new URL.",
   "@web.admin.settings.notifications.relay.applyUrl": {
-    "description": "Web admin, Notifications page, push relay: note after the relay URL was edited.",
+    "description": "Web admin, Notifications page, push relay: note under the register button after the relay URL was edited, when no active credential is stored.",
     "x-platforms": [
       "web"
     ]
@@ -127367,6 +127535,24 @@
   "web.admin.settings.notifications.relay.clearTitle": "Clear the push relay credential?",
   "@web.admin.settings.notifications.relay.clearTitle": {
     "description": "Web admin, Notifications page, push relay: title of the confirmation before clearing the credential.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.relay.clearToSwitch": "This credential works only with {url}. Keep it unless the new URL is {official_url} or the one set in {variable} on this server. To switch, clear the credential, then re-register. Mobile push stops until you re-register.",
+  "@web.admin.settings.notifications.relay.clearToSwitch": {
+    "description": "Web admin, Notifications page, push relay: note under the Clear credential button after the relay URL was changed to another valid address while a credential is active. {url} is the relay address the credential belongs to, {official_url} the official relay address, {variable} the name of a server environment variable.",
+    "placeholders": {
+      "url": {
+        "type": "String"
+      },
+      "official_url": {
+        "type": "String"
+      },
+      "variable": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -127567,9 +127753,33 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.relay.urlAllowed": "The server accepts only {url} or the relay set in its environment. Applied when you register the relay below.",
+  "@web.admin.settings.notifications.relay.urlAllowed": {
+    "description": "Web admin, Notifications page, push relay: description of the relay URL field. {url} is the official relay address. Its environment means the server's environment variables.",
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.relay.urlDescription": "Applied when you register or rotate the credential below.",
   "@web.admin.settings.notifications.relay.urlDescription": {
     "description": "Web admin, Notifications page, push relay: description of the relay URL field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.relay.urlInvalid": "Enter an HTTPS address with nothing after the host name, such as {url}.",
+  "@web.admin.settings.notifications.relay.urlInvalid": {
+    "description": "Web admin, Notifications page, push relay: note shown instead of the switching steps while the entered relay URL is not an HTTPS address, or has a path, query or sign-in part. {url} is the official relay address.",
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -128180,6 +128390,58 @@
       "web"
     ]
   },
+  "web.admin.settings.notifications.shared.description": "These apply to several channels, even when Discord or personal webhooks are off.",
+  "@web.admin.settings.notifications.shared.description": {
+    "description": "Web admin, Notifications page, Shared delivery settings: description under the heading. Discord and personal webhooks are channels with their own switch on the same page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffMayStop": "Server channels that will stop posting if their host has a private address: {names}.",
+  "@web.admin.settings.notifications.shared.privateOffMayStop": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving. {names}: list of the server channels on a host name, which may or may not have a private address.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffPersonal": "Personal webhooks to private addresses will stop.",
+  "@web.admin.settings.notifications.shared.privateOffPersonal": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving, while personal webhooks are on.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffStops": "Server channels that will stop posting: {names}. This happens even if personal webhooks are off.",
+  "@web.admin.settings.notifications.shared.privateOffStops": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving. {names}: list of the server channels on a private address.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.privateOffUnknown": "Server channels with a private address will stop posting.",
+  "@web.admin.settings.notifications.shared.privateOffUnknown": {
+    "description": "Web admin, Notifications page, Shared delivery settings: warning after Allow webhooks to private addresses was turned off, before saving, when the list of server channels could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.shared.title": "Shared delivery settings",
+  "@web.admin.settings.notifications.shared.title": {
+    "description": "Web admin, Notifications page: heading of the group with settings that several notification channels use.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.notifications.title": "Notifications",
   "@web.admin.settings.notifications.title": {
     "description": "Web admin, Notifications page: page title.",
@@ -128194,9 +128456,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.webPush.description": "Browser push to subscribed devices.",
+  "web.admin.settings.notifications.webPush.description": "Browser push to subscribed devices. Browsers allow it only over a secure connection, usually HTTPS.",
   "@web.admin.settings.notifications.webPush.description": {
-    "description": "Web admin, Notifications page: description of the browser push channel.",
+    "description": "Web admin, Notifications page: description of the browser push channel. Each browser needs a secure connection to Silo to subscribe.",
     "x-platforms": [
       "web"
     ]
@@ -128215,9 +128477,9 @@
       "web"
     ]
   },
-  "web.admin.settings.notifications.webhooks.allowPrivateDescription": "Allows localhost and LAN addresses. For development only.",
+  "web.admin.settings.notifications.webhooks.allowPrivateDescription": "For personal webhooks and server channels. Allows localhost and LAN addresses. For development only.",
   "@web.admin.settings.notifications.webhooks.allowPrivateDescription": {
-    "description": "Web admin, Notifications page, personal webhooks: description of the private destinations switch.",
+    "description": "Web admin, Notifications page, Shared delivery settings: description of the switch that allows webhooks to private addresses.",
     "x-platforms": [
       "web"
     ]
@@ -128267,6 +128529,13 @@
   "web.admin.settings.notifications.webhooks.privateAllowed": "Private addresses allowed",
   "@web.admin.settings.notifications.webhooks.privateAllowed": {
     "description": "Web admin, Notifications page: warning chip when webhooks may target private addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.notifications.webhooks.privateHint": "Webhooks to private addresses must be allowed under Shared delivery settings.",
+  "@web.admin.settings.notifications.webhooks.privateHint": {
+    "description": "Web admin, Notifications page: note in the Personal webhooks card and under the webhook URL field of a server channel. \"Shared delivery settings\" is the heading of a group on the same page.",
     "x-platforms": [
       "web"
     ]
@@ -128381,6 +128650,13 @@
       "web"
     ]
   },
+  "web.admin.settings.playback.hwAccel.checkAfterSave": "Not checked yet. Save these settings to check them.",
+  "@web.admin.settings.playback.hwAccel.checkAfterSave": {
+    "description": "Web admin, Playback settings page: status under Hardware acceleration in place of the detection result, while a hardware or FFmpeg setting has an unsaved change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.playback.hwAccel.checkFailed": "{backend} failed its hardware check",
   "@web.admin.settings.playback.hwAccel.checkFailed": {
     "description": "Web admin → Playback, hardware acceleration: the server tried {backend} (a product name) and the check failed.",
@@ -128405,7 +128681,7 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.hwAccel.description": "Auto picks the best device. If GPU transcoding fails to start, Silo tries CPU decoding with GPU encoding before falling back to software.",
+  "web.admin.settings.playback.hwAccel.description": "Auto picks the best device. If a conversion fails to start, Auto usually retries with CPU decoding, then in software. HDR to SDR conversions and a backend you choose here don’t get these retries.",
   "@web.admin.settings.playback.hwAccel.description": {
     "description": "Web admin, Playback settings page: help under Hardware acceleration. \"Auto\" is one of its options.",
     "x-platforms": [
@@ -128469,6 +128745,13 @@
   "web.admin.settings.playback.hwAccel.detecting": "Detecting hardware…",
   "@web.admin.settings.playback.hwAccel.detecting": {
     "description": "Web admin, Playback settings page: status under Hardware acceleration while the server probes for graphics hardware.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.hwAccel.fromNode": "Reported by a transcode node, which can use other settings than these.",
+  "@web.admin.settings.playback.hwAccel.fromNode": {
+    "description": "Web admin, Playback settings page: note under Hardware acceleration, below what a transcode node reports about its own hardware. It says the report does not confirm the settings on this page.",
     "x-platforms": [
       "web"
     ]
@@ -128722,6 +129005,26 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.settings.playback.markers.offSharing": "Off doesn’t stop sharing. If you allow sharing with a provider, Silo can still send it markers it already found or that you edit. Manage sharing under <link>Marker providers</link>.",
+  "@web.admin.settings.playback.markers.offSharing": {
+    "description": "Web admin, Playback settings page: note under Marker source when it is Off and no provider is known to be allowed to receive markers, or the list couldn't be loaded. <link> wraps a link to the Providers settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.playback.markers.offSharingWith": "Off doesn’t stop sharing. You allow sharing with {providers}, so Silo can still send markers it already found or that you edit. Manage sharing under <link>Marker providers</link>.",
+  "@web.admin.settings.playback.markers.offSharingWith": {
+    "description": "Web admin, Playback settings page: note under Marker source when it is Off and at least one provider is allowed to receive markers. {providers} is a list of provider names, such as TheIntroDB. <link> wraps a link to the Providers settings page.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "providers": {
+        "type": "String",
+        "example": "TheIntroDB"
+      }
+    }
   },
   "web.admin.settings.playback.markers.onlineStorage": "Save online markers",
   "@web.admin.settings.playback.markers.onlineStorage": {
@@ -129199,7 +129502,7 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.enabledDescription": "When off, Silo never re-encodes video. It still repackages files and converts audio when a device needs it.",
+  "web.admin.settings.playback.transcoding.enabledDescription": "When off, Silo apps get the original video, even if the device can’t play it. Silo can still repackage files and convert audio. Downloads have their own setting, Prepare device-friendly copies.",
   "@web.admin.settings.playback.transcoding.enabledDescription": {
     "description": "Web admin, Playback settings page: help under the Video transcoding switch.",
     "x-platforms": [
@@ -129213,9 +129516,9 @@
       "web"
     ]
   },
-  "web.admin.settings.playback.transcoding.ffmpegPathDescription": "Leave blank to use jellyfin-ffmpeg at {path} when it is installed, then ffmpeg on PATH. macOS tries Homebrew's ffmpeg-full first.",
+  "web.admin.settings.playback.transcoding.ffmpegPathDescription": "Leave blank to use Silo’s FFmpeg at {path}, or another installed FFmpeg if it’s missing. Every server and transcode node uses this path, so install a custom FFmpeg there on each one. Saving checks only the server that handles the request.",
   "@web.admin.settings.playback.transcoding.ffmpegPathDescription": {
-    "description": "Web admin, Playback settings page: help under FFmpeg path. jellyfin-ffmpeg, ffmpeg, ffmpeg-full, Homebrew and macOS are product names; PATH is an environment variable name. {path}: the default jellyfin-ffmpeg path.",
+    "description": "Web admin, Playback settings page: help under FFmpeg path. FFmpeg is a product name. {path}: the path of the FFmpeg that ships with Silo.",
     "placeholders": {
       "path": {
         "type": "String"
@@ -129433,7 +129736,7 @@
       "web"
     ]
   },
-  "web.admin.settings.providers.markerLookupDisabled": "Online marker lookup is off, so these providers aren’t used. Change this under <link>Marker source</link>.",
+  "web.admin.settings.providers.markerLookupDisabled": "Online marker lookup is off, so Silo doesn’t get markers from these providers. Sharing is separate and set for each provider. Change lookup under <link>Marker source</link>.",
   "@web.admin.settings.providers.markerLookupDisabled": {
     "description": "Web admin, Providers settings page: note under the marker provider tiles when the Playback page's Marker source does not use online providers. <link> wraps the setting name, which links to the Playback settings page.",
     "x-platforms": [
@@ -129461,7 +129764,7 @@
       "web"
     ]
   },
-  "web.admin.settings.providers.mdblist.clearDescription": "Searching and browsing MDBList will stop working. Lists already imported by URL aren’t affected.",
+  "web.admin.settings.providers.mdblist.clearDescription": "Searching and browsing MDBList will stop working. Server collections that need this key, such as those from private lists, will stop syncing.",
   "@web.admin.settings.providers.mdblist.clearDescription": {
     "description": "Web admin, Providers settings page: body of the confirmation before clearing the MDBList API key. MDBList is a product name.",
     "x-platforms": [
@@ -137243,6 +137546,13 @@
       "web"
     ]
   },
+  "web.admin.settings.security.endpoint.loginDescription": "Password and network sign-ins from one address, including Jellyfin apps.",
+  "@web.admin.settings.security.endpoint.loginDescription": {
+    "description": "Web admin, Security settings page: description of the Sign in rate limit row. The limit counts sign-ins with a password (Silo or LDAP) and through a network provider such as Tailscale. Single sign-on and the public demo have rows of their own.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.settings.security.endpoint.oauthStart": "Single sign-on: start",
   "@web.admin.settings.security.endpoint.oauthStart": {
     "description": "Web admin, Security settings page: rate limit row for starting a sign-in with a single sign-on (OAuth or OpenID Connect) provider.",
@@ -138609,7 +138919,7 @@
       "web"
     ]
   },
-  "web.admin.settings.signIn.page.passwordMinLengthDescription": "From 8 to 72 characters. Rules apply when someone chooses or changes a password; passwords already set keep working.",
+  "web.admin.settings.signIn.page.passwordMinLengthDescription": "From 8 to 72 characters. A password can also be at most 72 bytes, and accented letters and emoji take more than one byte each, so a minimum near 72 can rule them out. Rules apply when someone chooses or changes a password; passwords already set keep working.",
   "@web.admin.settings.signIn.page.passwordMinLengthDescription": {
     "description": "Web admin, Sign-in settings page: description under the Minimum password length field. Also covers the capital-letter and special-character switches below it: existing passwords are not affected.",
     "x-platforms": [
@@ -138675,6 +138985,13 @@
   "web.admin.settings.signIn.page.publicSignupsLabel": "Public signups",
   "@web.admin.settings.signIn.page.publicSignupsLabel": {
     "description": "Web admin, Sign-in settings page: label of the switch that allows people to sign up with an invite code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.signIn.page.publicSignupsNeedPasswords": "Nobody can sign up while password sign-in is off. Unused invite codes work again once both are on.",
+  "@web.admin.settings.signIn.page.publicSignupsNeedPasswords": {
+    "description": "Web admin, Sign-in settings page: warning under the Public signups switch while the Allow password sign-in switch above it is off. \"Both\" means the two switches.",
     "x-platforms": [
       "web"
     ]
@@ -147381,6 +147698,33 @@
   "web.admin.tv.builder.preset.title": "New virtual channel",
   "@web.admin.tv.builder.preset.title": {
     "description": "Web admin: Live channel builder: title of the dialog that picks a starting point for a new channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.preview.above1080p": "{count, plural, one {{count_text} program in this preview is scheduled from a 4K file, so profiles limited to 1080p can’t watch it.} other {{count_text} programs in this preview are scheduled from 4K files, so profiles limited to 1080p can’t watch them.}}",
+  "@web.admin.tv.builder.preview.above1080p": {
+    "description": "Web admin: Live TV channel builder, preview: warning about programs that some profiles see as unavailable. It holds even when the title also has a 1080p version. The limit is a profile’s, user’s or access group’s maximum playback quality. {count_text}: the number as printed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.builder.preview.above1080pFix": "To schedule smaller versions where they exist, choose “{choice}”. It leaves out anything that exists only in 4K.",
+  "@web.admin.tv.builder.preview.above1080pFix": {
+    "description": "Web admin: Live TV channel builder, preview: follows the warning about programs scheduled from 4K files, in the same paragraph. {choice}: the name of the Available versions choice \"Skip 4K-only\", as its button shows it.",
+    "placeholders": {
+      "choice": {
+        "type": "String"
+      }
+    },
     "x-platforms": [
       "web"
     ]
@@ -156694,9 +157038,9 @@
       "web"
     ]
   },
-  "web.admin.tv.settings.scratchDescription": "Disk space for live video segments.",
+  "web.admin.tv.settings.scratchDescription": "Disk space each streaming server can use for live video, shared by all its channels. Needed even with timeshifting off. When it’s full, rewind gets shorter, then the newest streams end.",
   "@web.admin.tv.settings.scratchDescription": {
-    "description": "Live TV web admin. Settings page. Help for temporary storage.",
+    "description": "Web admin, Live TV settings page, Playback group: help under the Temporary storage (GiB) field. The limit is per server that runs live streams, not per channel. Timeshifting is the Enable timeshifting switch above it.",
     "x-platforms": [
       "web"
     ]
@@ -157048,9 +157392,9 @@
       "web"
     ]
   },
-  "web.admin.tv.streamLimits.timeshiftHelp": "Let viewers pause and rewind live channels.",
+  "web.admin.tv.streamLimits.timeshiftHelp": "Let viewers pause and rewind live channels. Child profiles and profiles with a maturity limit can’t rewind.",
   "@web.admin.tv.streamLimits.timeshiftHelp": {
-    "description": "Web admin. Explanation below the timeshifting switch.",
+    "description": "Web admin, Live TV settings page: help under the Enable timeshifting switch. A maturity limit is any content rating, advisory age or excluded tag limit set on a profile.",
     "x-platforms": [
       "web"
     ]
@@ -188678,6 +189022,13 @@
       }
     }
   },
+  "web.home.rows.restore.onNowKept": "On Now rows stay on Home. Those at the top keep their place, and the rest move to the end.",
+  "@web.home.rows.restore.onNowKept": {
+    "description": "Web: admin restore-defaults dialog for Home: bullet shown when Home has On Now rows (rows of what live TV has on now). They are not replaced. A row at the top of Home stays there; one that stood below a replaced row moves after the last default row.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.restore.resetHelpOff": "Profiles keep rows they added. What they hid or renamed on the old rows no longer applies.",
   "@web.home.rows.restore.resetHelpOff": {
     "description": "Web: admin restore-defaults dialog: help under the reset-profiles switch while it is off.",
@@ -211720,6 +212071,13 @@
       "web"
     ]
   },
+  "web.settings.notifications.discord.relinkUnavailable": "If you unlink, you can’t link again until an admin finishes setting up Discord.",
+  "@web.settings.notifications.discord.relinkUnavailable": {
+    "description": "Web Settings → Notifications: Discord Notifications: note under a linked account while the server can't start a new link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.notifications.discord.title": "Discord Notifications",
   "@web.settings.notifications.discord.title": {
     "description": "Web Settings → Notifications: heading of the Discord notification section.",
@@ -212207,9 +212565,16 @@
       "web"
     ]
   },
-  "web.settings.notifications.reason.requests": "Requests and watchlist",
+  "web.settings.notifications.reason.requests": "Requests, watchlist, and issue updates",
   "@web.settings.notifications.reason.requests": {
-    "description": "Web Settings → Notifications: webhook dialog toggle for notifying when a requested or followed title, or a title on the profile's watchlist, arrives in the library; also listed on webhook cards.",
+    "description": "Web Settings → Notifications: toggle on a webhook or plugin destination for updates about requested or followed titles, watchlist titles that arrive in the library, and issues the profile reported (resolved, dismissed or answered by an admin); also listed on webhook cards.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.reason.requestsHelp": "Issue updates can include the title and the text of the admin's reply.",
+  "@web.settings.notifications.reason.requestsHelp": {
+    "description": "Web Settings → Notifications: help under the \"Requests, watchlist, and issue updates\" toggle of a webhook or plugin destination.",
     "x-platforms": [
       "web"
     ]
@@ -212462,6 +212827,13 @@
   "web.settings.notifications.webhooks.noReasons": "No reasons selected",
   "@web.settings.notifications.webhooks.noReasons": {
     "description": "Web Settings → Notifications: webhook card: shown when every notification reason is off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.notifications.webhooks.privateHint": "Private addresses work only if an admin allows them.",
+  "@web.settings.notifications.webhooks.privateHint": {
+    "description": "Web Settings → Notifications: note under the webhook URL field for people who may not be admins. A private address is one on the local network or this server.",
     "x-platforms": [
       "web"
     ]
