@@ -156235,7 +156235,7 @@
   },
   "web.admin.tv.liveAccess.card.own": "Own setting · {channels}",
   "@web.admin.tv.liveAccess.card.own": {
-    "description": "Web admin, live channel access, a user's Live card, when the user has a setting of their own. {channels}: what it holds, such as “Virtual channels, Sports”.",
+    "description": "Web admin, live channel access, a user's Live card, when the user has a setting of their own. {channels}: what it holds, such as “All virtual channels, Sports”.",
     "placeholders": {
       "channels": {
         "type": "String"
@@ -157011,9 +157011,9 @@
       "web"
     ]
   },
-  "web.admin.tv.liveAccess.mode.chosen": "Only chosen channels",
+  "web.admin.tv.liveAccess.mode.chosen": "Choose what to include",
   "@web.admin.tv.liveAccess.mode.chosen": {
-    "description": "Web admin, live channel access, choice: the channels ticked below it.",
+    "description": "Web admin, live channel access, choice, beside All channels and No channels: only what is ticked below it, such as all virtual channels, a playlist or a single channel.",
     "x-platforms": [
       "web"
     ]
@@ -157021,6 +157021,13 @@
   "web.admin.tv.liveAccess.mode.none": "No channels",
   "@web.admin.tv.liveAccess.mode.none": {
     "description": "Web admin, live channel access, choice, and summary when there are none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.names.allVirtual": "All virtual channels",
+  "@web.admin.tv.liveAccess.names.allVirtual": {
+    "description": "Web admin, live channel access, checkbox, and its name in lists and summaries: every channel made from the library, those added later included.",
     "x-platforms": [
       "web"
     ]
@@ -157064,7 +157071,7 @@
   },
   "web.admin.tv.liveAccess.names.virtual": "Virtual channels",
   "@web.admin.tv.liveAccess.names.virtual": {
-    "description": "Web admin, live channel access, the source of all channels made from the library.",
+    "description": "Web admin, live channel access, where one channel comes from, when it is made from the library and not from a tuner or playlist.",
     "x-platforms": [
       "web"
     ]
