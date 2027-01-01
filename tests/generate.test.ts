@@ -44,6 +44,14 @@ test("an apostrophe after a placeholder reaches every platform as a literal", ()
   assert.match(JSON.parse(out.get("roku")!.get("locale/en_XA/strings.json")!)["a.b"], /^«ĝŕöûþ \{n\}'š ŕûļéš~+»$/);
 });
 
+test("apple: the App Clip catalog holds only appClip keys", () => {
+  const root = makeRepo({ en: { ...entry("appClip.title", "Set up Silo"), ...entry("home.title", "Home") } });
+  const apple = generateAll(root, "test").get("apple")!;
+  const clip = JSON.parse(apple.get("iosApp/AppClip/Localizable.xcstrings")!).strings;
+  assert.deepEqual(Object.keys(clip), ["appClip.title"]);
+  assert.ok(JSON.parse(apple.get("iosApp/iosApp/Localizable.xcstrings")!).strings["appClip.title"]);
+});
+
 test("android: a plural whose English one prints no number ignores ImpliedQuantity in every language (D76)", () => {
   const COUNT = { description: "Test string. {count}: the number.", placeholders: { count: { type: "int" } } };
   const root = makeRepo({
