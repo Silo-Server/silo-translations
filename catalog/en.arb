@@ -65779,48 +65779,6 @@
       "web"
     ]
   },
-  "web.admin.access.groups.card.tvAll": "{label}: all channels",
-  "@web.admin.access.groups.card.tvAll": {
-    "description": "Web admin, Access groups: small tag on a group card when members can watch every channel of the TV feature. {label} is its name, such as Live.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.access.groups.card.tvNone": "No {label}",
-  "@web.admin.access.groups.card.tvNone": {
-    "description": "Web admin, Access groups: small tag on a group card when the group gives its members no TV channels. {label} is the name of the feature, such as Live.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.access.groups.card.tvSome": "{count, plural, one {{label}: {count_text} permission} other {{label}: {count_text} permissions}}",
-  "@web.admin.access.groups.card.tvSome": {
-    "description": "Web admin, Access groups: small tag on a group card when members can watch part of the TV channels. A permission is a source, a group of a source or a collection. {label} is the name of the feature, such as Live. {count} selects the form and {count_text} is that number formatted for display.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      },
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.access.groups.changes.allPermissions": "All",
   "@web.admin.access.groups.changes.allPermissions": {
     "description": "Web: admin Access Groups page, group editor: move confirmation dialog: list of settings that change. Value for a group that grants every extra permission.",
@@ -140941,7 +140899,7 @@
       "web"
     ]
   },
-  "web.admin.shell.nav.page.accessGroups.description": "Shared access defaults: libraries, downloads, streams, requests, permissions.",
+  "web.admin.shell.nav.page.accessGroups.description": "Shared access defaults: libraries, Live channels, downloads, streams, requests, permissions.",
   "@web.admin.shell.nav.page.accessGroups.description": {
     "description": "Web admin, admin search (⌘K): one-line summary of the Access Groups admin page, under its name in the search results.",
     "x-platforms": [
@@ -141389,7 +141347,7 @@
       "web"
     ]
   },
-  "web.admin.shell.nav.page.users.description": "Accounts, roles, profile settings, and access.",
+  "web.admin.shell.nav.page.users.description": "Accounts, roles, profile settings, Live channels, and access.",
   "@web.admin.shell.nav.page.users.description": {
     "description": "Web admin, admin search (⌘K): one-line summary of the Users admin page, under its name in the search results.",
     "x-platforms": [
@@ -144336,49 +144294,6 @@
       "web"
     ]
   },
-  "web.admin.tv.access.card.add": "Add",
-  "@web.admin.tv.access.card.add": {
-    "description": "Web admin: Live TV access: allowances card: button that adds the picked allowance to the list.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.administrator": "Administrators can access all channels. Ratings, child profile rules, and library restrictions still apply.",
-  "@web.admin.tv.access.card.administrator": {
-    "description": "Web admin: Live TV access: on an administrator's account page, in place of the allowances card.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.already": "Already allowed",
-  "@web.admin.tv.access.card.already": {
-    "description": "Web admin: Live TV access: allowances card: the add button when the picked allowance is in the list.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.channels": "{count, plural, one {{count_text} channel} other {{count_text} channels}}",
-  "@web.admin.tv.access.card.channels": {
-    "description": "Web admin: Live TV access: allowances card: beside an allowance, the switched-on channels it holds now. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.childOnly": "Child profiles can only watch channels in collections granted here.",
-  "@web.admin.tv.access.card.childOnly": {
-    "description": "Web admin: Live TV access: allowances card of a child profile.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.card.collection": "Collection",
   "@web.admin.tv.access.card.collection": {
     "description": "Web admin: Live TV access: allowances card: label of the collection picker.",
@@ -144386,160 +144301,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.card.description.group": "Channels available to accounts in this group when {label} is restricted. Ratings, child profile rules, and library restrictions still apply.",
-  "@web.admin.tv.access.card.description.group": {
-    "description": "Web admin: Live TV access: allowances card of an access group: description. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.description.profile": "Choose what this profile can watch when {label} is restricted. Ratings and library restrictions always apply.",
-  "@web.admin.tv.access.card.description.profile": {
-    "description": "Web admin: Live TV access: allowances card of one profile: description. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.description.user": "Channels available to profiles on this account when {label} is restricted. Ratings, child profile rules, and library restrictions still apply.",
-  "@web.admin.tv.access.card.description.user": {
-    "description": "Web admin: Live TV access: allowances card of an account: description. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.discard": "Discard",
-  "@web.admin.tv.access.card.discard": {
-    "description": "Web admin: Live TV access: allowances card: button that throws the edit away.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.editGroup": "Edit group",
-  "@web.admin.tv.access.card.editGroup": {
-    "description": "Web admin, Live TV access of a user: link to the access group the channels above come from.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.fromGroup": "From {group}",
-  "@web.admin.tv.access.card.fromGroup": {
-    "description": "Web admin, Live TV access of a user: heading over the channels the user has through their access group. {group} is its name.",
-    "placeholders": {
-      "group": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.full": "{count, plural, one {Limit of {count_text} permission reached.} other {Limit of {count_text} permissions reached.}}",
-  "@web.admin.tv.access.card.full": {
-    "description": "Web admin: Live TV access: allowances card: the list holds as many as a group, account or profile may. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.card.group": "Group",
   "@web.admin.tv.access.card.group": {
     "description": "Web admin: Live TV access: allowances card: label of the source group picker.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.kind": "Allow",
-  "@web.admin.tv.access.card.kind": {
-    "description": "Web admin: Live TV access: allowances card: label of the picker of the kind of allowance to add.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.loadFailed": "Could not load permissions.",
-  "@web.admin.tv.access.card.loadFailed": {
-    "description": "Web admin: Live TV access: allowances card: the allowances could not be read.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.noChannels": "No enabled channels",
-  "@web.admin.tv.access.card.noChannels": {
-    "description": "Web admin: Live TV access: allowances card: beside an allowance that reaches no switched-on channel now (a group the source no longer lists, a source or its channels switched off); it reaches them again when they come back.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.noLiveStreams": "No live streams are allowed, so channels from tuners and playlists stay hidden.",
-  "@web.admin.tv.access.card.noLiveStreams": {
-    "description": "Web admin, above the list of Live channels and sources a user may watch, when the user is allowed no live streams and has no reserved ones.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.noLiveStreamsGroup": "No standard live streams are allowed, so channels from tuners and playlists stay hidden from members without reserved live streams.",
-  "@web.admin.tv.access.card.noLiveStreamsGroup": {
-    "description": "Web admin, above the list of Live channels and sources an access group may watch, when the group’s “Standard live streams” limit is “Not allowed”.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.none": "No permissions added.",
-  "@web.admin.tv.access.card.none": {
-    "description": "Web admin: Live TV access: allowances card with none.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.overCap": "{count, plural, one {Remove {count_text} permission to save (maximum {max_text}).} other {Remove {count_text} permissions to save (maximum {max_text}).}}",
-  "@web.admin.tv.access.card.overCap": {
-    "description": "Web admin: Live TV access: allowances card: shown beside the turned-off save button when the list, after taking in another administrator's changes, holds more than a group, account or profile may. {count}: how many to remove (selects the form). {count_text}: the same number as printed. {max_text}: the most it may hold, as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      },
-      "max_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.own": "Also allowed for this user",
-  "@web.admin.tv.access.card.own": {
-    "description": "Web admin, Live TV access of a user: heading over the channels given to the user besides those of their access group.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.pickCollection": "Select a collection",
-  "@web.admin.tv.access.card.pickCollection": {
-    "description": "Web admin: Live TV access: allowances card: placeholder of the collection picker.",
     "x-platforms": [
       "web"
     ]
@@ -144558,83 +144322,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.card.redundant": "All channels are already included.",
-  "@web.admin.tv.access.card.redundant": {
-    "description": "Web admin: Live TV access: allowances card of a group or an account that is allowed every channel and more.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.refused": "{target}: {reason}",
-  "@web.admin.tv.access.card.refused": {
-    "description": "Web admin: Live TV access: allowances card: the server refused one allowance of a save. {target}: what it allows. {reason}: the server's words.",
-    "placeholders": {
-      "target": {
-        "type": "String"
-      },
-      "reason": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.reloadFailed": "Could not load the latest permissions.",
-  "@web.admin.tv.access.card.reloadFailed": {
-    "description": "Web admin: Live TV access: allowances card: the allowances could not be read again after a refused save.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.remove": "Remove {target}",
-  "@web.admin.tv.access.card.remove": {
-    "description": "Web admin: Live TV access: allowances card: accessible name of the button that removes an allowance. {target}: what it allows.",
-    "placeholders": {
-      "target": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.save": "Save permissions",
-  "@web.admin.tv.access.card.save": {
-    "description": "Web admin: Live TV access: allowances card: save button.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.saveFailed": "Could not save permissions.",
-  "@web.admin.tv.access.card.saveFailed": {
-    "description": "Web admin: Live TV access: allowances card: a save failed.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.saved": "Permissions saved",
-  "@web.admin.tv.access.card.saved": {
-    "description": "Web admin: Live TV access: allowances card: toast after a save.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.card.source": "Source",
   "@web.admin.tv.access.card.source": {
     "description": "Web admin: Live TV access: allowances card: label of the live source picker.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.card.title": "{label}",
-  "@web.admin.tv.access.card.title": {
-    "description": "Web admin: Live TV access: heading of the allowances card on the access group, account and Access pages. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
     "x-platforms": [
       "web"
     ]
@@ -144646,122 +144336,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.everyone.card": "{label} is open to everyone. These permissions apply when access is <settings>restricted</settings>.",
-  "@web.admin.tv.access.everyone.card": {
-    "description": "Web admin: Live TV access: allowances card while access is open to everyone. <settings> wraps a link to the setting. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.everyone.page": "{label} is open to everyone. Profile collections, ratings, and library restrictions still apply; channel permissions take effect when access is <settings>restricted</settings>.",
-  "@web.admin.tv.access.everyone.page": {
-    "description": "Web admin: Live TV access page: notice while access is open to everyone. <settings> wraps a link to the setting. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.everyone.profile": "{label} is open to everyone. Selected collections are visible now, and ratings and library restrictions still apply. Channel permissions take effect when access is <settings>restricted</settings>.",
-  "@web.admin.tv.access.everyone.profile": {
-    "description": "Web admin: Live TV access: allowances card of one profile while access is open to everyone. <settings> wraps a link to the setting. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.everyone.reach": "{label} is open to everyone. <settings>Change access mode</settings>.",
-  "@web.admin.tv.access.everyone.reach": {
-    "description": "Live TV web admin. Above a source or collection’s configured allowances. The settings tag links to settings. {label} is the localized name for Live TV.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.administrator": "Administrator profile.",
-  "@web.admin.tv.access.explain.administrator": {
-    "description": "Web admin: Live TV access page: explain result: the account is an administrator.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.allowances": "Matching permissions",
-  "@web.admin.tv.access.explain.allowances": {
-    "description": "Web admin: Live TV access page: explain result: heading of the profile's group's, account's and own allowances.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.allowed": "Can access {label} ({count, plural, one {{count_text} channel} other {{count_text} channels}}).",
-  "@web.admin.tv.access.explain.allowed": {
-    "description": "Web admin: Live TV access page: explain result. {count}: the number (selects the form). {count_text}: the same number as printed. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      },
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.anyChannel": "Any channel",
-  "@web.admin.tv.access.explain.anyChannel": {
-    "description": "Web admin: Live TV access page: explain lookup: placeholder of the channel picker; none picked explains the profile alone.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.explain.child": "Child profile: can only see collections granted to it.",
   "@web.admin.tv.access.explain.child": {
     "description": "Web admin: Live TV access page: explain result for a child profile.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.doesNotSee": "Cannot see {channel}.",
-  "@web.admin.tv.access.explain.doesNotSee": {
-    "description": "Web admin: Live TV access page: explain result for a channel. {channel}: the channel's name.",
-    "placeholders": {
-      "channel": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.failed": "Could not check access for this profile.",
-  "@web.admin.tv.access.explain.failed": {
-    "description": "Web admin: Live TV access page: explain lookup failed.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.help": "Select a channel to inspect its access rules, or check the full lineup.",
-  "@web.admin.tv.access.explain.help": {
-    "description": "Web admin. Help in the access checker for one specific profile. The admin can optionally select a channel.",
     "x-platforms": [
       "web"
     ]
@@ -144790,101 +144367,6 @@
       "web"
     ]
   },
-  "web.admin.tv.access.explain.noChannel": "Clear channel",
-  "@web.admin.tv.access.explain.noChannel": {
-    "description": "Web admin: Live TV access page: explain lookup: button that clears the picked channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.notAllowed": "Cannot access {label}: no channels are allowed.",
-  "@web.admin.tv.access.explain.notAllowed": {
-    "description": "Web admin: Live TV access page: explain result. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.pick": "Channel",
-  "@web.admin.tv.access.explain.pick": {
-    "description": "Web admin: Live TV access page: explain lookup: label of the channel picker.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.run": "Check",
-  "@web.admin.tv.access.explain.run": {
-    "description": "Web admin. Button to check which Live TV channels this profile can watch.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.sees": "Can see {channel}.",
-  "@web.admin.tv.access.explain.sees": {
-    "description": "Web admin: Live TV access page: explain result for a channel. {channel}: the channel's name.",
-    "placeholders": {
-      "channel": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.slots": "Individual programs are still filtered by the profile’s rating and age limits.",
-  "@web.admin.tv.access.explain.slots": {
-    "description": "Web admin: Live TV access page: explain result: note under the rules.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.title": "Check access",
-  "@web.admin.tv.access.explain.title": {
-    "description": "Web admin. Button in the profile dialog that opens or closes the Live TV access checker.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.via.group": "{target} (via access group)",
-  "@web.admin.tv.access.explain.via.group": {
-    "description": "Web admin: Live TV access page: explain result: an allowance of the profile's access group. {target}: what it allows.",
-    "placeholders": {
-      "target": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.via.profile": "{target} (profile permission)",
-  "@web.admin.tv.access.explain.via.profile": {
-    "description": "Web admin: Live TV access page: explain result: an allowance of the profile itself. {target}: what it allows.",
-    "placeholders": {
-      "target": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.explain.via.user": "{target} (via account)",
-  "@web.admin.tv.access.explain.via.user": {
-    "description": "Web admin: Live TV access page: explain result: an allowance of the profile's account. {target}: what it allows.",
-    "placeholders": {
-      "target": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.explain.who": "{profile} ({account})",
   "@web.admin.tv.access.explain.who": {
     "description": "Web admin: Live TV access page: explain result: whose access it explains. {profile}: the profile's name. {account}: its account's name.",
@@ -144896,34 +144378,6 @@
         "type": "String"
       }
     },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.kind.all": "All channels",
-  "@web.admin.tv.access.kind.all": {
-    "description": "Web admin: Live TV access: kind of allowance to add: every channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.kind.collection": "Collection",
-  "@web.admin.tv.access.kind.collection": {
-    "description": "Web admin: Live TV access: kind of allowance to add: a channel collection.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.kind.source": "Live source",
-  "@web.admin.tv.access.kind.source": {
-    "description": "Web admin: Live TV access: kind of allowance to add: every channel of one live source.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.kind.source_group": "Source group",
-  "@web.admin.tv.access.kind.source_group": {
-    "description": "Web admin: Live TV access: kind of allowance to add: one group of a live source.",
     "x-platforms": [
       "web"
     ]
@@ -145157,372 +144611,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.profileTitle": "{label} access for {name}",
-  "@web.admin.tv.access.profileTitle": {
-    "description": "Web admin. Title of the permissions dialog for one household profile. {label} is the Live TV feature name and {name} is the profile name.",
-    "x-platforms": [
-      "web"
-    ],
-    "placeholders": {
-      "label": {
-        "type": "String"
-      },
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "web.admin.tv.access.reach.channels": "{count, plural, one {{count_text} enabled channel} other {{count_text} enabled channels}}",
-  "@web.admin.tv.access.reach.channels": {
-    "description": "Web admin: Live TV access: who-can-watch card: how many switched-on channels the source or collection holds. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.empty": "No enabled channels.",
-  "@web.admin.tv.access.reach.empty": {
-    "description": "Live TV web admin. Empty source or collection, including a disabled source or missing group.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.reach.help": "Ratings and child profile rules still apply. <access>Check profile access</access>.",
   "@web.admin.tv.access.reach.help": {
     "description": "Live TV web admin. Note above configured allowances. The access tag links to the profile explanation on the access page.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.limits": "Ratings, child profile rules, and library restrictions still apply.",
-  "@web.admin.tv.access.reach.limits": {
-    "description": "Web admin. Reminder under the list of permissions for a Live TV source or collection.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.loadFailed": "Could not load access list.",
-  "@web.admin.tv.access.reach.loadFailed": {
-    "description": "Web admin: Live TV access: who-can-watch card could not be read.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.more": "Show more",
-  "@web.admin.tv.access.reach.more": {
-    "description": "Web admin: Live TV access: who-can-watch card: button that loads the next page.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.moreFailed": "Could not load more.",
-  "@web.admin.tv.access.reach.moreFailed": {
-    "description": "Web admin: Live TV access: who-can-watch card: the next page could not be read.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.none": "No explicit permissions set. When {label} is restricted, only administrators can watch these channels.",
-  "@web.admin.tv.access.reach.none": {
-    "description": "Live TV web admin. Empty allowances list for a source or collection with channels. {label} is the localized name for Live TV.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.part": "Partial",
-  "@web.admin.tv.access.reach.part": {
-    "description": "Web admin: Live TV access: who-can-watch card: beside a group, account or profile whose allowances reach only some channels.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.summary.admins": "Administrators only",
-  "@web.admin.tv.access.reach.summary.admins": {
-    "description": "Web admin, Live TV, a source’s page: beside the closed “Who has access” panel (web.admin.tv.access.reach.title). Access is restricted and nobody was given permission.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.summary.everyone": "Open to everyone",
-  "@web.admin.tv.access.reach.summary.everyone": {
-    "description": "Web admin, Live TV, a source’s page: beside the closed “Who has access” panel (web.admin.tv.access.reach.title). Everyone can watch.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.summary.selected": "Selected groups, accounts, and profiles",
-  "@web.admin.tv.access.reach.summary.selected": {
-    "description": "Web admin, Live TV, a source’s page: beside the closed “Who has access” panel (web.admin.tv.access.reach.title). Access is restricted and some were given permission.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.title": "Who has access",
-  "@web.admin.tv.access.reach.title": {
-    "description": "Live TV web admin. Heading for allowances that name a source or collection or cover some of its channels.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reach.whole": "Full",
-  "@web.admin.tv.access.reach.whole": {
-    "description": "Web admin: Live TV access: who-can-watch card: beside a group, account or profile whose allowances reach every channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.above_ceiling": "Exceeds profile rating limit",
-  "@web.admin.tv.access.reason.above_ceiling": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.administrator": "Administrator access",
-  "@web.admin.tv.access.reason.administrator": {
-    "description": "Web admin: Live TV access page: explain result: why rule 3 passed for an administrator's profile.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.allowance": "Allowed by permission",
-  "@web.admin.tv.access.reason.allowance": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.disabled": "Channel is disabled",
-  "@web.admin.tv.access.reason.disabled": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.enabled": "Channel is enabled",
-  "@web.admin.tv.access.reason.enabled": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.everyone": "Open to everyone",
-  "@web.admin.tv.access.reason.everyone": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.granted": "In a granted collection",
-  "@web.admin.tv.access.reason.granted": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.live_not_allowed": "The account isn’t allowed any live streams",
-  "@web.admin.tv.access.reason.live_not_allowed": {
-    "description": "Web admin, Live access check: why a person can’t reach a channel from a tuner or playlist: both kinds of live stream are set to “Not allowed” for their account or access group.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.live_off": "Live sources are disabled",
-  "@web.admin.tv.access.reason.live_off": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.no_allowance": "No matching permission",
-  "@web.admin.tv.access.reason.no_allowance": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.not_child": "Not a child profile",
-  "@web.admin.tv.access.reason.not_child": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.not_granted": "Not in a granted collection",
-  "@web.admin.tv.access.reason.not_granted": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.not_listed": "Channel is no longer listed by its source",
-  "@web.admin.tv.access.reason.not_listed": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.nothing_rated": "Channel and guide have no rating within the profile’s limit",
-  "@web.admin.tv.access.reason.nothing_rated": {
-    "description": "Web admin: Live TV access page: explain result, after “Rating: denied”, for a live channel and a profile with a rating limit. The channel has no rating of its own, and nothing its guide lists has one within the limit. “May watch” means is allowed to watch.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.source_disabled": "Source is disabled",
-  "@web.admin.tv.access.reason.source_disabled": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.unrated": "Channel has no rating",
-  "@web.admin.tv.access.reason.unrated": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.reason.within_ceiling": "Within profile rating limit",
-  "@web.admin.tv.access.reason.within_ceiling": {
-    "description": "Web admin: Live TV access page: explain result: why one rule passed or stopped the channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.result.deny": "Denied",
-  "@web.admin.tv.access.result.deny": {
-    "description": "Web admin: Live TV access page: explain result: what one rule did.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.result.pass": "Allowed",
-  "@web.admin.tv.access.result.pass": {
-    "description": "Web admin: Live TV access page: explain result: what one rule did.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.result.skipped": "Skipped",
-  "@web.admin.tv.access.result.skipped": {
-    "description": "Web admin: Live TV access page: explain result: what one rule did.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.rule.access_mode": "Access",
-  "@web.admin.tv.access.rule.access_mode": {
-    "description": "Web admin: Live TV access page: explain result: name of one rule, in the order they apply.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.rule.channel_state": "Channel",
-  "@web.admin.tv.access.rule.channel_state": {
-    "description": "Web admin: Live TV access page: explain result: name of one rule, in the order they apply.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.rule.child": "Child profile",
-  "@web.admin.tv.access.rule.child": {
-    "description": "Web admin: Live TV access page: explain result: name of one rule, in the order they apply.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.rule.profile": "Profile",
-  "@web.admin.tv.access.rule.profile": {
-    "description": "Web admin: Live TV access page: explain result: name of one rule, in the order they apply.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.rule.rating": "Rating",
-  "@web.admin.tv.access.rule.rating": {
-    "description": "Web admin: Live TV access page: explain result: name of one rule, in the order they apply.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.confirm": "Restrict access",
-  "@web.admin.tv.access.settings.confirm": {
-    "description": "Web admin: Live TV access, settings page: confirm button of the restrict dialog.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.confirmTitle": "Restrict {label}?",
-  "@web.admin.tv.access.settings.confirmTitle": {
-    "description": "Web admin: Live TV access, settings page: title of the dialog that asks before access is restricted. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.countFailed": "Could not count accounts with {label} access. Try again before restricting access.",
-  "@web.admin.tv.access.settings.countFailed": {
-    "description": "Live TV web admin. Restriction preview failed. {label} is the localized name for Live TV.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.counting": "Counting accounts with {label} access…",
-  "@web.admin.tv.access.settings.counting": {
-    "description": "Live TV web admin. While loading the restriction preview. {label} is the localized name for Live TV.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.cutOff": "Viewers watching a live channel they lose access to will be disconnected. Scheduled programs already playing will continue.",
-  "@web.admin.tv.access.settings.cutOff": {
-    "description": "Web admin, Live settings, Restrict dialog: what happens to people who are watching.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.everyone": "{label} is open to everyone.",
-  "@web.admin.tv.access.settings.everyone": {
-    "description": "Web admin: Live TV access, settings page: toast after access was opened to everyone. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.everyoneOption": "Everyone",
-  "@web.admin.tv.access.settings.everyoneOption": {
-    "description": "Web admin: Live TV access, settings page: access mode option: every profile can watch.",
     "x-platforms": [
       "web"
     ]
@@ -145534,112 +144625,9 @@
       "web"
     ]
   },
-  "web.admin.tv.access.settings.guideUnrated": "Your guide data has no ratings, so for live channels, these profiles will only see ones with a manual rating.",
-  "@web.admin.tv.access.settings.guideUnrated": {
-    "description": "Web admin, Live, Access settings: second sentence after the one about live channels without a rating (web.admin.tv.access.settings.unrated), shown when no live channel has a rated program ahead in the guide. “These profiles” are the ones with a rating limit.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.keepAdmins": "{count, plural, one {{count_text} administrator keeps access automatically.} other {{count_text} administrators keep access automatically.}}",
-  "@web.admin.tv.access.settings.keepAdmins": {
-    "description": "Web admin, Live settings, Restrict dialog: administrators keep access. “It” is access to Live. {count} is the number and selects the plural. {count_text} is that number formatted for display.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.keepLabel": "Who keeps access",
-  "@web.admin.tv.access.settings.keepLabel": {
-    "description": "Web admin, Live settings, Restrict dialog: name of the list under the first sentence, for screen readers.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.keepPermission": "{count, plural, one {{count_text} account keeps access via a group, account, or profile permission. Verify that it includes channels.} other {{count_text} accounts keep access via group, account, or profile permissions. Verify that each includes channels.}}",
-  "@web.admin.tv.access.settings.keepPermission": {
-    "description": "Web admin, Live settings, Restrict dialog: accounts that keep access. “It” is access to Live. {count} is the number and selects the plural. {count_text} is that number formatted for display.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.lose": "{count, plural, one {{count_text} of {total_text} accounts will lose access to {label}.} other {{count_text} of {total_text} accounts will lose access to {label}.}}",
-  "@web.admin.tv.access.settings.lose": {
-    "description": "Web admin, Live settings, Restrict dialog: its first sentence. {count} is how many accounts lose access and selects the plural. {count_text} is that number formatted for display. {total_text} is the number of all enabled accounts. {label} is the feature’s name, Live.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      },
-      "total_text": {
-        "type": "String"
-      },
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.loseNone": "No accounts will lose access to {label}. Every account is an administrator or already has a permission.",
-  "@web.admin.tv.access.settings.loseNone": {
-    "description": "Web admin, Live settings, Restrict dialog: its first sentence when nobody loses access. {label} is the feature’s name, Live.",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.loseSee": "<link>View accounts</link>",
-  "@web.admin.tv.access.settings.loseSee": {
-    "description": "Web admin, Live settings, Restrict dialog: link to the list of accounts, after the sentence that says how many lose access. Keep the <link> tag around the whole text.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.access.settings.manage": "Manage <access>channel permissions</access>.",
   "@web.admin.tv.access.settings.manage": {
     "description": "Web admin: Live TV access, settings page: line under the access mode. <access> wraps a link to the Live TV Access page.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.mode": "{label} access",
-  "@web.admin.tv.access.settings.mode": {
-    "description": "Web admin: Live TV access, settings page: label of the access mode picker. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.modeDescription": "Restricted mode limits viewing to channels shared with a group, account, or profile. Administrators can access all channels; ratings, child profile rules, and library restrictions still apply.",
-  "@web.admin.tv.access.settings.modeDescription": {
-    "description": "Web admin: Live TV access, settings page: help under the access mode picker.",
     "x-platforms": [
       "web"
     ]
@@ -145654,140 +144642,6 @@
   "web.admin.tv.access.settings.reloaded": "Settings were updated elsewhere. Your changes were reapplied to the latest version; review and save again.",
   "@web.admin.tv.access.settings.reloaded": {
     "description": "Web admin: Live TV access, settings page: after a save was refused because another administrator changed the settings meanwhile.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.restricted": "{label} is restricted to permitted profiles.",
-  "@web.admin.tv.access.settings.restricted": {
-    "description": "Web admin: Live TV access, settings page: toast after access was restricted. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.restrictedOption": "Restricted",
-  "@web.admin.tv.access.settings.restrictedOption": {
-    "description": "Web admin: Live TV access, settings page: access mode option: only allowed profiles can watch.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.settings.unrated": "{count, plural, one {{count_text} enabled live channel has no rating and is hidden from rating-limited profiles unless its guide lists an eligible program. Set a channel rating to make it visible.} other {{count_text} enabled live channels have no rating and are hidden from rating-limited profiles unless their guide lists an eligible program. Set a channel rating to make them visible.}} <link>Open Channels</link>",
-  "@web.admin.tv.access.settings.unrated": {
-    "description": "Web admin, Live settings, Access: explains why live channels are missing for some profiles. {count} is the number and selects the plural. {count_text} is that number formatted for display. The link tag wraps the linked words.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.subject.childProfile": "{name} ({user}, child)",
-  "@web.admin.tv.access.subject.childProfile": {
-    "description": "Web admin: Live TV access: a child profile. {name}: the profile's name. {user}: its account's name.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "user": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.subject.group": "Group: {name}",
-  "@web.admin.tv.access.subject.group": {
-    "description": "Web admin: Live TV access: an access group. {name}: its name.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.subject.profile": "{name} ({user})",
-  "@web.admin.tv.access.subject.profile": {
-    "description": "Web admin: Live TV access: a profile. {name}: the profile's name. {user}: its account's name.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "user": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.subject.user": "Account: {name}",
-  "@web.admin.tv.access.subject.user": {
-    "description": "Web admin: Live TV access: an account. {name}: its user name.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.target.all": "All channels",
-  "@web.admin.tv.access.target.all": {
-    "description": "Web admin: Live TV access: an allowance of every channel.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.target.collection": "Collection: {collection}",
-  "@web.admin.tv.access.target.collection": {
-    "description": "Web admin: Live TV access: an allowance of a channel collection. {collection}: its name.",
-    "placeholders": {
-      "collection": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.target.group": "{group} in {source}",
-  "@web.admin.tv.access.target.group": {
-    "description": "Web admin: Live TV access: an allowance of one group of a live source. {group}: the group as the source names it. {source}: the source's name.",
-    "placeholders": {
-      "group": {
-        "type": "String"
-      },
-      "source": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.access.target.source": "All channels in {source}",
-  "@web.admin.tv.access.target.source": {
-    "description": "Web admin: Live TV access: an allowance of every channel of a live source. {source}: the source's name.",
-    "placeholders": {
-      "source": {
-        "type": "String"
-      }
-    },
     "x-platforms": [
       "web"
     ]
@@ -146223,120 +145077,9 @@
       "web"
     ]
   },
-  "web.admin.tv.builder.grants.accounts": "Grant access to profiles",
-  "@web.admin.tv.builder.grants.accounts": {
-    "description": "Web admin: Live TV collection page, Granted to: heading of the list of every account, to open and tick profiles.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.accountsFailed": "Could not load accounts.",
-  "@web.admin.tv.builder.grants.accountsFailed": {
-    "description": "Web admin: Live TV collection page, Granted to: the list of accounts failed to load.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.child": "Child",
-  "@web.admin.tv.builder.grants.child": {
-    "description": "Web admin: Live TV collection page, Granted to: badge on a child profile.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.grantAll": "Grant to all",
-  "@web.admin.tv.builder.grants.grantAll": {
-    "description": "Web admin: Live TV collection page, Granted to: button that ticks every profile of the opened account.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.grantedCount": "{count, plural, one {{count_text} granted} other {{count_text} granted}}",
-  "@web.admin.tv.builder.grants.grantedCount": {
-    "description": "Web admin: Live TV collection page, Granted to: beside an account, how many of its profiles hold the collection. {count}: the number (selects the form). {count_text}: the same as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.held": "Granted profiles",
-  "@web.admin.tv.builder.grants.held": {
-    "description": "Web admin: Live TV collection page, Granted to: heading of the list of profiles the collection is granted to.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.builder.grants.help": "Granted profiles can see this collection even when hidden, and watch its channels when Live is restricted. Child profiles only see granted collections; library and rating limits still apply.",
   "@web.admin.tv.builder.grants.help": {
     "description": "Web admin: Live collection page, Granted to: under the heading.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.loadFailed": "Could not load profile permissions.",
-  "@web.admin.tv.builder.grants.loadFailed": {
-    "description": "Web admin: Live TV collection page, Granted to: the grants failed to load.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.noAccounts": "No matching accounts.",
-  "@web.admin.tv.builder.grants.noAccounts": {
-    "description": "Web admin: Live TV collection page, Granted to: the account search found nothing.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.none": "Not granted to any profiles.",
-  "@web.admin.tv.builder.grants.none": {
-    "description": "Web admin: Live TV collection page, Granted to: the collection is granted to nobody.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.part": "profile permissions",
-  "@web.admin.tv.builder.grants.part": {
-    "description": "Web admin: Live TV collection page, save bar: one of the parts with unsaved changes, in a list after 'Unsaved:'. Lower case.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.profilesFailed": "Could not load this account’s profiles.",
-  "@web.admin.tv.builder.grants.profilesFailed": {
-    "description": "Web admin: Live TV collection page, Granted to: one account's profiles failed to load.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.revokeAll": "Remove all",
-  "@web.admin.tv.builder.grants.revokeAll": {
-    "description": "Web admin: Live TV collection page, Granted to: button that takes the collection from every profile of one account.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.revokeAllOf": "Remove from all {name} profiles",
-  "@web.admin.tv.builder.grants.revokeAllOf": {
-    "description": "Web admin: Live TV collection page, Granted to: accessible name of an account's Revoke all button. {name}: the account.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.grants.search": "Find an account",
-  "@web.admin.tv.builder.grants.search": {
-    "description": "Web admin: Live TV collection page, Granted to: the search field over the accounts.",
     "x-platforms": [
       "web"
     ]
@@ -146875,13 +145618,6 @@
   "web.admin.tv.builder.list.stateShared": "Shared number",
   "@web.admin.tv.builder.list.stateShared": {
     "description": "Web admin, Live TV channels page: choice of the Show filter that keeps enabled channels whose number another enabled channel has too.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.builder.memberships.groupHelp": "Choose where this channel appears in the guide.",
-  "@web.admin.tv.builder.memberships.groupHelp": {
-    "description": "Web admin: Live TV channel builder, help in the section that lists the TV collections a channel is in.",
     "x-platforms": [
       "web"
     ]
@@ -150305,21 +149041,6 @@
       "web"
     ]
   },
-  "web.admin.tv.collections.card.granted": "{count, plural, one {{count_text} profile granted} other {{count_text} profiles granted}}",
-  "@web.admin.tv.collections.card.granted": {
-    "description": "Web admin: TV channel collections admin page: fact on a collection card with how many profiles it is granted to. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.collections.card.grantedOnly": "Granted profiles only",
   "@web.admin.tv.collections.card.grantedOnly": {
     "description": "Web admin, Live TV: fact on a collection that only profiles allowed to it directly can see. Same words as the choice in the create dialog (web.admin.tv.collections.create.visibility.grantedOnly).",
@@ -151191,13 +149912,6 @@
       "web"
     ]
   },
-  "web.admin.tv.collections.create.visibility.grantedOnly": "Granted profiles only",
-  "@web.admin.tv.collections.create.visibility.grantedOnly": {
-    "description": "Web admin: dialog for creating a TV channel collection: choice: the collection is hidden until granted.",
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.collections.create.visibility.grantedOnlyHelp": "Hidden until granted to profiles on an account’s Profiles tab.",
   "@web.admin.tv.collections.create.visibility.grantedOnlyHelp": {
     "description": "Web admin: dialog for creating a TV channel collection: one sentence under the Only profiles it is granted to choice.",
@@ -151215,13 +149929,6 @@
   "web.admin.tv.collections.delete": "Delete collection",
   "@web.admin.tv.collections.delete": {
     "description": "Web admin: TV channel collection editor: delete button and its confirm button.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.collections.deleteDescription": "Channels are kept, but all group, account, and profile permissions for this collection are removed.",
-  "@web.admin.tv.collections.deleteDescription": {
-    "description": "Web admin: TV channel collection editor: what deleting a collection does, in the confirmation.",
     "x-platforms": [
       "web"
     ]
@@ -151306,18 +150013,6 @@
       "web"
     ]
   },
-  "web.admin.tv.collections.granted.account": "Account {id}",
-  "@web.admin.tv.collections.granted.account": {
-    "description": "Web admin: TV channel collection editor: row for an account whose name has not loaded. {id}: the account's identifier.",
-    "placeholders": {
-      "id": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.collections.granted.help": "Grant access from an account’s Profiles tab under Live access.",
   "@web.admin.tv.collections.granted.help": {
     "description": "Web admin: TV channel collection editor: text under the granted-profiles heading.",
@@ -151331,36 +150026,6 @@
     "placeholders": {
       "shown": {
         "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.collections.granted.profiles": "{count, plural, one {{count_text} profile} other {{count_text} profiles}}",
-  "@web.admin.tv.collections.granted.profiles": {
-    "description": "Web admin: TV channel collection editor: how many of an account's profiles the collection is granted to. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.collections.granted.title": "{count, plural, one {Granted to {count_text} profile} other {Granted to {count_text} profiles}}",
-  "@web.admin.tv.collections.granted.title": {
-    "description": "Web admin: TV channel collection editor: heading of the card listing the accounts whose profiles the collection is granted to. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
       }
     },
     "x-platforms": [
@@ -151562,18 +150227,6 @@
       "web"
     ]
   },
-  "web.admin.tv.collections.profileLimit": "Up to {limit} profiles can be granted access. Remove some profiles before saving.",
-  "@web.admin.tv.collections.profileLimit": {
-    "description": "Shown in the TV collection editor when the list of profiles is too long to save. The limit is the maximum number of profiles in one replacement.",
-    "placeholders": {
-      "limit": {
-        "type": "int"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
   "web.admin.tv.collections.saveDetails": "Save details",
   "@web.admin.tv.collections.saveDetails": {
     "description": "Web admin: TV channel collection editor: button that saves the Details card.",
@@ -151598,21 +150251,6 @@
   "web.admin.tv.collections.title": "Channel collections",
   "@web.admin.tv.collections.title": {
     "description": "Web admin: TV channel collections admin page: page title.",
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.collections.who.children": "{count, plural, one {{count_text} child profile} other {{count_text} child profiles}}",
-  "@web.admin.tv.collections.who.children": {
-    "description": "Web admin: Live TV collection page, Who can see it: how many child profiles the collection is granted to, while the part is closed. {count}: the number (selects the form). {count_text}: the same number as printed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "count_text": {
-        "type": "String"
-      }
-    },
     "x-platforms": [
       "web"
     ]
@@ -157705,6 +156343,111 @@
       "web"
     ]
   },
+  "web.admin.tv.liveAccess.update.automatic": "{count, plural, one {{count_text} virtual channel added, within the rating limit} other {{count_text} virtual channels added, within the rating limit}}",
+  "@web.admin.tv.liveAccess.update.automatic": {
+    "description": "Web admin, live channel access, before the names of channels a kids profile, or one with a limit, now has. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.childLimit": "A kids profile without a limit of its own is now limited to {rating} on Live.",
+  "@web.admin.tv.liveAccess.update.childLimit": {
+    "description": "Web admin, live channel access, why channels were removed. {rating}: a content rating, such as PG.",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.collections": "New collections:",
+  "@web.admin.tv.liveAccess.update.collections": {
+    "description": "Web admin, live channel access, before the names of channel collections the update made to keep what profiles could watch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.dismiss": "Got it",
+  "@web.admin.tv.liveAccess.update.dismiss": {
+    "description": "Web admin, live channel access, button that closes that notice for every administrator.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.more": "{count, plural, one {{count_text} more profile} other {{count_text} more profiles}}",
+  "@web.admin.tv.liveAccess.update.more": {
+    "description": "Web admin, live channel access, at the end of the list of profiles in that notice, when it is cut short. {count}: how many are not listed (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.noStreams": "{count, plural, one {{count_text} user has a live stream limit of 0. They can now see the tuner and playlist channels they have access to, but can’t play them.} other {{count_text} users have a live stream limit of 0. They can now see the tuner and playlist channels they have access to, but can’t play them.}}",
+  "@web.admin.tv.liveAccess.update.noStreams": {
+    "description": "Web admin, live channel access, in that notice. {count}: the number of users (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.removed": "{count, plural, one {{count_text} channel removed} other {{count_text} channels removed}}",
+  "@web.admin.tv.liveAccess.update.removed": {
+    "description": "Web admin, live channel access, before the names of channels a profile can't watch any longer. {count}: the number of channels (selects the plural). {count_text}: the same number as digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.restore": "To restore access, add them for <link>{user}</link>.",
+  "@web.admin.tv.liveAccess.update.restore": {
+    "description": "Web admin, live channel access, after those channels. Them: the channels. {user}: the profile's user. <link> opens the user's page.",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.liveAccess.update.title": "Changed by the update",
+  "@web.admin.tv.liveAccess.update.title": {
+    "description": "Web admin, live channel access, title of a notice: what an update of the server changed about who can watch which channels.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.liveAccess.who.aboveLimit": "{count_text} above the limit",
   "@web.admin.tv.liveAccess.who.aboveLimit": {
     "description": "Web admin, live channel access, part of the same line: channels rated above a profile's rating limit. {count_text}: how many.",
@@ -158356,7 +157099,7 @@
       "web"
     ]
   },
-  "web.admin.tv.settings.description": "Manage virtual channels, live sources, and viewer access.",
+  "web.admin.tv.settings.description": "Manage virtual channels and live sources.",
   "@web.admin.tv.settings.description": {
     "description": "Live TV web admin. Settings page. Summary in the settings directory.",
     "x-platforms": [
@@ -158366,18 +157109,6 @@
   "web.admin.tv.settings.enable": "Enable {label}",
   "@web.admin.tv.settings.enable": {
     "description": "Web admin: TV settings page: label of the switch that turns the feature on for the whole server. {label}: the feature's name (the web.tv.title text).",
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    },
-    "x-platforms": [
-      "web"
-    ]
-  },
-  "web.admin.tv.settings.enableDescription": "Shows {label} to profiles with channel access and builds channel schedules. Disabling keeps your channels, collections, and permissions.",
-  "@web.admin.tv.settings.enableDescription": {
-    "description": "Web admin: TV settings page: what the on/off switch does. {label}: the feature's name (the web.tv.title text).",
     "placeholders": {
       "label": {
         "type": "String"
@@ -202914,7 +201645,7 @@
       "web"
     ]
   },
-  "web.profiles.editor.kidsHint": "Seeds a safer default rating and library setup.",
+  "web.profiles.editor.kidsHint": "Sets PG if no limit is chosen, and a safer library setup.",
   "@web.profiles.editor.kidsHint": {
     "description": "Web profile editor dialog: explanation under Kids profile.",
     "x-platforms": [
@@ -226746,6 +225477,20 @@
   "web.tv.live.refused.limit.unknown": "Try again when someone stops watching.",
   "@web.tv.live.refused.limit.unknown": {
     "description": "Web, Live TV player, live channel: a stream limit is reached and the server did not say which.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.live.refused.noStreams.body": "Your live stream limit is 0. Ask your admin to raise it.",
+  "@web.tv.live.refused.noStreams.body": {
+    "description": "Under that heading. Admin: whoever runs this Silo server.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.tv.live.refused.noStreams.title": "You can’t play live channels",
+  "@web.tv.live.refused.noStreams.title": {
+    "description": "Heading in the player when a channel can't start because the user's live stream limit is 0.",
     "x-platforms": [
       "web"
     ]
