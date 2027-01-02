@@ -7772,7 +7772,8 @@
     "x-platforms": [
       "apple",
       "android",
-      "roku"
+      "roku",
+      "web"
     ]
   },
   "detail.alsoIn": "Also in",
@@ -10561,7 +10562,8 @@
     "x-platforms": [
       "apple",
       "android",
-      "roku"
+      "roku",
+      "web"
     ]
   },
   "detail.remoteControl": "Silo Control",
@@ -57483,6 +57485,16 @@
   "@tv.detail.openInLibrary": {
     "description": "Live TV program details: button that opens the program in the library: the movie’s or episode’s own page on Apple and Android, the movie’s or the episode’s series page on Roku.",
     "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "tv.detail.repeat": "Repeat",
+  "@tv.detail.repeat": {
+    "description": "Live TV, program details on every client: a short fact beside the genres and the content rating, saying the guide marks this showing as one that was broadcast before. A noun, not a command.",
+    "x-platforms": [
+      "web",
       "apple",
       "android",
       "roku"
@@ -223624,70 +223636,100 @@
   "@web.tv.credit.actor": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the actors the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.adapter": "Adapted by",
   "@web.tv.credit.adapter": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the people who adapted it the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.commentator": "Commentary",
   "@web.tv.credit.commentator": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the commentators the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.composer": "Music",
   "@web.tv.credit.composer": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the composers the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.director": "Director",
   "@web.tv.credit.director": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the director the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.editor": "Editor",
   "@web.tv.credit.editor": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the editors the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.guest": "Guest",
   "@web.tv.credit.guest": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the guests the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.presenter": "Presenter",
   "@web.tv.credit.presenter": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the presenters the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.producer": "Producer",
   "@web.tv.credit.producer": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the producers the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.credit.writer": "Writer",
   "@web.tv.credit.writer": {
     "description": "Web, Live TV, programme details: in the cast and crew list, the label before the writers the channel's guide credits on the programme. One or more names follow it.",
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.detail.afterThis": "After this on {channel}",
@@ -223781,7 +223823,10 @@
       }
     },
     "x-platforms": [
-      "web"
+      "web",
+      "apple",
+      "android",
+      "roku"
     ]
   },
   "web.tv.detail.title": "Program details",
