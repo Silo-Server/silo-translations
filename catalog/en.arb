@@ -25842,6 +25842,150 @@
       "apple"
     ]
   },
+  "phonePin.card.body": "Continue only if you chose this on the TV.",
+  "@phonePin.card.body": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): security note on the phone's card about a TV nearby. \"This\" is opening the named profile.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.card.enter": "Enter PIN",
+  "@phonePin.card.enter": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): button on the phone's card about a TV nearby; opens the keypad.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.card.title": "Unlock {profile} on {device}?",
+  "@phonePin.card.title": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): title of the phone's card about a TV nearby. {device}: the TV's name, such as Living room TV. {profile}: the profile's name.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      },
+      "profile": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.description": "{device} opens this profile when you enter its PIN.",
+  "@phonePin.description": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): text under the title on the phone's keypad screen. {device}: the TV's name, such as Living room TV. \"Its\" is the profile's PIN, not the TV's.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.done": "Done. You can put your phone away.",
+  "@phonePin.done": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): shown on the phone after the right PIN. The TV opens the profile by itself.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.ended": "This code no longer works. If the TV still asks for the PIN, scan the new code on the TV.",
+  "@phonePin.ended": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): shown on the phone when the TV's request expired, was replaced or was already used.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.failed": "Too many incorrect PINs. Wait five minutes, then scan the new code on the TV.",
+  "@phonePin.failed": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): shown on the phone after five wrong PINs for this request. The profile is locked for five minutes. The TV shows a new code by itself.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.limitedLater": "Too many tries. Try again later.",
+  "@phonePin.limitedLater": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): error on the phone when the server refuses to check a PIN because of too many tries, and the wait is unknown. The tries can come from another device, so don't say the PINs were incorrect.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.limitedMinutes": "{count, plural, one {Too many tries. Try again in # minute.} other {Too many tries. Try again in # minutes.}}",
+  "@phonePin.limitedMinutes": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): error on the phone when the server refuses to check a PIN because of too many tries. The tries can come from another device, so don't say the PINs were incorrect. {count}: minutes until a PIN can be tried again, 1 or more.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.requestFailed": "Couldn’t get an answer from the server. Check your connection, then try again.",
+  "@phonePin.requestFailed": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): error on the phone when the request couldn't be loaded or the PIN couldn't be checked.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.title": "Unlock {profile}",
+  "@phonePin.title": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): title of the phone's keypad screen. {profile}: the name of the profile chosen on the TV.",
+    "placeholders": {
+      "profile": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.tv.body": "Open Silo on a phone on this network, or scan the code.",
+  "@phonePin.tv.body": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): text under the QR code beside the TV's PIN keypad.",
+    "x-platforms": [
+      "apple",
+      "android"
+    ]
+  },
+  "phonePin.tv.bodyScan": "Scan the code to enter the PIN there.",
+  "@phonePin.tv.bodyScan": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): text under the QR code beside the TV's PIN keypad, on a TV that phones can't find by themselves. \"There\" is on the phone.",
+    "x-platforms": [
+      "roku"
+    ]
+  },
+  "phonePin.tv.codeLabel": "QR code for entering the PIN on your phone",
+  "@phonePin.tv.codeLabel": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): screen reader label of the QR code beside the TV's PIN keypad.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "phonePin.tv.title": "Or use your phone",
+  "@phonePin.tv.title": {
+    "description": "Phone PIN entry (a phone enters a profile's PIN for a TV waiting at its PIN prompt): title under the QR code beside the TV's PIN keypad.",
+    "x-platforms": [
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
   "picker.add": "Add",
   "@picker.add": {
     "description": "Short button label on the phone's profile and account picker for adding a new entry. Opens a choice of adding a server, account or profile.",
