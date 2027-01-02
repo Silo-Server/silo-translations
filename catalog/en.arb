@@ -153924,6 +153924,120 @@
       "web"
     ]
   },
+  "web.admin.tv.live.guide.scope.added": "Just added",
+  "@web.admin.tv.live.guide.scope.added": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: beside the tuner or playlist that was added in the step before, in the list of sources to select.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.all": "All sources",
+  "@web.admin.tv.live.guide.scope.all": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: choice that lets the guide provide listings for the channels of every tuner and playlist. Also shown beside a guide in the list of guide sources.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.allHelp": "Matches channels from every tuner and playlist, including ones you add later.",
+  "@web.admin.tv.live.guide.scope.allHelp": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: under the “All sources” choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.chosen": "{count, plural, one {{count_text} selected} other {{count_text} selected}}",
+  "@web.admin.tv.live.guide.scope.chosen": {
+    "description": "Web admin, Live TV sources, guide source form: how many sources (tuners and playlists, not channels) are ticked in the list the guide is limited to. {count} is the number of selected sources and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.count": "{count, plural, one {{count_text} source} other {{count_text} sources}}",
+  "@web.admin.tv.live.guide.scope.count": {
+    "description": "Web admin, Live TV sources, list of guide sources: how many tuners and playlists a guide is limited to, when there are too many to name. {count} is the number of sources and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.find": "Search sources",
+  "@web.admin.tv.live.guide.scope.find": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: label and placeholder of the search box over a long list of tuners and playlists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.gone": "Deleted source",
+  "@web.admin.tv.live.guide.scope.gone": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: in place of the name of a selected tuner or playlist that no longer exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.legend": "Sources this guide serves",
+  "@web.admin.tv.live.guide.scope.legend": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: heading of the choice between all channel sources and only some of them. A source is a tuner or a playlist. Also names this setting in the notice of what another administrator changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.noMatch": "No matching sources.",
+  "@web.admin.tv.live.guide.scope.noMatch": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: in the list of tuners and playlists when none matches the search.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.none": "This guide serves no source, so it matches no channels. The sources it was limited to were deleted. Select other sources or choose “All sources”.",
+  "@web.admin.tv.live.guide.scope.none": {
+    "description": "Web admin, Live TV sources, guide source page: warning when every tuner and playlist the guide was limited to has been deleted. “All sources” is the choice web.admin.tv.live.guide.scope.all.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.noneShort": "Serves no source, so it matches no channels",
+  "@web.admin.tv.live.guide.scope.noneShort": {
+    "description": "Web admin, Live TV sources, list of guide sources: warning under a guide when every tuner and playlist it was limited to has been deleted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.required": "Select at least one source.",
+  "@web.admin.tv.live.guide.scope.required": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: error when “Only these sources” is chosen and no source is selected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.some": "Only these sources",
+  "@web.admin.tv.live.guide.scope.some": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: choice that limits the guide to the tuners and playlists selected in the list under it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.guide.scope.someHelp": "Matches channels only from the sources you select. For those channels, this guide goes before guides that serve all sources.",
+  "@web.admin.tv.live.guide.scope.someHelp": {
+    "description": "Web admin, Live TV sources, add guide dialog and guide source page: under the “Only these sources” choice. “Goes before” means its listings are used first when both guides have the channel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.live.held.again": "Held since {since}. Stays held until a refresh returns within bounds, the address changes, or you apply it manually.",
   "@web.admin.tv.live.held.again": {
     "description": "Web admin, Live TV sources and guide sources, status panel: since when the source has been held, and what ends a hold. {since}: the date and time of the first held refresh.",
@@ -154253,6 +154367,13 @@
   "web.admin.tv.live.mapping.noGuideSources": "Add a guide source first.",
   "@web.admin.tv.live.mapping.noGuideSources": {
     "description": "Web admin, Live TV sources, channel dialog: the choice is off because no guide source exists.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.mapping.noServingGuide": "No enabled guide serves this source. Change which sources a guide serves, or add a guide.",
+  "@web.admin.tv.live.mapping.noServingGuide": {
+    "description": "Web admin, Live TV sources, channel dialog: the choice to pick a guide channel is off because every enabled guide is limited to other tuners or playlists.",
     "x-platforms": [
       "web"
     ]
