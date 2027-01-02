@@ -17673,6 +17673,22 @@
   "@error.validation_failed": {
     "description": "Error message shown when the server answers with the v2 problem type `validation_failed` (server title: \"Validation failed\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
   },
+  "error.watch_party_guest_ended": "Your place in this party has ended.",
+  "@error.watch_party_guest_ended": {
+    "description": "Error message shown when the server answers with the v2 problem type `watch_party_guest_ended` (server title: \"Watch Party guest ended\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
+  "error.watch_party_guest_limit": "This party has reached its guest limit.",
+  "@error.watch_party_guest_limit": {
+    "description": "Error message shown when the server answers with the v2 problem type `watch_party_guest_limit` (server title: \"Watch Party guest limit\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
+  "error.watch_party_guest_not_ready": "The host isn't playing anything yet.",
+  "@error.watch_party_guest_not_ready": {
+    "description": "Error message shown when the server answers with the v2 problem type `watch_party_guest_not_ready` (server title: \"Watch Party not ready\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
+  "error.watch_party_invite_invalid": "This invitation is no longer valid.",
+  "@error.watch_party_invite_invalid": {
+    "description": "Error message shown when the server answers with the v2 problem type `watch_party_invite_invalid` (server title: \"Watch Party invitation invalid\"). Clients show it instead of the server's English detail in a translated interface, so it must make sense on its own, without the request's specifics."
+  },
   "errors.apple.accountStore.ownerChanged": "The active server changed before sign-in could be saved.",
   "@errors.apple.accountStore.ownerChanged": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error after signing in when the user switched server before the account was stored.",
@@ -64413,9 +64429,9 @@
       }
     }
   },
-  "watchParty.next.everyone": "Everyone",
+  "watchParty.next.everyone": "All members",
   "@watchParty.next.everyone": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Apple, Android and Roku: short value of the Watch Party playback policy where all members (people with an account), and not only the host, can play, pause, seek and skip intros. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64453,9 +64469,9 @@
       "roku"
     ]
   },
-  "watchParty.next.legacy": "Guests can play and pause",
+  "watchParty.next.legacy": "Members can play and pause",
   "@watchParty.next.legacy": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Watch Party on web, Apple, Android and Roku. Playback policy in the room and player: members (people with an account who are not the host) can play and pause for everyone. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64546,9 +64562,9 @@
       }
     }
   },
-  "watchParty.next.sharedControls": "Everyone can play, pause, seek and skip intros",
+  "watchParty.next.sharedControls": "Members can play, pause, seek and skip intros",
   "@watchParty.next.sharedControls": {
-    "description": "Watch Party on web, Apple, Android and Roku. Host and guest playback permissions in the room and player.",
+    "description": "Watch Party on web, Apple, Android and Roku. Playback policy in the room and player: members (people with an account who are not the host) can play, pause, seek and skip intros for everyone. Guests who joined without an account never can.",
     "x-platforms": [
       "web",
       "apple",
@@ -64643,9 +64659,9 @@
   "@watchParty.options.everyoneVotes": {
     "description": "Option where members vote on the next title: in the Watch Party options dialog on Roku, Android phone and TV, in party options on Apple iPhone, iPad and Apple TV, and on web in the Watch Together start sheet, hub and room status strip."
   },
-  "watchParty.options.guestsPlayPause": "Guests can play and pause",
+  "watchParty.options.guestsPlayPause": "Members can play and pause",
   "@watchParty.options.guestsPlayPause": {
-    "description": "Roku and Android TV: option in the options dialog: guests can play and pause for everyone. Apple TV: same value in the party options overlay.",
+    "description": "Roku and Android TV: option in the options dialog: members (people with an account who are not the host) can play and pause for everyone. Apple TV: same value in the party options overlay.",
     "x-platforms": [
       "apple",
       "android",
@@ -64660,9 +64676,9 @@
       "android"
     ]
   },
-  "watchParty.options.hostAndGuests": "Host and guests",
+  "watchParty.options.hostAndGuests": "Host and members",
   "@watchParty.options.hostAndGuests": {
-    "description": "Phone: Watch Party options menu, Play & pause value and choice letting guests play and pause too. Apple (iPhone, iPad): same choice and value in the lobby's party options menu.",
+    "description": "Phone: Watch Party options menu, Play & pause value and choice letting members (people with an account who are not the host) play and pause too. Apple (iPhone, iPad): same choice and value in the lobby's party options menu.",
     "x-platforms": [
       "apple",
       "android"
@@ -66825,6 +66841,13 @@
   "web.admin.access.groups.streams.maxTranscodes": "Max transcodes",
   "@web.admin.access.groups.streams.maxTranscodes": {
     "description": "Web: admin Access Groups page, group editor: label of the concurrent transcode limit field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.partyGuestsDescription": "Members may invite people without an account to parties they host.",
+  "@web.admin.access.groups.streams.partyGuestsDescription": {
+    "description": "Web: admin Access Groups page, group editor: help under the switch that lets members invite Watch Party guests.",
     "x-platforms": [
       "web"
     ]
@@ -84312,6 +84335,21 @@
       "web"
     ]
   },
+  "web.admin.common.partyGuestOf": "{name} · guest of {host}",
+  "@web.admin.common.partyGuestOf": {
+    "description": "Admin activity and playback history: who watched, for a Watch Party guest without an account. {name}: the guest’s name; {host}: the host’s username.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.policy.changedConflict": "The policy changed. Your draft and original revision are kept. Review the current policy before submitting a new change.",
   "@web.admin.common.policy.changedConflict": {
     "description": "Web admin, policy editor: message when someone else changed the policy and the save was refused.",
@@ -84327,6 +84365,20 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.policy.partyGuests": "Invite Watch Party guests",
+  "@web.admin.common.policy.partyGuests": {
+    "description": "Admin user and access group policy: label of the permission to invite people without an account to a Watch Party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.policy.partyGuestsHelp": "Lets this person invite people without an account to parties they host.",
+  "@web.admin.common.policy.partyGuestsHelp": {
+    "description": "Admin user policy: help under the permission to invite Watch Party guests.",
     "x-platforms": [
       "web"
     ]
@@ -113295,6 +113347,41 @@
   "web.admin.nodes.unit.staleSample": "Stale resource sample",
   "@web.admin.nodes.unit.staleSample": {
     "description": "Web admin, Stream Nodes page: Load block of a node answering with an old resource sample.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.playback.partyGuests.enabled": "Allow guests without an account",
+  "@web.admin.playback.partyGuests.enabled": {
+    "description": "Admin playback settings, Watch Party guests group: switch label.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.playback.partyGuests.enabledHelp": "A party's host can send links that let someone watch that party only. Guest streams count toward the host's limits. Once this is on, everyone can invite guests unless you turn that off for their access group or account. If you run several Silo servers together, update all of them before turning this on.",
+  "@web.admin.playback.partyGuests.enabledHelp": {
+    "description": "Admin playback settings, Watch Party guests group: help under the switch.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.playback.partyGuests.max": "Guests per party",
+  "@web.admin.playback.partyGuests.max": {
+    "description": "Admin playback settings, Watch Party guests group: number field label.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.playback.partyGuests.maxHelp": "Unused links for one person count.",
+  "@web.admin.playback.partyGuests.maxHelp": {
+    "description": "Admin playback settings, Watch Party guests group: help under the number field. Unused guest links count toward the number.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.playback.partyGuests.title": "Watch Party guests",
+  "@web.admin.playback.partyGuests.title": {
+    "description": "Admin playback settings, Watch Party guests group: group heading.",
     "x-platforms": [
       "web"
     ]
@@ -196471,6 +196558,290 @@
       "web"
     ]
   },
+  "web.partyGuest.documentTitle": "Watch Party",
+  "@web.partyGuest.documentTitle": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: browser tab title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.comeBack": "To come back, open your link again or ask the host for a new one.",
+  "@web.partyGuest.ended.comeBack": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: shown to a guest after they left on their own, and before they leave in the box that asks them to confirm. A link for one person no longer works, a link for anyone does.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.newLink": "To come back, ask the host for a new link.",
+  "@web.partyGuest.ended.newLink": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: text under the title after the guest’s place ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.partyOver": "The party has ended",
+  "@web.partyGuest.ended.partyOver": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title after the party ended.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.removed": "You were removed from the party",
+  "@web.partyGuest.ended.removed": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title after the host or an administrator removed the guest.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.title": "You've left the party",
+  "@web.partyGuest.ended.title": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title after leaving.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.ended.unavailable": "Guest access is no longer available",
+  "@web.partyGuest.ended.unavailable": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title when their access ended: guest access was turned off, their place expired, the host may no longer invite guests, or the reason is unknown.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.invalid.body": "It may have expired or been used already. Ask the host for a new one.",
+  "@web.partyGuest.invalid.body": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: text shown for a used, expired or wrong link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.invalid.return": "Return to your party",
+  "@web.partyGuest.invalid.return": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button under the text for a used, expired or wrong link, for someone who is already a guest in another party in this browser. Opens that party again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.invalid.title": "This link doesn't work",
+  "@web.partyGuest.invalid.title": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title shown for a used, expired or wrong link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.body": "You don't need an account. {host} controls playback.",
+  "@web.partyGuest.join.body": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: text under the join title. {host}: the host’s name.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.busy": "Too many attempts. Wait a minute, then try again.",
+  "@web.partyGuest.join.busy": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error when the server refused the request because of too many attempts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.failed": "Couldn't join. Check your connection and try again.",
+  "@web.partyGuest.join.failed": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error when joining failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.full": "This party is full. If the host makes room, they may need to send you a new link.",
+  "@web.partyGuest.join.full": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error when the party already has as many guests as the server allows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.name": "Your name",
+  "@web.partyGuest.join.name": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: label of the name field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.nameHint": "Everyone in the party sees this name.",
+  "@web.partyGuest.join.nameHint": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: hint under the name field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.nameInvalid": "Enter a name with 1 to 40 characters.",
+  "@web.partyGuest.join.nameInvalid": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error under the name field when the name is empty, too long or refused.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.replaceBody": "You're a guest in another party in this browser. Joining this one ends that.",
+  "@web.partyGuest.join.replaceBody": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: text of the confirmation when this browser is already a guest elsewhere.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.replaceTitle": "Leave your current party?",
+  "@web.partyGuest.join.replaceTitle": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title of the confirmation when this browser is already a guest elsewhere.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.submit": "Join",
+  "@web.partyGuest.join.submit": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button that joins the party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.join.title": "Join {host}’s Watch Party",
+  "@web.partyGuest.join.title": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title of the join form. {host}: the host’s name.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.leave": "Leave party",
+  "@web.partyGuest.leave": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button that leaves the party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.leaveTitle": "Leave the party?",
+  "@web.partyGuest.leaveTitle": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title of the confirmation for leaving the party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.lobby.hostAway": "{host} lost connection. Waiting for them to come back.",
+  "@web.partyGuest.lobby.hostAway": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: waiting screen while the host is disconnected. {host}: the host’s name.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.lobby.people": "In the party",
+  "@web.partyGuest.lobby.people": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: heading of the list of people in the party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.lobby.reconnecting": "Reconnecting to the party",
+  "@web.partyGuest.lobby.reconnecting": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: status while the connection to the party is being restored.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.lobby.upNext": "Next one starts soon",
+  "@web.partyGuest.lobby.upNext": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: waiting screen between two episodes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.lobby.waiting": "Waiting for {host} to start",
+  "@web.partyGuest.lobby.waiting": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title of the waiting screen. {host}: the host’s name.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.player.hostLimit": "{host} has no streams left. Ask them to stop one, then try again.",
+  "@web.partyGuest.player.hostLimit": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: error when the host’s stream limit is reached. {host}: the host’s name.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.player.retry": "Try again",
+  "@web.partyGuest.player.retry": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button that starts the video again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.player.starting": "Joining the video",
+  "@web.partyGuest.player.starting": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: shown while the video loads.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.player.tapToStart": "Tap to watch",
+  "@web.partyGuest.player.tapToStart": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button shown when the browser blocked the video from starting by itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.player.unplayable": "Couldn't play the video",
+  "@web.partyGuest.player.unplayable": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title when playback could not start or stopped with an error. The reason may be shown below it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.replaced": "You're watching in another tab",
+  "@web.partyGuest.replaced": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title shown in a tab whose place was taken over by another tab.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.unreachable.body": "Check your connection and try again.",
+  "@web.partyGuest.unreachable.body": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: text shown when the server did not answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.unreachable.title": "Couldn't open the party",
+  "@web.partyGuest.unreachable.title": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: title shown when the server did not answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.partyGuest.useHere": "Watch here",
+  "@web.partyGuest.useHere": {
+    "description": "Web page where someone without an account joins and watches a Watch Party: button that moves the party to this tab.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.person.age": "{age, plural, one {# year old} other {# years old}}",
   "@web.person.age": {
     "description": "Web: badge on a person page with a living person's age. {age}: the age in years.",
@@ -200416,7 +200787,7 @@
   },
   "web.player.watchTogether.allowPause": "Allow Pause",
   "@web.player.watchTogether.allowPause": {
-    "description": "Web player: host button in the Watch Party panel that lets guests pause and resume playback.",
+    "description": "Web player: host button in the Watch Party panel that lets members (people with an account who are not the host) pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -200498,9 +200869,9 @@
       "web"
     ]
   },
-  "web.player.watchTogether.policy.guestsCanPause": "Guests can pause & resume",
+  "web.player.watchTogether.policy.guestsCanPause": "Members can pause & resume",
   "@web.player.watchTogether.policy.guestsCanPause": {
-    "description": "Web player: Watch Party panel line for the host when guests may pause and resume playback.",
+    "description": "Web player: Watch Party panel line for the host when members (people with an account who are not the host) may pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -226513,9 +226884,9 @@
       "web"
     ]
   },
-  "web.watchTogether.actions.guestControlOn": "Guests can now pause and resume",
+  "web.watchTogether.actions.guestControlOn": "Members can now pause and resume",
   "@web.watchTogether.actions.guestControlOn": {
-    "description": "Web Watch Party room page and player panel: toast after the host let guests pause and resume playback.",
+    "description": "Web Watch Party room page and player panel: toast after the host let members (people with an account who are not the host) pause and resume playback.",
     "x-platforms": [
       "web"
     ]
@@ -226738,7 +227109,7 @@
   },
   "web.watchTogether.activity.policy": "{who} set {policy}",
   "@web.watchTogether.activity.policy": {
-    "description": "Web Watch Party room, activity feed: the host changed the playback policy. {who}: the host's name; {policy}: the new policy, such as \"guests can pause\".",
+    "description": "Web Watch Party room, activity feed: the host changed the playback policy. {who}: the host's name; {policy}: the new policy, such as \"members can pause\" (members are people with an account who are not the host).",
     "placeholders": {
       "who": {
         "type": "String"
@@ -227230,9 +227601,9 @@
       "web"
     ]
   },
-  "web.watchTogether.common.policyGuestPlayPause": "guests can pause",
+  "web.watchTogether.common.policyGuestPlayPause": "members can pause",
   "@web.watchTogether.common.policyGuestPlayPause": {
-    "description": "Web Watch Party room: lowercase phrase for the playback policy that lets guests play and pause (activity feed line and the rail footer).",
+    "description": "Web Watch Party room: lowercase phrase for the playback policy that lets members (people with an account who are not the host) play and pause (activity feed line and the rail footer).",
     "x-platforms": [
       "web"
     ]
@@ -227430,6 +227801,255 @@
   "web.watchTogether.endDialog.title": "End watch party?",
   "@web.watchTogether.endDialog.title": {
     "description": "Web Watch Party end confirmation (room page and player panel): dialog title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.anyone": "Anyone with the link",
+  "@web.watchTogether.guests.anyone": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: choice of who can use the new link. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.anyoneHint": "People can join until the party is full.",
+  "@web.watchTogether.guests.anyoneHint": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: line under the choice “Anyone with the link”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.away": "Away",
+  "@web.watchTogether.guests.away": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: state of a guest whose browser is not connected.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.badge": "Guest",
+  "@web.watchTogether.guests.badge": {
+    "description": "Web Watch Party: badge next to the name of someone without an account, in the room, the player panel, the guest's own lobby and the invite dialog. Also used as their name in admin activity when it is unknown. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.connected": "In the party",
+  "@web.watchTogether.guests.connected": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: state of a guest who is in the room but not watching a video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.copy": "Copy link",
+  "@web.watchTogether.guests.copy": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that copies the new link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.copyFailed": "Copy this link now. You can't see it again.",
+  "@web.watchTogether.guests.copyFailed": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: shown with a new link that could not be copied automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.create": "Create guest link",
+  "@web.watchTogether.guests.create": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that creates a link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.createFailed": "Couldn't create a guest link",
+  "@web.watchTogether.guests.createFailed": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: error when creating a link failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.created": "Guest link copied. You can't see it again, so send it now.",
+  "@web.watchTogether.guests.created": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: shown after the new link was copied automatically.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.endFailed": "Couldn't remove the guest or link",
+  "@web.watchTogether.guests.endFailed": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: error when removing a guest or cancelling a link failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.help": "Guests watch this party in a browser. A link expires after 24 hours.",
+  "@web.watchTogether.guests.help": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: explanation under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.invite": "Invite a guest",
+  "@web.watchTogether.guests.invite": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that opens the dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.limit": "{count, plural, one {This party is full. It can have # guest, counting unused links for one person.} other {This party is full. It can have # guests, counting unused links for one person.}}",
+  "@web.watchTogether.guests.limit": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: shown when no more links can be created. {count}: the limit.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.link": "Guest link",
+  "@web.watchTogether.guests.link": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: label of the field showing the new link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.list": "Guests and links",
+  "@web.watchTogether.guests.list": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: heading of the list of guests and links.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.loadFailed": "Couldn't load the guests",
+  "@web.watchTogether.guests.loadFailed": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: error when the list could not be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.onePerson": "One person",
+  "@web.watchTogether.guests.onePerson": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: choice of who can use the new link. Keep it short.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.onePersonHint": "The link works once.",
+  "@web.watchTogether.guests.onePersonHint": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: line under the choice “One person”.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.openLink": "Link for anyone · expires {time}",
+  "@web.watchTogether.guests.openLink": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: row for a link that anyone who has it can use. {time}: formatted date and time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.qr": "QR code for the guest link",
+  "@web.watchTogether.guests.qr": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: screen reader text of the QR code that opens the new link.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.remove": "Remove",
+  "@web.watchTogether.guests.remove": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that removes a guest from the party.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.removeBody": "Their video stops, and the link they used stops working for everyone. To let others in, create a new one.",
+  "@web.watchTogether.guests.removeBody": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: text of the confirmation for removing a guest.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.removeLabel": "Remove {name}",
+  "@web.watchTogether.guests.removeLabel": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: screen reader text of the button that removes a guest. {name}: the guest’s name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.removeTitle": "Remove {name}?",
+  "@web.watchTogether.guests.removeTitle": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: title of the confirmation for removing a guest. {name}: the guest’s name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.replaces": "This replaces the link for anyone you made earlier. Guests who already joined stay.",
+  "@web.watchTogether.guests.replaces": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: note above the button that creates a link, when the party already has a link for anyone and the new one makes it stop working.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.revoke": "Cancel link",
+  "@web.watchTogether.guests.revoke": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: button that makes an unused link stop working.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.slots": "Guests use your streams. If you reach your limit, they can't start watching.",
+  "@web.watchTogether.guests.slots": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: note about the host’s own stream limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.title": "Guests without an account",
+  "@web.watchTogether.guests.title": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: dialog title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.unused": "Unused link for one person · expires {time}",
+  "@web.watchTogether.guests.unused": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: row for a link nobody used yet. {time}: formatted date and time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.watching": "Watching",
+  "@web.watchTogether.guests.watching": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: state of a guest who is watching the video.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.watchTogether.guests.who": "Who can use the link",
+  "@web.watchTogether.guests.who": {
+    "description": "Web Watch Party room, dialog where the host invites people who have no account: screen reader name of the choice between a link for one person and a link for anyone.",
     "x-platforms": [
       "web"
     ]
@@ -227817,9 +228437,9 @@
       "web"
     ]
   },
-  "web.watchTogether.inviteBar.guestsCanPause": "Guests can pause",
+  "web.watchTogether.inviteBar.guestsCanPause": "Members can pause",
   "@web.watchTogether.inviteBar.guestsCanPause": {
-    "description": "Web Watch Party room, invite bar: the host's switch label, and the guests' view of that policy.",
+    "description": "Web Watch Party room, invite bar: the host's switch label, and how members (people with an account who are not the host) see that policy.",
     "x-platforms": [
       "web"
     ]
@@ -227990,9 +228610,9 @@
       "web"
     ]
   },
-  "web.watchTogether.lobby.waitingGuest": "Waiting for a guest to join",
+  "web.watchTogether.lobby.waitingGuest": "Waiting for someone to join",
   "@web.watchTogether.lobby.waitingGuest": {
-    "description": "Web Watch Party room, lobby with a queued title: host caption when no guest is in the room.",
+    "description": "Web Watch Party room, lobby with a queued title: host caption when nobody else is in the room.",
     "x-platforms": [
       "web"
     ]
@@ -228324,9 +228944,9 @@
       "web"
     ]
   },
-  "web.watchTogether.readyCheck.title": "Guest ready check",
+  "web.watchTogether.readyCheck.title": "Ready check",
   "@web.watchTogether.readyCheck.title": {
-    "description": "Web Watch Party room, lobby: heading of the guest ready check.",
+    "description": "Web Watch Party room, lobby: heading of the list showing who is ready, both members with an account and guests without one.",
     "x-platforms": [
       "web"
     ]
@@ -228389,7 +229009,7 @@
   },
   "web.watchTogether.room.guestFooter": "Host: {host} · {policy}",
   "@web.watchTogether.room.guestFooter": {
-    "description": "Web Watch Party room rail footer, shown to guests. {host}: the host's name; {policy}: the playback policy, such as \"guests can pause\".",
+    "description": "Web Watch Party room rail footer, shown to members (people with an account who are not the host). {host}: the host's name; {policy}: the playback policy, such as \"members can pause\".",
     "placeholders": {
       "host": {
         "type": "String"
@@ -228688,9 +229308,9 @@
       "web"
     ]
   },
-  "web.watchTogether.startSheet.allowPause": "Allow guests to pause",
+  "web.watchTogether.startSheet.allowPause": "Allow members to pause",
   "@web.watchTogether.startSheet.allowPause": {
-    "description": "Web title detail page, start a party sheet: label of the switch that lets guests pause.",
+    "description": "Web title detail page, start a party sheet: label of the switch that lets members (people with an account who are not the host) pause.",
     "x-platforms": [
       "web"
     ]
@@ -228827,9 +229447,9 @@
       "web"
     ]
   },
-  "web.watchTogether.startSheet.policyFailed": "Room created, but guests can't pause yet. Change it from the room.",
+  "web.watchTogether.startSheet.policyFailed": "Room created, but members can't pause yet. Change it from the room.",
   "@web.watchTogether.startSheet.policyFailed": {
-    "description": "Web title detail page, start a party sheet: error toast when the party was created but the guests-can-pause setting failed.",
+    "description": "Web title detail page, start a party sheet: error toast when the party was created but the members-can-pause setting failed.",
     "x-platforms": [
       "web"
     ]
@@ -228848,7 +229468,7 @@
       "web"
     ]
   },
-  "web.watchTogether.startSheet.policyHostOnlyFailed": "Room created, but guests can still pause. Change it from the room.",
+  "web.watchTogether.startSheet.policyHostOnlyFailed": "Room created, but members can still pause. Change it from the room.",
   "@web.watchTogether.startSheet.policyHostOnlyFailed": {
     "description": "Web start a party sheet: error toast when the party was created but switching it to host-only control failed.",
     "x-platforms": [
