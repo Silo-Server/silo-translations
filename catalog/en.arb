@@ -38943,6 +38943,20 @@
       "android"
     ]
   },
+  "settings.audio.surroundDolby": "Dolby Only",
+  "@settings.audio.surroundDolby": {
+    "description": "Android TV Settings > Playback > Advanced: choice of the Surround Passthrough setting that sends Dolby soundtracks to the sound system as they are and never sends DTS. Dolby is a brand name.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.surroundDolbyDetail": "Sends Dolby formats and converts DTS. Choose this if DTS videos have no sound.",
+  "@settings.audio.surroundDolbyDetail": {
+    "description": "Android TV Settings > Playback > Advanced: line under the Dolby Only choice in the Surround Passthrough picker. DTS soundtracks are converted to Dolby or decoded on this device. Dolby and DTS are audio format names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.audio.surroundDtsCore": "DTS Core Only",
   "@settings.audio.surroundDtsCore": {
     "description": "Android TV Settings > Playback > Advanced: choice of the Surround Passthrough setting that sends only the standard DTS part (the core) of a DTS-HD soundtrack. DTS is an audio format name.",
