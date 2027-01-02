@@ -156280,6 +156280,219 @@
       "web"
     ]
   },
+  "web.admin.tv.pictures.clear": "Clear saved pictures",
+  "@web.admin.tv.pictures.clear": {
+    "description": "Web admin, Live TV settings, Guide pictures section: button, and the button that confirms it: removes every saved guide picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.clearDescription": "Silo saves each picture again the next time someone sees it.",
+  "@web.admin.tv.pictures.clearDescription": {
+    "description": "Web admin, Live TV settings, Guide pictures section: text of the dialog that confirms removing every saved guide picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.clearFailed": "Could not clear the saved pictures.",
+  "@web.admin.tv.pictures.clearFailed": {
+    "description": "Web admin, Live TV settings, Guide pictures section: message when removing the saved guide pictures failed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.clearTitle": "Clear saved pictures?",
+  "@web.admin.tv.pictures.clearTitle": {
+    "description": "Web admin, Live TV settings, Guide pictures section: title of the dialog that confirms removing every saved guide picture.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.cleared": "Saved pictures cleared.",
+  "@web.admin.tv.pictures.cleared": {
+    "description": "Web admin, Live TV settings, Guide pictures section: message after every saved guide picture was removed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.folder": "Folder",
+  "@web.admin.tv.pictures.folder": {
+    "description": "Web admin, Live TV settings, Guide pictures section: label of a text field: the folder on the server's disk where guide pictures are saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.folderHelp": "Leave blank for the default. Otherwise, choose a folder that only this Silo installation uses and only its user can write to. In Docker, put it on a mapped volume to keep pictures when the container is recreated.",
+  "@web.admin.tv.pictures.folderHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under the folder field. \"Its user\" is the system account Silo runs as: Silo refuses a folder that a group or others can write to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.folderTemporary": "Silo couldn’t open the folder. Pictures are in a temporary folder and will be lost when Silo restarts.",
+  "@web.admin.tv.pictures.folderTemporary": {
+    "description": "Web admin, Live TV settings, Guide pictures section: warning under the folder field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.heading": "Guide pictures",
+  "@web.admin.tv.pictures.heading": {
+    "description": "Web admin, Live TV settings, Guide pictures section: section heading. The section decides where Silo saves the program pictures that TV guides name, and how much space they may take.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.headingDescription": "Program pictures from your TV guides. Virtual channels use library artwork instead.",
+  "@web.admin.tv.pictures.headingDescription": {
+    "description": "Web admin, Live TV settings, Guide pictures section: one sentence under the section heading.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.limit": "Storage limit",
+  "@web.admin.tv.pictures.limit": {
+    "description": "Web admin, Live TV settings, Guide pictures section: label of a number field, in megabytes: how much space saved guide pictures may take.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.limitBucketHelp": "The least recently used pictures are removed first. A new limit can take about an hour to apply.",
+  "@web.admin.tv.pictures.limitBucketHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under the storage limit when the storage bucket is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.limitHelp": "The least recently used pictures are removed first.",
+  "@web.admin.tv.pictures.limitHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under the storage limit.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.loadFailed": "Could not load the saved pictures.",
+  "@web.admin.tv.pictures.loadFailed": {
+    "description": "Web admin, Live TV settings, Guide pictures section: shown in place of the space used when the server could not be read. A \"Try again\" button follows.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.notRunning": "This server isn’t saving guide pictures. It has no live channels, or couldn’t open a folder.",
+  "@web.admin.tv.pictures.notRunning": {
+    "description": "Web admin, Live TV settings, Guide pictures section: shown in place of the space used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.restartNeeded": "Restart Silo to start using the new location.",
+  "@web.admin.tv.pictures.restartNeeded": {
+    "description": "Web admin, Live TV settings, Guide pictures section: warning under \"Save pictures to\" when a saved change of storage or folder is not in use yet.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.saving": "Save guide pictures",
+  "@web.admin.tv.pictures.saving": {
+    "description": "Web admin, Live TV settings, Guide pictures section: label of a choice of when pictures are saved: \"When viewed\" or \"Ahead of time\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.savingAhead": "Ahead of time",
+  "@web.admin.tv.pictures.savingAhead": {
+    "description": "Web admin, Live TV settings, Guide pictures section: choice for when a picture is saved: before anyone sees it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.savingBucketHelp": "Pictures in a storage bucket are saved only when viewed, to keep requests low.",
+  "@web.admin.tv.pictures.savingBucketHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under \"Save guide pictures\" when the storage bucket is chosen, which leaves one choice.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.savingHelp": "Ahead of time also saves pictures for programs in the next 24 hours.",
+  "@web.admin.tv.pictures.savingHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under \"Save guide pictures\". \"Ahead of time\" is the name of a choice and must match its translation.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.savingViewed": "When viewed",
+  "@web.admin.tv.pictures.savingViewed": {
+    "description": "Web admin, Live TV settings, Guide pictures section: choice for when a picture is saved: the first time someone sees it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storage": "Save pictures to",
+  "@web.admin.tv.pictures.storage": {
+    "description": "Web admin, Live TV settings, Guide pictures section: label of a choice between \"On this server\" and \"Storage bucket\".",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storageBucket": "Storage bucket",
+  "@web.admin.tv.pictures.storageBucket": {
+    "description": "Web admin, Live TV settings, Guide pictures section: choice for where pictures are saved: the object storage bucket (S3) that artwork is kept in.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storageBucketGone": "Artwork is no longer in a storage bucket, so guide pictures are saved on this server.",
+  "@web.admin.tv.pictures.storageBucketGone": {
+    "description": "Web admin, Live TV settings, Guide pictures section: warning under \"Save pictures to\" when the saved choice is the bucket but there is none.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storageHelp": "A storage bucket is meant for setups with several servers. Your storage provider may charge for requests.",
+  "@web.admin.tv.pictures.storageHelp": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under \"Save pictures to\" when the bucket can be chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storageNoBucket": "Set up a storage bucket for artwork to save guide pictures there too.",
+  "@web.admin.tv.pictures.storageNoBucket": {
+    "description": "Web admin, Live TV settings, Guide pictures section: help under \"Save pictures to\" when no storage bucket can be chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.storageServer": "On this server",
+  "@web.admin.tv.pictures.storageServer": {
+    "description": "Web admin, Live TV settings, Guide pictures section: choice for where pictures are saved: a folder on the server's own disk.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.used": "Space used",
+  "@web.admin.tv.pictures.used": {
+    "description": "Web admin, Live TV settings, Guide pictures section: label of a row that says how much space saved guide pictures take.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.pictures.usedValue": "{size} in {count, plural, one {# picture} other {# pictures}}",
+  "@web.admin.tv.pictures.usedValue": {
+    "description": "Web admin, Live TV settings, Guide pictures section: the space saved guide pictures take and how many there are, such as \"120 MB in 840 pictures\".",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "120 MB"
+      },
+      "count": {
+        "type": "int",
+        "example": "840"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.rule.collection.help": "Choose a library collection, not a channel collection.",
   "@web.admin.tv.rule.collection.help": {
     "description": "Web admin: TV channel editor, schedule rule card: help under the library collection picker.",
