@@ -119407,6 +119407,13 @@
       "web"
     ]
   },
+  "web.admin.sessions.playback.action.remoteControl": "Remote Control…",
+  "@web.admin.sessions.playback.action.remoteControl": {
+    "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): menu item that opens the dialog for seeking, changing volume and choosing audio or subtitle tracks on the player.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.sessions.playback.action.resume": "Resume",
   "@web.admin.sessions.playback.action.resume": {
     "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): menu item that resumes a paused player.",
@@ -119456,6 +119463,18 @@
       "action": {
         "type": "String"
       },
+      "reason": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.failure.remoteNotApplied": "The change was not applied: {reason}",
+  "@web.admin.sessions.playback.failure.remoteNotApplied": {
+    "description": "Web: admin playback session Remote Control dialog: error toast when the server refused a seek, volume or track change because the session changed first. {reason}: the server's explanation, or the text of web.admin.sessions.playback.failure.conflictReason when it sent none.",
+    "placeholders": {
       "reason": {
         "type": "String"
       }
@@ -119551,6 +119570,112 @@
       "web"
     ]
   },
+  "web.admin.sessions.playback.remote.apply": "Apply",
+  "@web.admin.sessions.playback.remote.apply": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): button that sends the volume, audio track or subtitle choice next to it to the player.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.audioTrack": "Audio Track",
+  "@web.admin.sessions.playback.remote.audioTrack": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): label of the audio track picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.description": "Control playback for {name}. Players that don't support a control refuse it.",
+  "@web.admin.sessions.playback.remote.description": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): text under the title. {name}: the user watching, or web.admin.sessions.playback.messageDialog.userFallback.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.position": "Position",
+  "@web.admin.sessions.playback.remote.position": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): label of the field for the time to jump to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.positionPlaceholder": "h:mm:ss",
+  "@web.admin.sessions.playback.remote.positionPlaceholder": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): placeholder of the position field showing the time format (hours:minutes:seconds). Keep the separators as colons.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.seek": "Seek",
+  "@web.admin.sessions.playback.remote.seek": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): button that moves the player to the entered position.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.subtitleOff": "Off",
+  "@web.admin.sessions.playback.remote.subtitleOff": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): subtitle picker option that turns subtitles off.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.subtitleTrack": "Subtitles",
+  "@web.admin.sessions.playback.remote.subtitleTrack": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): label of the subtitle track picker.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.title": "Remote Control",
+  "@web.admin.sessions.playback.remote.title": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): dialog title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.trackNumber": "Track {number}",
+  "@web.admin.sessions.playback.remote.trackNumber": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): name of an audio or subtitle track with no language or title. {number}: the track position, starting at 1.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.tracksUnavailable": "Silo couldn't list this file's tracks. Enter a track number; for subtitles, 0 turns them off.",
+  "@web.admin.sessions.playback.remote.tracksUnavailable": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): note shown when the file's tracks could not be loaded and the pickers become number fields.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.volume": "Volume",
+  "@web.admin.sessions.playback.remote.volume": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): label and accessible name of the volume slider.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.remote.volumeValue": "{percent}%",
+  "@web.admin.sessions.playback.remote.volumeValue": {
+    "description": "Web: admin playback session Remote Control dialog (Activity page and dashboard Recent Activity widget): the selected volume next to the slider. {percent}: whole number from 0 to 100.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.sessions.playback.toast.messageReplayed": "Your earlier message request was already accepted. Send again to send a new message.",
   "@web.admin.sessions.playback.toast.messageReplayed": {
     "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): toast when the server says the same message was already accepted earlier.",
@@ -119589,6 +119714,34 @@
   "web.admin.sessions.playback.toast.pauseSent": "Pause command sent",
   "@web.admin.sessions.playback.toast.pauseSent": {
     "description": "Web: admin playback session actions menu (Activity page and dashboard Recent Activity widget): toast after the pause command reached the player.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.toast.remoteApplied": "The player applied the change.",
+  "@web.admin.sessions.playback.toast.remoteApplied": {
+    "description": "Web: admin playback session Remote Control dialog: success toast when the player confirmed it applied a seek, volume or track change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.toast.remoteRejected": "The player refused the change. It may not support this control.",
+  "@web.admin.sessions.playback.toast.remoteRejected": {
+    "description": "Web: admin playback session Remote Control dialog: error toast when the player refused a seek, volume or track change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.toast.remoteReplayed": "Your earlier request was already accepted. Apply again to send a new one.",
+  "@web.admin.sessions.playback.toast.remoteReplayed": {
+    "description": "Web: admin playback session Remote Control dialog: toast when the server recognised a repeated request it had already accepted.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.sessions.playback.toast.remoteUnconfirmed": "The player didn't confirm the change. It may not support this control.",
+  "@web.admin.sessions.playback.toast.remoteUnconfirmed": {
+    "description": "Web: admin playback session Remote Control dialog: warning toast when the command was delivered but the player never reported whether it applied it.",
     "x-platforms": [
       "web"
     ]
