@@ -17362,6 +17362,10 @@
   "@error.field.duplicate": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `duplicate`: the value, such as a name, is already taken by another item of the same kind. Clients show it instead of the server's English detail in a translated interface."
   },
+  "error.field.guide_source_limit": "Your server has as many guide sources as its settings allow.",
+  "@error.field.guide_source_limit": {
+    "description": "Error shown when the server reports the field-error code `guide_source_limit`: a new guide source (program guide file) was refused because the server already has as many as its limit allows. Clients show it instead of the server's English detail in a translated interface, where the limit itself is not known, so it names no number. On the web a link to the settings page follows it."
+  },
   "error.field.invalid": "This value isn’t valid.",
   "@error.field.invalid": {
     "description": "Error shown next to or about one request field when the server reports the field-error code `invalid`. Clients show it instead of the server's English detail in a translated interface."
@@ -17385,6 +17389,10 @@
   "error.field.key_enrolled": "This key is already in use on this server.",
   "@error.field.key_enrolled": {
     "description": "Field error shown for the v2 field-error code `key_enrolled`: a public key the Silo app tried to enroll is already enrolled on this server, so the app makes a new key. Clients show it instead of the server's English detail."
+  },
+  "error.field.live_source_limit": "Your server has as many channel sources as its settings allow.",
+  "@error.field.live_source_limit": {
+    "description": "Error shown when the server reports the field-error code `live_source_limit`: a new channel source (tuner or playlist) was refused because the server already has as many as its limit allows. Clients show it instead of the server's English detail in a translated interface, where the limit itself is not known, so it names no number. On the web a link to the settings page follows it."
   },
   "error.field.malformed_form": "The upload couldn’t be read.",
   "@error.field.malformed_form": {
@@ -152652,6 +152660,13 @@
       "web"
     ]
   },
+  "web.admin.tv.live.channels.guideRefreshRunning": "Guide refresh is still running. Listings appear when it finishes.",
+  "@web.admin.tv.live.channels.guideRefreshRunning": {
+    "description": "Web admin, a source's channels: notification after Refresh guide now, when the page stopped waiting while the server still refreshes the guide sources. It is not a failure.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.live.channels.guideRefreshed": "Guide refreshed",
   "@web.admin.tv.live.channels.guideRefreshed": {
     "description": "Web admin, Live TV sources: toast after the guide sources were refreshed.",
@@ -154532,6 +154547,66 @@
       "web"
     ]
   },
+  "web.admin.tv.live.new.limit.guides": "{count, plural, one {Your server allows {count_text} guide source. <link>Raise the limit in settings</link> to add more.} other {Your server allows {count_text} guide sources. <link>Raise the limit in settings</link> to add more.}}",
+  "@web.admin.tv.live.new.limit.guides": {
+    "description": "Web admin, Live TV, Add guide source dialog: the server refused a new guide source because it already has as many as its limit allows. {count} is the limit and selects the plural. {count_text} is that number formatted for display. Keep the <link> tag; it opens the settings page in a new tab.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.new.limit.guidesMost": "{count, plural, one {Your server allows {count_text} guide source, the most Silo supports. Remove one to add another.} other {Your server allows {count_text} guide sources, the most Silo supports. Remove one to add another.}}",
+  "@web.admin.tv.live.new.limit.guidesMost": {
+    "description": "Web admin, Live TV, Add guide source dialog: the server refused a new guide source because it already has as many as its limit allows, and that limit cannot be raised further. {count} is the limit and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.new.limit.sources": "{count, plural, one {Your server allows {count_text} channel source. <link>Raise the limit in settings</link> to add more.} other {Your server allows {count_text} channel sources. <link>Raise the limit in settings</link> to add more.}}",
+  "@web.admin.tv.live.new.limit.sources": {
+    "description": "Web admin, Live TV, Add source dialog: the server refused a new tuner or playlist because it already has as many as its limit allows. {count} is the limit and selects the plural. {count_text} is that number formatted for display. Keep the <link> tag; it opens the settings page in a new tab.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.new.limit.sourcesMost": "{count, plural, one {Your server allows {count_text} channel source, the most Silo supports. Remove one to add another.} other {Your server allows {count_text} channel sources, the most Silo supports. Remove one to add another.}}",
+  "@web.admin.tv.live.new.limit.sourcesMost": {
+    "description": "Web admin, Live TV, Add source dialog: the server refused a new tuner or playlist because it already has as many as its limit allows, and that limit cannot be raised further. {count} is the limit and selects the plural. {count_text} is that number formatted for display.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.live.new.pickTuner": "Select a discovered tuner, or enter its address manually.",
   "@web.admin.tv.live.new.pickTuner": {
     "description": "Web admin, Live TV sources, add dialog: nothing was picked.",
@@ -155292,6 +155367,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.live.sources.filterByName": "Filter by name",
+  "@web.admin.tv.live.sources.filterByName": {
+    "description": "Web admin, Live TV sources: label and placeholder of the search field above a long list of channel sources or guide sources. It shows only those whose name contains the text.",
     "x-platforms": [
       "web"
     ]
@@ -156757,6 +156839,34 @@
       "web"
     ]
   },
+  "web.admin.tv.settings.maxGuides": "Maximum guide sources",
+  "@web.admin.tv.settings.maxGuides": {
+    "description": "Live TV web admin. Settings page. Label of a number field: how many guide sources (program guide files) the server accepts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.settings.maxGuidesDescription": "How many guide sources you can add. More of them take longer to refresh and use more database space. Lowering this keeps the ones you already have.",
+  "@web.admin.tv.settings.maxGuidesDescription": {
+    "description": "Live TV web admin. Settings page. Description under \"Maximum guide sources\". Guides are refreshed one after another. A lower number removes and disables nothing; it only stops new guide sources from being added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.settings.maxSources": "Maximum channel sources",
+  "@web.admin.tv.settings.maxSources": {
+    "description": "Live TV web admin. Settings page. Label of a number field: how many channel sources (tuners and playlists together) the server accepts.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.settings.maxSourcesDescription": "How many tuners and playlists you can add. Lowering this keeps the sources you already have.",
+  "@web.admin.tv.settings.maxSourcesDescription": {
+    "description": "Live TV web admin. Settings page. Description under \"Maximum channel sources\". A lower number removes and disables nothing; it only stops new sources from being added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.tv.settings.range": "Enter a number from {min} to {max}.",
   "@web.admin.tv.settings.range": {
     "description": "Live TV web admin. Settings page. Validation message for a numeric field. {min} and {max} are the formatted inclusive bounds in the units shown in the label.",
@@ -156815,6 +156925,13 @@
   "web.admin.tv.settings.showGroupsDescription": "Lets viewers filter by the groups from your live sources. Disable to offer only your channel collections.",
   "@web.admin.tv.settings.showGroupsDescription": {
     "description": "Web admin, Live TV settings: explanation of the switch that shows source groups in the guide. TV collections are the lists of channels an administrator makes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.tv.settings.sourceLimits": "Source limits",
+  "@web.admin.tv.settings.sourceLimits": {
+    "description": "Live TV web admin. Settings page. Heading of the group with the two fields that set how many channel sources and how many guide sources the server accepts.",
     "x-platforms": [
       "web"
     ]
