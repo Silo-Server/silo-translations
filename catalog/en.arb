@@ -167142,6 +167142,115 @@
       "web"
     ]
   },
+  "web.auth.unlock.description": "{device} opens this profile when you enter its PIN.",
+  "@web.auth.unlock.description": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): text under the title, above the PIN field. {device}: the TV's name, such as Living room TV. \"Its\" is the profile's PIN, not the TV's.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.documentTitle": "Unlock a profile",
+  "@web.auth.unlock.documentTitle": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): browser tab title, and the card's title while no profile is known or the code can't be used any more.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.done": "Done. You can put your phone away.",
+  "@web.auth.unlock.done": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown instead of the form after the right PIN. The TV opens the profile by itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.ended": "This code no longer works. If the TV still asks for the PIN, scan the new code on the TV.",
+  "@web.auth.unlock.ended": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown instead of the form when the code expired, was replaced by a newer one or was already used.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.failed": "Too many incorrect PINs. Wait five minutes, then scan the new code on the TV.",
+  "@web.auth.unlock.failed": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown instead of the form after five wrong PINs for this code. The profile is locked for five minutes, so a PIN entered sooner is refused. The TV shows a new code by itself.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.limitedLater": "Too many tries. Try again later.",
+  "@web.auth.unlock.limitedLater": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): error when the server refuses to check a PIN because of too many tries, and the wait is unknown. The tries can be wrong PINs on another device or requests from the same network, so don't say the PINs were incorrect.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.limitedMinutes": "{count, plural, one {Too many tries. Try again in {count_text} minute.} other {Too many tries. Try again in {count_text} minutes.}}",
+  "@web.auth.unlock.limitedMinutes": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): error when the server refuses to check a PIN because of too many tries, saying how long to wait. The tries can be wrong PINs on another device or requests from the same network, so don't say the PINs were incorrect. {count}: minutes until a PIN can be tried again, 1 or more. {count_text}: the same number, as written.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "count_text": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.missing": "Scan the QR code next to the PIN prompt on your TV to open this page.",
+  "@web.auth.unlock.missing": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): shown when the page was opened without a code.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.onlyIfYou": "Continue only if you chose this on the TV.",
+  "@web.auth.unlock.onlyIfYou": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): security note above the PIN field. \"This\" is opening the named profile.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.plainHttp": "This page isn’t encrypted. Someone on your network could see the PIN you enter.",
+  "@web.auth.unlock.plainHttp": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): warning above the PIN field when the page was opened over plain HTTP.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.requestFailed": "Couldn’t get an answer from the server. Check your connection, then try again.",
+  "@web.auth.unlock.requestFailed": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): error when looking up the code or checking the PIN failed because the phone is offline or the server had an error. The person can press the button again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.submit": "Unlock",
+  "@web.auth.unlock.submit": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): button that sends the PIN and opens the profile on the TV.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.auth.unlock.title": "Unlock {profile}",
+  "@web.auth.unlock.title": {
+    "description": "Web phone PIN page (opened by scanning the QR code beside a TV's PIN prompt): title above the PIN field. {profile}: the name of the profile chosen on the TV.",
+    "placeholders": {
+      "profile": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.auth.username": "Username",
   "@web.auth.username": {
     "description": "Web: label of a username field (sign-in, sign-up, setup wizard account and provider credentials).",
